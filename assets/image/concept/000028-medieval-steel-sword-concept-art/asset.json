@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000028",
+  "kind": "image",
+  "role": "concept",
+  "title": "Medieval Steel Sword Concept Art",
+  "summary": "Three distinct concept art images depicting a single medieval sword from different angles and lighting setups. The first image presents the full upright stance on a neutral studio floor with soft diffuse lighting to highlight the blade's sharpness and detailed leather grip. The second focuses tightly on the crossguard and pommel, utilizing dramatic rim lighting to emphasize the polished chrome finish and intricate metalwork against a stark white background. The third offers a side profile of a longsword with a curved blade resting on a stone slab, featuring atmospheric fog and cinematic lighting to showcase the edge's sharpness in an Unreal Engine 5 style environment.",
+  "tags": [
+    "subject:creature/sword",
+    "style:realistic",
+    "use:concept-art",
+    "lighting:studio",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "medieval",
+    "steel",
+    "weapon",
+    "hilt",
+    "blade",
+    "armor"
+  ],
+  "prompt": "A single medieval steel sword standing upright on a neutral gray studio floor, sharp reflective blade, detailed hilt with leather grip, soft diffuse lighting from above, no text, no watermark, 8k resolution, game concept art style.",
+  "family": "sword",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/sword-image-1.png",
+      "bytes": 540526,
+      "mime": "image/png",
+      "sha256": "e50f49c7fcb3f9d48c72aee93fce786764d5aa4b03ae720317bec50894d10fee"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-11-30"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Pack for the queue request \"sword\". ComfyUI SDXL txt2img, 768x768, 28 steps, seed 94725."
+}

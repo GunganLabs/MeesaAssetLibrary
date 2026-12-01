@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000027",
+  "kind": "model",
+  "role": "prop",
+  "title": "Mushroom TripoSplat Reconstruction",
+  "summary": "A 65,536-gaussian TripoSplat reconstruction generated from the first image. This model captures the high-frequency details of the mushroom's cap veins and surface texture in a compact, efficient format suitable for real-time rendering in games or VR applications.",
+  "tags": [
+    "subject:model/mushroom",
+    "style:triposplat",
+    "use:game-asset",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "fungus-reconstruction gaussian-splat h"
+  ],
+  "prompt": "A single giant glowing blue mushroom with intricate vein patterns and a smooth cap, sitting on a neutral gray studio floor, soft diffused lighting, hyper-realistic texture, 8k resolution, no text, no watermark, square composition",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/mushroom-splat-1.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "52272fdf7618bf9e9267f255a3d521dc5e8ba808de00bf7060141805326e7ede"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-11-26"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "ComfyUI TripoSplat from mushroom-image-1.png, 65,536 gaussians. The preview is the source concept image; turn Flip Y on in the splat viewer."
+}

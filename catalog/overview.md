@@ -8,17 +8,17 @@ maintained by hand; rebuild the browsable gallery with
 
 | Kind | Directory | Bundles | Notes |
 | --- | --- | --- | --- |
-| image | `assets/image/` | 8 | seamless stone texture + three dog concepts |
-| audio | `assets/audio/` | 3 | ambient forest loop + dog bark |
+| image | `assets/image/` | 12 | seamless stone texture + three dog concepts |
+| audio | `assets/audio/` | 4 | ambient forest loop + dog bark |
 | doc | `assets/doc/` | 0 | reserved roles only |
-| model | `assets/model/` | 2 | sword totem + dog splats |
-| video | `assets/video/` | 2 | two camera loops |
+| model | `assets/model/` | 3 | sword totem + dog splats |
+| video | `assets/video/` | 3 | two camera loops |
 | font | `assets/font/` | 0 | reserved roles only |
 | material | `assets/material/` | 0 | reserved roles only |
 | project | `assets/project/` | 0 | engine export bundles |
 | other | `assets/other/` | 0 | uncategorised, use sparingly |
 
-Total: 15 bundles.
+Total: 22 bundles.
 
 ## Entry points
 

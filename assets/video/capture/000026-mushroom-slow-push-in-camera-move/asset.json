@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "VID-CAPTURE-000026",
+  "kind": "video",
+  "role": "capture",
+  "title": "Mushroom Slow Push-In Camera Move",
+  "summary": "This video asset describes a cinematic camera movement applied to the static image of the mushroom. It features a gradual slow push-in combined with a subtle, organic sway to simulate natural instability in the environment. The motion is minimal and non-generated, intended only to add depth and presence to the still concept art without introducing new scenes or complex animation.",
+  "tags": [
+    "subject:camera/mushroom",
+    "style:slow-push-in",
+    "use:cinematic-preview",
+    "format:mp4",
+    "engine:any"
+  ],
+  "keywords": [
+    "fungus-movement gentle-sway slow-zoom"
+  ],
+  "prompt": "A six-second slow push-in camera movement with a gentle sway over the first image of the giant mushroom, no generated motion or orbit, maintaining focus on the single subject",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/mushroom-loop-1.mp4",
+      "bytes": 509572,
+      "mime": "video/mp4",
+      "sha256": "dd1c7bac168b230a73e38fbd419fe6790255201b11a4a9c4573e33304a2d8251"
+    }
+  ],
+  "technical": {
+    "duration_s": 6,
+    "resolution": "1280x720",
+    "fps": 24,
+    "codec": "h264"
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ffmpeg zoompan",
+    "captured": "2026-11-26"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "ffmpeg camera loop from mushroom-image-1.png, 6 s, 1280x720, 24 fps, H.264, no audio track."
+}

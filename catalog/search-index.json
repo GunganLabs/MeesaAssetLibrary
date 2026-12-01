@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-22T17:29:19.433Z",
+  "generated": "2026-12-01T03:59:36.219Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000013",
@@ -695,6 +695,536 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000024",
+      "kind": "image",
+      "role": "concept",
+      "title": "Giant Glowing Blue Mushroom Concept Art",
+      "summary": "A hyper-realistic, single-subject game asset featuring a massive, bioluminescent blue mushroom with detailed vein structures on its cap. The creature is isolated against a neutral gray studio floor to ensure clean extraction for game integration. Lighting is soft and diffused to highlight texture without harsh shadows, emphasizing the organic, slightly otherworldly nature of the fungus while maintaining a grounded, tangible appearance suitable for fantasy or sci-fi RPG environments.",
+      "tags": [
+        "subject:creature/mushroom",
+        "style:hyper-realistic",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "fungus bioluminescent fantasy-asset g"
+      ],
+      "prompt": "A single giant glowing blue mushroom with intricate vein patterns and a smooth cap, sitting on a neutral gray studio floor, soft diffused lighting, hyper-realistic texture, 8k resolution, no text, no watermark, square composition",
+      "family": "mushroom",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000024-giant-glowing-blue-mushroom-concept-art/src/mushroom-image-1.png",
+      "mime": "image/png",
+      "bytes": 774561,
+      "sha256": null,
+      "dir": "assets/image/concept/000024-giant-glowing-blue-mushroom-concept-art",
+      "added": "2026-11-26",
+      "text": "Giant Glowing Blue Mushroom Concept Art. A hyper-realistic, single-subject game asset featuring a massive, bioluminescent blue mushroom with detailed vein structures on its cap. The creature is isolated against a neutral gray studio floor to ensure clean extraction for game integration. Lighting is soft and diffused to highlight texture without harsh shadows, emphasizing the organic, slightly otherworldly nature of the fungus while maintaining a grounded, tangible appearance suitable for fantasy or sci-fi RPG environments. subject:creature/mushroom, style:hyper-realistic, use:concept-art, format:png, engine:any. fungus bioluminescent fantasy-asset g. A single giant glowing blue mushroom with intricate vein patterns and a smooth cap, sitting on a neutral gray studio floor, soft diffused lighting, hyper-realistic texture, 8k resolution, no text, no watermark, square composition",
+      "tokens": [
+        "giant",
+        "glowing",
+        "blue",
+        "mushroom",
+        "concept",
+        "art",
+        "hyper",
+        "realistic",
+        "single",
+        "subject",
+        "game",
+        "asset",
+        "featuring",
+        "massive",
+        "bioluminescent",
+        "with",
+        "detailed",
+        "vein",
+        "structure",
+        "on",
+        "its",
+        "cap",
+        "the",
+        "creature",
+        "is",
+        "isolated",
+        "against",
+        "neutral",
+        "gray",
+        "studio",
+        "floor",
+        "to",
+        "ensure",
+        "clean",
+        "extraction",
+        "for",
+        "integration",
+        "lighting",
+        "soft",
+        "and",
+        "diffused",
+        "highlight",
+        "texture",
+        "without",
+        "harsh",
+        "shadow",
+        "emphasizing",
+        "organic",
+        "slightly",
+        "otherworldly",
+        "nature",
+        "of",
+        "fungus",
+        "while",
+        "maintaining",
+        "grounded",
+        "tangible",
+        "appearance",
+        "suitable",
+        "fantasy",
+        "or",
+        "sci",
+        "fi",
+        "rpg",
+        "environment",
+        "style",
+        "use",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "intricate",
+        "pattern",
+        "smooth",
+        "sitting",
+        "8k",
+        "resolution",
+        "no",
+        "text",
+        "watermark",
+        "square",
+        "composition"
+      ],
+      "embeddings": {
+        "clipImage": 14,
+        "clipText": 15,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000028",
+      "kind": "image",
+      "role": "concept",
+      "title": "Medieval Steel Sword Concept Art",
+      "summary": "Three distinct concept art images depicting a single medieval sword from different angles and lighting setups. The first image presents the full upright stance on a neutral studio floor with soft diffuse lighting to highlight the blade's sharpness and detailed leather grip. The second focuses tightly on the crossguard and pommel, utilizing dramatic rim lighting to emphasize the polished chrome finish and intricate metalwork against a stark white background. The third offers a side profile of a longsword with a curved blade resting on a stone slab, featuring atmospheric fog and cinematic lighting to showcase the edge's sharpness in an Unreal Engine 5 style environment.",
+      "tags": [
+        "subject:creature/sword",
+        "style:realistic",
+        "use:concept-art",
+        "lighting:studio",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "steel",
+        "weapon",
+        "hilt",
+        "blade",
+        "armor"
+      ],
+      "prompt": "A single medieval steel sword standing upright on a neutral gray studio floor, sharp reflective blade, detailed hilt with leather grip, soft diffuse lighting from above, no text, no watermark, 8k resolution, game concept art style.",
+      "family": "sword",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000028-medieval-steel-sword-concept-art/src/sword-image-1.png",
+      "mime": "image/png",
+      "bytes": 540526,
+      "sha256": null,
+      "dir": "assets/image/concept/000028-medieval-steel-sword-concept-art",
+      "added": "2026-11-30",
+      "text": "Medieval Steel Sword Concept Art. Three distinct concept art images depicting a single medieval sword from different angles and lighting setups. The first image presents the full upright stance on a neutral studio floor with soft diffuse lighting to highlight the blade's sharpness and detailed leather grip. The second focuses tightly on the crossguard and pommel, utilizing dramatic rim lighting to emphasize the polished chrome finish and intricate metalwork against a stark white background. The third offers a side profile of a longsword with a curved blade resting on a stone slab, featuring atmospheric fog and cinematic lighting to showcase the edge's sharpness in an Unreal Engine 5 style environment. subject:creature/sword, style:realistic, use:concept-art, lighting:studio, format:png, engine:any. medieval, steel, weapon, hilt, blade, armor. A single medieval steel sword standing upright on a neutral gray studio floor, sharp reflective blade, detailed hilt with leather grip, soft diffuse lighting from above, no text, no watermark, 8k resolution, game concept art style",
+      "tokens": [
+        "medieval",
+        "steel",
+        "sword",
+        "concept",
+        "art",
+        "three",
+        "distinct",
+        "image",
+        "depicting",
+        "single",
+        "from",
+        "different",
+        "angle",
+        "and",
+        "lighting",
+        "setup",
+        "the",
+        "first",
+        "present",
+        "full",
+        "upright",
+        "stance",
+        "on",
+        "neutral",
+        "studio",
+        "floor",
+        "with",
+        "soft",
+        "diffuse",
+        "to",
+        "highlight",
+        "blade",
+        "sharpness",
+        "detailed",
+        "leather",
+        "grip",
+        "second",
+        "focuse",
+        "tightly",
+        "crossguard",
+        "pommel",
+        "utilizing",
+        "dramatic",
+        "rim",
+        "emphasize",
+        "polished",
+        "chrome",
+        "finish",
+        "intricate",
+        "metalwork",
+        "against",
+        "stark",
+        "white",
+        "background",
+        "third",
+        "offer",
+        "side",
+        "profile",
+        "of",
+        "longsword",
+        "curved",
+        "resting",
+        "stone",
+        "slab",
+        "featuring",
+        "atmospheric",
+        "fog",
+        "cinematic",
+        "showcase",
+        "edge",
+        "in",
+        "an",
+        "unreal",
+        "engine",
+        "style",
+        "environment",
+        "subject",
+        "creature",
+        "realistic",
+        "use",
+        "format",
+        "png",
+        "any",
+        "weapon",
+        "hilt",
+        "armor",
+        "standing",
+        "gray",
+        "sharp",
+        "reflective",
+        "above",
+        "no",
+        "text",
+        "watermark",
+        "8k",
+        "resolution",
+        "game"
+      ],
+      "embeddings": {
+        "clipImage": 16,
+        "clipText": 17,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000029",
+      "kind": "image",
+      "role": "concept",
+      "title": "Medieval Steel Sword Concept Art 2",
+      "summary": "Three distinct concept art images depicting a single medieval sword from different angles and lighting setups. The first image presents the full upright stance on a neutral studio floor with soft diffuse lighting to highlight the blade's sharpness and detailed leather grip. The second focuses tightly on the crossguard and pommel, utilizing dramatic rim lighting to emphasize the polished chrome finish and intricate metalwork against a stark white background. The third offers a side profile of a longsword with a curved blade resting on a stone slab, featuring atmospheric fog and cinematic lighting to showcase the edge's sharpness in an Unreal Engine 5 style environment.",
+      "tags": [
+        "subject:creature/sword",
+        "style:realistic",
+        "use:concept-art",
+        "lighting:studio",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "steel",
+        "weapon",
+        "hilt",
+        "blade",
+        "armor"
+      ],
+      "prompt": "A close-up of the sword's crossguard and pommel, intricate metalwork, polished chrome finish, dramatic rim lighting, isolated on white background, high detail, octane render.",
+      "family": "sword",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000029-medieval-steel-sword-concept-art-2/src/sword-image-2.png",
+      "mime": "image/png",
+      "bytes": 814775,
+      "sha256": null,
+      "dir": "assets/image/concept/000029-medieval-steel-sword-concept-art-2",
+      "added": "2026-11-30",
+      "text": "Medieval Steel Sword Concept Art 2. Three distinct concept art images depicting a single medieval sword from different angles and lighting setups. The first image presents the full upright stance on a neutral studio floor with soft diffuse lighting to highlight the blade's sharpness and detailed leather grip. The second focuses tightly on the crossguard and pommel, utilizing dramatic rim lighting to emphasize the polished chrome finish and intricate metalwork against a stark white background. The third offers a side profile of a longsword with a curved blade resting on a stone slab, featuring atmospheric fog and cinematic lighting to showcase the edge's sharpness in an Unreal Engine 5 style environment. subject:creature/sword, style:realistic, use:concept-art, lighting:studio, format:png, engine:any. medieval, steel, weapon, hilt, blade, armor. A close-up of the sword's crossguard and pommel, intricate metalwork, polished chrome finish, dramatic rim lighting, isolated on white background, high detail, octane render",
+      "tokens": [
+        "medieval",
+        "steel",
+        "sword",
+        "concept",
+        "art",
+        "three",
+        "distinct",
+        "image",
+        "depicting",
+        "single",
+        "from",
+        "different",
+        "angle",
+        "and",
+        "lighting",
+        "setup",
+        "the",
+        "first",
+        "present",
+        "full",
+        "upright",
+        "stance",
+        "on",
+        "neutral",
+        "studio",
+        "floor",
+        "with",
+        "soft",
+        "diffuse",
+        "to",
+        "highlight",
+        "blade",
+        "sharpness",
+        "detailed",
+        "leather",
+        "grip",
+        "second",
+        "focuse",
+        "tightly",
+        "crossguard",
+        "pommel",
+        "utilizing",
+        "dramatic",
+        "rim",
+        "emphasize",
+        "polished",
+        "chrome",
+        "finish",
+        "intricate",
+        "metalwork",
+        "against",
+        "stark",
+        "white",
+        "background",
+        "third",
+        "offer",
+        "side",
+        "profile",
+        "of",
+        "longsword",
+        "curved",
+        "resting",
+        "stone",
+        "slab",
+        "featuring",
+        "atmospheric",
+        "fog",
+        "cinematic",
+        "showcase",
+        "edge",
+        "in",
+        "an",
+        "unreal",
+        "engine",
+        "style",
+        "environment",
+        "subject",
+        "creature",
+        "realistic",
+        "use",
+        "format",
+        "png",
+        "any",
+        "weapon",
+        "hilt",
+        "armor",
+        "close",
+        "up",
+        "isolated",
+        "high",
+        "detail",
+        "octane",
+        "render"
+      ],
+      "embeddings": {
+        "clipImage": 18,
+        "clipText": 19,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000030",
+      "kind": "image",
+      "role": "concept",
+      "title": "Medieval Steel Sword Concept Art 3",
+      "summary": "Three distinct concept art images depicting a single medieval sword from different angles and lighting setups. The first image presents the full upright stance on a neutral studio floor with soft diffuse lighting to highlight the blade's sharpness and detailed leather grip. The second focuses tightly on the crossguard and pommel, utilizing dramatic rim lighting to emphasize the polished chrome finish and intricate metalwork against a stark white background. The third offers a side profile of a longsword with a curved blade resting on a stone slab, featuring atmospheric fog and cinematic lighting to showcase the edge's sharpness in an Unreal Engine 5 style environment.",
+      "tags": [
+        "subject:creature/sword",
+        "style:realistic",
+        "use:concept-art",
+        "lighting:studio",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "steel",
+        "weapon",
+        "hilt",
+        "blade",
+        "armor"
+      ],
+      "prompt": "A full side profile of a longsword with a curved blade, resting on a stone slab, atmospheric fog in the background, sharp focus on the edge, cinematic lighting, unreal engine 5 style.",
+      "family": "sword",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000030-medieval-steel-sword-concept-art-3/src/sword-image-3.png",
+      "mime": "image/png",
+      "bytes": 703081,
+      "sha256": null,
+      "dir": "assets/image/concept/000030-medieval-steel-sword-concept-art-3",
+      "added": "2026-11-30",
+      "text": "Medieval Steel Sword Concept Art 3. Three distinct concept art images depicting a single medieval sword from different angles and lighting setups. The first image presents the full upright stance on a neutral studio floor with soft diffuse lighting to highlight the blade's sharpness and detailed leather grip. The second focuses tightly on the crossguard and pommel, utilizing dramatic rim lighting to emphasize the polished chrome finish and intricate metalwork against a stark white background. The third offers a side profile of a longsword with a curved blade resting on a stone slab, featuring atmospheric fog and cinematic lighting to showcase the edge's sharpness in an Unreal Engine 5 style environment. subject:creature/sword, style:realistic, use:concept-art, lighting:studio, format:png, engine:any. medieval, steel, weapon, hilt, blade, armor. A full side profile of a longsword with a curved blade, resting on a stone slab, atmospheric fog in the background, sharp focus on the edge, cinematic lighting, unreal engine 5 style",
+      "tokens": [
+        "medieval",
+        "steel",
+        "sword",
+        "concept",
+        "art",
+        "three",
+        "distinct",
+        "image",
+        "depicting",
+        "single",
+        "from",
+        "different",
+        "angle",
+        "and",
+        "lighting",
+        "setup",
+        "the",
+        "first",
+        "present",
+        "full",
+        "upright",
+        "stance",
+        "on",
+        "neutral",
+        "studio",
+        "floor",
+        "with",
+        "soft",
+        "diffuse",
+        "to",
+        "highlight",
+        "blade",
+        "sharpness",
+        "detailed",
+        "leather",
+        "grip",
+        "second",
+        "focuse",
+        "tightly",
+        "crossguard",
+        "pommel",
+        "utilizing",
+        "dramatic",
+        "rim",
+        "emphasize",
+        "polished",
+        "chrome",
+        "finish",
+        "intricate",
+        "metalwork",
+        "against",
+        "stark",
+        "white",
+        "background",
+        "third",
+        "offer",
+        "side",
+        "profile",
+        "of",
+        "longsword",
+        "curved",
+        "resting",
+        "stone",
+        "slab",
+        "featuring",
+        "atmospheric",
+        "fog",
+        "cinematic",
+        "showcase",
+        "edge",
+        "in",
+        "an",
+        "unreal",
+        "engine",
+        "style",
+        "environment",
+        "subject",
+        "creature",
+        "realistic",
+        "use",
+        "format",
+        "png",
+        "any",
+        "weapon",
+        "hilt",
+        "armor",
+        "sharp",
+        "focus"
+      ],
+      "embeddings": {
+        "clipImage": 20,
+        "clipText": 21,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "IMG-TEXTURE-000009",
       "kind": "image",
       "role": "texture",
@@ -781,8 +1311,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 14,
-        "clipText": 15,
+        "clipImage": 22,
+        "clipText": 23,
         "clapAudio": null,
         "clapText": null
       }
@@ -860,8 +1390,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 16,
-        "clipText": 17,
+        "clipImage": 24,
+        "clipText": 25,
         "clapAudio": null,
         "clapText": null
       }
@@ -956,8 +1486,117 @@
         "lighting"
       ],
       "embeddings": {
-        "clipImage": 18,
-        "clipText": 19,
+        "clipImage": 26,
+        "clipText": 27,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "MDL-PROP-000027",
+      "kind": "model",
+      "role": "prop",
+      "title": "Mushroom TripoSplat Reconstruction",
+      "summary": "A 65,536-gaussian TripoSplat reconstruction generated from the first image. This model captures the high-frequency details of the mushroom's cap veins and surface texture in a compact, efficient format suitable for real-time rendering in games or VR applications.",
+      "tags": [
+        "subject:model/mushroom",
+        "style:triposplat",
+        "use:game-asset",
+        "format:ply",
+        "engine:any"
+      ],
+      "keywords": [
+        "fungus-reconstruction gaussian-splat h"
+      ],
+      "prompt": "A single giant glowing blue mushroom with intricate vein patterns and a smooth cap, sitting on a neutral gray studio floor, soft diffused lighting, hyper-realistic texture, 8k resolution, no text, no watermark, square composition",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/model/prop/000027-mushroom-triposplat-reconstruction/src/mushroom-splat-1.ply",
+      "mime": "application/octet-stream",
+      "bytes": 4456863,
+      "sha256": null,
+      "dir": "assets/model/prop/000027-mushroom-triposplat-reconstruction",
+      "added": "2026-11-26",
+      "text": "Mushroom TripoSplat Reconstruction. A 65,536-gaussian TripoSplat reconstruction generated from the first image. This model captures the high-frequency details of the mushroom's cap veins and surface texture in a compact, efficient format suitable for real-time rendering in games or VR applications. subject:model/mushroom, style:triposplat, use:game-asset, format:ply, engine:any. fungus-reconstruction gaussian-splat h. A single giant glowing blue mushroom with intricate vein patterns and a smooth cap, sitting on a neutral gray studio floor, soft diffused lighting, hyper-realistic texture, 8k resolution, no text, no watermark, square composition",
+      "tokens": [
+        "mushroom",
+        "triposplat",
+        "reconstruction",
+        "65",
+        "536",
+        "gaussian",
+        "generated",
+        "from",
+        "the",
+        "first",
+        "image",
+        "this",
+        "model",
+        "capture",
+        "high",
+        "frequency",
+        "detail",
+        "of",
+        "cap",
+        "vein",
+        "and",
+        "surface",
+        "texture",
+        "in",
+        "compact",
+        "efficient",
+        "format",
+        "suitable",
+        "for",
+        "real",
+        "time",
+        "rendering",
+        "game",
+        "or",
+        "vr",
+        "application",
+        "subject",
+        "style",
+        "use",
+        "asset",
+        "ply",
+        "engine",
+        "any",
+        "fungus",
+        "splat",
+        "single",
+        "giant",
+        "glowing",
+        "blue",
+        "with",
+        "intricate",
+        "pattern",
+        "smooth",
+        "sitting",
+        "on",
+        "neutral",
+        "gray",
+        "studio",
+        "floor",
+        "soft",
+        "diffused",
+        "lighting",
+        "hyper",
+        "realistic",
+        "8k",
+        "resolution",
+        "no",
+        "text",
+        "watermark",
+        "square",
+        "composition"
+      ],
+      "embeddings": {
+        "clipImage": 28,
+        "clipText": 29,
         "clapAudio": null,
         "clapText": null
       }
@@ -1040,7 +1679,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 20,
+        "clipText": 30,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -1132,7 +1771,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 21,
+        "clipText": 31,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -1211,9 +1850,120 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 22,
+        "clipText": 32,
         "clapAudio": 4,
         "clapText": 5
+      }
+    },
+    {
+      "id": "SND-SFX-000025",
+      "kind": "audio",
+      "role": "sfx",
+      "title": "Mushroom Cap Creak Sound Effect",
+      "summary": "An isolated audio sample capturing the subtle, dry sound of a large fungal cap shifting slightly under gravity. The recording focuses on the low-frequency vibration and soft friction of the thick gills moving against each other, providing an ambient texture for game environments without any musical elements or external noise.",
+      "tags": [
+        "subject:sound/mushroom",
+        "style:ambient",
+        "use:environmental-audio",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "fungus-sound creaking forest-ambience"
+      ],
+      "prompt": "A four-second dry one-shot sound of a large mushroom cap gently creaking and settling under its own weight in a still forest atmosphere, no music",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/sfx/000025-mushroom-cap-creak-sound-effect/src/mushroom-audio-1.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 128222,
+      "sha256": null,
+      "dir": "assets/audio/sfx/000025-mushroom-cap-creak-sound-effect",
+      "added": "2026-11-26",
+      "text": "Mushroom Cap Creak Sound Effect. An isolated audio sample capturing the subtle, dry sound of a large fungal cap shifting slightly under gravity. The recording focuses on the low-frequency vibration and soft friction of the thick gills moving against each other, providing an ambient texture for game environments without any musical elements or external noise. subject:sound/mushroom, style:ambient, use:environmental-audio, format:mp3, engine:any. fungus-sound creaking forest-ambience. A four-second dry one-shot sound of a large mushroom cap gently creaking and settling under its own weight in a still forest atmosphere, no music",
+      "tokens": [
+        "mushroom",
+        "cap",
+        "creak",
+        "sound",
+        "effect",
+        "an",
+        "isolated",
+        "audio",
+        "sample",
+        "capturing",
+        "the",
+        "subtle",
+        "dry",
+        "of",
+        "large",
+        "fungal",
+        "shifting",
+        "slightly",
+        "under",
+        "gravity",
+        "recording",
+        "focuse",
+        "on",
+        "low",
+        "frequency",
+        "vibration",
+        "and",
+        "soft",
+        "friction",
+        "thick",
+        "gill",
+        "moving",
+        "against",
+        "each",
+        "other",
+        "providing",
+        "ambient",
+        "texture",
+        "for",
+        "game",
+        "environment",
+        "without",
+        "any",
+        "musical",
+        "element",
+        "or",
+        "external",
+        "noise",
+        "subject",
+        "style",
+        "use",
+        "environmental",
+        "format",
+        "mp3",
+        "engine",
+        "fungus",
+        "creaking",
+        "forest",
+        "ambience",
+        "four",
+        "second",
+        "one",
+        "shot",
+        "gently",
+        "settling",
+        "its",
+        "own",
+        "weight",
+        "in",
+        "still",
+        "atmosphere",
+        "no",
+        "music"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 33,
+        "clapAudio": 6,
+        "clapText": 7
       }
     },
     {
@@ -1295,8 +2045,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 23,
-        "clipText": 24,
+        "clipImage": 34,
+        "clipText": 35,
         "clapAudio": null,
         "clapText": null
       }
@@ -1398,8 +2148,119 @@
         "fur"
       ],
       "embeddings": {
-        "clipImage": 25,
-        "clipText": 26,
+        "clipImage": 36,
+        "clipText": 37,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "VID-CAPTURE-000026",
+      "kind": "video",
+      "role": "capture",
+      "title": "Mushroom Slow Push-In Camera Move",
+      "summary": "This video asset describes a cinematic camera movement applied to the static image of the mushroom. It features a gradual slow push-in combined with a subtle, organic sway to simulate natural instability in the environment. The motion is minimal and non-generated, intended only to add depth and presence to the still concept art without introducing new scenes or complex animation.",
+      "tags": [
+        "subject:camera/mushroom",
+        "style:slow-push-in",
+        "use:cinematic-preview",
+        "format:mp4",
+        "engine:any"
+      ],
+      "keywords": [
+        "fungus-movement gentle-sway slow-zoom"
+      ],
+      "prompt": "A six-second slow push-in camera movement with a gentle sway over the first image of the giant mushroom, no generated motion or orbit, maintaining focus on the single subject",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/video/capture/000026-mushroom-slow-push-in-camera-move/src/mushroom-loop-1.mp4",
+      "mime": "video/mp4",
+      "bytes": 509572,
+      "sha256": null,
+      "dir": "assets/video/capture/000026-mushroom-slow-push-in-camera-move",
+      "added": "2026-11-26",
+      "text": "Mushroom Slow Push-In Camera Move. This video asset describes a cinematic camera movement applied to the static image of the mushroom. It features a gradual slow push-in combined with a subtle, organic sway to simulate natural instability in the environment. The motion is minimal and non-generated, intended only to add depth and presence to the still concept art without introducing new scenes or complex animation. subject:camera/mushroom, style:slow-push-in, use:cinematic-preview, format:mp4, engine:any. fungus-movement gentle-sway slow-zoom. A six-second slow push-in camera movement with a gentle sway over the first image of the giant mushroom, no generated motion or orbit, maintaining focus on the single subject",
+      "tokens": [
+        "mushroom",
+        "slow",
+        "push",
+        "in",
+        "camera",
+        "move",
+        "this",
+        "video",
+        "asset",
+        "describe",
+        "cinematic",
+        "movement",
+        "applied",
+        "to",
+        "the",
+        "static",
+        "image",
+        "of",
+        "it",
+        "feature",
+        "gradual",
+        "combined",
+        "with",
+        "subtle",
+        "organic",
+        "sway",
+        "simulate",
+        "natural",
+        "instability",
+        "environment",
+        "motion",
+        "is",
+        "minimal",
+        "and",
+        "non",
+        "generated",
+        "intended",
+        "only",
+        "add",
+        "depth",
+        "presence",
+        "still",
+        "concept",
+        "art",
+        "without",
+        "introducing",
+        "new",
+        "scene",
+        "or",
+        "complex",
+        "animation",
+        "subject",
+        "style",
+        "use",
+        "preview",
+        "format",
+        "mp4",
+        "engine",
+        "any",
+        "fungus",
+        "gentle",
+        "zoom",
+        "six",
+        "second",
+        "over",
+        "first",
+        "giant",
+        "no",
+        "orbit",
+        "maintaining",
+        "focus",
+        "on",
+        "single"
+      ],
+      "embeddings": {
+        "clipImage": 38,
+        "clipText": 39,
         "clapAudio": null,
         "clapText": null
       }
@@ -1410,10 +2271,12 @@
       "MDL-PROP-000012"
     ],
     "65": [
-      "MDL-PROP-000018"
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
     ],
     "536": [
-      "MDL-PROP-000018"
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
     ],
     "768": [
       "MDL-PROP-000012"
@@ -1438,9 +2301,27 @@
       "IMG-CONCEPT-000021",
       "IMG-TEXTURE-000009"
     ],
+    "8k": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "MDL-PROP-000027"
+    ],
+    "above": [
+      "IMG-CONCEPT-000028"
+    ],
     "across": [
       "VID-CAPTURE-000011",
       "VID-CAPTURE-000017"
+    ],
+    "add": [
+      "VID-CAPTURE-000026"
+    ],
+    "against": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "SND-SFX-000025"
     ],
     "agility": [
       "IMG-CONCEPT-000014"
@@ -1451,16 +2332,22 @@
     "ambience": [
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011"
     ],
     "ambient": [
       "SND-AMBIENCE-000010",
+      "SND-SFX-000025",
       "VID-CAPTURE-000017"
     ],
     "an": [
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000015",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "SND-SFX-000016",
+      "SND-SFX-000025",
       "VID-CAPTURE-000017"
     ],
     "ancient": [
@@ -1471,11 +2358,23 @@
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025",
+      "VID-CAPTURE-000026"
+    ],
+    "angle": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "animal": [
       "IMG-CONCEPT-000013",
@@ -1483,6 +2382,9 @@
     ],
     "animated": [
       "VID-CAPTURE-000017"
+    ],
+    "animation": [
+      "VID-CAPTURE-000026"
     ],
     "any": [
       "IMG-CONCEPT-000013",
@@ -1492,17 +2394,36 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "SND-SFX-000023",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "appearance": [
+      "IMG-CONCEPT-000024"
+    ],
+    "application": [
+      "MDL-PROP-000027"
+    ],
+    "applied": [
+      "VID-CAPTURE-000026"
     ],
     "armor": [
-      "IMG-CONCEPT-000019"
+      "IMG-CONCEPT-000019",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "art": [
       "IMG-CONCEPT-000013",
@@ -1512,8 +2433,13 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000018",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "as": [
       "IMG-CONCEPT-000019",
@@ -1529,12 +2455,26 @@
     "asset": [
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000022",
-      "VID-CAPTURE-000017"
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027",
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "at": [
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
       "SND-AMBIENCE-000010"
+    ],
+    "atmosphere": [
+      "SND-SFX-000025"
+    ],
+    "atmospheric": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "audio": [
+      "SND-SFX-000025"
     ],
     "ax": [
       "IMG-TEXTURE-000009"
@@ -1553,6 +2493,9 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000018",
       "VID-CAPTURE-000017"
     ],
@@ -1572,12 +2515,24 @@
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000020"
     ],
+    "bioluminescent": [
+      "IMG-CONCEPT-000024"
+    ],
     "black": [
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000015",
       "MDL-PROP-000018",
       "VID-CAPTURE-000017"
+    ],
+    "blade": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "blue": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
     ],
     "body": [
       "IMG-CONCEPT-000013",
@@ -1615,7 +2570,19 @@
     ],
     "camera": [
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "cap": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027",
+      "SND-SFX-000025"
+    ],
+    "capture": [
+      "MDL-PROP-000027"
+    ],
+    "capturing": [
+      "SND-SFX-000025"
     ],
     "carved": [
       "IMG-CONCEPT-000021"
@@ -1633,11 +2600,23 @@
       "MDL-PROP-000018",
       "SND-SFX-000016"
     ],
+    "chrome": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "cinematic": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "VID-CAPTURE-000026"
+    ],
     "clean": [
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000015",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
       "MDL-PROP-000018",
       "SND-AMBIENCE-000010",
       "VID-CAPTURE-000017"
@@ -1648,12 +2627,19 @@
     ],
     "close": [
       "IMG-CONCEPT-000021",
+      "IMG-CONCEPT-000029",
       "SND-SFX-000016",
       "SND-SFX-000023"
     ],
     "cobblestone": [
       "IMG-TEXTURE-000009",
       "VID-CAPTURE-000011"
+    ],
+    "combined": [
+      "VID-CAPTURE-000026"
+    ],
+    "compact": [
+      "MDL-PROP-000027"
     ],
     "companion": [
       "IMG-CONCEPT-000013",
@@ -1663,6 +2649,13 @@
       "MDL-PROP-000018",
       "SND-SFX-000016"
     ],
+    "complex": [
+      "VID-CAPTURE-000026"
+    ],
+    "composition": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
+    ],
     "concept": [
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000014",
@@ -1671,11 +2664,22 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000018",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "covered": [
       "IMG-CONCEPT-000019"
+    ],
+    "creak": [
+      "SND-SFX-000025"
+    ],
+    "creaking": [
+      "SND-SFX-000025"
     ],
     "creature": [
       "IMG-CONCEPT-000013",
@@ -1685,6 +2689,10 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000018",
       "SND-SFX-000016",
       "VID-CAPTURE-000017"
@@ -1693,12 +2701,22 @@
       "IMG-CONCEPT-000015",
       "IMG-CONCEPT-000021"
     ],
+    "crossguard": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "crown": [
       "IMG-CONCEPT-000020"
     ],
     "cue": [
       "SND-SFX-000016",
       "SND-SFX-000023"
+    ],
+    "curved": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "cutout": [
       "IMG-CONCEPT-000019",
@@ -1724,6 +2742,21 @@
     "demonstrate": [
       "VID-CAPTURE-000011"
     ],
+    "depicting": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "depth": [
+      "VID-CAPTURE-000026"
+    ],
+    "describe": [
+      "VID-CAPTURE-000026"
+    ],
+    "detail": [
+      "IMG-CONCEPT-000029",
+      "MDL-PROP-000027"
+    ],
     "detailed": [
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000014",
@@ -1731,12 +2764,35 @@
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000018",
       "VID-CAPTURE-000017"
     ],
     "dialogue": [
       "IMG-CONCEPT-000015",
       "IMG-CONCEPT-000021"
+    ],
+    "different": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "diffuse": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "diffused": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
+    ],
+    "distinct": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "dog": [
       "IMG-CONCEPT-000013",
@@ -1752,16 +2808,25 @@
     "down": [
       "IMG-TEXTURE-000009"
     ],
+    "dramatic": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "drift": [
       "VID-CAPTURE-000011",
       "VID-CAPTURE-000017"
     ],
     "dry": [
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
     ],
     "dungeon": [
       "IMG-TEXTURE-000009"
+    ],
+    "each": [
+      "SND-SFX-000025"
     ],
     "earth": [
       "IMG-CONCEPT-000013",
@@ -1770,8 +2835,28 @@
     "echo": [
       "SND-AMBIENCE-000010"
     ],
+    "edge": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "effect": [
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
+    ],
+    "efficient": [
+      "MDL-PROP-000027"
+    ],
+    "element": [
+      "SND-SFX-000025"
+    ],
+    "emphasize": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "emphasizing": [
+      "IMG-CONCEPT-000024"
     ],
     "enemy": [
       "IMG-CONCEPT-000020"
@@ -1784,14 +2869,24 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "SND-SFX-000023",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "ensure": [
+      "IMG-CONCEPT-000024"
     ],
     "ent": [
       "IMG-CONCEPT-000019",
@@ -1800,8 +2895,17 @@
     ],
     "environment": [
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
-      "VID-CAPTURE-000011"
+      "SND-SFX-000025",
+      "VID-CAPTURE-000011",
+      "VID-CAPTURE-000026"
+    ],
+    "environmental": [
+      "SND-SFX-000025"
     ],
     "event": [
       "SND-SFX-000023"
@@ -1814,6 +2918,12 @@
     ],
     "expression": [
       "IMG-CONCEPT-000015"
+    ],
+    "external": [
+      "SND-SFX-000025"
+    ],
+    "extraction": [
+      "IMG-CONCEPT-000024"
     ],
     "eye": [
       "IMG-CONCEPT-000015",
@@ -1829,19 +2939,64 @@
     "fade": [
       "SND-AMBIENCE-000010"
     ],
+    "fantasy": [
+      "IMG-CONCEPT-000024"
+    ],
+    "feature": [
+      "VID-CAPTURE-000026"
+    ],
+    "featuring": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "fi": [
+      "IMG-CONCEPT-000024"
+    ],
     "final": [
       "SND-SFX-000023"
     ],
+    "finish": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "first": [
       "IMG-CONCEPT-000022",
-      "SND-SFX-000023"
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "MDL-PROP-000027",
+      "SND-SFX-000023",
+      "VID-CAPTURE-000026"
     ],
     "flat": [
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000022"
     ],
     "floor": [
-      "IMG-TEXTURE-000009"
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "IMG-TEXTURE-000009",
+      "MDL-PROP-000027"
+    ],
+    "focus": [
+      "IMG-CONCEPT-000030",
+      "VID-CAPTURE-000026"
+    ],
+    "focuse": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "SND-SFX-000025"
+    ],
+    "fog": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "for": [
       "IMG-CONCEPT-000013",
@@ -1849,16 +3004,20 @@
       "IMG-CONCEPT-000015",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
       "IMG-TEXTURE-000009",
+      "MDL-PROP-000027",
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
     ],
     "forest": [
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-TEXTURE-000009",
-      "SND-AMBIENCE-000010"
+      "SND-AMBIENCE-000010",
+      "SND-SFX-000025"
     ],
     "format": [
       "IMG-CONCEPT-000013",
@@ -1868,28 +3027,47 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "SND-SFX-000023",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "four": [
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
     ],
     "frame": [
       "IMG-CONCEPT-000014"
+    ],
+    "frequency": [
+      "MDL-PROP-000027",
+      "SND-SFX-000025"
+    ],
+    "friction": [
+      "SND-SFX-000025"
     ],
     "friendly": [
       "IMG-CONCEPT-000013",
       "MDL-PROP-000018"
     ],
     "from": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
+      "MDL-PROP-000027",
       "VID-CAPTURE-000011"
     ],
     "full": [
@@ -1898,7 +3076,19 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000018"
+    ],
+    "fungal": [
+      "SND-SFX-000025"
+    ],
+    "fungus": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027",
+      "SND-SFX-000025",
+      "VID-CAPTURE-000026"
     ],
     "fur": [
       "IMG-CONCEPT-000013",
@@ -1923,25 +3113,46 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
+      "SND-SFX-000025",
       "VID-CAPTURE-000017"
     ],
     "gaussian": [
       "MDL-PROP-000012",
-      "MDL-PROP-000018"
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
     ],
     "generated": [
       "IMG-CONCEPT-000022",
-      "IMG-TEXTURE-000009"
+      "IMG-TEXTURE-000009",
+      "MDL-PROP-000027",
+      "VID-CAPTURE-000026"
     ],
     "gentle": [
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "gently": [
+      "SND-SFX-000025"
+    ],
+    "giant": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027",
+      "VID-CAPTURE-000026"
+    ],
+    "gill": [
+      "SND-SFX-000025"
     ],
     "glowing": [
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000020",
-      "IMG-CONCEPT-000021"
+      "IMG-CONCEPT-000021",
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
     ],
     "gnarled": [
       "IMG-CONCEPT-000021"
@@ -1950,8 +3161,19 @@
       "IMG-CONCEPT-000014",
       "VID-CAPTURE-000017"
     ],
+    "gradual": [
+      "VID-CAPTURE-000026"
+    ],
     "grain": [
       "IMG-CONCEPT-000021"
+    ],
+    "gravity": [
+      "SND-SFX-000025"
+    ],
+    "gray": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "MDL-PROP-000027"
     ],
     "green": [
       "IMG-CONCEPT-000019",
@@ -1965,6 +3187,14 @@
       "IMG-CONCEPT-000013",
       "IMG-TEXTURE-000009"
     ],
+    "grip": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "grounded": [
+      "IMG-CONCEPT-000024"
+    ],
     "guard": [
       "MDL-PROP-000012"
     ],
@@ -1972,6 +3202,9 @@
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021"
+    ],
+    "harsh": [
+      "IMG-CONCEPT-000024"
     ],
     "head": [
       "IMG-CONCEPT-000015"
@@ -1982,8 +3215,27 @@
     "hero": [
       "IMG-CONCEPT-000014"
     ],
+    "high": [
+      "IMG-CONCEPT-000029",
+      "MDL-PROP-000027"
+    ],
+    "highlight": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "hilt": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "hud": [
       "IMG-CONCEPT-000015"
+    ],
+    "hyper": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
     ],
     "icon": [
       "IMG-CONCEPT-000014",
@@ -1992,33 +3244,68 @@
     ],
     "image": [
       "IMG-CONCEPT-000014",
-      "IMG-CONCEPT-000019"
+      "IMG-CONCEPT-000019",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "MDL-PROP-000027",
+      "VID-CAPTURE-000026"
     ],
     "in": [
       "IMG-CONCEPT-000019",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "instability": [
+      "VID-CAPTURE-000026"
+    ],
+    "integration": [
+      "IMG-CONCEPT-000024"
+    ],
+    "intended": [
+      "VID-CAPTURE-000026"
     ],
     "into": [
       "IMG-TEXTURE-000009"
     ],
+    "intricate": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "MDL-PROP-000027"
+    ],
     "intro": [
       "IMG-CONCEPT-000021"
+    ],
+    "introducing": [
+      "VID-CAPTURE-000026"
     ],
     "is": [
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "isolated": [
-      "SND-SFX-000016"
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000029",
+      "SND-SFX-000016",
+      "SND-SFX-000025"
     ],
     "it": [
       "IMG-CONCEPT-000021",
@@ -2026,13 +3313,16 @@
       "SND-AMBIENCE-000010",
       "SND-SFX-000023",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "item": [
       "MDL-PROP-000012"
     ],
     "its": [
-      "IMG-CONCEPT-000013"
+      "IMG-CONCEPT-000013",
+      "IMG-CONCEPT-000024",
+      "SND-SFX-000025"
     ],
     "joint": [
       "IMG-TEXTURE-000009"
@@ -2041,9 +3331,17 @@
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000020"
     ],
+    "large": [
+      "SND-SFX-000025"
+    ],
     "layer": [
       "SND-SFX-000016",
       "SND-SFX-000023"
+    ],
+    "leather": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "level": [
       "IMG-CONCEPT-000020"
@@ -2053,10 +3351,20 @@
     ],
     "lighting": [
       "IMG-CONCEPT-000013",
-      "MDL-PROP-000018"
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
     ],
     "limb": [
       "IMG-CONCEPT-000020"
+    ],
+    "longsword": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "loop": [
       "SND-AMBIENCE-000010",
@@ -2065,7 +3373,12 @@
     ],
     "low": [
       "IMG-CONCEPT-000020",
-      "SND-AMBIENCE-000010"
+      "SND-AMBIENCE-000010",
+      "SND-SFX-000025"
+    ],
+    "maintaining": [
+      "IMG-CONCEPT-000024",
+      "VID-CAPTURE-000026"
     ],
     "make": [
       "SND-AMBIENCE-000010"
@@ -2074,10 +3387,16 @@
       "IMG-TEXTURE-000009"
     ],
     "massive": [
-      "IMG-CONCEPT-000019"
+      "IMG-CONCEPT-000019",
+      "IMG-CONCEPT-000024"
     ],
     "matching": [
       "IMG-TEXTURE-000009"
+    ],
+    "medieval": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "medium": [
       "SND-SFX-000016"
@@ -2089,8 +3408,16 @@
     "mesh": [
       "MDL-PROP-000018"
     ],
+    "metalwork": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "mid": [
       "IMG-CONCEPT-000014"
+    ],
+    "minimal": [
+      "VID-CAPTURE-000026"
     ],
     "misty": [
       "IMG-CONCEPT-000019"
@@ -2099,7 +3426,8 @@
       "SND-SFX-000023"
     ],
     "model": [
-      "IMG-TEXTURE-000009"
+      "IMG-TEXTURE-000009",
+      "MDL-PROP-000027"
     ],
     "monochrome": [
       "IMG-CONCEPT-000015"
@@ -2127,28 +3455,52 @@
     ],
     "motion": [
       "IMG-CONCEPT-000014",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "mouth": [
       "IMG-CONCEPT-000015"
     ],
     "move": [
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "movement": [
+      "VID-CAPTURE-000026"
+    ],
+    "moving": [
+      "SND-SFX-000025"
     ],
     "mp3": [
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
     ],
     "mp4": [
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "mushroom": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027",
+      "SND-SFX-000025",
+      "VID-CAPTURE-000026"
     ],
     "music": [
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
+    ],
+    "musical": [
+      "SND-SFX-000025"
     ],
     "natural": [
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "VID-CAPTURE-000026"
+    ],
+    "nature": [
+      "IMG-CONCEPT-000024"
     ],
     "need": [
       "IMG-CONCEPT-000013",
@@ -2159,11 +3511,30 @@
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
-      "IMG-CONCEPT-000022"
+      "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "MDL-PROP-000027"
+    ],
+    "new": [
+      "VID-CAPTURE-000026"
     ],
     "no": [
       "IMG-CONCEPT-000022",
-      "SND-SFX-000023"
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "MDL-PROP-000027",
+      "SND-SFX-000023",
+      "SND-SFX-000025",
+      "VID-CAPTURE-000026"
+    ],
+    "noise": [
+      "SND-SFX-000025"
+    ],
+    "non": [
+      "VID-CAPTURE-000026"
     ],
     "normal": [
       "IMG-TEXTURE-000009"
@@ -2181,15 +3552,30 @@
       "IMG-CONCEPT-000019",
       "SND-SFX-000016"
     ],
+    "octane": [
+      "IMG-CONCEPT-000029"
+    ],
     "of": [
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000015",
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
-      "SND-SFX-000016"
+      "SND-SFX-000016",
+      "SND-SFX-000025",
+      "VID-CAPTURE-000026"
+    ],
+    "offer": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "ogg": [
       "SND-AMBIENCE-000010"
@@ -2199,15 +3585,24 @@
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000022",
-      "IMG-TEXTURE-000009"
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "IMG-TEXTURE-000009",
+      "MDL-PROP-000027",
+      "SND-SFX-000025",
+      "VID-CAPTURE-000026"
     ],
     "one": [
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
     ],
     "only": [
       "IMG-CONCEPT-000021",
-      "IMG-TEXTURE-000009"
+      "IMG-TEXTURE-000009",
+      "VID-CAPTURE-000026"
     ],
     "open": [
       "IMG-CONCEPT-000015"
@@ -2220,18 +3615,35 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "orange": [
       "IMG-CONCEPT-000020"
     ],
+    "orbit": [
+      "VID-CAPTURE-000026"
+    ],
+    "organic": [
+      "IMG-CONCEPT-000024",
+      "VID-CAPTURE-000026"
+    ],
     "original": [
       "MDL-PROP-000012"
+    ],
+    "other": [
+      "SND-SFX-000025"
+    ],
+    "otherworldly": [
+      "IMG-CONCEPT-000024"
     ],
     "out": [
       "IMG-CONCEPT-000013",
@@ -2239,10 +3651,14 @@
       "SND-AMBIENCE-000010"
     ],
     "over": [
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "overgrown": [
       "IMG-TEXTURE-000009"
+    ],
+    "own": [
+      "SND-SFX-000025"
     ],
     "packed": [
       "IMG-TEXTURE-000009"
@@ -2278,6 +3694,10 @@
     "path": [
       "IMG-TEXTURE-000009"
     ],
+    "pattern": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
+    ],
     "perspective": [
       "SND-SFX-000016",
       "SND-SFX-000023"
@@ -2307,7 +3727,8 @@
     ],
     "ply": [
       "MDL-PROP-000012",
-      "MDL-PROP-000018"
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
     ],
     "png": [
       "IMG-CONCEPT-000013",
@@ -2317,7 +3738,21 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009"
+    ],
+    "polished": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "pommel": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "portrait": [
       "IMG-CONCEPT-000013",
@@ -2331,12 +3766,34 @@
     "poster": [
       "MDL-PROP-000012"
     ],
+    "presence": [
+      "VID-CAPTURE-000026"
+    ],
+    "present": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "preview": [
+      "VID-CAPTURE-000026"
+    ],
+    "profile": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "prompt": [
       "IMG-TEXTURE-000009"
     ],
     "prop": [
       "IMG-CONCEPT-000022",
       "MDL-PROP-000012"
+    ],
+    "providing": [
+      "SND-SFX-000025"
+    ],
+    "push": [
+      "VID-CAPTURE-000026"
     ],
     "pushing": [
       "VID-CAPTURE-000011",
@@ -2354,16 +3811,28 @@
     "ready": [
       "IMG-CONCEPT-000022"
     ],
+    "real": [
+      "MDL-PROP-000027"
+    ],
     "realistic": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
+      "MDL-PROP-000027",
       "SND-SFX-000016",
       "SND-SFX-000023",
       "VID-CAPTURE-000011"
     ],
     "reconstruction": [
       "MDL-PROP-000012",
-      "MDL-PROP-000018"
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
+    ],
+    "recording": [
+      "SND-SFX-000025"
     ],
     "reference": [
       "IMG-CONCEPT-000013",
@@ -2375,15 +3844,32 @@
       "VID-CAPTURE-000011",
       "VID-CAPTURE-000017"
     ],
+    "reflective": [
+      "IMG-CONCEPT-000028"
+    ],
     "render": [
+      "IMG-CONCEPT-000029",
       "MDL-PROP-000012"
     ],
     "rendered": [
       "VID-CAPTURE-000011"
     ],
+    "rendering": [
+      "MDL-PROP-000027"
+    ],
     "request": [
       "IMG-CONCEPT-000022",
       "SND-SFX-000023"
+    ],
+    "resolution": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "MDL-PROP-000027"
+    ],
+    "resting": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "retriever": [
       "IMG-CONCEPT-000014",
@@ -2395,8 +3881,16 @@
     "rigged": [
       "MDL-PROP-000018"
     ],
+    "rim": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "roughly": [
       "MDL-PROP-000012"
+    ],
+    "rpg": [
+      "IMG-CONCEPT-000024"
     ],
     "ruin": [
       "IMG-TEXTURE-000009"
@@ -2413,6 +3907,9 @@
     "same": [
       "IMG-TEXTURE-000009"
     ],
+    "sample": [
+      "SND-SFX-000025"
+    ],
     "sapling": [
       "IMG-CONCEPT-000020"
     ],
@@ -2420,39 +3917,82 @@
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000019"
     ],
+    "scene": [
+      "VID-CAPTURE-000026"
+    ],
+    "sci": [
+      "IMG-CONCEPT-000024"
+    ],
     "seamless": [
       "IMG-TEXTURE-000009"
     ],
     "second": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "SND-SFX-000023",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "settling": [
+      "SND-SFX-000025"
+    ],
+    "setup": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "sfx": [
       "SND-SFX-000016",
       "SND-SFX-000023"
     ],
+    "shadow": [
+      "IMG-CONCEPT-000024"
+    ],
     "shaped": [
       "MDL-PROP-000012"
+    ],
+    "sharp": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000030"
+    ],
+    "sharpness": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "shifting": [
+      "SND-SFX-000025"
     ],
     "short": [
       "SND-SFX-000016"
     ],
     "shot": [
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
     ],
     "shoulder": [
       "IMG-CONCEPT-000015",
       "IMG-CONCEPT-000019"
+    ],
+    "showcase": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "shrine": [
       "MDL-PROP-000012"
     ],
     "side": [
       "IMG-CONCEPT-000014",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "VID-CAPTURE-000017"
     ],
     "silhouette": [
@@ -2463,26 +4003,48 @@
       "MDL-PROP-000018",
       "VID-CAPTURE-000017"
     ],
+    "simulate": [
+      "VID-CAPTURE-000026"
+    ],
     "sine": [
       "SND-AMBIENCE-000010"
     ],
     "single": [
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "MDL-PROP-000027",
       "SND-SFX-000016",
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "VID-CAPTURE-000026"
     ],
     "sitting": [
       "IMG-CONCEPT-000013",
-      "MDL-PROP-000018"
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
     ],
     "six": [
       "SND-AMBIENCE-000010",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "slab": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "slightly": [
+      "IMG-CONCEPT-000024",
+      "SND-SFX-000025"
     ],
     "slow": [
-      "SND-AMBIENCE-000010"
+      "SND-AMBIENCE-000010",
+      "VID-CAPTURE-000026"
     ],
     "slowly": [
       "VID-CAPTURE-000011"
@@ -2491,52 +4053,98 @@
       "IMG-CONCEPT-000015",
       "IMG-CONCEPT-000020"
     ],
+    "smooth": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
+    ],
     "soft": [
       "IMG-CONCEPT-000013",
-      "MDL-PROP-000018"
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "MDL-PROP-000018",
+      "MDL-PROP-000027",
+      "SND-SFX-000025"
     ],
     "sound": [
-      "SND-SFX-000023"
+      "SND-SFX-000023",
+      "SND-SFX-000025"
     ],
     "speed": [
       "IMG-CONCEPT-000014"
     ],
     "splat": [
       "MDL-PROP-000012",
-      "MDL-PROP-000018"
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
     ],
     "spritesheet": [
       "IMG-CONCEPT-000014"
     ],
     "square": [
-      "IMG-CONCEPT-000015"
+      "IMG-CONCEPT-000015",
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
     ],
     "stacked": [
       "SND-AMBIENCE-000010"
     ],
+    "stance": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "standing": [
-      "IMG-CONCEPT-000019"
+      "IMG-CONCEPT-000019",
+      "IMG-CONCEPT-000028"
+    ],
+    "stark": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "static": [
+      "VID-CAPTURE-000026"
+    ],
+    "steel": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "stereo": [
       "SND-AMBIENCE-000010"
     ],
     "still": [
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "stone": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "VID-CAPTURE-000011"
     ],
     "stride": [
       "IMG-CONCEPT-000014"
     ],
+    "structure": [
+      "IMG-CONCEPT-000024"
+    ],
     "studio": [
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000022",
-      "MDL-PROP-000018"
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
+      "MDL-PROP-000018",
+      "MDL-PROP-000027"
     ],
     "style": [
       "IMG-CONCEPT-000013",
@@ -2546,14 +4154,21 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "SND-SFX-000023",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "stylized": [
       "IMG-CONCEPT-000013",
@@ -2575,20 +4190,42 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "SND-SFX-000023",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "subtle": [
+      "SND-SFX-000025",
+      "VID-CAPTURE-000026"
+    ],
+    "suitable": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
+    ],
+    "surface": [
+      "MDL-PROP-000027"
     ],
     "sway": [
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
     ],
     "sword": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000012"
     ],
     "synth": [
@@ -2600,14 +4237,23 @@
     "tall": [
       "MDL-PROP-000012"
     ],
+    "tangible": [
+      "IMG-CONCEPT-000024"
+    ],
     "terrier": [
       "IMG-CONCEPT-000015"
     ],
     "text": [
-      "IMG-CONCEPT-000022"
+      "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "MDL-PROP-000027"
     ],
     "texture": [
+      "IMG-CONCEPT-000024",
       "IMG-TEXTURE-000009",
+      "MDL-PROP-000027",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011"
     ],
     "the": [
@@ -2616,14 +4262,43 @@
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "SND-SFX-000023",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "thick": [
+      "SND-SFX-000025"
+    ],
+    "third": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "this": [
+      "MDL-PROP-000027",
+      "VID-CAPTURE-000026"
+    ],
+    "three": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "tightly": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "tile": [
       "IMG-TEXTURE-000009",
@@ -2635,10 +4310,18 @@
     "tileset": [
       "IMG-TEXTURE-000009"
     ],
+    "time": [
+      "MDL-PROP-000027"
+    ],
     "to": [
       "IMG-CONCEPT-000015",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000012",
-      "VID-CAPTURE-000011"
+      "VID-CAPTURE-000011",
+      "VID-CAPTURE-000026"
     ],
     "tone": [
       "SND-AMBIENCE-000010"
@@ -2671,18 +4354,35 @@
       "SND-SFX-000016",
       "SND-SFX-000023"
     ],
+    "triposplat": [
+      "MDL-PROP-000027"
+    ],
     "twice": [
       "SND-SFX-000016"
     ],
     "ui": [
       "IMG-CONCEPT-000015"
     ],
+    "under": [
+      "SND-SFX-000025"
+    ],
     "unprocessed": [
       "SND-SFX-000016",
       "SND-SFX-000023"
     ],
+    "unreal": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
     "up": [
-      "IMG-CONCEPT-000021"
+      "IMG-CONCEPT-000021",
+      "IMG-CONCEPT-000029"
+    ],
+    "upright": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "use": [
       "IMG-CONCEPT-000013",
@@ -2692,17 +4392,37 @@
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
       "IMG-CONCEPT-000022",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
       "MDL-PROP-000018",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "SND-SFX-000023",
+      "SND-SFX-000025",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "utilizing": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
+    ],
+    "vein": [
+      "IMG-CONCEPT-000024",
+      "MDL-PROP-000027"
+    ],
+    "vibration": [
+      "SND-SFX-000025"
     ],
     "video": [
-      "VID-CAPTURE-000011"
+      "VID-CAPTURE-000011",
+      "VID-CAPTURE-000026"
     ],
     "view": [
       "IMG-CONCEPT-000014",
@@ -2715,6 +4435,9 @@
     "viewport": [
       "MDL-PROP-000012"
     ],
+    "vr": [
+      "MDL-PROP-000027"
+    ],
     "walking": [
       "IMG-CONCEPT-000019"
     ],
@@ -2725,14 +4448,31 @@
     "was": [
       "VID-CAPTURE-000011"
     ],
+    "watermark": [
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "MDL-PROP-000027"
+    ],
     "weapon": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "MDL-PROP-000012"
+    ],
+    "weight": [
+      "SND-SFX-000025"
     ],
     "wet": [
       "IMG-TEXTURE-000009"
     ],
+    "while": [
+      "IMG-CONCEPT-000024"
+    ],
     "white": [
-      "IMG-CONCEPT-000015"
+      "IMG-CONCEPT-000015",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "with": [
       "IMG-CONCEPT-000013",
@@ -2740,12 +4480,23 @@
       "IMG-CONCEPT-000019",
       "IMG-CONCEPT-000020",
       "IMG-CONCEPT-000021",
+      "IMG-CONCEPT-000024",
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030",
       "IMG-TEXTURE-000009",
       "MDL-PROP-000012",
+      "MDL-PROP-000027",
       "SND-AMBIENCE-000010",
       "SND-SFX-000016",
       "VID-CAPTURE-000011",
-      "VID-CAPTURE-000017"
+      "VID-CAPTURE-000017",
+      "VID-CAPTURE-000026"
+    ],
+    "without": [
+      "IMG-CONCEPT-000024",
+      "SND-SFX-000025",
+      "VID-CAPTURE-000026"
     ],
     "wood": [
       "IMG-CONCEPT-000021"
@@ -2758,6 +4509,9 @@
     ],
     "young": [
       "IMG-CONCEPT-000020"
+    ],
+    "zoom": [
+      "VID-CAPTURE-000026"
     ]
   },
   "families": {
@@ -2765,6 +4519,14 @@
       "IMG-CONCEPT-000013",
       "IMG-CONCEPT-000014",
       "IMG-CONCEPT-000015"
+    ],
+    "mushroom": [
+      "IMG-CONCEPT-000024"
+    ],
+    "sword": [
+      "IMG-CONCEPT-000028",
+      "IMG-CONCEPT-000029",
+      "IMG-CONCEPT-000030"
     ],
     "treant": [
       "IMG-CONCEPT-000019",
@@ -7248,8 +9010,8 @@
     }
   ],
   "stats": {
-    "assets": 15,
-    "families": 2,
+    "assets": 22,
+    "families": 4,
     "concepts": 448
   }
 }
