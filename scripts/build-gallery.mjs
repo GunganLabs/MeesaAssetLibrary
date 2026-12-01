@@ -795,11 +795,20 @@ dialog::backdrop{background:rgba(0,0,0,.74);backdrop-filter:blur(2px)}
 .image-canvas img{display:block;flex:none}
 .audio-panel{display:grid;gap:.9rem}
 .wave-large{
-  height:clamp(140px,26vh,250px);border:1px solid var(--line);border-radius:10px;
+  position:relative;height:clamp(140px,26vh,250px);border:1px solid var(--line);border-radius:10px;
   background:var(--stage);color:var(--accent);overflow:hidden;
 }
-.wave-large svg{width:100%;height:100%;display:block}
+.wave-large > svg{width:100%;height:100%;display:block}
 .wave-large rect{fill:currentColor}
+.wave-play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:58px;height:58px;border-radius:50%;z-index:2;display:grid;place-items:center;
+  background:rgba(8,12,18,.78);border:1px solid rgba(255,255,255,.65);color:#fff;
+  box-shadow:0 8px 24px rgba(0,0,0,.38);cursor:pointer;
+}
+.wave-play:hover{background:rgba(8,12,18,.92);border-color:var(--focus)}
+.wave-play:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.wave-play svg{width:24px;height:24px;display:block;fill:currentColor;pointer-events:none}
 audio{width:100%}
 .video-wrap{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#000}
 .video-wrap video{display:block;width:100%;max-height:58vh;background:#000}
@@ -2303,6 +2312,14 @@ const ASSETS = ${data};
     return family;
   }
 
+  function maybeAutoplayAudio() {
+    if (!viewerAsset || viewerAsset.kind !== 'audio') return;
+    var player = vMedia.querySelector('audio');
+    if (!player) return;
+    var attempt = player.play();
+    if (attempt && typeof attempt.catch === 'function') attempt.catch(function () {});
+  }
+
   function openViewer(asset, fromHash) {
     if (!asset) return;
     if (viewerAsset && viewerAsset.id === asset.id && dialog.open) return;
@@ -2341,6 +2358,7 @@ const ASSETS = ${data};
     }
 
     fillViewer();
+    if (!fromHash) maybeAutoplayAudio();
 
     if (!wasOpen) vClose.focus();
     if (!fromHash) syncHash();
@@ -2447,6 +2465,7 @@ const ASSETS = ${data};
     if (!member) return;
     viewerAsset = member;
     fillViewer();
+    maybeAutoplayAudio();
     syncHash();
   }
 
@@ -2796,8 +2815,10 @@ const ASSETS = ${data};
   function renderAudio(asset) {
     var panel = el('div', 'audio-panel');
     var wave = el('div', 'wave-large');
-    wave.setAttribute('aria-hidden', 'true');
-    wave.appendChild(buildWaveSvg(asset, 96, null));
+    var waveSvg = buildWaveSvg(asset, 96, null);
+    waveSvg.setAttribute('aria-hidden', 'true');
+    waveSvg.setAttribute('focusable', 'false');
+    wave.appendChild(waveSvg);
     panel.appendChild(wave);
 
     if (asset.file) {
@@ -2806,6 +2827,31 @@ const ASSETS = ${data};
       audio.preload = 'metadata';
       audio.src = asset.file;
       audio.setAttribute('aria-label', asset.title + ' audio player');
+
+      var play = el('button', 'wave-play');
+      play.type = 'button';
+      var playIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+      var pauseIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+      function syncPlay() {
+        var playing = !audio.paused && !audio.ended;
+        play.dataset.playing = playing ? 'true' : 'false';
+        play.setAttribute('aria-label', (playing ? 'Pause ' : 'Play ') + asset.title);
+        play.title = playing ? 'Pause' : 'Play';
+        play.innerHTML = playing ? pauseIcon : playIcon;
+      }
+      play.addEventListener('click', function () {
+        if (audio.paused || audio.ended) {
+          var attempt = audio.play();
+          if (attempt && typeof attempt.catch === 'function') attempt.catch(function () { syncPlay(); });
+        } else {
+          audio.pause();
+        }
+      });
+      audio.addEventListener('play', syncPlay);
+      audio.addEventListener('pause', syncPlay);
+      audio.addEventListener('ended', syncPlay);
+      syncPlay();
+      wave.appendChild(play);
       panel.appendChild(audio);
     } else {
       panel.appendChild(el('p', 'muted', 'No playable audio file is listed for this asset.'));
@@ -2814,7 +2860,7 @@ const ASSETS = ${data};
     var note = el('p', 'muted');
     note.style.margin = '0';
     note.style.fontSize = '.82rem';
-    note.textContent = 'Use the player controls to listen. The waveform is a stylized preview.';
+    note.textContent = 'Use the play button on the waveform or the player controls. The waveform is a stylized preview.';
     panel.appendChild(note);
     vMedia.appendChild(panel);
   }
@@ -3431,6 +3477,7 @@ const ASSETS = ${data};
     viewerIndex = (viewerIndex + delta + viewerList.length) % viewerList.length;
     viewerAsset = viewerList[viewerIndex];
     fillViewer();
+    maybeAutoplayAudio();
     syncHash();
   }
 
