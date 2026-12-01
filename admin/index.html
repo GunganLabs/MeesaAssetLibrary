@@ -123,6 +123,19 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
 .request-query{font-weight:700;overflow-wrap:anywhere}
 .request-meta{color:var(--muted);font-size:.78rem}
 .request-note{color:#b8c5d5;font-size:.78rem;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.type-badge{
+  display:inline-flex;align-items:center;border:1px solid #3b6a8d;background:#17293a;color:#bde3ff;
+  border-radius:999px;padding:.02rem .42rem;font-size:.64rem;font-weight:700;letter-spacing:.06em;
+  text-transform:uppercase;white-space:nowrap;
+}
+.splat-source{
+  display:flex;gap:.85rem;align-items:center;border:1px solid var(--line);border-radius:11px;
+  background:#0f151f;padding:.6rem;margin:.65rem 0;
+}
+.splat-source img{width:96px;height:96px;object-fit:cover;border-radius:8px;background:#05080d;flex:none}
+.splat-source .splat-copy{min-width:0}
+.splat-source .splat-title{margin:.1rem 0;font-weight:650;overflow-wrap:anywhere}
+.splat-source .splat-id{margin:0;color:var(--muted);font-size:.78rem;overflow-wrap:anywhere}
 .status-badge{
   display:inline-block;padding:.1rem .5rem;border-radius:999px;border:1px solid var(--line);
   font-size:.68rem;line-height:1.5;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;
@@ -336,6 +349,15 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
         </div>
       </div>
 
+      <div id="splat-source" class="splat-source" hidden>
+        <img id="splat-source-img" alt="" />
+        <div class="splat-copy">
+          <p class="eyebrow">3D source image</p>
+          <p id="splat-source-title" class="splat-title"></p>
+          <p id="splat-source-id" class="splat-id"></p>
+        </div>
+      </div>
+
       <div id="engine-warning" class="notice warn" role="status" hidden></div>
       <div id="action-notice" class="notice info" role="status" aria-live="polite" hidden></div>
       <div id="publish-result" class="notice ok publish-result" role="status" aria-live="polite" hidden></div>
@@ -447,6 +469,10 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
     dom.requestRequesters = byId('request-requesters');
     dom.requestDates = byId('request-dates');
     dom.requestNote = byId('request-note');
+    dom.splatSource = byId('splat-source');
+    dom.splatSourceImg = byId('splat-source-img');
+    dom.splatSourceTitle = byId('splat-source-title');
+    dom.splatSourceId = byId('splat-source-id');
     dom.planButton = byId('plan-button');
     dom.generateButton = byId('generate-button');
     dom.publishButton = byId('publish-button');
@@ -757,14 +783,16 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
       if (request.query === app.selected) button.classList.add('selected');
 
       var top = make('span', 'request-top');
-      top.appendChild(make('span', 'request-query', request.query));
+      top.appendChild(make('span', 'request-query', request.title || request.query));
+      if (request.type === '3d') top.appendChild(make('span', 'type-badge', '3D'));
       var status = make('span', 'status-badge');
       paintStatus(status, request.status);
       top.appendChild(status);
       button.appendChild(top);
 
-      var meta =
-        plural(request.count, 'request', 'requests') + ' - ' + plural(request.assets.length, 'asset', 'assets');
+      var meta = request.type === '3d'
+        ? plural(request.count, 'request', 'requests') + ' - splat from ' + request.sourceAsset
+        : plural(request.count, 'request', 'requests') + ' - ' + plural(request.assets.length, 'asset', 'assets');
       button.appendChild(make('span', 'request-meta', meta));
       if (request.note) button.appendChild(make('span', 'request-note', request.note));
       button.addEventListener('click', function () {
@@ -809,7 +837,19 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
     hide(dom.authPanel);
     show(dom.requestPanel);
 
-    dom.requestTitle.textContent = request.query;
+    dom.requestTitle.textContent = request.title || request.query;
+    if (request.type === '3d') {
+      show(dom.splatSource);
+      dom.splatSourceImg.src = request.sourcePreview || '';
+      dom.splatSourceImg.alt = (request.sourceTitle || request.sourceAsset) + ' preview';
+      dom.splatSourceTitle.textContent = request.sourceTitle || request.sourceAsset;
+      dom.splatSourceId.textContent = request.sourceAsset + ' - one 65,536-gaussian TripoSplat';
+      dom.planButton.textContent = 'Build 3D plan';
+    } else {
+      hide(dom.splatSource);
+      dom.splatSourceImg.removeAttribute('src');
+      dom.planButton.textContent = 'Plan with Ollama';
+    }
     paintStatus(dom.requestStatus, request.status);
     dom.requestDemand.textContent = plural(request.count, 'request', 'requests');
     dom.requestAssets.textContent = plural(request.assets.length, 'asset', 'assets');
@@ -850,10 +890,14 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
 
   function renderGroups(plan) {
     clear(dom.groupGrid);
+    var request = selectedRequest();
+    var locked = Boolean(request && request.type === '3d');
     GROUPS.forEach(function (name) {
       var group = plan[name];
       var card = make('section', 'group-card');
       card.dataset.group = name;
+      if (locked && name !== 'model') card.hidden = true;
+      if (locked && name === 'model') card.style.gridColumn = '1 / -1';
 
       var head = make('div', 'group-head');
       head.appendChild(make('h4', null, GROUP_LABELS[name]));
@@ -867,6 +911,7 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
       countInput.max = '5';
       countInput.step = '1';
       countInput.value = String(group.count);
+      countInput.disabled = locked;
       countInput.addEventListener('input', function () {
         group.count = clampCount(countInput.value);
         updatePlanUi();
@@ -891,36 +936,46 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
           updatePlanUi();
         }),
       );
-      card.appendChild(
-        areaField('Negative prompt', 'negative-' + name, group.negative, 2, function (value) {
-          group.negative = value;
-          updatePlanUi();
-        }),
-      );
+      if (!(locked && name === 'model')) {
+        card.appendChild(
+          areaField('Negative prompt', 'negative-' + name, group.negative, 2, function (value) {
+            group.negative = value;
+            updatePlanUi();
+          }),
+        );
 
-      var promptsField = make('div', 'group-field');
-      promptsField.appendChild(
-        make(
-          'label',
-          null,
-          name === 'model' ? 'Prompts (optional; model uses the first image)' : 'Prompts',
-        ),
-      );
-      var promptList = make('div', 'prompt-list');
-      promptList.dataset.groupPrompts = name;
-      renderPromptRows(promptList, group);
-      promptsField.appendChild(promptList);
-      var addPrompt = make('button', 'button subtle small-button add-prompt', 'Add prompt');
-      addPrompt.type = 'button';
-      addPrompt.addEventListener('click', function () {
-        group.prompts.push('');
+        var promptsField = make('div', 'group-field');
+        promptsField.appendChild(
+          make(
+            'label',
+            null,
+            name === 'model' ? 'Prompts (optional; model uses the first image)' : 'Prompts',
+          ),
+        );
+        var promptList = make('div', 'prompt-list');
+        promptList.dataset.groupPrompts = name;
         renderPromptRows(promptList, group);
-        var areas = promptList.querySelectorAll('textarea');
-        if (areas.length) areas[areas.length - 1].focus();
-        updatePlanUi();
-      });
-      promptsField.appendChild(addPrompt);
-      card.appendChild(promptsField);
+        promptsField.appendChild(promptList);
+        var addPrompt = make('button', 'button subtle small-button add-prompt', 'Add prompt');
+        addPrompt.type = 'button';
+        addPrompt.addEventListener('click', function () {
+          group.prompts.push('');
+          renderPromptRows(promptList, group);
+          var areas = promptList.querySelectorAll('textarea');
+          if (areas.length) areas[areas.length - 1].focus();
+          updatePlanUi();
+        });
+        promptsField.appendChild(addPrompt);
+        card.appendChild(promptsField);
+      } else {
+        card.appendChild(
+          make(
+            'p',
+            'muted small',
+            'The selected image is the TripoSplat source. This group creates exactly one PLY model; title, summary, tags and keywords control the bundle.',
+          ),
+        );
+      }
 
       card.appendChild(
         textField('Tags (comma separated)', 'tags-' + name, 'text', joinComma(group.tags), function (value) {
@@ -1043,10 +1098,21 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
 
   function normalizePlan(raw, query) {
     var source = raw && typeof raw === 'object' ? raw : {};
+    var is3d = source.type === '3d';
     var plan = {
       query: query,
-      family: typeof source.family === 'string' && source.family.trim() ? source.family.trim() : query
+      family: is3d
+        ? null
+        : typeof source.family === 'string' && source.family.trim()
+          ? source.family.trim()
+          : query
     };
+    if (is3d) {
+      plan.type = '3d';
+      plan.sourceAsset = String(source.sourceAsset || '').toUpperCase();
+      plan.sourceTitle = String(source.sourceTitle || '');
+      plan.sourceQuery = String(source.sourceQuery || '');
+    }
     GROUPS.forEach(function (name) {
       var group = source[name] && typeof source[name] === 'object' ? source[name] : {};
       var prompts = Array.isArray(group.prompts)
@@ -1072,6 +1138,7 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
             ? splitComma(group.keywords)
             : []
       };
+      if (name === 'model' && typeof group.source === 'string') plan[name].source = group.source;
     });
     return plan;
   }
@@ -1107,7 +1174,12 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
     dom.publishButton.disabled = !canPublish;
     dom.rejectButton.disabled = !canReject;
 
-    dom.planButton.textContent = app.planning ? 'Planning...' : 'Plan with Ollama';
+    var selected = selectedRequest();
+    dom.planButton.textContent = app.planning
+      ? 'Planning...'
+      : selected && selected.type === '3d'
+        ? 'Build 3D plan'
+        : 'Plan with Ollama';
     dom.generateButton.textContent = jobRunning ? 'Generating...' : 'Generate pack';
     dom.publishButton.textContent = app.publishing ? 'Publishing...' : 'Publish';
     dom.rejectButton.textContent = app.rejecting ? 'Rejecting...' : 'Reject request';
@@ -1420,6 +1492,13 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
       }
     }
     if (total < 1) return 'Set at least one group count above zero before generating.';
+    var request = selectedRequest();
+    if (request && request.type === '3d') {
+      if (counts.image !== 0 || counts.audio !== 0 || counts.video !== 0 || counts.model !== 1) {
+        return 'A 3D job generates exactly one model from the selected image; set image, audio and video counts to 0 and model to 1.';
+      }
+      return null;
+    }
     if ((counts.video > 0 || counts.model > 0) && counts.image === 0) {
       return 'Video and model generation need at least one image, because the first image is their source.';
     }
@@ -1436,8 +1515,9 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
       return;
     }
     var totals = planTotals(draft.plan);
+    var label = request.title || request.query;
     var confirmed = window.confirm(
-      'Generate ' + plural(totals.total, 'asset', 'assets') + ' for "' + request.query + '"?\n\n' +
+      'Generate ' + plural(totals.total, 'asset', 'assets') + ' for "' + label + '"?\n\n' +
       'This runs ComfyUI and writes new files into the asset library. You can review them before publishing.',
     );
     if (!confirmed) return;
@@ -1450,7 +1530,7 @@ input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
     updateLocalRequest(request.query, { status: 'generating' });
     renderRequestList();
     renderWorkspace();
-    showNotice('info', 'Starting generation for "' + request.query + '".');
+    showNotice('info', 'Starting generation for "' + label + '".');
 
     try {
       var result = await api('/api/generate', {

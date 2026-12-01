@@ -163,8 +163,8 @@ function safeMessage(error) {
 
 function normalizeQuery(value) {
   const query = String(value || '').trim().toLowerCase();
-  if (!/^[a-z]{3,30}$/.test(query)) {
-    throw new HttpError(400, 'query must be one lowercase word of 3-30 letters.', 'BAD_QUERY');
+  if (!/^[a-z0-9][a-z0-9-]{2,79}$/.test(query)) {
+    throw new HttpError(400, 'query must be a word or job key of 3-80 lowercase letters, digits or hyphens.', 'BAD_QUERY');
   }
   return query;
 }
@@ -191,8 +191,16 @@ function normalizeRequest(raw) {
   const requesters = Array.isArray(raw.requesters)
     ? raw.requesters.map((value) => String(value)).filter(Boolean).slice(0, 100)
     : [];
+  const type = raw.type === '3d' ? '3d' : undefined;
   return {
     query,
+    ...(type ? { type } : {}),
+    ...(raw.topic ? { topic: String(raw.topic) } : {}),
+    ...(raw.sourceAsset || raw.source_asset
+      ? { sourceAsset: String(raw.sourceAsset || raw.source_asset).toUpperCase() }
+      : {}),
+    ...(raw.sourceTitle ? { sourceTitle: String(raw.sourceTitle) } : {}),
+    ...(raw.title ? { title: String(raw.title) } : {}),
     count: Number.isFinite(Number(raw.count)) ? Math.max(0, Number(raw.count)) : 0,
     requesters,
     first: raw.first ? String(raw.first) : null,
@@ -203,7 +211,7 @@ function normalizeRequest(raw) {
   };
 }
 
-function validateClientPlan(raw, query) {
+function validateClientPlan(raw, query, request = null) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
     throw new HttpError(400, 'plan must be a JSON object.', 'BAD_PLAN');
   }
@@ -231,6 +239,21 @@ function validateClientPlan(raw, query) {
   }
   if (total < 1) {
     throw new HttpError(400, 'The plan must request at least one asset.', 'BAD_PLAN');
+  }
+  if (request && request.type === '3d') {
+    if (raw.type !== '3d') {
+      throw new HttpError(400, 'A 3D request needs a 3D plan.', 'BAD_PLAN');
+    }
+    if (String(raw.sourceAsset || '').toUpperCase() !== request.sourceAsset) {
+      throw new HttpError(400, 'plan.sourceAsset must match the requested image.', 'BAD_PLAN');
+    }
+    if (raw.image.count !== 0 || raw.audio.count !== 0 || raw.video.count !== 0 || raw.model.count !== 1) {
+      throw new HttpError(
+        400,
+        'A 3D job generates exactly one model from the selected image; set image, audio and video counts to 0 and model to 1.',
+        'BAD_PLAN',
+      );
+    }
   }
   return raw;
 }
@@ -530,13 +553,14 @@ function createRuntime(config) {
     return engine;
   }
 
-  function engineOptions() {
+  function engineOptions(extra = {}) {
     return {
       repo: config.root,
       root: config.root,
       ollamaUrl: config.ollamaUrl,
       model: config.model,
       comfyUrl: config.comfyUrl,
+      ...extra,
     };
   }
 
@@ -609,6 +633,48 @@ function createRuntime(config) {
     }
   }
 
+  let catalogCache = { at: 0, entries: new Map() };
+
+  async function catalogEntries() {
+    const now = Date.now();
+    if (now - catalogCache.at < 2000) return catalogCache.entries;
+    const entries = new Map();
+    for (const name of ['index.jsonl', 'community.jsonl']) {
+      try {
+        const text = await readFile(path.join(config.root, 'catalog', name), 'utf8');
+        for (const line of text.replace(/^\uFEFF/, '').split(/\r?\n/)) {
+          if (!line.trim()) continue;
+          try {
+            const entry = JSON.parse(line);
+            if (entry && entry.id) entries.set(String(entry.id).toUpperCase(), entry);
+          } catch {
+            // A malformed catalog line is check-library's problem.
+          }
+        }
+      } catch (error) {
+        if (error.code !== 'ENOENT') throw error;
+      }
+    }
+    catalogCache = { at: now, entries };
+    return entries;
+  }
+
+  async function decorateRequests(requests) {
+    const entries = await catalogEntries();
+    return requests.map((request) => {
+      if (request.type !== '3d' || !request.sourceAsset) return request;
+      const entry = entries.get(String(request.sourceAsset).toUpperCase());
+      const sourceTitle = entry && entry.title ? String(entry.title) : request.sourceAsset;
+      return {
+        ...request,
+        title: request.title || sourceTitle + ' - 3D splat',
+        sourceTitle,
+        sourcePreview: '/asset-preview?id=' + encodeURIComponent(request.sourceAsset),
+        sourceHref: '/gallery/#asset=' + encodeURIComponent(request.sourceAsset),
+      };
+    });
+  }
+
   function persistedStatus(value) {
     const status = String(value || '').toLowerCase();
     if (
@@ -644,12 +710,19 @@ function createRuntime(config) {
     const groups = new Map();
     for (const record of records) {
       if (!record || typeof record !== 'object') continue;
-      const query = String(record.query || '').trim().toLowerCase();
-      if (!query) continue;
-      let group = groups.get(query);
+      const topic = String(record.query || '').trim().toLowerCase();
+      if (!topic) continue;
+      const is3d = record.type === '3d' && record.source_asset;
+      const sourceAsset = is3d ? String(record.source_asset).trim().toUpperCase() : '';
+      const key = is3d ? '3d-' + sourceAsset.toLowerCase() : topic;
+      let group = groups.get(key);
       if (!group) {
         group = {
-          query,
+          key,
+          query: key,
+          topic: is3d ? topic : null,
+          type: is3d ? '3d' : null,
+          sourceAsset: is3d ? sourceAsset : null,
           count: 0,
           requesters: [],
           first: null,
@@ -659,7 +732,7 @@ function createRuntime(config) {
           status: 'open',
           assets: [],
         };
-        groups.set(query, group);
+        groups.set(key, group);
       }
       group.count += 1;
       const requester = String(record.requested_by || '').trim();
@@ -676,10 +749,13 @@ function createRuntime(config) {
       }
     }
     return [...groups.values()].map((group) => {
-      const entry = statusRequests[group.query];
+      const entry = statusRequests[group.key];
       const normalized = mergeStatusEntryIntoRequest(
         {
-          query: group.query,
+          query: group.key,
+          ...(group.type
+            ? { type: group.type, topic: group.topic, sourceAsset: group.sourceAsset }
+            : {}),
           count: group.count,
           requesters: group.requesters,
           first: group.first,
@@ -750,7 +826,8 @@ function createRuntime(config) {
 
   async function listRequests() {
     const base = await readBaseRequests();
-    return base.map(applyOverride);
+    const decorated = await decorateRequests(base);
+    return decorated.map(applyOverride);
   }
 
   async function findRequest(query) {
@@ -1035,6 +1112,54 @@ function createRuntime(config) {
       return;
     }
 
+    if (pathname === '/asset-preview') {
+      if (method !== 'GET' && method !== 'HEAD') {
+        sendJson(response, 405, { error: 'Method not allowed.', code: 'METHOD_NOT_ALLOWED' }, { allow: 'GET, HEAD' });
+        return;
+      }
+      const id = String(url.searchParams.get('id') || '').trim().toUpperCase();
+      if (!/^[A-Z0-9-]{3,60}$/.test(id)) {
+        throw new HttpError(400, 'A valid catalog asset id is required.', 'BAD_ASSET_ID');
+      }
+      const entries = await catalogEntries();
+      const entry = entries.get(id);
+      if (!entry || entry.kind !== 'image' || !entry.preview || !entry.dir) {
+        throw new HttpError(404, 'Preview not found.', 'PREVIEW_NOT_FOUND');
+      }
+      const root = path.resolve(config.root);
+      const file = path.resolve(root, entry.dir, entry.preview);
+      const allowed =
+        file.startsWith(path.join(root, 'assets') + path.sep) ||
+        file.startsWith(path.join(root, 'community') + path.sep);
+      if (!allowed) {
+        throw new HttpError(403, 'Preview path is outside the asset trees.', 'PREVIEW_FORBIDDEN');
+      }
+      let data;
+      try {
+        data = await readFile(file);
+      } catch {
+        throw new HttpError(404, 'Preview file not found.', 'PREVIEW_NOT_FOUND');
+      }
+      const types = {
+        '.webp': 'image/webp',
+        '.png': 'image/png',
+        '.jpg': 'image/jpeg',
+        '.jpeg': 'image/jpeg',
+        '.gif': 'image/gif',
+        '.svg': 'image/svg+xml',
+        '.avif': 'image/avif',
+      };
+      response.writeHead(200, {
+        'content-type': types[path.extname(file).toLowerCase()] || 'application/octet-stream',
+        'content-length': data.length,
+        'cache-control': 'no-store',
+        'x-content-type-options': 'nosniff',
+        'referrer-policy': 'no-referrer',
+      });
+      response.end(method === 'HEAD' ? undefined : data);
+      return;
+    }
+
     if (pathname.startsWith('/api/')) {
       if (!isAuthorized(request)) {
         sendJson(
@@ -1077,9 +1202,10 @@ function createRuntime(config) {
         const body = await readJsonBody(request);
         const query = normalizeQuery(body.query);
         const engine = await requireEngine();
+        const queued = await findRequest(query);
         let plan;
         try {
-          plan = await engine.planPack(query, engineOptions());
+          plan = await engine.planPack(query, engineOptions(queued ? { request: queued } : {}));
         } catch (error) {
           throw new HttpError(502, 'Planning failed: ' + safeMessage(error), 'PLAN_FAILED');
         }
@@ -1101,7 +1227,8 @@ function createRuntime(config) {
         }
         const body = await readJsonBody(request);
         const query = normalizeQuery(body.query);
-        const plan = validateClientPlan(body.plan, query);
+        const queued = await findRequest(query);
+        const plan = validateClientPlan(body.plan, query, queued);
         const activeId = queryJobs.get(query);
         const activeJob = activeId ? jobs.get(activeId) : null;
         if (isRunning(activeJob)) {

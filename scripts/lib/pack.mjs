@@ -212,8 +212,14 @@ function normalizePlan(query, raw, options = {}) {
   const forcedCounts = options.counts ? resolveCounts(options.counts) : null;
   const plan = {
     query: normalizedQuery,
-    family: normalizeFamily(raw.family, normalizedQuery),
+    family: raw.type === "3d" ? null : normalizeFamily(raw.family, normalizedQuery),
   };
+  if (raw.type === "3d") {
+    plan.type = "3d";
+    for (const field of ["sourceAsset", "sourceTitle", "sourceQuery"]) {
+      if (raw[field]) plan[field] = oneLine(raw[field]);
+    }
+  }
 
   for (const kind of GROUP_KINDS) {
     const source = raw[kind];
@@ -247,7 +253,7 @@ function normalizePlan(query, raw, options = {}) {
       group.mode = "loop";
     }
     if (kind === "model") {
-      group.source = "first-image";
+      group.source = plan.type === "3d" ? "source-image" : "first-image";
     }
     group.title = clean(source.title || defaults.title, 80);
     group.summary = clean(source.summary || defaults.summary, 1200);
@@ -354,11 +360,130 @@ function planPrompt(query, counts) {
 }
 
 /**
+ * Find one catalog entry by ID in the curated and community indexes.
+ * Returns null when the ID is unknown; callers decide whether that is fatal.
+ */
+function readCatalogEntry(repo, assetId) {
+  const id = oneLine(assetId);
+  if (!id) return null;
+  for (const name of ["index.jsonl", "community.jsonl"]) {
+    const file = path.join(path.resolve(repo || DEFAULT_REPO), "catalog", name);
+    let text;
+    try {
+      text = fs.readFileSync(file, "utf8");
+    } catch (error) {
+      if (error.code === "ENOENT") continue;
+      throw error;
+    }
+    for (const line of text.replace(/^\uFEFF/, "").split(/\r?\n/)) {
+      if (!line.trim()) continue;
+      try {
+        const entry = JSON.parse(line);
+        if (entry && entry.id === id) return entry;
+      } catch {
+        // A malformed catalog line is check-library's problem.
+      }
+    }
+  }
+  return null;
+}
+
+/**
+ * Link a generated splat to the catalog image it came from. The model gets a
+ * parent, and the source records the model as a variant. Relations are not in
+ * the flat index, so no index line changes.
+ */
+function linkSplatToSource(repo, sourceAsset, modelDir, modelId) {
+  const root = path.resolve(repo || DEFAULT_REPO);
+  const entry = readCatalogEntry(root, sourceAsset);
+  if (!entry || !modelDir) return;
+  const sourcePath = path.join(root, entry.dir, "asset.json");
+  const modelPath = path.join(root, modelDir, "asset.json");
+  const read = (file) => JSON.parse(fs.readFileSync(file, "utf8").replace(/^\uFEFF/, ""));
+  const write = (file, data) => fs.writeFileSync(file, JSON.stringify(data, null, 2) + "\n", "utf8");
+
+  const source = read(sourcePath);
+  source.relations = source.relations && typeof source.relations === "object"
+    ? source.relations
+    : { parent: null, variants: [], collections: [] };
+  source.relations.variants = unique([
+    ...(Array.isArray(source.relations.variants) ? source.relations.variants : []),
+    modelId,
+  ]);
+  write(sourcePath, source);
+
+  const model = read(modelPath);
+  model.relations = model.relations && typeof model.relations === "object"
+    ? model.relations
+    : { parent: null, variants: [], collections: [] };
+  model.relations.parent = entry.id;
+  write(modelPath, model);
+
+  const sourceMdPath = path.join(root, entry.dir, "asset.md");
+  try {
+    let digest = fs.readFileSync(sourceMdPath, "utf8").replace(/\s+$/, "");
+    if (!digest.includes(modelId)) {
+      digest += `\n3D splat: \`${modelId}\` (TripoSplat reconstruction).\n`;
+      fs.writeFileSync(sourceMdPath, digest, "utf8");
+    }
+  } catch {
+    // asset.md is a digest, not the authoritative record; a missing one is fine.
+  }
+}
+
+/**
+ * Build the four-group plan for a queue request that turns one catalog image
+ * into a TripoSplat model. The image group is empty; the model group carries
+ * the source asset so generatePack can resolve the file.
+ */
+function buildSplatPlan(query, request, opts = {}) {
+  const repo = path.resolve(opts.repo || DEFAULT_REPO);
+  const sourceAsset = oneLine(request.sourceAsset);
+  const entry = readCatalogEntry(repo, sourceAsset);
+  if (!entry) throw new Error(`3D request source asset was not found: ${sourceAsset}`);
+  if (entry.kind !== "image") throw new Error(`3D request source is not an image: ${sourceAsset}`);
+  const topic = oneLine(request.topic || request.sourceQuery || query);
+  const plan = fallbackPlan(topic, { image: 0, audio: 0, video: 0, model: 1 });
+  const subjectTags = (Array.isArray(entry.tags) ? entry.tags : []).filter((tag) =>
+    String(tag).startsWith("subject:"),
+  );
+  plan.query = normalizeQuery(query);
+  plan.type = "3d";
+  plan.sourceAsset = entry.id;
+  plan.sourceTitle = entry.title || entry.id;
+  plan.sourceQuery = topic;
+  plan.family = null;
+  plan.model = {
+    count: 1,
+    prompts: [],
+    negative: "",
+    title: `${entry.title || entry.id} Splat`,
+    summary:
+      `A 65,536-gaussian TripoSplat reconstruction of ${entry.title || entry.id} (${entry.id}), ` +
+      "generated from the library image. Use it as a 3D reference or a stylized prop in the gallery " +
+      "splat viewer; it is a Gaussian splat, not a textured mesh, so avoid it where you need clean " +
+      "topology, UVs or animation-ready geometry.",
+    tags: unique([
+      ...(subjectTags.length ? subjectTags : ["subject:item/prop"]),
+      "style:realistic",
+      "use:reference",
+      "format:ply",
+      "engine:any",
+    ]),
+    keywords: unique([...(Array.isArray(entry.keywords) ? entry.keywords : []), "3d", "splat", "triposplat"]),
+  };
+  return plan;
+}
+
+/**
  * Ask Ollama for a four-group plan. Counts default to 1 image, 1 audio,
  * 0 video, 0 model and can be overridden with opts.counts.
  */
 export async function planPack(query, opts = {}) {
   const normalizedQuery = normalizeQuery(query);
+  if (opts.request && opts.request.type === "3d") {
+    return validatePlan(normalizedQuery, buildSplatPlan(normalizedQuery, opts.request, opts));
+  }
   const counts = resolveCounts(opts.counts);
   const model = opts.model || process.env.OLLAMA_MODEL || "qwen3.5:4b";
   const ollamaUrl = String(opts.ollamaUrl || process.env.OLLAMA_URL || "http://127.0.0.1:11434").replace(/\/+$/, "");
@@ -930,6 +1055,7 @@ export async function generatePack(planInput, opts = {}) {
   const modelTimeoutMs = Number(opts.modelTimeoutMs) > 0 ? Number(opts.modelTimeoutMs) : 1800000;
   const counts = Object.fromEntries(GROUP_KINDS.map((kind) => [kind, plan[kind].count]));
   const total = GROUP_KINDS.reduce((sum, kind) => sum + counts[kind], 0);
+  const isSplat = plan.type === "3d" && Boolean(plan.sourceAsset);
   const seedBase = Number.isFinite(Number(opts.seed))
     ? Math.trunc(Number(opts.seed))
     : 94000 + Math.floor(Math.random() * 900);
@@ -938,7 +1064,13 @@ export async function generatePack(planInput, opts = {}) {
   );
 
   if (total === 0) throw new Error("plan requests no assets; set at least one group count above 0");
-  if ((counts.video > 0 || counts.model > 0) && counts.image === 0) {
+  if (isSplat) {
+    if (counts.image !== 0 || counts.audio !== 0 || counts.video !== 0 || counts.model !== 1) {
+      throw new Error(
+        "a 3D job generates exactly one model from the selected image; set image, audio and video counts to 0 and model to 1",
+      );
+    }
+  } else if ((counts.video > 0 || counts.model > 0) && counts.image === 0) {
     throw new Error("video and model generation need image.count >= 1 so the first image can be the source");
   }
 
@@ -1054,6 +1186,23 @@ export async function generatePack(planInput, opts = {}) {
 
   try {
     await fsp.mkdir(workDir, { recursive: true });
+    if (isSplat) {
+      const entry = readCatalogEntry(repo, plan.sourceAsset);
+      if (!entry) throw new Error(`3D source asset was not found in the catalog: ${plan.sourceAsset}`);
+      if (entry.kind !== "image") throw new Error(`3D source is not an image: ${plan.sourceAsset}`);
+      const sourceFile = path.resolve(repo, entry.file);
+      const sourcePreview = path.resolve(repo, entry.dir, entry.preview);
+      if (!fs.existsSync(sourceFile)) throw new Error(`3D source file is missing: ${sourceFile}`);
+      if (!fs.existsSync(sourcePreview)) throw new Error(`3D source preview is missing: ${sourcePreview}`);
+      firstImage = {
+        file: sourceFile,
+        preview: sourcePreview,
+        prompt: entry.prompt || "",
+        title: entry.title || entry.id,
+      };
+      pushLog(`3D source ${entry.id} -> ${sourceFile}`, "preflight");
+      emit({ stage: "preflight", message: `3D source ${entry.id}`, sourceAsset: entry.id });
+    }
     await writeLiveStatus("starting", "generating");
     pushLog(`work directory ${workDir}`, "preflight");
     emit({ stage: "preflight", message: `work directory ${workDir}`, counts });
@@ -1217,17 +1366,27 @@ export async function generatePack(planInput, opts = {}) {
             tags: plan.model.tags,
             keywords: plan.model.keywords,
             prompt: firstImage.prompt,
-            notes: `ComfyUI TripoSplat from ${path.basename(firstImage.file)}, 65,536 gaussians. The preview is the source concept image; turn Flip Y on in the splat viewer.`,
+            notes: isSplat
+              ? `ComfyUI TripoSplat from ${plan.sourceAsset} (${plan.sourceTitle || "source image"}), 65,536 gaussians. The preview is the source image; turn Flip Y on in the splat viewer.`
+              : `ComfyUI TripoSplat from ${path.basename(firstImage.file)}, 65,536 gaussians. The preview is the source concept image; turn Flip Y on in the splat viewer.`,
             sourceTool: "ComfyUI TripoSplat",
             technical: { format: "ply", splats: 65536, flipY: true },
           });
           await recordAsset({ ...asset, kind: "model" });
+          if (isSplat) {
+            linkSplatToSource(repo, plan.sourceAsset, asset.path, asset.id);
+            pushLog(`linked ${asset.id} to source ${plan.sourceAsset}`, "model");
+          }
         }
       });
     }
 
     // --- Search artifacts and status -----------------------------------
     await stage("concept", async () => {
+      if (isSplat) {
+        pushLog("skipped query concept for a 3D job", "concept");
+        return;
+      }
       const result = addQueryConcept(repo, query);
       pushLog(result.added ? `added concept ${result.concept.id}` : `concept ${result.concept.id} already present`, "concept");
     });

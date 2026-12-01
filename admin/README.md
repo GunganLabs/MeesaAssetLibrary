@@ -96,6 +96,23 @@ The console writes progress in memory only (last 200 lines per job). A server
 restart loses job history, but the engine's request status file still records
 the outcome.
 
+## 3D splat jobs
+
+The gallery's image viewer has **Queue 3D splat**, which opens the queue page
+with the image, topic word and note prefilled. The collaborator confirms the
+line, which carries `type: "3d"` and `source_asset`.
+
+The console lists that line as a 3D job instead of a demand topic. Planning is
+deterministic: image, audio and video counts stay at 0, model count is 1, and
+the model group is the TripoSplat reconstruction of the selected image. The
+counts are locked in the UI. Generating uploads the source preview to ComfyUI,
+runs the TripoSplat graph, ingests the PLY, links it to the source image, and
+writes the usual `fulfilled` status under the job key
+`3d-<lowercased source_asset>`.
+
+Publishing works exactly like a pack: the console commits the new bundle,
+status, catalog, embeddings and gallery, then pushes.
+
 ## API
 
 All API routes are on `127.0.0.1` and require the bearer token when

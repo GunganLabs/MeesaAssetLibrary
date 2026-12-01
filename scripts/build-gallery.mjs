@@ -1191,7 +1191,9 @@ audio{width:100%}
       </div>
       <div class="v-cart-row">
         <button type="button" class="button" id="v-cart">Add to cart</button>
+        <button type="button" class="button subtle" id="v-splat" hidden>Queue 3D splat</button>
       </div>
+      <p class="muted" id="v-splat-hint" style="font-size:.78rem;margin:.45rem 0 0" hidden>Records an image-to-3D request for the admin console; it does not generate immediately.</p>
       <h3 id="v-similar-heading" hidden>More like this</h3>
       <div class="similar" id="v-similar"></div>
     </aside>
@@ -1369,6 +1371,8 @@ const ASSETS = ${data};
   var vVariants = document.getElementById('v-variants');
   var vVariantStrip = document.getElementById('v-variant-strip');
   var vCart = document.getElementById('v-cart');
+  var vSplat = document.getElementById('v-splat');
+  var vSplatHint = document.getElementById('v-splat-hint');
   var vSimilarHeading = document.getElementById('v-similar-heading');
   var vSimilar = document.getElementById('v-similar');
   var cartPanel = document.getElementById('cart-panel');
@@ -2389,6 +2393,12 @@ const ASSETS = ${data};
     vCart.dataset.inCart = inCart ? 'true' : 'false';
     vCart.onclick = function () { toggleAssetCart(asset); };
 
+    var canSplat = asset.kind === 'image';
+    vSplat.hidden = !canSplat;
+    vSplatHint.hidden = !canSplat;
+    vSplat.title = 'Queue a TripoSplat reconstruction of this image';
+    vSplat.onclick = canSplat ? function () { queueSplat(asset); } : null;
+
     vPos.textContent = (viewerIndex + 1) + ' / ' + viewerList.length;
     vPrev.disabled = viewerList.length < 2;
     vNext.disabled = viewerList.length < 2;
@@ -2396,8 +2406,29 @@ const ASSETS = ${data};
     renderMedia(asset);
   }
 
-  function fillVariants(asset) {
-    clear(vVariantStrip);
+  function splatTopic(asset) {
+    var tags = Array.isArray(asset.tags) ? asset.tags : [];
+    for (var i = 0; i < tags.length; i += 1) {
+      var tag = String(tags[i] || '');
+      if (tag.indexOf('subject:') !== 0) continue;
+      var word = tag.split('/').pop().toLowerCase().replace(/[^a-z]/g, '');
+      if (word.length >= 3 && word.length <= 30) return word;
+    }
+    var keywords = Array.isArray(asset.keywords) ? asset.keywords : [];
+    for (var k = 0; k < keywords.length; k += 1) {
+      var candidate = String(keywords[k] || '').toLowerCase().replace(/[^a-z]/g, '');
+      if (candidate.length >= 3 && candidate.length <= 30) return candidate;
+    }
+    return 'concept';
+  }
+
+  function queueSplat(asset) {
+    var topic = splatTopic(asset);
+    window.location.href = '../queue/?job=3d&source=' + encodeURIComponent(asset.id) +
+      '&q=' + encodeURIComponent(topic);
+  }
+
+  function fillVariants(asset) {    clear(vVariantStrip);
     vVariants.hidden = viewerFamily.length < 2;
     if (viewerFamily.length < 2) return;
 

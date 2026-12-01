@@ -173,6 +173,25 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .empty-state h3{margin:0 0 .35rem;font-size:1.02rem}
 .empty-state p{margin:.35rem 0;color:var(--muted);max-width:70ch}
 .empty-state p:last-child{margin-bottom:0}
+.splat-target{
+  display:flex;gap:.85rem;align-items:center;border:1px solid var(--accent);border-radius:11px;
+  background:var(--accent-soft);padding:.65rem;margin:1rem 0;
+}
+.splat-target img{width:84px;height:84px;object-fit:cover;border-radius:8px;background:#05080d;flex:none}
+.splat-target .splat-copy{min-width:0}
+.splat-target .splat-title{margin:.1rem 0;font-weight:650;overflow-wrap:anywhere}
+.splat-target .splat-id{margin:0;color:var(--muted);font-size:.78rem;overflow-wrap:anywhere}
+.splat-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem;margin-top:.8rem}
+.splat-card{
+  display:flex;flex-direction:column;gap:.4rem;border:1px solid var(--line);border-radius:11px;
+  background:#0f151f;padding:.6rem;min-width:0;
+}
+.splat-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#05080d}
+.splat-card h3{margin:.1rem 0 0;font-size:.98rem;line-height:1.3;overflow-wrap:anywhere}
+.splat-card .splat-card-id{margin:0;color:var(--muted);font-size:.74rem;overflow-wrap:anywhere}
+.splat-card .splat-card-meta{margin:0;color:var(--muted);font-size:.78rem;overflow-wrap:anywhere}
+.splat-card .splat-card-note{margin:.1rem 0 0;color:#c6d3e2;font-size:.78rem;overflow-wrap:anywhere}
+.splat-card .splat-card-actions{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.35rem}
 .list-status{min-height:1.3rem}
 pre.line{
   margin:.6rem 0;padding:.7rem .8rem;border:1px solid var(--line);border-radius:9px;
@@ -320,6 +339,17 @@ pre.line{
     <p id="invalid-note" class="hint" hidden></p>
   </section>
 
+  <section class="panel" id="splat-panel" aria-labelledby="splat-heading" hidden>
+    <div class="panel-head">
+      <div>
+        <h2 id="splat-heading">3D splat jobs</h2>
+        <p class="muted small">Images queued for TripoSplat. The admin console approves each job, runs ComfyUI, and publishes the PLY.</p>
+      </div>
+      <span class="badge" id="splat-badge">0 jobs</span>
+    </div>
+    <div id="splat-list" class="splat-list"></div>
+  </section>
+
   <section class="panel" id="submit-panel" aria-labelledby="submit-title">
     <div class="panel-head">
       <div>
@@ -332,6 +362,16 @@ pre.line{
     <div class="notice info">
       <strong>How a request is stored</strong>
       <p>The page reads <code>catalog/asset-requests.jsonl</code>, checks for your duplicate, then appends one newline-terminated JSON object with a single commit. The file is public and append-only; there are no counts in it.</p>
+    </div>
+
+    <div id="splat-target" class="splat-target" hidden>
+      <img id="splat-target-img" alt="" />
+      <div class="splat-copy">
+        <p class="eyebrow">3D splat request</p>
+        <p id="splat-target-title" class="splat-title"></p>
+        <p id="splat-target-id" class="splat-id"></p>
+        <p class="muted small">This records a request; the admin approves it and runs TripoSplat from the selected image.</p>
+      </div>
     </div>
 
     <div id="auth-status" class="notice" role="status" aria-live="polite" hidden></div>
@@ -506,11 +546,14 @@ pre.line{
     dictionaryLoading: false,
     dictionaryError: '',
     sessionGeneration: 0,
-    lastLine: ''
+    lastLine: '',
+    job: null,
+    catalog: new Map()
   };
 
   cacheDom();
   bindEvents();
+  loadCatalog();
   applyPrefill();
   updateNoteCount();
   updateSubmitAvailability();
@@ -537,6 +580,14 @@ pre.line{
       tableWrap: 'table-wrap',
       queueBody: 'queue-body',
       queueEmpty: 'queue-empty',
+      splatPanel: 'splat-panel',
+      splatBadge: 'splat-badge',
+      splatList: 'splat-list',
+      splatTarget: 'splat-target',
+      splatTargetImg: 'splat-target-img',
+      splatTargetTitle: 'splat-target-title',
+      splatTargetId: 'splat-target-id',
+      submitTitle: 'submit-title',
       filterEmpty: 'filter-empty',
       filterReset: 'filter-reset',
       invalidNote: 'invalid-note',
@@ -602,11 +653,77 @@ pre.line{
     dom.dictRetry.addEventListener('click', loadDictionary);
   }
 
-  function applyPrefill() {
+  async function loadCatalog() {
+    var map = new Map();
+    var names = ['index.jsonl', 'community.jsonl'];
+    for (var i = 0; i < names.length; i += 1) {
+      try {
+        var response = await fetch('../catalog/' + names[i], { cache: 'no-store' });
+        if (!response.ok) continue;
+        var text = await response.text();
+        text.replace(/^\uFEFF/, '').split(/\r?\n/).forEach(function (line) {
+          if (!line.trim()) return;
+          try {
+            var entry = JSON.parse(line);
+            if (entry && entry.id) map.set(String(entry.id).toUpperCase(), entry);
+          } catch (error) {
+            // Ignore malformed catalog lines; they are not usable sources.
+          }
+        });
+      } catch (error) {
+        // The queue still works without a catalog; 3D prefill just cannot resolve.
+      }
+    }
+    state.catalog = map;
+    if (state.loaded) render();
+    return map;
+  }
+
+  function topicFromAsset(asset) {
+    var tags = Array.isArray(asset.tags) ? asset.tags : [];
+    for (var i = 0; i < tags.length; i += 1) {
+      var tag = String(tags[i]);
+      if (tag.indexOf('subject:') !== 0) continue;
+      var word = tag.split('/').pop().toLowerCase().replace(/[^a-z]/g, '');
+      if (/^[a-z]{3,30}$/.test(word)) return word;
+    }
+    var keywords = Array.isArray(asset.keywords) ? asset.keywords : [];
+    for (var k = 0; k < keywords.length; k += 1) {
+      var candidate = String(keywords[k]).toLowerCase().replace(/[^a-z]/g, '');
+      if (/^[a-z]{3,30}$/.test(candidate)) return candidate;
+    }
+    return 'concept';
+  }
+
+  async function applyPrefill() {
     var params = new URLSearchParams(window.location.search);
-    var raw = params.get('q');
-    if (!raw) return;
-    var value = raw.trim().toLowerCase();
+    var job = params.get('job');
+    var source = params.get('source');
+    if (job === '3d' && source) {
+      var id = source.trim().toUpperCase();
+      if (!state.catalog.size) await loadCatalog();
+      var asset = state.catalog.get(id);
+      if (!asset || asset.kind !== 'image') {
+        showSubmitError('The selected image is not in the catalog. Open a library image and use Queue 3D splat again.');
+        return;
+      }
+      state.job = { type: '3d', sourceAsset: id, topic: topicFromAsset(asset) };
+      dom.splatTarget.hidden = false;
+      dom.splatTargetImg.src = '../' + asset.dir + '/' + asset.preview;
+      dom.splatTargetImg.alt = (asset.title || id) + ' preview';
+      dom.splatTargetTitle.textContent = asset.title || id;
+      dom.splatTargetId.textContent = id + ' - image to TripoSplat';
+      dom.submitTitle.textContent = 'Request a 3D splat';
+      dom.note.value = '3D splat from ' + id + ' (' + (asset.title || id) + ')';
+      var raw = params.get('q') || state.job.topic;
+      dom.query.value = String(raw).trim().toLowerCase().slice(0, 30);
+      updateNoteCount();
+      updateSubmitAvailability();
+      return;
+    }
+    var rawQuery = params.get('q');
+    if (!rawQuery) return;
+    var value = rawQuery.trim().toLowerCase();
     if (value.length > 30) value = value.slice(0, 30);
     dom.query.value = value;
   }
@@ -867,7 +984,7 @@ pre.line{
     if (state.submitting) {
       dom.submit.textContent = 'Submitting...';
     } else {
-      dom.submit.textContent = 'Add to queue';
+      dom.submit.textContent = state.job && state.job.type === '3d' ? 'Queue 3D splat' : 'Add to queue';
     }
     if (state.submitting) {
       dom.submitHint.textContent = 'Appending one line to the queue file.';
@@ -875,6 +992,8 @@ pre.line{
       dom.submitHint.textContent = 'Connect a collaborator token to submit.';
     } else if (!state.dictionaryReady) {
       dom.submitHint.textContent = 'Waiting for the common-word list.';
+    } else if (state.job && state.job.type === '3d') {
+      dom.submitHint.textContent = 'One commit, one 3D job line.';
     } else {
       dom.submitHint.textContent = 'One commit, one queue line.';
     }
@@ -986,12 +1105,17 @@ pre.line{
         var query = typeof record.query === 'string' ? record.query.trim().toLowerCase() : '';
         var login = typeof record.requested_by === 'string' ? record.requested_by.trim() : '';
         if (!query || !login) throw new Error('missing query or requester');
+        var type = record.type === '3d' ? '3d' : '';
+        var sourceAsset = typeof record.source_asset === 'string' ? record.source_asset.trim().toUpperCase() : '';
+        if (type === '3d' && !sourceAsset) throw new Error('3D job without a source asset');
         records.push({
           query: query,
           note: typeof record.note === 'string' ? record.note : '',
           requested_at: typeof record.requested_at === 'string' ? record.requested_at : '',
           requested_by: login,
-          source: typeof record.source === 'string' ? record.source : ''
+          source: typeof record.source === 'string' ? record.source : '',
+          type: type,
+          source_asset: sourceAsset
         });
       } catch (error) {
         invalid += 1;
@@ -1001,9 +1125,10 @@ pre.line{
   }
 
   function aggregate(records) {
+    var demand = records.filter(function (record) { return record.type !== '3d'; });
     var map = new Map();
     var requesterTotals = new Map();
-    records.forEach(function (record) {
+    demand.forEach(function (record) {
       var query = record.query;
       var time = Date.parse(record.requested_at);
       if (!isFinite(time)) time = 0;
@@ -1070,11 +1195,76 @@ pre.line{
 
     return {
       topics: topics,
-      totalRequests: records.length,
+      totalRequests: demand.length,
       uniqueTopics: topics.length,
       uniqueRequesters: requesterTotals.size,
-      topRequesters: topRequesters
+      topRequesters: topRequesters,
+      splatJobs: aggregateSplatJobs(records)
     };
+  }
+
+  function aggregateSplatJobs(records) {
+    var map = new Map();
+    records.forEach(function (record) {
+      if (record.type !== '3d' || !record.source_asset) return;
+      var id = String(record.source_asset).toUpperCase();
+      var key = '3d-' + id.toLowerCase();
+      var time = Date.parse(record.requested_at);
+      if (!isFinite(time)) time = 0;
+      var job = map.get(id);
+      if (!job) {
+        job = {
+          sourceAsset: id,
+          key: key,
+          status: state.status[key] || null,
+          requests: 0,
+          requesters: new Map(),
+          first: null,
+          last: null,
+          latestNote: '',
+          latestNoteBy: '',
+          latestNoteAt: -1
+        };
+        map.set(id, job);
+      }
+      job.requests += 1;
+      var loginKey = record.requested_by.toLowerCase();
+      var requester = job.requesters.get(loginKey);
+      if (requester) {
+        requester.count += 1;
+      } else {
+        job.requesters.set(loginKey, { login: record.requested_by, count: 1 });
+      }
+      if (job.first === null || time < job.first.time) {
+        job.first = { time: time, raw: record.requested_at };
+      }
+      if (job.last === null || time >= job.last.time) {
+        job.last = { time: time, raw: record.requested_at };
+      }
+      if (record.note && time >= job.latestNoteAt) {
+        job.latestNote = record.note;
+        job.latestNoteBy = record.requested_by;
+        job.latestNoteAt = time;
+      }
+    });
+    return Array.from(map.values()).map(function (job) {
+      return {
+        sourceAsset: job.sourceAsset,
+        key: job.key,
+        status: job.status,
+        requests: job.requests,
+        requesters: Array.from(job.requesters.values()).sort(function (a, b) {
+          return a.login.toLowerCase().localeCompare(b.login.toLowerCase());
+        }),
+        first: job.first,
+        last: job.last,
+        latestNote: job.latestNote,
+        latestNoteBy: job.latestNoteBy
+      };
+    }).sort(function (a, b) {
+      return (b.last ? b.last.time : 0) - (a.last ? a.last.time : 0) ||
+        a.sourceAsset.localeCompare(b.sourceAsset);
+    });
   }
 
   function render() {
@@ -1088,19 +1278,27 @@ pre.line{
 
     renderTopRequesters(agg);
     renderTable(agg);
+    renderSplatJobs(agg);
 
     if (state.loadError) {
       dom.listStatus.hidden = true;
     } else if (!state.loaded) {
       dom.listStatus.hidden = false;
       dom.listStatus.textContent = 'Reading the public queue...';
-    } else if (agg.totalRequests === 0) {
+    } else if (agg.totalRequests === 0 && agg.splatJobs.length === 0) {
       dom.listStatus.hidden = false;
       dom.listStatus.textContent = 'No requests yet. The queue file is empty.';
     } else {
       dom.listStatus.hidden = false;
-      dom.listStatus.textContent = visible.length + ' ' + (visible.length === 1 ? 'topic' : 'topics') +
-        ' from ' + agg.totalRequests + ' ' + (agg.totalRequests === 1 ? 'request' : 'requests') + '.';
+      var parts = [];
+      if (agg.totalRequests) {
+        parts.push(visible.length + ' ' + (visible.length === 1 ? 'topic' : 'topics') +
+          ' from ' + agg.totalRequests + ' ' + (agg.totalRequests === 1 ? 'request' : 'requests'));
+      }
+      if (agg.splatJobs.length) {
+        parts.push(agg.splatJobs.length + ' 3D ' + (agg.splatJobs.length === 1 ? 'job' : 'jobs'));
+      }
+      dom.listStatus.textContent = parts.join(' - ') + '.';
     }
 
     dom.invalidNote.hidden = !state.invalidLines;
@@ -1112,6 +1310,134 @@ pre.line{
     dom.copyQueries.disabled = agg.uniqueTopics === 0;
     dom.downloadJson.disabled = agg.uniqueTopics === 0;
     updateFiltersState();
+  }
+
+  function renderSplatJobs(agg) {
+    var jobs = agg.splatJobs;
+    dom.splatPanel.hidden = jobs.length === 0;
+    dom.splatList.replaceChildren();
+    if (!jobs.length) return;
+    dom.splatBadge.textContent = jobs.length + (jobs.length === 1 ? ' job' : ' jobs');
+
+    var filter = state.filter;
+    var visible = jobs.filter(function (job) {
+      if (!filter) return true;
+      var asset = state.catalog.get(job.sourceAsset);
+      var text = [
+        job.sourceAsset,
+        job.key,
+        job.latestNote,
+        asset && asset.title,
+        asset && asset.id
+      ].filter(Boolean).join(' ').toLowerCase();
+      if (text.indexOf(filter) !== -1) return true;
+      return job.requesters.some(function (requester) {
+        return requester.login.toLowerCase().indexOf(filter) !== -1;
+      });
+    });
+
+    if (!visible.length) {
+      var none = document.createElement('p');
+      none.className = 'muted small';
+      none.textContent = 'No 3D jobs match this filter.';
+      dom.splatList.appendChild(none);
+      return;
+    }
+
+    visible.forEach(function (job) {
+      var asset = state.catalog.get(job.sourceAsset);
+      var title = asset && asset.title ? asset.title : job.sourceAsset;
+      var card = document.createElement('article');
+      card.className = 'splat-card';
+
+      var img = document.createElement('img');
+      if (asset && asset.dir && asset.preview) img.src = '../' + asset.dir + '/' + asset.preview;
+      img.alt = title + ' preview';
+      img.loading = 'lazy';
+      card.appendChild(img);
+
+      var heading = document.createElement('h3');
+      var sourceLink = document.createElement('a');
+      sourceLink.href = '../gallery/#asset=' + encodeURIComponent(job.sourceAsset);
+      sourceLink.textContent = title;
+      heading.appendChild(sourceLink);
+      card.appendChild(heading);
+
+      var idLine = document.createElement('p');
+      idLine.className = 'splat-card-id';
+      idLine.textContent = job.sourceAsset + ' - ' + job.key;
+      card.appendChild(idLine);
+
+      card.appendChild(jobStatusBadge(job));
+
+      var meta = document.createElement('p');
+      meta.className = 'splat-card-meta';
+      meta.textContent =
+        job.requests + (job.requests === 1 ? ' request' : ' requests') + ' - ' +
+        job.requesters.map(function (requester) { return '@' + requester.login; }).join(', ');
+      card.appendChild(meta);
+
+      if (job.latestNote) {
+        var note = document.createElement('p');
+        note.className = 'splat-card-note';
+        note.textContent = job.latestNote;
+        card.appendChild(note);
+      }
+
+      var actions = document.createElement('div');
+      actions.className = 'splat-card-actions';
+      var imageLink = document.createElement('a');
+      imageLink.className = 'button subtle';
+      imageLink.href = '../gallery/#asset=' + encodeURIComponent(job.sourceAsset);
+      imageLink.textContent = 'Source image';
+      actions.appendChild(imageLink);
+      var entry = job.status && typeof job.status === 'object' ? job.status : null;
+      var assets = entry && Array.isArray(entry.assets) ? entry.assets : [];
+      if (assets.length) {
+        var modelLink = document.createElement('a');
+        modelLink.className = 'button';
+        modelLink.href = '../gallery/#asset=' + encodeURIComponent(assets[0]);
+        modelLink.textContent = 'Open splat';
+        actions.appendChild(modelLink);
+      }
+      card.appendChild(actions);
+      dom.splatList.appendChild(card);
+    });
+  }
+
+  function jobStatusBadge(job) {
+    var entry = job.status && typeof job.status === 'object' ? job.status : null;
+    var key = entry && typeof entry.status === 'string' ? entry.status.trim().toLowerCase() : '';
+    var wrap = document.createElement('span');
+
+    if (key === 'fulfilled') {
+      var assets = entry && Array.isArray(entry.assets) ? entry.assets : [];
+      var link = document.createElement('a');
+      link.className = 'status-badge fulfilled';
+      link.href = '../gallery/#asset=' + encodeURIComponent(assets.length ? assets[0] : job.sourceAsset);
+      link.textContent = 'Fulfilled';
+      link.title = assets.length + (assets.length === 1 ? ' asset' : ' assets');
+      wrap.appendChild(link);
+      var count = document.createElement('span');
+      count.className = 'status-count';
+      count.textContent = assets.length + (assets.length === 1 ? ' asset' : ' assets');
+      wrap.appendChild(count);
+      return wrap;
+    }
+
+    var meta = STATUS_META[key];
+    var badge = document.createElement('span');
+    badge.className = 'status-badge ' + (meta ? meta.className : 'open');
+    badge.textContent = meta ? meta.label : 'Open';
+    if (key === 'generating') {
+      var dot = document.createElement('span');
+      dot.className = 'dot';
+      dot.setAttribute('aria-hidden', 'true');
+      badge.insertBefore(dot, badge.firstChild);
+    }
+    if (entry && typeof entry.reason === 'string' && entry.reason) badge.title = entry.reason;
+    wrap.appendChild(badge);
+    return wrap;
   }
 
   function renderTopRequesters(agg) {
@@ -1207,7 +1533,7 @@ pre.line{
     var topics = visibleTopics(agg);
     dom.queueBody.replaceChildren();
 
-    var isEmpty = state.loaded && !state.loadError && agg.totalRequests === 0;
+    var isEmpty = state.loaded && !state.loadError && agg.totalRequests === 0 && agg.splatJobs.length === 0;
     var noMatches = state.loaded && agg.totalRequests > 0 && topics.length === 0;
 
     dom.queueEmpty.hidden = !isEmpty;
@@ -1435,7 +1761,9 @@ pre.line{
       onSuccess(result);
     } catch (error) {
       if (error.code === 'duplicate') {
-        showSubmitError('You already requested this.');
+        showSubmitError(state.job && state.job.type === '3d'
+          ? 'You already queued this image for a 3D splat.'
+          : 'You already requested this.');
       } else {
         showSubmitError(submitErrorMessage(error));
       }
@@ -1450,7 +1778,7 @@ pre.line{
     var attempt = 0;
     while (true) {
       var current = await readQueueFile();
-      if (findDuplicate(current.text, query, state.user.login)) {
+      if (findDuplicate(current.text, query, state.user.login, state.job)) {
         var duplicate = new Error('duplicate');
         duplicate.code = 'duplicate';
         throw duplicate;
@@ -1459,8 +1787,11 @@ pre.line{
       var record = buildRecord(query, note, state.user.login);
       var line = JSON.stringify(record);
       var nextText = appendLine(current.text, line);
+      var commitLabel = state.job && state.job.type === '3d'
+        ? '3D splat from ' + state.job.sourceAsset
+        : query;
       var body = {
-        message: 'queue: ' + query + ' by @' + state.user.login,
+        message: 'queue: ' + commitLabel + ' by @' + state.user.login,
         content: encodeBase64Utf8(nextText),
         branch: BRANCH
       };
@@ -1523,8 +1854,9 @@ pre.line{
     };
   }
 
-  function findDuplicate(text, query, login) {
+  function findDuplicate(text, query, login, job) {
     var wantedUser = String(login).toLowerCase();
+    var jobSource = job && job.type === '3d' ? String(job.sourceAsset || '').toUpperCase() : '';
     var lines = String(text || '').replace(/^\uFEFF/, '').split(/\r?\n/);
     for (var i = 0; i < lines.length; i += 1) {
       var line = lines[i].trim();
@@ -1534,7 +1866,13 @@ pre.line{
         if (!record) continue;
         var recordQuery = typeof record.query === 'string' ? record.query.trim().toLowerCase() : '';
         var recordUser = typeof record.requested_by === 'string' ? record.requested_by.trim().toLowerCase() : '';
-        if (recordQuery === query && recordUser === wantedUser) return record;
+        if (recordUser !== wantedUser) continue;
+        if (jobSource) {
+          var recordSource = typeof record.source_asset === 'string' ? record.source_asset.trim().toUpperCase() : '';
+          if (record.type === '3d' && recordSource === jobSource) return record;
+        } else if (recordQuery === query) {
+          return record;
+        }
       } catch (error) {
         // Ignore malformed history lines; they cannot be a valid duplicate.
       }
@@ -1547,7 +1885,11 @@ pre.line{
     if (note) record.note = note;
     record.requested_at = new Date().toISOString();
     record.requested_by = login;
-    record.source = 'gallery-search';
+    record.source = state.job && state.job.type === '3d' ? 'gallery-3d' : 'gallery-search';
+    if (state.job && state.job.type === '3d') {
+      record.type = '3d';
+      record.source_asset = state.job.sourceAsset;
+    }
     return record;
   }
 
@@ -1604,7 +1946,12 @@ pre.line{
     dom.note.value = '';
     updateNoteCount();
     clearSubmitNotices();
-    setSubmitStatus('ok', 'Request added. The queue table was refreshed with the new line.');
+    setSubmitStatus(
+      'ok',
+      state.job && state.job.type === '3d'
+        ? '3D splat request added. The queue table was refreshed with the new line.'
+        : 'Request added. The queue table was refreshed with the new line.',
+    );
     render();
     dom.successTitle.focus();
     if (typeof dom.successPanel.scrollIntoView === 'function') {

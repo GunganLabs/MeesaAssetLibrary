@@ -157,13 +157,22 @@ no other surface writes it.
   `assets/`, never add them to `catalog/index.jsonl` or
   `catalog/community.jsonl`, and never create a bundle from a request
   automatically.
+- A line with `"type":"3d"` and a `source_asset` is an explicit image-to-3D
+  job, not a demand topic. The queue page writes it from the image viewer; the
+  console plans exactly one model from that image and runs TripoSplat. Its
+  status lives under `3d-<lowercased source_asset>` in the status overlay.
+  Demand aggregates must exclude it; the queue page shows 3D jobs separately.
+- A 3D job still produces a normal model bundle through the console; the
+  bundle is linked to its source with `relations.parent` (and the source's
+  `relations.variants`), never by editing the image's `src/` bytes.
 - Never edit, reorder, or delete request history. A fulfilled request stays as
   written.
 - Do not add counts to lines. Totals, unique topics, first/last timestamps and
   top requesters are computed by the page at read time.
 - `catalog/asset-requests-status.json` is a display overlay written by the local
   pack console (`admin/`), never by the queue page and never by an agent. It is
-  not request history; the JSONL stays append-only.
+  not request history; the JSONL stays append-only. Keys are demand queries or
+  `3d-<lowercased source_asset>` keys for 3D jobs.
 - Allowed statuses are `open`, `planned`, `generating`, `fulfilled`, `rejected`
   and `failed`. A topic with no entry, an unknown status or `open` is displayed
   as Open. `rejected` may carry a short `reason` shown as a tooltip;

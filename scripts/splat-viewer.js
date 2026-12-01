@@ -419,7 +419,7 @@ function mountSplatViewer(container, options) {
   }
   function fitDistance(aspect) {
     var vf = Math.PI / 4, hf = 2 * Math.atan(Math.tan(vf / 2) * aspect);
-    return (fit.radius / Math.sin(Math.min(vf, hf) / 2)) * 1.15; // 15% padding
+    return (fit.radius / Math.sin(Math.min(vf, hf) / 2)) * 1.45; // 45% padding for splat discs and long props
   }
   function draw(now) {
     if (destroyed || lost || fatal || !glr || !gl) return;

@@ -461,17 +461,28 @@ line, newline-terminated, with keys in this order:
 | `note` | string | optional; max 280 characters; omitted when empty |
 | `requested_at` | string | required; ISO 8601 timestamp |
 | `requested_by` | string | required; GitHub login verified with `GET /user` |
-| `source` | string | required; `gallery-search` |
+| `source` | string | required; `gallery-search` or `gallery-3d` |
+| `type` | string | optional; `3d` marks an image-to-3D job; omitted for demand lines |
+| `source_asset` | string | required when `type` is `3d`; the catalog image ID the splat is generated from |
 
 ```json
 {"query":"treant","note":"forest boss","requested_at":"2026-11-21T20:00:00.000Z","requested_by":"octocat","source":"gallery-search"}
+{"query":"sword","note":"3D splat from IMG-CONCEPT-000031 (Ornate Bronze Sword)","requested_at":"2026-12-01T18:00:00.000Z","requested_by":"octocat","source":"gallery-3d","type":"3d","source_asset":"IMG-CONCEPT-000031"}
 ```
 
+A `3d` line is a generation job, not a demand topic: `query` stays the
+one-word topic for the queue vocabulary, while `source_asset` names the image.
+The console reads the line, plans exactly one model from that image, runs
+TripoSplat, and writes its status under the job key
+`3d-<lowercased source_asset>` (for example `3d-img-concept-000031`). Demand
+totals exclude 3D jobs; the queue page lists them in a separate 3D panel.
+
 Append-only: add a line; never edit, reorder or delete existing lines. Before
-appending, the page rejects the same `query` + `requested_by` pair, sends the
-current file `sha` with the commit, and retries on 409/422. Aggregates
-(requests, unique topics, requesters, first and last timestamps) are computed at
-read time and are never stored in the file.
+appending, the page rejects the same `query` + `requested_by` pair for demand,
+or the same `source_asset` + `requested_by` pair for a 3D job, sends the current
+file `sha` with the commit, and retries on 409/422. Aggregates (requests, unique
+topics, requesters, first and last timestamps) are computed at read time and are
+never stored in the file.
 
 ### Request status overlay
 
@@ -495,6 +506,12 @@ atomically when a request moves through the pipeline.
       "status": "rejected",
       "reason": "Too close to an existing mimic variant.",
       "at": "2026-11-26T11:59:00.000Z"
+    },
+    "3d-img-concept-000031": {
+      "status": "fulfilled",
+      "assets": ["MDL-PROP-000033"],
+      "at": "2026-12-01T17:49:49.150Z",
+      "prototype": true
     }
   }
 }
@@ -504,7 +521,7 @@ atomically when a request moves through the pipeline.
 | --- | --- | --- |
 | `version` | integer | required; currently `1` |
 | `updated` | string | required; ISO 8601 timestamp of the last status write |
-| `requests` | object | required; keys are lowercase queue queries |
+| `requests` | object | required; keys are lowercase demand queries or `3d-<source_asset>` job keys |
 | `requests.<query>.status` | string | required; `open`, `planned`, `generating`, `fulfilled`, `rejected` or `failed` |
 | `requests.<query>.assets` | string[] | asset IDs produced by a `fulfilled` request; may be empty while a pack is partial |
 | `requests.<query>.reason` | string | optional; short human explanation, shown as a tooltip on non-fulfilled statuses |
