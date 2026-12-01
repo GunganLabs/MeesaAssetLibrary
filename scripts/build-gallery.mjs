@@ -1805,7 +1805,7 @@ const ASSETS = ${data};
   }
 
   var CLIP_FLOOR = 0.22;
-  var CLAP_FLOOR = 0.10;
+  var CLAP_FLOOR = 0.15;
 
   function conceptModality(concept) {
     var value = String(concept.modality || 'both').toLowerCase();

@@ -41,7 +41,7 @@ is a later feature and would reintroduce a model download at query time.
 ### Text vectors are banned from scoring
 
 CLIP text embeddings are anisotropic: unrelated text vectors share a large
-common direction. Measured on the current ten assets, the `dog` concept scores
+common direction. Measured on the current catalog, the `dog` concept scores
 **0.586** against the ambience asset's `clipText`, while the `sword` concept
 scores only **0.497** against the sword asset's own `clipText`. The unrelated
 pair beats the correct pair, so text-to-text cosine cannot be used for scoring.
@@ -321,18 +321,18 @@ It also verifies retrieval against the real assets:
 | --- | --- |
 | CLIP `sword` | max `clipImage` >= `0.22`; `MDL-PROP-000012` above texture and video |
 | CLIP `stone` | max `clipImage` >= `0.22`; texture above the splat |
-| CLAP `ambience` | `clapAudio` >= `0.10`; CLAP only |
+| CLAP `ambience` | `clapAudio` >= `0.15`; CLAP only |
 | CLIP `dog` | max `clipImage` >= `0.22`; all six dog visuals above the floor and above every non-dog asset |
-| CLAP `bark` | `clapAudio` >= `0.10` for `SND-SFX-000016` |
+| CLAP `bark` | `clapAudio` >= `0.15` for `SND-SFX-000016` |
 
 Current measured values:
 
 ```text
-clip sword: max 0.2737 (MDL-PROP-000012) >= 0.22; MDL-PROP-000012 0.2737 > IMG-TEXTURE-000009 0.2125, VID-CAPTURE-000011 0.1791
+clip sword: max 0.2923 (IMG-CONCEPT-000028) >= 0.22; MDL-PROP-000012 0.2737 > IMG-TEXTURE-000009 0.2125, VID-CAPTURE-000011 0.1791
 clip stone: max 0.2968 (VID-CAPTURE-000011) >= 0.22; IMG-TEXTURE-000009 0.2928 > MDL-PROP-000012 0.2124
-clap ambience: SND-AMBIENCE-000010 0.1678 >= 0.10 (CLAP only; norm 1.0000)
+clap ambience: SND-AMBIENCE-000010 0.1678 >= 0.15 (CLAP only; norm 1.0000)
 clip dog: max 0.2572 (IMG-CONCEPT-000013) >= 0.22; six dog assets, non-dog max 0.214
-clap bark: SND-SFX-000016 0.4481 >= 0.10
+clap bark: SND-SFX-000016 0.4481 >= 0.15
 ```
 
 These are absolute modality floors, not relative scores. A z-score gate was

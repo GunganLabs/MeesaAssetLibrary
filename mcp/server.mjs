@@ -1243,7 +1243,7 @@ async function loadCatalog() {
  * ----------------------------------------------------------------------- */
 
 const CLIP_IMAGE_FLOOR = 0.22;
-const CLAP_AUDIO_FLOOR = 0.1;
+const CLAP_AUDIO_FLOOR = 0.15;
 
 const KEYWORD_FIELDS = [
   ["title", 5],

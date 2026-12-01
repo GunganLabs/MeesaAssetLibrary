@@ -542,7 +542,7 @@ def selftest(root: Path) -> dict:
             ]
         )
     )
-    assert audio_score >= 0.10, audio_score
+    assert audio_score >= 0.15, audio_score
     assert audio_norm > 0.5, audio_norm
 
     bark_score = None
@@ -550,7 +550,7 @@ def selftest(root: Path) -> dict:
     if bark_audio is not None and "bark" in concepts:
         bark = clap[offset("clap", "bark", concepts["bark"]["clap"])]
         bark_score = dot(bark, clap[offset("clapAudio", "SND-SFX-000016", bark_audio)])
-        assert bark_score >= 0.10, bark_score
+        assert bark_score >= 0.15, bark_score
 
     print("[self-test] integrity ok")
     print(
@@ -565,7 +565,7 @@ def selftest(root: Path) -> dict:
     )
     print(
         f"[self-test] clap ambience: SND-AMBIENCE-000010 {audio_score:.4f} "
-        f">= 0.10 (CLAP only; norm {audio_norm:.4f})"
+        f">= 0.15 (CLAP only; norm {audio_norm:.4f})"
     )
     if dog_asset_ids:
         print(
@@ -577,7 +577,7 @@ def selftest(root: Path) -> dict:
             f"[self-test] clip dog: max {dog_max:.4f} ({dog_max_key}) < 0.22 (no dog assets)"
         )
     if bark_score is not None:
-        print(f"[self-test] clap bark: SND-SFX-000016 {bark_score:.4f} >= 0.10")
+        print(f"[self-test] clap bark: SND-SFX-000016 {bark_score:.4f} >= 0.15")
     print(
         f"[self-test] vectors: clip {len(clip)} x {DIM}, clap {len(clap)} x {DIM}"
     )
