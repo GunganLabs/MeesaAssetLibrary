@@ -4,16 +4,16 @@ Purpose: the dominant colour ramp of an asset, so a set can be matched by hue
 and mood. Palette describes the colours that carry the piece, not the file
 format or the subject.
 
-Counts are from the ten bundles currently in the catalog (2026-11-21).
+Counts are from the current catalog (0 bundles).
 
 ## Values
 
 | Value | Count | Meaning |
 | --- | --- | --- |
-| `palette:mossy-green` | 3 | cold greens over grey stone, moss and wet timber |
-| `palette:warm` | 2 | amber, sand and golden-hour tones |
-| `palette:earth` | 1 | browns, tans and natural wood or leather |
-| `palette:monochrome` | 1 | near-black, white and neutral greys |
+| `palette:mossy-green` | 0 | cold greens over grey stone, moss and wet timber |
+| `palette:warm` | 0 | amber, sand and golden-hour tones |
+| `palette:earth` | 0 | browns, tans and natural wood or leather |
+| `palette:monochrome` | 0 | near-black, white and neutral greys |
 | `palette:twilight` | 0 | indigo, violet and amber dusk |
 | `palette:crimson` | 0 | deep reds and warm highlights |
 

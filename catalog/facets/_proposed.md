@@ -4,7 +4,7 @@ Landing log for vocabulary that is in use, or under discussion, but is not yet
 promoted to a facet file. Everything here is valid to use today unless an entry
 says otherwise.
 
-Counts are from the ten bundles currently in the catalog (2026-11-21).
+Counts are from the current catalog (0 bundles).
 
 ## Namespaces in use without a facet file
 

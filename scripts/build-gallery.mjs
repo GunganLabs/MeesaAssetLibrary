@@ -43,10 +43,7 @@ async function main() {
   const index = await loadIndex(root);
 
   if (index.records.length === 0) {
-    console.error('Error: catalog/index.jsonl and catalog/community.jsonl contain no asset records; nothing to build.');
-    console.error('       Add bundles to assets/ or community/ and rebuild.');
-    process.exitCode = 1;
-    return;
+    console.warn('No asset records; building an empty gallery.');
   }
 
   const assets = [];

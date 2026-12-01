@@ -8,17 +8,17 @@ maintained by hand; rebuild the browsable gallery with
 
 | Kind | Directory | Bundles | Notes |
 | --- | --- | --- | --- |
-| image | `assets/image/` | 12 | seamless stone texture + three dog concepts |
-| audio | `assets/audio/` | 4 | ambient forest loop + dog bark |
+| image | `assets/image/` | 0 | empty |
+| audio | `assets/audio/` | 0 | empty |
 | doc | `assets/doc/` | 0 | reserved roles only |
-| model | `assets/model/` | 3 | sword totem + dog splats |
-| video | `assets/video/` | 3 | two camera loops |
+| model | `assets/model/` | 0 | empty |
+| video | `assets/video/` | 0 | empty |
 | font | `assets/font/` | 0 | reserved roles only |
 | material | `assets/material/` | 0 | reserved roles only |
 | project | `assets/project/` | 0 | engine export bundles |
 | other | `assets/other/` | 0 | uncategorised, use sparingly |
 
-Total: 22 bundles.
+Total: 0 bundles.
 
 ## Entry points
 
@@ -56,10 +56,5 @@ of it. If they disagree, trust `asset.json` and regenerate the index.
 
 ## Current themes
 
-The catalog now has two coherent slices. The mossy-stone slice holds a seamless
-tile, a synthesized forest ambience loop, a camera drift rendered from that tile
-and a Gaussian splat sword totem. The dog slice is the first cross-modal test
-set: three stylized dog concepts sharing the `dog` family, a generated dog bark,
-a camera loop over the golden retriever, and a 65k-gaussian dog splat. Searching
-`dog` should return all six, with the three images collapsed into one family
-card.
+The library is empty. Populate it with the pack console, the Contribute page,
+or by ingesting a bundle; the catalog, embeddings and gallery rebuild from there.

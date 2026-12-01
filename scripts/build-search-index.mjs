@@ -188,25 +188,27 @@ async function main() {
   const byId = (a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
   const assets = [...curated, ...community].sort(byId);
 
-  const embeddingsFile = path.join(catalogDir, 'embeddings.json');
-  let embeddings;
-  try {
-    embeddings = JSON.parse(await readFile(embeddingsFile, 'utf8'));
-  } catch (error) {
-    if (error.code === 'ENOENT') {
-      throw new Error('catalog/embeddings.json is missing; run python scripts/embed.py first');
+  if (assets.length > 0) {
+    const embeddingsFile = path.join(catalogDir, 'embeddings.json');
+    let embeddings;
+    try {
+      embeddings = JSON.parse(await readFile(embeddingsFile, 'utf8'));
+    } catch (error) {
+      if (error.code === 'ENOENT') {
+        throw new Error('catalog/embeddings.json is missing; run python scripts/embed.py first');
+      }
+      throw error;
     }
-    throw error;
-  }
-  for (const asset of assets) {
-    const record = embeddings.assets?.[asset.id];
-    if (record && typeof record === 'object') {
-      asset.embeddings = {
-        clipImage: record.clipImage ?? null,
-        clipText: record.clipText ?? null,
-        clapAudio: record.clapAudio ?? null,
-        clapText: record.clapText ?? null,
-      };
+    for (const asset of assets) {
+      const record = embeddings.assets?.[asset.id];
+      if (record && typeof record === 'object') {
+        asset.embeddings = {
+          clipImage: record.clipImage ?? null,
+          clipText: record.clipText ?? null,
+          clapAudio: record.clapAudio ?? null,
+          clapText: record.clapText ?? null,
+        };
+      }
     }
   }
 

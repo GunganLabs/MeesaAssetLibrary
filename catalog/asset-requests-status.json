@@ -1,39 +1,5 @@
 {
   "version": 1,
-  "updated": "2026-12-01T03:59:36.459Z",
-  "requests": {
-    "treant": {
-      "status": "fulfilled",
-      "assets": [
-        "IMG-CONCEPT-000019",
-        "IMG-CONCEPT-000020",
-        "IMG-CONCEPT-000021",
-        "IMG-CONCEPT-000022",
-        "SND-SFX-000023"
-      ],
-      "at": "2026-11-22T17:29:01.070Z",
-      "prototype": true
-    },
-    "mushroom": {
-      "status": "fulfilled",
-      "assets": [
-        "IMG-CONCEPT-000024",
-        "SND-SFX-000025",
-        "VID-CAPTURE-000026",
-        "MDL-PROP-000027"
-      ],
-      "at": "2026-11-26T17:58:54.448Z",
-      "prototype": true
-    },
-    "sword": {
-      "status": "fulfilled",
-      "assets": [
-        "IMG-CONCEPT-000028",
-        "IMG-CONCEPT-000029",
-        "IMG-CONCEPT-000030"
-      ],
-      "at": "2026-12-01T03:59:36.459Z",
-      "prototype": true
-    }
-  }
+  "updated": "2026-12-01T16:46:27.831Z",
+  "requests": {}
 }

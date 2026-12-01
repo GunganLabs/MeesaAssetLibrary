@@ -634,6 +634,10 @@ def build(root: Path, device: str) -> None:
         f"and {len(concepts)} concepts"
     )
 
+    if not assets:
+        print("No assets in the catalog; skipping embeddings.")
+        return
+
     embedders = Embedders(device=device)
     print(f"device: {embedders.device}")
 

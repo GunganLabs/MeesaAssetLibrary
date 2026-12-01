@@ -6,3 +6,25 @@
 {"id":"IMG-CONCEPT-000006","dir":"assets/image/concept/000006-great-oak-tree-concept","removed":"2026-11-21","reason":"TREETEST output removed with the sample reset"}
 {"id":"IMG-CONCEPT-000007","dir":"assets/image/concept/000007-tree-pair-pine-and-bare-oak","removed":"2026-11-21","reason":"TREETEST output removed with the sample reset"}
 {"id":"IMG-CONCEPT-000008","dir":"assets/image/concept/000008-tree-pair-twisted-oak-and-leaning-tree","removed":"2026-11-21","reason":"TREETEST output removed with the sample reset"}
+{"id":"IMG-TEXTURE-000009","dir":"assets/image/texture/000009-mossy-cobblestone-texture","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"SND-AMBIENCE-000010","dir":"assets/audio/ambience/000010-mossloop-ambience","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"VID-CAPTURE-000011","dir":"assets/video/capture/000011-mossy-tile-camera-loop","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"MDL-PROP-000012","dir":"assets/model/prop/000012-sword-totem-splat","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000013","dir":"assets/image/concept/000013-brown-dog-sitting","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000014","dir":"assets/image/concept/000014-golden-retriever-running","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000015","dir":"assets/image/concept/000015-white-terrier-portrait","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"SND-SFX-000016","dir":"assets/audio/sfx/000016-dog-bark-double","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"VID-CAPTURE-000017","dir":"assets/video/capture/000017-golden-retriever-camera-loop","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"MDL-PROP-000018","dir":"assets/model/prop/000018-brown-dog-splat","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000019","dir":"assets/image/concept/000019-ancient-treant","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000020","dir":"assets/image/concept/000020-treant-sapling","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000021","dir":"assets/image/concept/000021-treant-face","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000022","dir":"assets/image/concept/000022-treant-concept","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"SND-SFX-000023","dir":"assets/audio/sfx/000023-treant-sound","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000024","dir":"assets/image/concept/000024-giant-glowing-blue-mushroom-concept-art","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"SND-SFX-000025","dir":"assets/audio/sfx/000025-mushroom-cap-creak-sound-effect","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"VID-CAPTURE-000026","dir":"assets/video/capture/000026-mushroom-slow-push-in-camera-move","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"MDL-PROP-000027","dir":"assets/model/prop/000027-mushroom-triposplat-reconstruction","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000028","dir":"assets/image/concept/000028-medieval-steel-sword-concept-art","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000029","dir":"assets/image/concept/000029-medieval-steel-sword-concept-art-2","removed":"2026-12-01","reason":"full library reset before repopulation"}
+{"id":"IMG-CONCEPT-000030","dir":"assets/image/concept/000030-medieval-steel-sword-concept-art-3","removed":"2026-12-01","reason":"full library reset before repopulation"}
