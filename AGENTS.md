@@ -162,6 +162,8 @@ no other surface writes it.
   console plans exactly one model from that image and runs TripoSplat. Its
   status lives under `3d-<lowercased source_asset>` in the status overlay.
   Demand aggregates must exclude it; the queue page shows 3D jobs separately.
+  Only curated images are valid sources; community images stay on their own
+  surface and cannot be turned into curated models.
 - A 3D job still produces a normal model bundle through the console; the
   bundle is linked to its source with `relations.parent` (and the source's
   `relations.variants`), never by editing the image's `src/` bytes.

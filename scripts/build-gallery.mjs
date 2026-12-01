@@ -2393,7 +2393,7 @@ const ASSETS = ${data};
     vCart.dataset.inCart = inCart ? 'true' : 'false';
     vCart.onclick = function () { toggleAssetCart(asset); };
 
-    var canSplat = asset.kind === 'image';
+    var canSplat = asset.kind === 'image' && asset.scope !== 'community';
     vSplat.hidden = !canSplat;
     vSplatHint.hidden = !canSplat;
     vSplat.title = 'Queue a TripoSplat reconstruction of this image';

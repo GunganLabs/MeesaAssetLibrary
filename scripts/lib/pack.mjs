@@ -442,6 +442,9 @@ function buildSplatPlan(query, request, opts = {}) {
   const entry = readCatalogEntry(repo, sourceAsset);
   if (!entry) throw new Error(`3D request source asset was not found: ${sourceAsset}`);
   if (entry.kind !== "image") throw new Error(`3D request source is not an image: ${sourceAsset}`);
+  if (String(entry.id).startsWith("COM-")) {
+    throw new Error("3D jobs currently support curated library images; community images stay on their own surface.");
+  }
   const topic = oneLine(request.topic || request.sourceQuery || query);
   const plan = fallbackPlan(topic, { image: 0, audio: 0, video: 0, model: 1 });
   const subjectTags = (Array.isArray(entry.tags) ? entry.tags : []).filter((tag) =>
@@ -1190,6 +1193,9 @@ export async function generatePack(planInput, opts = {}) {
       const entry = readCatalogEntry(repo, plan.sourceAsset);
       if (!entry) throw new Error(`3D source asset was not found in the catalog: ${plan.sourceAsset}`);
       if (entry.kind !== "image") throw new Error(`3D source is not an image: ${plan.sourceAsset}`);
+      if (String(entry.id).startsWith("COM-")) {
+        throw new Error("3D jobs currently support curated library images; community images stay on their own surface.");
+      }
       const sourceFile = path.resolve(repo, entry.file);
       const sourcePreview = path.resolve(repo, entry.dir, entry.preview);
       if (!fs.existsSync(sourceFile)) throw new Error(`3D source file is missing: ${sourceFile}`);

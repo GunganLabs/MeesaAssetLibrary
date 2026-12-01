@@ -32,7 +32,7 @@ curated `assets/` tree.
 
 ## Image-to-3D splats
 
-Open any library image in the gallery and choose **Queue 3D splat**. The queue
+Open any curated library image in the gallery and choose **Queue 3D splat**. The queue
 page records an image-to-3D job with the image ID; an admin reviews it in the
 local pack console, and ComfyUI runs the TripoSplat workflow to produce a
 65,536-gaussian PLY. The model is published as a normal `MDL-` bundle and linked

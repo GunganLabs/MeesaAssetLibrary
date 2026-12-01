@@ -701,6 +701,10 @@ pre.line{
     var source = params.get('source');
     if (job === '3d' && source) {
       var id = source.trim().toUpperCase();
+      if (id.indexOf('COM-') === 0) {
+        showSubmitError('3D jobs currently support curated library images only.');
+        return;
+      }
       if (!state.catalog.size) await loadCatalog();
       var asset = state.catalog.get(id);
       if (!asset || asset.kind !== 'image') {

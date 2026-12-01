@@ -104,10 +104,10 @@ line, which carries `type: "3d"` and `source_asset`.
 
 The console lists that line as a 3D job instead of a demand topic. Planning is
 deterministic: image, audio and video counts stay at 0, model count is 1, and
-the model group is the TripoSplat reconstruction of the selected image. The
-counts are locked in the UI. Generating uploads the source preview to ComfyUI,
-runs the TripoSplat graph, ingests the PLY, links it to the source image, and
-writes the usual `fulfilled` status under the job key
+the model group is the TripoSplat reconstruction of the selected curated image.
+The counts are locked in the UI. Generating uploads the source preview to
+ComfyUI, runs the TripoSplat graph, ingests the PLY, links it to the source
+image, and writes the usual `fulfilled` status under the job key
 `3d-<lowercased source_asset>`.
 
 Publishing works exactly like a pack: the console commits the new bundle,
