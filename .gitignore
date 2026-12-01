@@ -14,3 +14,7 @@ node_modules/
 # Local Pack Console secrets and runtime state
 admin/.env.local
 admin/jobs.json
+
+# Python bytecode
+__pycache__/
+*.pyc

@@ -1,9 +1,696 @@
 {
   "version": 1,
-  "generated": "2026-12-01T16:49:48.952Z",
-  "assets": [],
-  "tokens": {},
-  "families": {},
+  "generated": "2026-12-01T17:24:56.844Z",
+  "assets": [
+    {
+      "id": "IMG-CONCEPT-000031",
+      "kind": "image",
+      "role": "concept",
+      "title": "Ornate Bronze Sword",
+      "summary": "A single ornate bronze sword with a verdigris blade and engraved guard, isolated on black at 1024x1024. Use it as key art or a concept plate for bronze-age and dark-fantasy weapons; the near-black background drops cleanly onto dark menus and trailers, and it downscales well for inventory slots. Avoid it when you need a transparent cutout, an orthographic side view, or a clean unoxidised steel blade.",
+      "tags": [
+        "subject:item/sword",
+        "style:realistic",
+        "use:concept-art",
+        "palette:warm",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "bronze",
+        "sword",
+        "weapon",
+        "ornate",
+        "engraved",
+        "verdigris",
+        "black background",
+        "inventory icon"
+      ],
+      "prompt": "A single ornate bronze sword, upright and centered, floating against a pure black background, highly detailed engraved bronze crossguard, pommel and grip, polished blade with subtle verdigris patina, dramatic warm rim lighting, game item concept art, sharp focus, intricate metalwork, 8k detail",
+      "family": "bronze-sword",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000031-ornate-bronze-sword/src/bronze-sword-1024.png",
+      "mime": "image/png",
+      "bytes": 361629,
+      "sha256": null,
+      "dir": "assets/image/concept/000031-ornate-bronze-sword",
+      "added": "2026-12-01",
+      "text": "Ornate Bronze Sword. A single ornate bronze sword with a verdigris blade and engraved guard, isolated on black at 1024x1024. Use it as key art or a concept plate for bronze-age and dark-fantasy weapons; the near-black background drops cleanly onto dark menus and trailers, and it downscales well for inventory slots. Avoid it when you need a transparent cutout, an orthographic side view, or a clean unoxidised steel blade. subject:item/sword, style:realistic, use:concept-art, palette:warm, format:png, engine:any. bronze, sword, weapon, ornate, engraved, verdigris, black background, inventory icon. A single ornate bronze sword, upright and centered, floating against a pure black background, highly detailed engraved bronze crossguard, pommel and grip, polished blade with subtle verdigris patina, dramatic warm rim lighting, game item concept art, sharp focus, intricate metalwork, 8k detail",
+      "tokens": [
+        "ornate",
+        "bronze",
+        "sword",
+        "single",
+        "with",
+        "verdigris",
+        "blade",
+        "and",
+        "engraved",
+        "guard",
+        "isolated",
+        "on",
+        "black",
+        "at",
+        "1024x1024",
+        "use",
+        "it",
+        "as",
+        "key",
+        "art",
+        "or",
+        "concept",
+        "plate",
+        "for",
+        "age",
+        "dark",
+        "fantasy",
+        "weapon",
+        "the",
+        "near",
+        "background",
+        "drop",
+        "cleanly",
+        "onto",
+        "menus",
+        "trailer",
+        "downscale",
+        "well",
+        "inventory",
+        "slot",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "transparent",
+        "cutout",
+        "an",
+        "orthographic",
+        "side",
+        "view",
+        "clean",
+        "unoxidised",
+        "steel",
+        "subject",
+        "item",
+        "style",
+        "realistic",
+        "palette",
+        "warm",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "icon",
+        "upright",
+        "centered",
+        "floating",
+        "against",
+        "pure",
+        "highly",
+        "detailed",
+        "crossguard",
+        "pommel",
+        "grip",
+        "polished",
+        "subtle",
+        "patina",
+        "dramatic",
+        "rim",
+        "lighting",
+        "game",
+        "sharp",
+        "focus",
+        "intricate",
+        "metalwork",
+        "8k",
+        "detail"
+      ],
+      "embeddings": {
+        "clipImage": 0,
+        "clipText": 1,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "SND-SFX-000032",
+      "kind": "audio",
+      "role": "sfx",
+      "title": "Bronze Sword Clash",
+      "summary": "A five-second sword-clash effect: a short exchange of sharp steel-on-steel impacts with metallic ring and natural decay. Use it for melee hit feedback, a weapon trailer or a forge/crafting sting; trim after the first impact for a single clash. Avoid it for blunt impacts, shields, or quiet cloth and leather foley.",
+      "tags": [
+        "subject:item/sword",
+        "style:realistic",
+        "use:sfx",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "sword",
+        "clash",
+        "metal",
+        "impact",
+        "steel",
+        "combat",
+        "weapon",
+        "sfx"
+      ],
+      "prompt": "cinematic sword fight sound effect: two swords clash twice in quick succession, sharp steel on steel impacts, bright metallic ringing, resonant decay, close perspective, dry, single fight moment, no music, no voices",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/sfx/000032-bronze-sword-clash/src/bronze-sword-clash.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 155965,
+      "sha256": null,
+      "dir": "assets/audio/sfx/000032-bronze-sword-clash",
+      "added": "2026-12-01",
+      "text": "Bronze Sword Clash. A five-second sword-clash effect: a short exchange of sharp steel-on-steel impacts with metallic ring and natural decay. Use it for melee hit feedback, a weapon trailer or a forge/crafting sting; trim after the first impact for a single clash. Avoid it for blunt impacts, shields, or quiet cloth and leather foley. subject:item/sword, style:realistic, use:sfx, format:mp3, engine:any. sword, clash, metal, impact, steel, combat, weapon, sfx. cinematic sword fight sound effect: two swords clash twice in quick succession, sharp steel on steel impacts, bright metallic ringing, resonant decay, close perspective, dry, single fight moment, no music, no voices",
+      "tokens": [
+        "bronze",
+        "sword",
+        "clash",
+        "five",
+        "second",
+        "effect",
+        "short",
+        "exchange",
+        "of",
+        "sharp",
+        "steel",
+        "on",
+        "impact",
+        "with",
+        "metallic",
+        "ring",
+        "and",
+        "natural",
+        "decay",
+        "use",
+        "it",
+        "for",
+        "melee",
+        "hit",
+        "feedback",
+        "weapon",
+        "trailer",
+        "or",
+        "forge",
+        "crafting",
+        "sting",
+        "trim",
+        "after",
+        "the",
+        "first",
+        "single",
+        "avoid",
+        "blunt",
+        "shield",
+        "quiet",
+        "cloth",
+        "leather",
+        "foley",
+        "subject",
+        "item",
+        "style",
+        "realistic",
+        "sfx",
+        "format",
+        "mp3",
+        "engine",
+        "any",
+        "metal",
+        "combat",
+        "cinematic",
+        "fight",
+        "sound",
+        "two",
+        "twice",
+        "in",
+        "quick",
+        "succession",
+        "bright",
+        "ringing",
+        "resonant",
+        "close",
+        "perspective",
+        "dry",
+        "moment",
+        "no",
+        "music",
+        "voice"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 2,
+        "clapAudio": 0,
+        "clapText": 1
+      }
+    }
+  ],
+  "tokens": {
+    "1024x1024": [
+      "IMG-CONCEPT-000031"
+    ],
+    "8k": [
+      "IMG-CONCEPT-000031"
+    ],
+    "after": [
+      "SND-SFX-000032"
+    ],
+    "against": [
+      "IMG-CONCEPT-000031"
+    ],
+    "age": [
+      "IMG-CONCEPT-000031"
+    ],
+    "an": [
+      "IMG-CONCEPT-000031"
+    ],
+    "and": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "any": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "art": [
+      "IMG-CONCEPT-000031"
+    ],
+    "as": [
+      "IMG-CONCEPT-000031"
+    ],
+    "at": [
+      "IMG-CONCEPT-000031"
+    ],
+    "avoid": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "background": [
+      "IMG-CONCEPT-000031"
+    ],
+    "black": [
+      "IMG-CONCEPT-000031"
+    ],
+    "blade": [
+      "IMG-CONCEPT-000031"
+    ],
+    "blunt": [
+      "SND-SFX-000032"
+    ],
+    "bright": [
+      "SND-SFX-000032"
+    ],
+    "bronze": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "centered": [
+      "IMG-CONCEPT-000031"
+    ],
+    "cinematic": [
+      "SND-SFX-000032"
+    ],
+    "clash": [
+      "SND-SFX-000032"
+    ],
+    "clean": [
+      "IMG-CONCEPT-000031"
+    ],
+    "cleanly": [
+      "IMG-CONCEPT-000031"
+    ],
+    "close": [
+      "SND-SFX-000032"
+    ],
+    "cloth": [
+      "SND-SFX-000032"
+    ],
+    "combat": [
+      "SND-SFX-000032"
+    ],
+    "concept": [
+      "IMG-CONCEPT-000031"
+    ],
+    "crafting": [
+      "SND-SFX-000032"
+    ],
+    "crossguard": [
+      "IMG-CONCEPT-000031"
+    ],
+    "cutout": [
+      "IMG-CONCEPT-000031"
+    ],
+    "dark": [
+      "IMG-CONCEPT-000031"
+    ],
+    "decay": [
+      "SND-SFX-000032"
+    ],
+    "detail": [
+      "IMG-CONCEPT-000031"
+    ],
+    "detailed": [
+      "IMG-CONCEPT-000031"
+    ],
+    "downscale": [
+      "IMG-CONCEPT-000031"
+    ],
+    "dramatic": [
+      "IMG-CONCEPT-000031"
+    ],
+    "drop": [
+      "IMG-CONCEPT-000031"
+    ],
+    "dry": [
+      "SND-SFX-000032"
+    ],
+    "effect": [
+      "SND-SFX-000032"
+    ],
+    "engine": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "engraved": [
+      "IMG-CONCEPT-000031"
+    ],
+    "exchange": [
+      "SND-SFX-000032"
+    ],
+    "fantasy": [
+      "IMG-CONCEPT-000031"
+    ],
+    "feedback": [
+      "SND-SFX-000032"
+    ],
+    "fight": [
+      "SND-SFX-000032"
+    ],
+    "first": [
+      "SND-SFX-000032"
+    ],
+    "five": [
+      "SND-SFX-000032"
+    ],
+    "floating": [
+      "IMG-CONCEPT-000031"
+    ],
+    "focus": [
+      "IMG-CONCEPT-000031"
+    ],
+    "foley": [
+      "SND-SFX-000032"
+    ],
+    "for": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "forge": [
+      "SND-SFX-000032"
+    ],
+    "format": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "game": [
+      "IMG-CONCEPT-000031"
+    ],
+    "grip": [
+      "IMG-CONCEPT-000031"
+    ],
+    "guard": [
+      "IMG-CONCEPT-000031"
+    ],
+    "highly": [
+      "IMG-CONCEPT-000031"
+    ],
+    "hit": [
+      "SND-SFX-000032"
+    ],
+    "icon": [
+      "IMG-CONCEPT-000031"
+    ],
+    "impact": [
+      "SND-SFX-000032"
+    ],
+    "in": [
+      "SND-SFX-000032"
+    ],
+    "intricate": [
+      "IMG-CONCEPT-000031"
+    ],
+    "inventory": [
+      "IMG-CONCEPT-000031"
+    ],
+    "isolated": [
+      "IMG-CONCEPT-000031"
+    ],
+    "it": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "item": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "key": [
+      "IMG-CONCEPT-000031"
+    ],
+    "leather": [
+      "SND-SFX-000032"
+    ],
+    "lighting": [
+      "IMG-CONCEPT-000031"
+    ],
+    "melee": [
+      "SND-SFX-000032"
+    ],
+    "menus": [
+      "IMG-CONCEPT-000031"
+    ],
+    "metal": [
+      "SND-SFX-000032"
+    ],
+    "metallic": [
+      "SND-SFX-000032"
+    ],
+    "metalwork": [
+      "IMG-CONCEPT-000031"
+    ],
+    "moment": [
+      "SND-SFX-000032"
+    ],
+    "mp3": [
+      "SND-SFX-000032"
+    ],
+    "music": [
+      "SND-SFX-000032"
+    ],
+    "natural": [
+      "SND-SFX-000032"
+    ],
+    "near": [
+      "IMG-CONCEPT-000031"
+    ],
+    "need": [
+      "IMG-CONCEPT-000031"
+    ],
+    "no": [
+      "SND-SFX-000032"
+    ],
+    "of": [
+      "SND-SFX-000032"
+    ],
+    "on": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "onto": [
+      "IMG-CONCEPT-000031"
+    ],
+    "or": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "ornate": [
+      "IMG-CONCEPT-000031"
+    ],
+    "orthographic": [
+      "IMG-CONCEPT-000031"
+    ],
+    "palette": [
+      "IMG-CONCEPT-000031"
+    ],
+    "patina": [
+      "IMG-CONCEPT-000031"
+    ],
+    "perspective": [
+      "SND-SFX-000032"
+    ],
+    "plate": [
+      "IMG-CONCEPT-000031"
+    ],
+    "png": [
+      "IMG-CONCEPT-000031"
+    ],
+    "polished": [
+      "IMG-CONCEPT-000031"
+    ],
+    "pommel": [
+      "IMG-CONCEPT-000031"
+    ],
+    "pure": [
+      "IMG-CONCEPT-000031"
+    ],
+    "quick": [
+      "SND-SFX-000032"
+    ],
+    "quiet": [
+      "SND-SFX-000032"
+    ],
+    "realistic": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "resonant": [
+      "SND-SFX-000032"
+    ],
+    "rim": [
+      "IMG-CONCEPT-000031"
+    ],
+    "ring": [
+      "SND-SFX-000032"
+    ],
+    "ringing": [
+      "SND-SFX-000032"
+    ],
+    "second": [
+      "SND-SFX-000032"
+    ],
+    "sfx": [
+      "SND-SFX-000032"
+    ],
+    "sharp": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "shield": [
+      "SND-SFX-000032"
+    ],
+    "short": [
+      "SND-SFX-000032"
+    ],
+    "side": [
+      "IMG-CONCEPT-000031"
+    ],
+    "single": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "slot": [
+      "IMG-CONCEPT-000031"
+    ],
+    "sound": [
+      "SND-SFX-000032"
+    ],
+    "steel": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "sting": [
+      "SND-SFX-000032"
+    ],
+    "style": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "subject": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "subtle": [
+      "IMG-CONCEPT-000031"
+    ],
+    "succession": [
+      "SND-SFX-000032"
+    ],
+    "sword": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "the": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "trailer": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "transparent": [
+      "IMG-CONCEPT-000031"
+    ],
+    "trim": [
+      "SND-SFX-000032"
+    ],
+    "twice": [
+      "SND-SFX-000032"
+    ],
+    "two": [
+      "SND-SFX-000032"
+    ],
+    "unoxidised": [
+      "IMG-CONCEPT-000031"
+    ],
+    "upright": [
+      "IMG-CONCEPT-000031"
+    ],
+    "use": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "verdigris": [
+      "IMG-CONCEPT-000031"
+    ],
+    "view": [
+      "IMG-CONCEPT-000031"
+    ],
+    "voice": [
+      "SND-SFX-000032"
+    ],
+    "warm": [
+      "IMG-CONCEPT-000031"
+    ],
+    "weapon": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "well": [
+      "IMG-CONCEPT-000031"
+    ],
+    "when": [
+      "IMG-CONCEPT-000031"
+    ],
+    "with": [
+      "IMG-CONCEPT-000031",
+      "SND-SFX-000032"
+    ],
+    "you": [
+      "IMG-CONCEPT-000031"
+    ]
+  },
+  "families": {
+    "bronze-sword": [
+      "IMG-CONCEPT-000031"
+    ]
+  },
   "concepts": [
     {
       "id": "abstract",
@@ -4479,8 +5166,8 @@
     }
   ],
   "stats": {
-    "assets": 0,
-    "families": 0,
+    "assets": 2,
+    "families": 1,
     "concepts": 448
   }
 }

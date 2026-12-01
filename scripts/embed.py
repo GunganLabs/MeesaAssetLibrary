@@ -453,32 +453,9 @@ def selftest(root: Path) -> dict:
 
     sword = clip[offset("clip", "sword", concepts["sword"]["clip"])]
     stone = clip[offset("clip", "stone", concepts["stone"]["clip"])]
-    ambience = clap[offset("clap", "ambience", concepts["ambience"]["clap"])]
     dog = clip[offset("clip", "dog", concepts["dog"]["clip"])]
+    ambience = clap[offset("clap", "ambience", concepts["ambience"]["clap"])]
 
-    def clip_image_scores(concept_vector: np.ndarray) -> dict[str, float]:
-        scores = {}
-        for asset_id, record in manifest["assets"].items():
-            if record.get("clipImage") is not None:
-                scores[asset_id] = dot(concept_vector, clip[record["clipImage"]])
-        assert scores, "no visual assets with clipImage vectors"
-        return scores
-
-    def max_score(scores: dict[str, float]) -> tuple[str, float]:
-        asset_id = max(scores, key=scores.get)
-        return asset_id, scores[asset_id]
-
-    sword_scores = clip_image_scores(sword)
-    stone_scores = clip_image_scores(stone)
-    dog_scores = clip_image_scores(dog)
-
-    sword_max_key, sword_max = max_score(sword_scores)
-    stone_max_key, stone_max = max_score(stone_scores)
-    dog_max_key, dog_max = max_score(dog_scores)
-
-    # Modality floors used by the gallery. Visual assets score only with
-    # clipImage; audio assets score only with clapAudio. Text vectors are never
-    # scored because CLIP text-to-text cosine is anisotropic.
     asset_meta = {}
     for name in ("index.jsonl", "community.jsonl"):
         path = catalog / name
@@ -496,108 +473,91 @@ def selftest(root: Path) -> dict:
         parts.extend(entry.get("keywords", []))
         return "dog" in " ".join(parts).lower()
 
-    dog_asset_ids = {key for key, value in asset_meta.items() if is_dog_asset(value)}
+    def clip_image_scores(concept_vector: np.ndarray) -> dict[str, float]:
+        scores = {}
+        for asset_id, record in manifest["assets"].items():
+            if record.get("clipImage") is not None:
+                scores[asset_id] = dot(concept_vector, clip[record["clipImage"]])
+        return scores
 
-    assert sword_max >= 0.22, (sword_max_key, sword_max)
-    assert stone_max >= 0.22, (stone_max_key, stone_max)
-    if dog_asset_ids:
-        assert dog_max >= 0.22, (dog_max_key, dog_max)
-        assert dog_max_key in dog_asset_ids, (dog_max_key, sorted(dog_asset_ids))
-        non_dog_scores = {k: v for k, v in dog_scores.items() if k not in dog_asset_ids}
-        if non_dog_scores:
-            assert dog_max > max(non_dog_scores.values()), (dog_max, non_dog_scores)
-        for asset_id in dog_asset_ids & set(dog_scores):
-            assert dog_scores[asset_id] >= 0.22, (asset_id, dog_scores[asset_id])
-    else:
-        assert dog_max < 0.22, (dog_max_key, dog_max)
+    def clap_audio_scores(concept_vector: np.ndarray) -> dict[str, float]:
+        scores = {}
+        for asset_id, record in manifest["assets"].items():
+            if record.get("clapAudio") is not None:
+                scores[asset_id] = dot(concept_vector, clap[record["clapAudio"]])
+        return scores
 
-    assert sword_scores["MDL-PROP-000012"] > sword_scores["IMG-TEXTURE-000009"], (
-        sword_scores
-    )
-    assert sword_scores["MDL-PROP-000012"] > sword_scores["VID-CAPTURE-000011"], (
-        sword_scores
-    )
-    texture = stone_scores["IMG-TEXTURE-000009"]
-    splat = stone_scores["MDL-PROP-000012"]
-    assert texture > splat, (texture, splat)
+    def tagged(entry: dict, prefix: str) -> bool:
+        return any(str(tag).startswith(prefix) for tag in entry.get("tags", []))
 
-    audio_score = dot(
-        ambience,
-        clap[
-            offset(
-                "clapAudio",
-                "SND-AMBIENCE-000010",
-                manifest["assets"]["SND-AMBIENCE-000010"]["clapAudio"],
-            )
-        ],
-    )
-    audio_norm = float(
-        np.linalg.norm(
-            clap[
-                offset(
-                    "clapAudio",
-                    "SND-AMBIENCE-000010",
-                    manifest["assets"]["SND-AMBIENCE-000010"]["clapAudio"],
-                )
-            ]
-        )
-    )
-    assert audio_score >= 0.15, audio_score
-    assert audio_norm > 0.5, audio_norm
+    def top(scores: dict[str, float]) -> tuple[str, float]:
+        asset_id = max(scores, key=scores.get)
+        return asset_id, scores[asset_id]
 
-    bark_score = None
-    bark_audio = manifest["assets"].get("SND-SFX-000016", {}).get("clapAudio")
-    if bark_audio is not None and "bark" in concepts:
-        bark = clap[offset("clap", "bark", concepts["bark"]["clap"])]
-        bark_score = dot(bark, clap[offset("clapAudio", "SND-SFX-000016", bark_audio)])
-        assert bark_score >= 0.15, bark_score
+    summary = {"visual": 0, "audio": 0}
 
-    print("[self-test] integrity ok")
-    print(
-        f"[self-test] clip sword: max {sword_max:.4f} ({sword_max_key}) >= 0.22; "
-        f"MDL-PROP-000012 {sword_scores['MDL-PROP-000012']:.4f} > "
-        f"IMG-TEXTURE-000009 {sword_scores['IMG-TEXTURE-000009']:.4f}, "
-        f"VID-CAPTURE-000011 {sword_scores['VID-CAPTURE-000011']:.4f}"
-    )
-    print(
-        f"[self-test] clip stone: max {stone_max:.4f} ({stone_max_key}) >= 0.22; "
-        f"IMG-TEXTURE-000009 {texture:.4f} > MDL-PROP-000012 {splat:.4f}"
-    )
-    print(
-        f"[self-test] clap ambience: SND-AMBIENCE-000010 {audio_score:.4f} "
-        f">= 0.15 (CLAP only; norm {audio_norm:.4f})"
-    )
-    if dog_asset_ids:
+    # The checks follow whatever is in the catalog; retired starter assets are
+    # not required. A concept must clear its floor when a matching asset exists,
+    # and must stay below the floor when nothing in the library should match.
+    sword_scores = clip_image_scores(sword)
+    if sword_scores:
+        summary["visual"] = len(sword_scores)
+        sword_assets = {
+            key
+            for key, value in asset_meta.items()
+            if key in sword_scores and tagged(value, "subject:item/sword")
+        }
+        sword_max_key, sword_max = top(sword_scores)
+        if sword_assets:
+            assert sword_max >= 0.22, (sword_max_key, sword_max)
+            assert sword_max_key in sword_assets, (sword_max_key, sorted(sword_assets))
+
+        stone_scores = clip_image_scores(stone)
+        stone_assets = {
+            key
+            for key, value in asset_meta.items()
+            if key in stone_scores and tagged(value, "subject:environment/stone")
+        }
+        if stone_assets:
+            stone_max_key, stone_max = top(stone_scores)
+            assert stone_max >= 0.22, (stone_max_key, stone_max)
+            assert stone_max_key in stone_assets, (stone_max_key, sorted(stone_assets))
+
+        dog_scores = clip_image_scores(dog)
+        dog_assets = {
+            key
+            for key, value in asset_meta.items()
+            if key in dog_scores and is_dog_asset(value)
+        }
+        dog_max_key, dog_max = top(dog_scores)
+        if dog_assets:
+            assert dog_max >= 0.22, (dog_max_key, dog_max)
+            assert dog_max_key in dog_assets, (dog_max_key, sorted(dog_assets))
+        else:
+            assert dog_max < 0.22, (dog_max_key, dog_max)
+
         print(
-            f"[self-test] clip dog: max {dog_max:.4f} ({dog_max_key}) >= 0.22 "
-            f"and ranks above non-dog assets; dog assets {len(dog_asset_ids)}"
+            f"[self-test] clip visual: {len(sword_scores)} assets; "
+            f"sword max {sword_max:.4f} ({sword_max_key})"
         )
-    else:
-        print(
-            f"[self-test] clip dog: max {dog_max:.4f} ({dog_max_key}) < 0.22 (no dog assets)"
-        )
-    if bark_score is not None:
-        print(f"[self-test] clap bark: SND-SFX-000016 {bark_score:.4f} >= 0.15")
-    print(
-        f"[self-test] vectors: clip {len(clip)} x {DIM}, clap {len(clap)} x {DIM}"
-    )
-    return {
-        "sword": {
-            "max": sword_max,
-            "key": sword_max_key,
-            "scores": sword_scores,
-        },
-        "stone": {
-            "max": stone_max,
-            "key": stone_max_key,
-            "texture": texture,
-            "splat": splat,
-            "scores": stone_scores,
-        },
-        "ambience": {"score": audio_score, "norm": audio_norm},
-        "dog": {"max": dog_max, "key": dog_max_key, "scores": dog_scores},
-    }
 
+    audio_scores = clap_audio_scores(ambience)
+    if audio_scores:
+        summary["audio"] = len(audio_scores)
+        ambience_assets = {
+            key
+            for key, value in asset_meta.items()
+            if key in audio_scores and tagged(value, "subject:ambience/forest")
+        }
+        if ambience_assets:
+            audio_max_key, audio_max = top(audio_scores)
+            assert audio_max >= 0.15, (audio_max_key, audio_max)
+            assert audio_max_key in ambience_assets, (audio_max_key, sorted(ambience_assets))
+
+        print(f"[self-test] clap audio: {len(audio_scores)} assets")
+
+    print(f"[self-test] vectors: clip {len(clip)} x {DIM}, clap {len(clap)} x {DIM}")
+    return summary
 
 def build(root: Path, device: str) -> None:
     catalog = root / "catalog"

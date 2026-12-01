@@ -8,8 +8,8 @@ maintained by hand; rebuild the browsable gallery with
 
 | Kind | Directory | Bundles | Notes |
 | --- | --- | --- | --- |
-| image | `assets/image/` | 0 | empty |
-| audio | `assets/audio/` | 0 | empty |
+| image | `assets/image/` | 1 | ornate bronze sword render on black |
+| audio | `assets/audio/` | 1 | two-sword clash effect |
 | doc | `assets/doc/` | 0 | reserved roles only |
 | model | `assets/model/` | 0 | empty |
 | video | `assets/video/` | 0 | empty |
@@ -18,7 +18,7 @@ maintained by hand; rebuild the browsable gallery with
 | project | `assets/project/` | 0 | engine export bundles |
 | other | `assets/other/` | 0 | uncategorised, use sparingly |
 
-Total: 0 bundles.
+Total: 2 bundles.
 
 ## Entry points
 
@@ -56,5 +56,8 @@ of it. If they disagree, trust `asset.json` and regenerate the index.
 
 ## Current themes
 
-The library is empty. Populate it with the pack console, the Contribute page,
-or by ingesting a bundle; the catalog, embeddings and gallery rebuild from there.
+The library is seeded with a matched `bronze-sword` pair: a 1024x1024 ornate
+bronze sword on black (`IMG-CONCEPT-000031`) and a five-second two-sword clash
+(`SND-SFX-000032`). Both live in the `bronze-sword` collection. Add the next
+pack with the console, the Contribute page, or `scripts/ingest.mjs`; the
+catalog, embeddings and gallery rebuild from there.
