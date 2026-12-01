@@ -275,7 +275,7 @@ void main() {
   // FOV is 0.5 * viewportHeight * proj[1][1]. Offsetting in NDC and multiplying
   // by w keeps the quad exactly that many pixels wide after the divide.
   float focal = 0.5 * u_viewport.y * u_proj[1][1];
-  float halfPx = clamp(focal * radius / clip.w, 1.0, 64.0);
+  float halfPx = clamp(3.0 * focal * radius / clip.w, 3.0, 96.0);
   clip.xy += corner * halfPx * (2.0 / u_viewport) * clip.w;
   gl_Position = clip;
   vColor = b.rgb;
@@ -289,7 +289,7 @@ out vec4 outColor;
 void main() {
   float r2 = dot(vLocal, vLocal);
   if (r2 > 1.0) discard;
-  float a = clamp(vAlpha * exp(-4.0 * r2), 0.0, 1.0);
+  float a = clamp(vAlpha * exp(-4.5 * r2), 0.0, 1.0);
   if (a < 0.01) discard;
   // Straight alpha: SRC_ALPHA / ONE_MINUS_SRC_ALPHA performs the compositing.
   outColor = vec4(vColor, a);
