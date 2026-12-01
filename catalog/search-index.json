@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-01T17:24:56.844Z",
+  "generated": "2026-12-01T17:59:52.083Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -136,6 +136,142 @@
       }
     },
     {
+      "id": "MDL-PROP-000033",
+      "kind": "model",
+      "role": "prop",
+      "title": "Ornate Bronze Sword Splat",
+      "summary": "A 65,536-gaussian TripoSplat reconstruction of Ornate Bronze Sword (IMG-CONCEPT-000031), generated from the library image. Use it as a 3D reference or a stylized prop in the gallery splat viewer; it is a Gaussian splat, not a textured mesh, so avoid it where you need clean topology, UVs or animation-ready geometry.",
+      "tags": [
+        "subject:item/sword",
+        "style:realistic",
+        "use:reference",
+        "format:ply",
+        "engine:any"
+      ],
+      "keywords": [
+        "bronze",
+        "sword",
+        "weapon",
+        "ornate",
+        "engraved",
+        "verdigris",
+        "black background",
+        "inventory icon",
+        "3d",
+        "splat",
+        "triposplat"
+      ],
+      "prompt": "A single ornate bronze sword, upright and centered, floating against a pure black background, highly detailed engraved bronze crossguard, pommel and grip, polished blade with subtle verdigris patina, dramatic warm rim lighting, game item concept art, sharp focus, intricate metalwork, 8k detail",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/model/prop/000033-ornate-bronze-sword-splat/src/3d-img-concept-000031-splat-1.ply",
+      "mime": "application/octet-stream",
+      "bytes": 4456863,
+      "sha256": null,
+      "dir": "assets/model/prop/000033-ornate-bronze-sword-splat",
+      "added": "2026-12-01",
+      "text": "Ornate Bronze Sword Splat. A 65,536-gaussian TripoSplat reconstruction of Ornate Bronze Sword (IMG-CONCEPT-000031), generated from the library image. Use it as a 3D reference or a stylized prop in the gallery splat viewer; it is a Gaussian splat, not a textured mesh, so avoid it where you need clean topology, UVs or animation-ready geometry. subject:item/sword, style:realistic, use:reference, format:ply, engine:any. bronze, sword, weapon, ornate, engraved, verdigris, black background, inventory icon, 3d, splat, triposplat. A single ornate bronze sword, upright and centered, floating against a pure black background, highly detailed engraved bronze crossguard, pommel and grip, polished blade with subtle verdigris patina, dramatic warm rim lighting, game item concept art, sharp focus, intricate metalwork, 8k detail",
+      "tokens": [
+        "ornate",
+        "bronze",
+        "sword",
+        "splat",
+        "65",
+        "536",
+        "gaussian",
+        "triposplat",
+        "reconstruction",
+        "of",
+        "img",
+        "concept",
+        "000031",
+        "generated",
+        "from",
+        "the",
+        "library",
+        "image",
+        "use",
+        "it",
+        "as",
+        "3d",
+        "reference",
+        "or",
+        "stylized",
+        "prop",
+        "in",
+        "gallery",
+        "viewer",
+        "is",
+        "not",
+        "textured",
+        "mesh",
+        "so",
+        "avoid",
+        "where",
+        "you",
+        "need",
+        "clean",
+        "topology",
+        "uvs",
+        "animation",
+        "ready",
+        "geometry",
+        "subject",
+        "item",
+        "style",
+        "realistic",
+        "format",
+        "ply",
+        "engine",
+        "any",
+        "weapon",
+        "engraved",
+        "verdigris",
+        "black",
+        "background",
+        "inventory",
+        "icon",
+        "single",
+        "upright",
+        "and",
+        "centered",
+        "floating",
+        "against",
+        "pure",
+        "highly",
+        "detailed",
+        "crossguard",
+        "pommel",
+        "grip",
+        "polished",
+        "blade",
+        "with",
+        "subtle",
+        "patina",
+        "dramatic",
+        "warm",
+        "rim",
+        "lighting",
+        "game",
+        "art",
+        "sharp",
+        "focus",
+        "intricate",
+        "metalwork",
+        "8k",
+        "detail"
+      ],
+      "embeddings": {
+        "clipImage": 2,
+        "clipText": 3,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "SND-SFX-000032",
       "kind": "audio",
       "role": "sfx",
@@ -247,24 +383,38 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 2,
+        "clipText": 4,
         "clapAudio": 0,
         "clapText": 1
       }
     }
   ],
   "tokens": {
+    "65": [
+      "MDL-PROP-000033"
+    ],
+    "536": [
+      "MDL-PROP-000033"
+    ],
+    "000031": [
+      "MDL-PROP-000033"
+    ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
     ],
+    "3d": [
+      "MDL-PROP-000033"
+    ],
     "8k": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "after": [
       "SND-SFX-000032"
     ],
     "against": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "age": [
       "IMG-CONCEPT-000031"
@@ -274,33 +424,44 @@
     ],
     "and": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
+    ],
+    "animation": [
+      "MDL-PROP-000033"
     ],
     "any": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "art": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "as": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "at": [
       "IMG-CONCEPT-000031"
     ],
     "avoid": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "background": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "black": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "blade": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "blunt": [
       "SND-SFX-000032"
@@ -310,10 +471,12 @@
     ],
     "bronze": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "centered": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "cinematic": [
       "SND-SFX-000032"
@@ -322,7 +485,8 @@
       "SND-SFX-000032"
     ],
     "clean": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "cleanly": [
       "IMG-CONCEPT-000031"
@@ -337,13 +501,15 @@
       "SND-SFX-000032"
     ],
     "concept": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "crafting": [
       "SND-SFX-000032"
     ],
     "crossguard": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "cutout": [
       "IMG-CONCEPT-000031"
@@ -355,16 +521,19 @@
       "SND-SFX-000032"
     ],
     "detail": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "detailed": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "downscale": [
       "IMG-CONCEPT-000031"
     ],
     "dramatic": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "drop": [
       "IMG-CONCEPT-000031"
@@ -377,10 +546,12 @@
     ],
     "engine": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "engraved": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -401,10 +572,12 @@
       "SND-SFX-000032"
     ],
     "floating": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "focus": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "foley": [
       "SND-SFX-000032"
@@ -418,47 +591,81 @@
     ],
     "format": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
+    "from": [
+      "MDL-PROP-000033"
+    ],
+    "gallery": [
+      "MDL-PROP-000033"
+    ],
     "game": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
+    ],
+    "gaussian": [
+      "MDL-PROP-000033"
+    ],
+    "generated": [
+      "MDL-PROP-000033"
+    ],
+    "geometry": [
+      "MDL-PROP-000033"
     ],
     "grip": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "guard": [
       "IMG-CONCEPT-000031"
     ],
     "highly": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "hit": [
       "SND-SFX-000032"
     ],
     "icon": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
+    ],
+    "image": [
+      "MDL-PROP-000033"
+    ],
+    "img": [
+      "MDL-PROP-000033"
     ],
     "impact": [
       "SND-SFX-000032"
     ],
     "in": [
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "intricate": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "inventory": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
+    ],
+    "is": [
+      "MDL-PROP-000033"
     ],
     "isolated": [
       "IMG-CONCEPT-000031"
     ],
     "it": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "item": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "key": [
@@ -467,14 +674,21 @@
     "leather": [
       "SND-SFX-000032"
     ],
+    "library": [
+      "MDL-PROP-000033"
+    ],
     "lighting": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "melee": [
       "SND-SFX-000032"
     ],
     "menus": [
       "IMG-CONCEPT-000031"
+    ],
+    "mesh": [
+      "MDL-PROP-000033"
     ],
     "metal": [
       "SND-SFX-000032"
@@ -483,7 +697,8 @@
       "SND-SFX-000032"
     ],
     "metalwork": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "moment": [
       "SND-SFX-000032"
@@ -501,12 +716,17 @@
       "IMG-CONCEPT-000031"
     ],
     "need": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "no": [
       "SND-SFX-000032"
     ],
+    "not": [
+      "MDL-PROP-000033"
+    ],
     "of": [
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "on": [
@@ -518,10 +738,12 @@
     ],
     "or": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "ornate": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "orthographic": [
       "IMG-CONCEPT-000031"
@@ -530,7 +752,8 @@
       "IMG-CONCEPT-000031"
     ],
     "patina": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "perspective": [
       "SND-SFX-000032"
@@ -538,17 +761,26 @@
     "plate": [
       "IMG-CONCEPT-000031"
     ],
+    "ply": [
+      "MDL-PROP-000033"
+    ],
     "png": [
       "IMG-CONCEPT-000031"
     ],
     "polished": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "pommel": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
+    ],
+    "prop": [
+      "MDL-PROP-000033"
     ],
     "pure": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "quick": [
       "SND-SFX-000032"
@@ -556,15 +788,26 @@
     "quiet": [
       "SND-SFX-000032"
     ],
+    "ready": [
+      "MDL-PROP-000033"
+    ],
     "realistic": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
+    ],
+    "reconstruction": [
+      "MDL-PROP-000033"
+    ],
+    "reference": [
+      "MDL-PROP-000033"
     ],
     "resonant": [
       "SND-SFX-000032"
     ],
     "rim": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "ring": [
       "SND-SFX-000032"
@@ -580,6 +823,7 @@
     ],
     "sharp": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "shield": [
@@ -593,13 +837,20 @@
     ],
     "single": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "slot": [
       "IMG-CONCEPT-000031"
     ],
+    "so": [
+      "MDL-PROP-000033"
+    ],
     "sound": [
       "SND-SFX-000032"
+    ],
+    "splat": [
+      "MDL-PROP-000033"
     ],
     "steel": [
       "IMG-CONCEPT-000031",
@@ -610,25 +861,39 @@
     ],
     "style": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
+    ],
+    "stylized": [
+      "MDL-PROP-000033"
     ],
     "subject": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "subtle": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "succession": [
       "SND-SFX-000032"
     ],
     "sword": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
+    ],
+    "textured": [
+      "MDL-PROP-000033"
     ],
     "the": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
+    ],
+    "topology": [
+      "MDL-PROP-000033"
     ],
     "trailer": [
       "IMG-CONCEPT-000031",
@@ -640,6 +905,9 @@
     "trim": [
       "SND-SFX-000032"
     ],
+    "triposplat": [
+      "MDL-PROP-000033"
+    ],
     "twice": [
       "SND-SFX-000032"
     ],
@@ -650,26 +918,37 @@
       "IMG-CONCEPT-000031"
     ],
     "upright": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "use": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
+    "uvs": [
+      "MDL-PROP-000033"
+    ],
     "verdigris": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "view": [
       "IMG-CONCEPT-000031"
+    ],
+    "viewer": [
+      "MDL-PROP-000033"
     ],
     "voice": [
       "SND-SFX-000032"
     ],
     "warm": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ],
     "weapon": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "well": [
@@ -678,12 +957,17 @@
     "when": [
       "IMG-CONCEPT-000031"
     ],
+    "where": [
+      "MDL-PROP-000033"
+    ],
     "with": [
       "IMG-CONCEPT-000031",
+      "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "you": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "MDL-PROP-000033"
     ]
   },
   "families": {
@@ -5166,7 +5450,7 @@
     }
   ],
   "stats": {
-    "assets": 2,
+    "assets": 3,
     "families": 1,
     "concepts": 448
   }

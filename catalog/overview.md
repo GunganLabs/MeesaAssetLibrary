@@ -11,14 +11,14 @@ maintained by hand; rebuild the browsable gallery with
 | image | `assets/image/` | 1 | ornate bronze sword render on black |
 | audio | `assets/audio/` | 1 | two-sword clash effect |
 | doc | `assets/doc/` | 0 | reserved roles only |
-| model | `assets/model/` | 0 | empty |
+| model | `assets/model/` | 1 | bronze sword TripoSplat |
 | video | `assets/video/` | 0 | empty |
 | font | `assets/font/` | 0 | reserved roles only |
 | material | `assets/material/` | 0 | reserved roles only |
 | project | `assets/project/` | 0 | engine export bundles |
 | other | `assets/other/` | 0 | uncategorised, use sparingly |
 
-Total: 2 bundles.
+Total: 3 bundles.
 
 ## Entry points
 
@@ -56,8 +56,10 @@ of it. If they disagree, trust `asset.json` and regenerate the index.
 
 ## Current themes
 
-The library is seeded with a matched `bronze-sword` pair: a 1024x1024 ornate
-bronze sword on black (`IMG-CONCEPT-000031`) and a five-second two-sword clash
-(`SND-SFX-000032`). Both live in the `bronze-sword` collection. Add the next
-pack with the console, the Contribute page, or `scripts/ingest.mjs`; the
-catalog, embeddings and gallery rebuild from there.
+The library is seeded with a matched `bronze-sword` set: a 1024x1024 ornate
+bronze sword on black (`IMG-CONCEPT-000031`), a five-second two-sword clash
+(`SND-SFX-000032`), and the 65,536-gaussian TripoSplat reconstruction
+(`MDL-PROP-000033`) generated from the image through the 3D queue flow. All
+three live in the `bronze-sword` collection. Add the next pack with the console,
+the Contribute page, or `scripts/ingest.mjs`; the catalog, embeddings and gallery
+rebuild from there.

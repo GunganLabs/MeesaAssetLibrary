@@ -4,7 +4,7 @@ Purpose: what the asset depicts, independent of file format or intended use.
 Values are two-level (`subject:group/thing`) so a search can widen from
 `subject:item/potion` to `subject:item/`.
 
-Counts are from the current catalog (2 bundles).
+Counts are from the current catalog (3 bundles).
 
 ## Values
 
@@ -16,7 +16,7 @@ Counts are from the current catalog (2 bundles).
 | `subject:ambience/forest` | 0 | a non-musical bed that places the listener in a biome |
 | `subject:structure/tower` | 0 | a built vertical structure, ruined or intact |
 | `subject:item/potion` | 0 | a consumable inventory object |
-| `subject:item/sword` | 2 | a held or displayed weapon; the silhouette is the point |
+| `subject:item/sword` | 3 | a held or displayed weapon; the silhouette is the point |
 | `subject:ui/confirm` | 0 | positive acknowledgement feedback, not a click or hover |
 | `subject:palette/forest` | 0 | a colour reference set for a biome |
 

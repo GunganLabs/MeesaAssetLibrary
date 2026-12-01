@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000033",
+  "kind": "model",
+  "role": "prop",
+  "title": "Ornate Bronze Sword Splat",
+  "summary": "A 65,536-gaussian TripoSplat reconstruction of Ornate Bronze Sword (IMG-CONCEPT-000031), generated from the library image. Use it as a 3D reference or a stylized prop in the gallery splat viewer; it is a Gaussian splat, not a textured mesh, so avoid it where you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:item/sword",
+    "style:realistic",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "bronze",
+    "sword",
+    "weapon",
+    "ornate",
+    "engraved",
+    "verdigris",
+    "black background",
+    "inventory icon",
+    "3d",
+    "splat",
+    "triposplat"
+  ],
+  "prompt": "A single ornate bronze sword, upright and centered, floating against a pure black background, highly detailed engraved bronze crossguard, pommel and grip, polished blade with subtle verdigris patina, dramatic warm rim lighting, game item concept art, sharp focus, intricate metalwork, 8k detail",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000031-splat-1.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "bbdf20fbdc10c799a02d91ec5fb351e119544fa0b3b1a27563302c9aafe3efd0"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-01"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000031",
+    "variants": [],
+    "collections": [
+      "bronze-sword"
+    ]
+  },
+  "notes": "ComfyUI TripoSplat from IMG-CONCEPT-000031 (Ornate Bronze Sword), 65,536 gaussians. The preview is the source image; turn Flip Y on in the splat viewer."
+}

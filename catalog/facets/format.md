@@ -4,7 +4,7 @@ Purpose: the main file format of the asset, so an agent can match a pipeline
 without opening the bundle. `files[].mime` in `asset.json` remains the
 authoritative type for every individual file.
 
-Counts are from the current catalog (2 bundles).
+Counts are from the current catalog (3 bundles).
 
 ## Values
 
@@ -16,7 +16,7 @@ Counts are from the current catalog (2 bundles).
 | `format:wav` | 0 | uncompressed PCM audio |
 | `format:mp3` | 1 | compressed audio in an MP3 container |
 | `format:mp4` | 0 | compressed video in an MP4 container |
-| `format:ply` | 0 | 3D geometry, including Gaussian splat point clouds |
+| `format:ply` | 1 | 3D geometry, including Gaussian splat point clouds |
 | `format:markdown` | 0 | plain-text document with light markup |
 
 ## Choice notes

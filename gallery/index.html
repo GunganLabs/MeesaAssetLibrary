@@ -632,7 +632,9 @@ audio{width:100%}
       </div>
       <div class="v-cart-row">
         <button type="button" class="button" id="v-cart">Add to cart</button>
+        <button type="button" class="button subtle" id="v-splat" hidden>Queue 3D splat</button>
       </div>
+      <p class="muted" id="v-splat-hint" style="font-size:.78rem;margin:.45rem 0 0" hidden>Records an image-to-3D request for the admin console; it does not generate immediately.</p>
       <h3 id="v-similar-heading" hidden>More like this</h3>
       <div class="similar" id="v-similar"></div>
     </aside>
@@ -1135,7 +1137,7 @@ function mountSplatViewer(container, options) {
   }
   function fitDistance(aspect) {
     var vf = Math.PI / 4, hf = 2 * Math.atan(Math.tan(vf / 2) * aspect);
-    return (fit.radius / Math.sin(Math.min(vf, hf) / 2)) * 1.15; // 15% padding
+    return (fit.radius / Math.sin(Math.min(vf, hf) / 2)) * 1.45; // 45% padding for splat discs and long props
   }
   function draw(now) {
     if (destroyed || lost || fatal || !glr || !gl) return;
@@ -1324,7 +1326,7 @@ window.MeesaSplat = { parsePly: parsePly, mountSplatViewer: mountSplatViewer };
 })();
 </script>
 <script>
-const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","role":"concept","title":"Ornate Bronze Sword","summary":"A single ornate bronze sword with a verdigris blade and engraved guard, isolated on black at 1024x1024. Use it as key art or a concept plate for bronze-age and dark-fantasy weapons; the near-black background drops cleanly onto dark menus and trailers, and it downscales well for inventory slots. Avoid it when you need a transparent cutout, an orthographic side view, or a clean unoxidised steel blade.","tags":["subject:item/sword","style:realistic","use:concept-art","palette:warm","format:png","engine:any"],"keywords":["bronze","sword","weapon","ornate","engraved","verdigris","black background","inventory icon"],"prompt":"A single ornate bronze sword, upright and centered, floating against a pure black background, highly detailed engraved bronze crossguard, pommel and grip, polished blade with subtle verdigris patina, dramatic warm rim lighting, game item concept art, sharp focus, intricate metalwork, 8k detail","family":"bronze-sword","preview":"../assets/image/concept/000031-ornate-bronze-sword/preview.webp","previewName":"preview.webp","file":"../assets/image/concept/000031-ornate-bronze-sword/src/bronze-sword-1024.png","fileName":"bronze-sword-1024.png","mime":"image/png","sha256":"39ee26201fe4dd211f45e3de385c3a7218f1d30ae042a7565b892ad139ca1180","tileable":false,"splat":false,"technical":{"width":1024,"height":1024,"alpha":false,"tileable":null,"palette":null},"dir":"assets/image/concept/000031-ornate-bronze-sword","bytes":361629,"added":"2026-12-01","contributor":"","contributorUrl":"","license":"","md":"../assets/image/concept/000031-ornate-bronze-sword/asset.md","json":"../assets/image/concept/000031-ornate-bronze-sword/asset.json","files":[{"path":"src/bronze-sword-1024.png","bytes":361629,"mime":"image/png","sha256":"39ee26201fe4dd211f45e3de385c3a7218f1d30ae042a7565b892ad139ca1180","url":"../assets/image/concept/000031-ornate-bronze-sword/src/bronze-sword-1024.png"}]},{"scope":"curated","id":"SND-SFX-000032","kind":"audio","role":"sfx","title":"Bronze Sword Clash","summary":"A five-second sword-clash effect: a short exchange of sharp steel-on-steel impacts with metallic ring and natural decay. Use it for melee hit feedback, a weapon trailer or a forge/crafting sting; trim after the first impact for a single clash. Avoid it for blunt impacts, shields, or quiet cloth and leather foley.","tags":["subject:item/sword","style:realistic","use:sfx","format:mp3","engine:any"],"keywords":["sword","clash","metal","impact","steel","combat","weapon","sfx"],"prompt":"cinematic sword fight sound effect: two swords clash twice in quick succession, sharp steel on steel impacts, bright metallic ringing, resonant decay, close perspective, dry, single fight moment, no music, no voices","family":"","preview":"../assets/audio/sfx/000032-bronze-sword-clash/preview.png","previewName":"preview.png","file":"../assets/audio/sfx/000032-bronze-sword-clash/src/bronze-sword-clash.mp3","fileName":"bronze-sword-clash.mp3","mime":"audio/mpeg","sha256":"a96d246a11206e661c9c6fa92742aeb50e339df82464118fe5e90cc674ee990f","tileable":false,"splat":false,"technical":{"duration_s":5,"sample_rate":44100,"channels":2,"loopable":false},"dir":"assets/audio/sfx/000032-bronze-sword-clash","bytes":155965,"added":"2026-12-01","contributor":"","contributorUrl":"","license":"","md":"../assets/audio/sfx/000032-bronze-sword-clash/asset.md","json":"../assets/audio/sfx/000032-bronze-sword-clash/asset.json","files":[{"path":"src/bronze-sword-clash.mp3","bytes":155965,"mime":"audio/mpeg","sha256":"a96d246a11206e661c9c6fa92742aeb50e339df82464118fe5e90cc674ee990f","url":"../assets/audio/sfx/000032-bronze-sword-clash/src/bronze-sword-clash.mp3"}]}];
+const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","role":"concept","title":"Ornate Bronze Sword","summary":"A single ornate bronze sword with a verdigris blade and engraved guard, isolated on black at 1024x1024. Use it as key art or a concept plate for bronze-age and dark-fantasy weapons; the near-black background drops cleanly onto dark menus and trailers, and it downscales well for inventory slots. Avoid it when you need a transparent cutout, an orthographic side view, or a clean unoxidised steel blade.","tags":["subject:item/sword","style:realistic","use:concept-art","palette:warm","format:png","engine:any"],"keywords":["bronze","sword","weapon","ornate","engraved","verdigris","black background","inventory icon"],"prompt":"A single ornate bronze sword, upright and centered, floating against a pure black background, highly detailed engraved bronze crossguard, pommel and grip, polished blade with subtle verdigris patina, dramatic warm rim lighting, game item concept art, sharp focus, intricate metalwork, 8k detail","family":"bronze-sword","preview":"../assets/image/concept/000031-ornate-bronze-sword/preview.webp","previewName":"preview.webp","file":"../assets/image/concept/000031-ornate-bronze-sword/src/bronze-sword-1024.png","fileName":"bronze-sword-1024.png","mime":"image/png","sha256":"39ee26201fe4dd211f45e3de385c3a7218f1d30ae042a7565b892ad139ca1180","tileable":false,"splat":false,"technical":{"width":1024,"height":1024,"alpha":false,"tileable":null,"palette":null},"dir":"assets/image/concept/000031-ornate-bronze-sword","bytes":361629,"added":"2026-12-01","contributor":"","contributorUrl":"","license":"","md":"../assets/image/concept/000031-ornate-bronze-sword/asset.md","json":"../assets/image/concept/000031-ornate-bronze-sword/asset.json","files":[{"path":"src/bronze-sword-1024.png","bytes":361629,"mime":"image/png","sha256":"39ee26201fe4dd211f45e3de385c3a7218f1d30ae042a7565b892ad139ca1180","url":"../assets/image/concept/000031-ornate-bronze-sword/src/bronze-sword-1024.png"}]},{"scope":"curated","id":"SND-SFX-000032","kind":"audio","role":"sfx","title":"Bronze Sword Clash","summary":"A five-second sword-clash effect: a short exchange of sharp steel-on-steel impacts with metallic ring and natural decay. Use it for melee hit feedback, a weapon trailer or a forge/crafting sting; trim after the first impact for a single clash. Avoid it for blunt impacts, shields, or quiet cloth and leather foley.","tags":["subject:item/sword","style:realistic","use:sfx","format:mp3","engine:any"],"keywords":["sword","clash","metal","impact","steel","combat","weapon","sfx"],"prompt":"cinematic sword fight sound effect: two swords clash twice in quick succession, sharp steel on steel impacts, bright metallic ringing, resonant decay, close perspective, dry, single fight moment, no music, no voices","family":"","preview":"../assets/audio/sfx/000032-bronze-sword-clash/preview.png","previewName":"preview.png","file":"../assets/audio/sfx/000032-bronze-sword-clash/src/bronze-sword-clash.mp3","fileName":"bronze-sword-clash.mp3","mime":"audio/mpeg","sha256":"a96d246a11206e661c9c6fa92742aeb50e339df82464118fe5e90cc674ee990f","tileable":false,"splat":false,"technical":{"duration_s":5,"sample_rate":44100,"channels":2,"loopable":false},"dir":"assets/audio/sfx/000032-bronze-sword-clash","bytes":155965,"added":"2026-12-01","contributor":"","contributorUrl":"","license":"","md":"../assets/audio/sfx/000032-bronze-sword-clash/asset.md","json":"../assets/audio/sfx/000032-bronze-sword-clash/asset.json","files":[{"path":"src/bronze-sword-clash.mp3","bytes":155965,"mime":"audio/mpeg","sha256":"a96d246a11206e661c9c6fa92742aeb50e339df82464118fe5e90cc674ee990f","url":"../assets/audio/sfx/000032-bronze-sword-clash/src/bronze-sword-clash.mp3"}]},{"scope":"curated","id":"MDL-PROP-000033","kind":"model","role":"prop","title":"Ornate Bronze Sword Splat","summary":"A 65,536-gaussian TripoSplat reconstruction of Ornate Bronze Sword (IMG-CONCEPT-000031), generated from the library image. Use it as a 3D reference or a stylized prop in the gallery splat viewer; it is a Gaussian splat, not a textured mesh, so avoid it where you need clean topology, UVs or animation-ready geometry.","tags":["subject:item/sword","style:realistic","use:reference","format:ply","engine:any"],"keywords":["bronze","sword","weapon","ornate","engraved","verdigris","black background","inventory icon","3d","splat","triposplat"],"prompt":"A single ornate bronze sword, upright and centered, floating against a pure black background, highly detailed engraved bronze crossguard, pommel and grip, polished blade with subtle verdigris patina, dramatic warm rim lighting, game item concept art, sharp focus, intricate metalwork, 8k detail","family":"","preview":"../assets/model/prop/000033-ornate-bronze-sword-splat/preview.webp","previewName":"preview.webp","file":"../assets/model/prop/000033-ornate-bronze-sword-splat/src/3d-img-concept-000031-splat-1.ply","fileName":"3d-img-concept-000031-splat-1.ply","mime":"application/octet-stream","sha256":"bbdf20fbdc10c799a02d91ec5fb351e119544fa0b3b1a27563302c9aafe3efd0","tileable":false,"splat":true,"technical":{"format":"ply","splats":65536,"flipY":true},"dir":"assets/model/prop/000033-ornate-bronze-sword-splat","bytes":4456863,"added":"2026-12-01","contributor":"","contributorUrl":"","license":"","md":"../assets/model/prop/000033-ornate-bronze-sword-splat/asset.md","json":"../assets/model/prop/000033-ornate-bronze-sword-splat/asset.json","files":[{"path":"src/3d-img-concept-000031-splat-1.ply","bytes":4456863,"mime":"application/octet-stream","sha256":"bbdf20fbdc10c799a02d91ec5fb351e119544fa0b3b1a27563302c9aafe3efd0","url":"../assets/model/prop/000033-ornate-bronze-sword-splat/src/3d-img-concept-000031-splat-1.ply"}]}];
 (function () {
   'use strict';
 
@@ -1417,6 +1419,8 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
   var vVariants = document.getElementById('v-variants');
   var vVariantStrip = document.getElementById('v-variant-strip');
   var vCart = document.getElementById('v-cart');
+  var vSplat = document.getElementById('v-splat');
+  var vSplatHint = document.getElementById('v-splat-hint');
   var vSimilarHeading = document.getElementById('v-similar-heading');
   var vSimilar = document.getElementById('v-similar');
   var cartPanel = document.getElementById('cart-panel');
@@ -2437,6 +2441,12 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
     vCart.dataset.inCart = inCart ? 'true' : 'false';
     vCart.onclick = function () { toggleAssetCart(asset); };
 
+    var canSplat = asset.kind === 'image';
+    vSplat.hidden = !canSplat;
+    vSplatHint.hidden = !canSplat;
+    vSplat.title = 'Queue a TripoSplat reconstruction of this image';
+    vSplat.onclick = canSplat ? function () { queueSplat(asset); } : null;
+
     vPos.textContent = (viewerIndex + 1) + ' / ' + viewerList.length;
     vPrev.disabled = viewerList.length < 2;
     vNext.disabled = viewerList.length < 2;
@@ -2444,8 +2454,29 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
     renderMedia(asset);
   }
 
-  function fillVariants(asset) {
-    clear(vVariantStrip);
+  function splatTopic(asset) {
+    var tags = Array.isArray(asset.tags) ? asset.tags : [];
+    for (var i = 0; i < tags.length; i += 1) {
+      var tag = String(tags[i] || '');
+      if (tag.indexOf('subject:') !== 0) continue;
+      var word = tag.split('/').pop().toLowerCase().replace(/[^a-z]/g, '');
+      if (word.length >= 3 && word.length <= 30) return word;
+    }
+    var keywords = Array.isArray(asset.keywords) ? asset.keywords : [];
+    for (var k = 0; k < keywords.length; k += 1) {
+      var candidate = String(keywords[k] || '').toLowerCase().replace(/[^a-z]/g, '');
+      if (candidate.length >= 3 && candidate.length <= 30) return candidate;
+    }
+    return 'concept';
+  }
+
+  function queueSplat(asset) {
+    var topic = splatTopic(asset);
+    window.location.href = '../queue/?job=3d&source=' + encodeURIComponent(asset.id) +
+      '&q=' + encodeURIComponent(topic);
+  }
+
+  function fillVariants(asset) {    clear(vVariantStrip);
     vVariants.hidden = viewerFamily.length < 2;
     if (viewerFamily.length < 2) return;
 

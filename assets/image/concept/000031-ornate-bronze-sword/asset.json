@@ -48,7 +48,9 @@
   },
   "relations": {
     "parent": null,
-    "variants": [],
+    "variants": [
+      "MDL-PROP-000033"
+    ],
     "collections": [
       "bronze-sword"
     ]

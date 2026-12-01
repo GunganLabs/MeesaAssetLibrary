@@ -4,7 +4,7 @@ Purpose: the dominant colour ramp of an asset, so a set can be matched by hue
 and mood. Palette describes the colours that carry the piece, not the file
 format or the subject.
 
-Counts are from the current catalog (2 bundles).
+Counts are from the current catalog (3 bundles).
 
 ## Values
 

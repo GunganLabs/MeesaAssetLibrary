@@ -5,3 +5,4 @@ A single ornate bronze sword with a verdigris blade and engraved guard, isolated
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Seed 31031, 30 steps, cfg 6.5, 1024x1024. The studio-grey render was keyed to pure black and inset to 944 px on a 1024 canvas; the seed and prompt reproduce it.
 Pairs with `SND-SFX-000032` (Bronze Sword Clash) as the `bronze-sword` set.
+3D splat: `MDL-PROP-000033` (TripoSplat reconstruction, 65,536 gaussians).
