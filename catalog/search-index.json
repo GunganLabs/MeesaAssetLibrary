@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T19:59:51.749Z",
+  "generated": "2026-12-05T21:15:02.365Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -303,6 +303,82 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000036",
+      "kind": "image",
+      "role": "concept",
+      "title": "A parrot holding a peanut, black background.",
+      "summary": "Generated from the prompt: \"a parrot holding a peanut, black background.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/a-parrot-holding-a-peanut-black-backgrou",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "parrot",
+        "holding",
+        "peanut",
+        "black",
+        "background"
+      ],
+      "prompt": "a parrot holding a peanut, black background.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000036-a-parrot-holding-a-peanut-black-backgrou/src/gen-000001.png",
+      "mime": "image/png",
+      "bytes": 1294834,
+      "sha256": null,
+      "dir": "assets/image/concept/000036-a-parrot-holding-a-peanut-black-backgrou",
+      "added": "2026-12-05",
+      "text": "A parrot holding a peanut, black background. Generated from the prompt: \"a parrot holding a peanut, black background.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/a-parrot-holding-a-peanut-black-backgrou, use:concept-art, format:png, engine:any. parrot, holding, peanut, black, background. a parrot holding a peanut, black background",
+      "tokens": [
+        "parrot",
+        "holding",
+        "peanut",
+        "black",
+        "background",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "backgrou",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 6,
+        "clipText": 7,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -432,8 +508,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 6,
-        "clipText": 7,
+        "clipImage": 8,
+        "clipText": 9,
         "clapAudio": null,
         "clapText": null
       }
@@ -550,7 +626,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 8,
+        "clipText": 10,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -607,6 +683,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -617,12 +694,14 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "as": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "at": [
@@ -632,19 +711,25 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
+    ],
+    "backgrou": [
+      "IMG-CONCEPT-000036"
     ],
     "background": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "black": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "blade": [
@@ -676,6 +761,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "cleanly": [
@@ -692,12 +778,14 @@
     ],
     "composition": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "concept": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "crafting": [
@@ -710,7 +798,8 @@
     "cutout": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "dark": [
       "IMG-CONCEPT-000031"
@@ -746,6 +835,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -755,7 +845,8 @@
     ],
     "exact": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -772,6 +863,7 @@
     "first": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "SND-SFX-000032"
     ],
     "five": [
@@ -799,12 +891,14 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "from": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "gallery": [
@@ -820,6 +914,7 @@
     "generated": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "geometry": [
@@ -842,13 +937,17 @@
     "hit": [
       "SND-SFX-000032"
     ],
+    "holding": [
+      "IMG-CONCEPT-000036"
+    ],
     "icon": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
     "illustration": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "image": [
       "MDL-PROP-000033"
@@ -874,6 +973,7 @@
     "is": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033"
     ],
     "isolated": [
@@ -892,7 +992,8 @@
     "key": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "leather": [
       "SND-SFX-000032"
@@ -968,6 +1069,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -982,15 +1084,20 @@
       "IMG-CONCEPT-000031"
     ],
     "parrot": [
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "pass": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "patina": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "peanut": [
+      "IMG-CONCEPT-000036"
     ],
     "perch": [
       "IMG-CONCEPT-000035"
@@ -1010,7 +1117,8 @@
     "png": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "polished": [
       "IMG-CONCEPT-000031",
@@ -1022,7 +1130,8 @@
     ],
     "prompt": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "prop": [
       "MDL-PROP-000033"
@@ -1054,11 +1163,13 @@
     ],
     "request": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "required": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "resonant": [
       "SND-SFX-000032"
@@ -1112,7 +1223,8 @@
     ],
     "specific": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "splat": [
       "MDL-PROP-000033"
@@ -1131,6 +1243,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1141,6 +1254,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1163,6 +1277,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1202,6 +1317,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1236,7 +1352,8 @@
     "when": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-CONCEPT-000036"
     ],
     "where": [
       "MDL-PROP-000033"
@@ -1271,6 +1388,13 @@
     {
       "id": "a-medieval-platemail-armor-set-on-a-wood",
       "label": "a-medieval-platemail-armor-set-on-a-wood",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
+      "id": "a-parrot-holding-a-peanut-black-backgrou",
+      "label": "a-parrot-holding-a-peanut-black-backgrou",
       "synonyms": [],
       "kind": "request",
       "modality": "both"
@@ -5749,8 +5873,8 @@
     }
   ],
   "stats": {
-    "assets": 5,
+    "assets": 6,
     "families": 1,
-    "concepts": 450
+    "concepts": 451
   }
 }

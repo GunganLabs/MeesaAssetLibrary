@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000036",
+  "kind": "image",
+  "role": "concept",
+  "title": "A parrot holding a peanut, black background.",
+  "summary": "Generated from the prompt: \"a parrot holding a peanut, black background.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-parrot-holding-a-peanut-black-backgrou",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "parrot",
+    "holding",
+    "peanut",
+    "black",
+    "background"
+  ],
+  "prompt": "a parrot holding a peanut, black background.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000001.png",
+      "bytes": 1294834,
+      "mime": "image/png",
+      "sha256": "754f2f78e289bfd2115030026a20be6a3980bde472d08501e61edf3204eab789"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000001; mode image; workflow sdxl; sources none."
+}
