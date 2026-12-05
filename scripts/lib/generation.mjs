@@ -697,6 +697,7 @@ export async function publishGeneration(repo, id, opts = {}) {
     ...opts,
     repo,
     message: opts.message || `Add generation ${id}`,
+    paths: ["assets", "catalog", "gallery", "scripts/concepts.json"],
   });
   return result;
 }

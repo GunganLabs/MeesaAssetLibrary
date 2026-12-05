@@ -1463,7 +1463,8 @@ export async function publishPack(query, opts = {}) {
   }
 
   const message = oneLine(opts.message) || `Pack: ${normalizedQuery}`;
-  await run(git, ["add", "-A"], { cwd: repo });
+  const addPaths = Array.isArray(opts.paths) ? opts.paths.map((item) => oneLine(item)).filter(Boolean) : [];
+  await run(git, ["add", ...(addPaths.length ? ["--", ...addPaths] : ["-A"])], { cwd: repo });
   await run(git, ["commit", "-m", message], { cwd: repo });
   const head = await run(git, ["rev-parse", "HEAD"], { cwd: repo });
   const commit = head.stdout.trim();
