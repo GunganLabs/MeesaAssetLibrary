@@ -46,7 +46,8 @@ Text-only modes need no reference; image edit and 3D need one library image;
 video needs two. The prompt is queued publicly and only runs after the admin
 approves it in the local console (`/generate` on the pack console). The console
 runs the matching ComfyUI workflow, ingests the result as a normal bundle, and
-publishes it.
+for contributor jobs auto-publishes it. Admin drafts use the explicit Publish
+button.
 
 ## Asset requests
 

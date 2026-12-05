@@ -170,7 +170,11 @@ Prompt jobs are a separate append-only log from one-word demand requests.
   changing one.
 - `generate/` uses the same PAT/session model as the request queue.
   Contributors can submit prompts there; the local admin `/generate` page uses
-  `ADMIN_TOKEN` and is the only place that can run or publish them.
+  `ADMIN_TOKEN` and is the only place that can run generation.
+- Contributor jobs (`source: create-page`) auto-publish after a successful
+  admin-generated run. Admin drafts (`source: admin`) remain manual until
+  Publish. Auto-publish commits the generated bundle, status and rebuilt
+  catalog; it does not give contributors access to ComfyUI.
 
 ## Asset requests
 

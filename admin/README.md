@@ -122,7 +122,13 @@ images and status; **Approve & generate** runs the matching workflow,
 
 The same page has a **New prompt** composer for the admin. Admin drafts are
 appended to `catalog/generation-requests.jsonl` with an `ADM-` id and run
-immediately after the button press.
+immediately after the button press. Admin drafts use **Publish** after review.
+
+Contributor jobs (`source: create-page`) auto-publish after a successful
+generation: the server commits and pushes the bundle, status and rebuilt
+catalog automatically. The Publish button remains available to retry a failed
+auto-publish. This does not give contributors direct ComfyUI access; the admin
+still presses **Approve & generate**.
 
 Modes and API templates:
 

@@ -108,7 +108,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 
     <section class="panel">
       <h2>New prompt</h2>
-      <p class="muted small">Admin generation runs immediately. Contributor prompts appear in the left column and need approval.</p>
+      <p class="muted small">Admin generation runs immediately. Contributor prompts appear in the left column and need approval; after a successful generation they auto-publish. Admin drafts use Publish.</p>
       <form id="draft-form">
         <div class="grid">
           <div class="field">
@@ -397,7 +397,23 @@ button:disabled{opacity:.5;cursor:not-allowed}
     api('/api/jobs/' + encodeURIComponent(state.runtimeJobId)).then(function (runtime) {
       renderProgress(runtime);
       if (runtime.state === 'fulfilled') {
-        showNotice('Generation finished with ' + runtime.assets.length + ' asset(s).', 'ok');
+        if (runtime.publish && runtime.publish.ok) {
+          showNotice(
+            'Generation finished and published' +
+              (runtime.publish.commit ? ' (' + String(runtime.publish.commit).slice(0, 12) + ')' : '') +
+              '.',
+            'ok',
+          );
+        } else if (runtime.publish && runtime.publish.ok === false) {
+          showNotice(
+            'Generation finished, but auto-publish failed: ' +
+              (runtime.publish.error || 'unknown error') +
+              '. Use Publish to retry.',
+            'warn',
+          );
+        } else {
+          showNotice('Generation finished with ' + runtime.assets.length + ' asset(s).', 'ok');
+        }
         state.runtimeJobId = '';
         refresh();
         return;

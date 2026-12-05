@@ -556,6 +556,7 @@ function createRuntime(config) {
   const queryJobs = new Map();
   const overrides = new Map();
   const publishing = new Set();
+  let autoPublishChain = Promise.resolve();
   let gitCache = { at: 0, value: { dirty: false, commit: null } };
 
   async function getEngine() {
@@ -909,6 +910,29 @@ function createRuntime(config) {
     };
   }
 
+  async function autoPublishContributor(runtimeJob, job, generation) {
+    if (job.source !== 'create-page') return;
+    pushProgress(runtimeJob, 'publish', 'Auto-publishing contributor generation...');
+    const run = async () => {
+      const result = await generation.publishGeneration(config.root, job.id, {
+        message: 'Add generation ' + job.id,
+      });
+      const commit = result && typeof result.commit === 'string' ? result.commit.trim() : '';
+      runtimeJob.publish = { ok: true, commit };
+      pushProgress(
+        runtimeJob,
+        'publish',
+        commit ? 'Published ' + commit.slice(0, 12) + '.' : 'Published.',
+      );
+      invalidateGitCache();
+    };
+    autoPublishChain = autoPublishChain.then(run, run);
+    await autoPublishChain.catch((error) => {
+      runtimeJob.publish = { ok: false, error: safeMessage(error) };
+      pushProgress(runtimeJob, 'publish', 'Auto-publish failed: ' + safeMessage(error));
+    });
+  }
+
   async function runGenerationJob(runtimeJob, job, generation) {
     try {
       const result = await generation.generateJob(job, {
@@ -931,6 +955,7 @@ function createRuntime(config) {
       runtimeJob.state = 'fulfilled';
       runtimeJob.finishedAt = new Date().toISOString();
       pushProgress(runtimeJob, 'done', 'Generation finished with ' + assets.length + ' asset(s).');
+      await autoPublishContributor(runtimeJob, job, generation);
     } catch (error) {
       runtimeJob.state = 'failed';
       runtimeJob.error = safeMessage(error) + (error && error.stage ? ' (stage: ' + error.stage + ')' : '');
@@ -1000,6 +1025,7 @@ function createRuntime(config) {
       progress: job.progress.map((line) => ({ ...line })),
       error: job.error,
       assets: [...job.assets],
+      publish: job.publish || null,
       startedAt: job.startedAt,
       finishedAt: job.finishedAt,
     };
