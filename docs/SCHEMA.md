@@ -546,9 +546,9 @@ One JSON object per line, newline-terminated, with keys in this order:
 
 | Key | Type | Notes |
 | --- | --- | --- |
-| `id` | string | required; `GEN-000001` for contributor jobs or `ADM-...` for admin drafts |
+| `id` | string | required; `GEN-000001` for contributor jobs, `ADM-...` for admin drafts or `ANON-...` for local anonymous jobs |
 | `mode` | string | required; `image`, `image-edit`, `video`, `3d`, `music` or `sfx` |
-| `prompt` | string | required; the full generation prompt, max 2000 characters |
+| `prompt` | string | required except for `3d`; the full generation prompt, max 2000 characters |
 | `sources` | string[] | required; curated catalog image IDs. Empty for text-only modes; one for `image-edit` and `3d`; two for `video` |
 | `settings` | object | optional; mode-specific settings such as `{ "seconds": 30 }` |
 | `note` | string | optional; max 280 characters |
@@ -583,7 +583,7 @@ ID. The queue pages only read it.
 | --- | --- | --- |
 | `status` | string | `open`, `generating`, `fulfilled`, `failed` or `rejected` |
 | `mode` | string | the generation mode |
-| `workflow` | string | the API template (`sdxl`, `image-edit`, `video-reference`, `image-to-3d`, `music`, `sfx`) |
+| `workflow` | string | the API template (`sdxl`, `image-edit`, `video-reference`, `image-to-3d-direct`, `music`, `sfx`) |
 | `assets` | string[] | bundle IDs produced by a `fulfilled` job |
 | `error` / `stage` | string | failure detail and the failing stage |
 | `reason` | string | rejection reason |

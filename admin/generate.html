@@ -112,7 +112,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 
     <section class="panel">
       <h2>New prompt</h2>
-      <p class="muted small">Admin generation runs immediately. Contributor prompts appear in the left column and need approval; after a successful generation they auto-publish. Local anonymous test jobs also appear here and require Publish. Admin drafts use Publish.</p>
+      <p class="muted small">Admin generation runs immediately. Contributor prompts appear in the left column and need approval; after a successful generation they auto-publish. Local anonymous test jobs also appear here and run automatically. Admin drafts use Publish.</p>
       <form id="draft-form">
         <div class="grid">
           <div class="field">
@@ -125,7 +125,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
           </div>
           <div class="field full">
             <label for="prompt">Prompt</label>
-            <textarea id="prompt" maxlength="2000" placeholder="Describe the asset, style, framing, mood and what to avoid"></textarea>
+            <textarea id="prompt" maxlength="2000" placeholder="Describe the asset, style, framing, mood and what to avoid" aria-describedby="prompt-hint"></textarea>
+            <p id="prompt-hint" class="hint">Required for most modes.</p>
           </div>
         </div>
         <div id="source-fields" class="source-grid"></div>
@@ -173,7 +174,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     tokenRequired: false
   };
   var dom = {};
-  var ids = ['token-form','token-input','refresh','job-count','auto-status','job-list','error','draft-form','mode','seconds-field','seconds','prompt','source-fields','draft-submit','draft-hint','detail','detail-title','detail-status','detail-meta','detail-prompt','detail-sources','detail-progress','detail-assets','run-button','reject-button','publish-button','detail-notice'];
+  var ids = ['token-form','token-input','refresh','job-count','auto-status','job-list','error','draft-form','mode','seconds-field','seconds','prompt','prompt-hint','source-fields','draft-submit','draft-hint','detail','detail-title','detail-status','detail-meta','detail-prompt','detail-sources','detail-progress','detail-assets','run-button','reject-button','publish-button','detail-notice'];
   ids.forEach(function (id) {
     dom[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = document.getElementById(id);
   });
@@ -249,6 +250,13 @@ button:disabled{opacity:.5;cursor:not-allowed}
       dom.seconds.max = mode === 'music' ? 300 : mode === 'video' ? 10 : 10;
       dom.seconds.value = String(config.defaultSeconds);
     }
+    if (config.promptOptional) {
+      dom.prompt.placeholder = 'Optional: the source image goes straight to TripoSplat.';
+      dom.promptHint.textContent = 'Optional for 3D splat. If left blank, the source image title is used.';
+    } else {
+      dom.prompt.placeholder = 'Describe the asset, style, framing, mood and what to avoid';
+      dom.promptHint.textContent = 'Required. Describe the asset, style, framing, mood and what to avoid.';
+    }
     if (!count) return;
     for (var index = 0; index < count; index += 1) {
       var card = document.createElement('div');
@@ -277,7 +285,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
   function updateDraftHint() {
     var config = modeConfig(dom.mode.value);
     dom.draftHint.textContent = config.sources
-      ? 'This mode needs ' + config.sources + ' library reference image' + (config.sources === 1 ? '' : 's') + '.'
+      ? 'This mode needs ' + config.sources + ' library reference image' + (config.sources === 1 ? '' : 's') +
+        (config.promptOptional ? '; the prompt is optional.' : '.')
       : 'This mode runs from the prompt alone.';
   }
 
@@ -505,9 +514,17 @@ button:disabled{opacity:.5;cursor:not-allowed}
   function startDraft(event) {
     event.preventDefault();
     var mode = dom.mode.value;
-    var prompt = dom.prompt.value.trim();
     var config = modeConfig(mode);
     var sources = selectedSources();
+    var prompt = dom.prompt.value.trim();
+    if (!prompt && config.promptOptional) {
+      var sourceImage = sources.length
+        ? state.images.find(function (image) { return image.id === sources[0]; })
+        : null;
+      prompt = sourceImage && sourceImage.title
+        ? sourceImage.title + ' - 3D splat'
+        : (sources[0] ? '3D splat from ' + sources[0] : '3D splat');
+    }
     if (!prompt) {
       setError('Write a prompt first.');
       dom.prompt.focus();

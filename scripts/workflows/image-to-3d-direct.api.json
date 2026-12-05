@@ -1,0 +1,223 @@
+{
+  "92": {
+    "inputs": {
+      "format": "ply",
+      "splat": [
+        "107",
+        0
+      ]
+    },
+    "class_type": "SplatToFile3D",
+    "_meta": {
+      "title": "Create 3D File (from Splat)"
+    }
+  },
+  "100": {
+    "inputs": {
+      "clip_vision": [
+        "104",
+        0
+      ],
+      "vae": [
+        "106",
+        0
+      ],
+      "image": [
+        "103",
+        0
+      ]
+    },
+    "class_type": "TripoSplatConditioning",
+    "_meta": {
+      "title": "TripoSplat Conditioning"
+    }
+  },
+  "101": {
+    "inputs": {
+      "seed": 425683882454477,
+      "steps": 20,
+      "cfg": 3,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "111",
+        0
+      ],
+      "positive": [
+        "100",
+        0
+      ],
+      "negative": [
+        "100",
+        1
+      ],
+      "latent_image": [
+        "100",
+        2
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "102": {
+    "inputs": {
+      "switch": true,
+      "on_true": [
+        "113",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch"
+    }
+  },
+  "103": {
+    "inputs": {
+      "erode_radius": 1,
+      "size": 1024,
+      "image": [
+        "132",
+        0
+      ],
+      "mask": [
+        "102",
+        0
+      ]
+    },
+    "class_type": "TripoSplatPreprocessImage",
+    "_meta": {
+      "title": "TripoSplat Preprocess Image"
+    }
+  },
+  "104": {
+    "inputs": {
+      "clip_name": "dino_v3_vit_h.safetensors"
+    },
+    "class_type": "CLIPVisionLoader",
+    "_meta": {
+      "title": "Load CLIP Vision"
+    }
+  },
+  "105": {
+    "inputs": {
+      "vae_name": "triposplat_vae_decoder_fp16.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "106": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "107": {
+    "inputs": {
+      "num_gaussians": 64800,
+      "seed": 790219963981400,
+      "samples": [
+        "101",
+        0
+      ],
+      "vae": [
+        "105",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTripoSplat",
+    "_meta": {
+      "title": "TripoSplat Decode"
+    }
+  },
+  "110": {
+    "inputs": {
+      "unet_name": "triposplat_fp16.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "111": {
+    "inputs": {
+      "switch": true,
+      "on_false": [
+        "110",
+        0
+      ],
+      "on_true": [
+        "112",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch"
+    }
+  },
+  "112": {
+    "inputs": {
+      "octree_level": 5,
+      "num_gaussians": 36000,
+      "yaw": 90,
+      "pitch": 15,
+      "point_size": 2,
+      "model": [
+        "110",
+        0
+      ],
+      "vae": [
+        "105",
+        0
+      ]
+    },
+    "class_type": "TripoSplatSamplingPreview",
+    "_meta": {
+      "title": "TripoSplat Sampling Preview"
+    }
+  },
+  "113": {
+    "inputs": {
+      "bg_removal_model": [
+        "114",
+        0
+      ],
+      "image": [
+        "132",
+        0
+      ]
+    },
+    "class_type": "RemoveBackground",
+    "_meta": {
+      "title": "Remove Background"
+    }
+  },
+  "114": {
+    "inputs": {
+      "bg_removal_name": "birefnet.safetensors"
+    },
+    "class_type": "LoadBackgroundRemovalModel",
+    "_meta": {
+      "title": "Load Background Removal Model"
+    }
+  },
+  "132": {
+    "inputs": {
+      "image": "512bw.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  }
+}

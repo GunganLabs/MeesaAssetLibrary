@@ -124,26 +124,30 @@ The same page has a **New prompt** composer for the admin. Admin drafts are
 appended to `catalog/generation-requests.jsonl` with an `ADM-` id and run
 immediately after the button press. Admin drafts use **Publish** after review.
 
-Contributor jobs (`source: create-page`) auto-publish after a successful
-generation: the server commits and pushes the bundle, status and rebuilt
-catalog automatically. This does not give contributors direct ComfyUI access.
+Contributor jobs (`source: create-page`) and local anonymous test jobs
+(`source: anonymous-local`) auto-publish after a successful generation: the
+server commits and pushes the bundle, status and rebuilt catalog automatically.
+This does not give contributors direct ComfyUI access.
 
 With `AUTO_PROCESS=1` in `admin/.env.local`, the console also becomes a local
 worker: every `AUTO_PROCESS_INTERVAL` seconds it pulls `origin main` when the
 working tree is clean, finds the oldest unprocessed `create-page` job, and runs
-it automatically. Contributor jobs are therefore generated and published with
-no admin click. `TRUSTED_CONTRIBUTORS` is an optional comma-separated login
-allowlist; empty means any repository collaborator with Contents write. Admin
-drafts, anonymous-local jobs and failed jobs are never auto-processed.
+it automatically. Local `anonymous-local` jobs are processed even though their
+request line is uncommitted; the worker only stands down if other files are
+dirty. Contributor jobs are therefore generated and published with no admin
+click. `TRUSTED_CONTRIBUTORS` is an optional comma-separated login allowlist;
+empty means any repository collaborator with Contents write. Admin drafts and
+failed jobs are never auto-processed.
 
-Auto-processing requires ComfyUI running, a clean git checkout and working
-local push credentials. If the tree is dirty or the pull fails, the worker
-pauses and reports the reason in `/generate`.
+Auto-processing requires ComfyUI running and working local push credentials. If
+unrelated files are dirty or the pull fails, the worker pauses and reports the
+reason in `/generate`.
 
 Local anonymous testing: opening `http://127.0.0.1:4173/generate/` on the
 console machine enables a no-token mode. Submissions go to the local admin
-server's `anonymous-local` queue and require manual Publish. Public anonymous
-submissions need a hosted queue; a static Pages site cannot store them.
+server's `anonymous-local` queue and are generated and published automatically.
+Public anonymous submissions need a hosted queue; a static Pages site cannot
+store them.
 
 Modes and API templates:
 
@@ -152,7 +156,7 @@ Modes and API templates:
 | `image` | SDXL builder | 1024×1024, 30 steps |
 | `image-edit` | `scripts/workflows/image-edit.api.json` | one source image |
 | `video` | `scripts/workflows/video-reference.api.json` | two source images; MiniMax H3 turbo branch |
-| `3d` | `scripts/workflows/image-to-3d.api.json` | one source image; Flux edit + TripoSplat |
+| `3d` | `scripts/workflows/image-to-3d-direct.api.json` | one source image; direct TripoSplat, no Flux prepass |
 | `music` | `scripts/workflows/music.api.json` | direct prompt; Stable Audio |
 | `sfx` | `scripts/workflows/sfx.api.json` | direct prompt; Stable Audio |
 

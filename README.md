@@ -33,10 +33,10 @@ curated `assets/` tree.
 ## Image-to-3D splats
 
 Open any curated library image in the gallery and choose **Queue 3D splat**. The queue
-page records an image-to-3D job with the image ID; an admin reviews it in the
-local pack console, and ComfyUI runs the TripoSplat workflow to produce a
-65,536-gaussian PLY. The model is published as a normal `MDL-` bundle and linked
-back to its source image.
+page records an image-to-3D job with the image ID; the local worker or an admin
+runs the TripoSplat workflow on that image directly to produce a
+65,536-gaussian PLY. No text prompt is involved. The model is published as a
+normal `MDL-` bundle and linked back to its source image.
 
 ## Prompt generation
 
@@ -46,15 +46,16 @@ Text-only modes need no reference; image edit and 3D need one library image;
 video needs two. The prompt is queued publicly and only runs after the admin
 approves it in the local console (`/generate` on the pack console). The console
 runs the matching ComfyUI workflow, ingests the result as a normal bundle, and
-for contributor jobs auto-publishes it. Admin drafts use the explicit Publish
-button. With `AUTO_PROCESS=1`, the console also polls `origin main` and
-processes trusted contributor jobs automatically, so no admin click is needed
-while the machine and ComfyUI are running.
+auto-publishes contributor and local anonymous jobs. Admin drafts use the
+explicit Publish button. With `AUTO_PROCESS=1`, the console also polls
+`origin main` and processes trusted contributor jobs automatically, so no admin
+click is needed while the machine and ComfyUI are running.
 
 On the machine running the console, `http://127.0.0.1:4173/generate/` also
 offers a no-token local anonymous test mode. Those jobs appear in the admin
-console as `anonymous-local` and require manual Publish. Public anonymous
-submissions need a hosted queue; GitHub Pages cannot store them by itself.
+console as `anonymous-local` and are generated and published automatically.
+Public anonymous submissions need a hosted queue; GitHub Pages cannot store
+them by itself.
 
 ## Asset requests
 

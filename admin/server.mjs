@@ -957,9 +957,9 @@ function createRuntime(config) {
     };
   }
 
-  async function autoPublishContributor(runtimeJob, job, generation) {
-    if (job.source !== 'create-page') return;
-    pushProgress(runtimeJob, 'publish', 'Auto-publishing contributor generation...');
+  async function autoPublishGenerated(runtimeJob, job, generation) {
+    if (job.source !== 'create-page' && job.source !== 'anonymous-local') return;
+    pushProgress(runtimeJob, 'publish', 'Auto-publishing generation...');
     const run = async () => {
       const result = await generation.publishGeneration(config.root, job.id, {
         message: 'Add generation ' + job.id,
@@ -1002,7 +1002,7 @@ function createRuntime(config) {
       runtimeJob.state = 'fulfilled';
       runtimeJob.finishedAt = new Date().toISOString();
       pushProgress(runtimeJob, 'done', 'Generation finished with ' + assets.length + ' asset(s).');
-      await autoPublishContributor(runtimeJob, job, generation);
+      await autoPublishGenerated(runtimeJob, job, generation);
     } catch (error) {
       runtimeJob.state = 'failed';
       runtimeJob.error = safeMessage(error) + (error && error.stage ? ' (stage: ' + error.stage + ')' : '');
@@ -1046,7 +1046,19 @@ function createRuntime(config) {
     return config.trustedContributors.includes(login);
   }
 
-  async function syncForWorker() {
+  function autoProcessJob(job) {
+    if (!job) return false;
+    if (job.source === 'anonymous-local') return true;
+    if (job.source !== 'create-page') return false;
+    return trustedContributor(job);
+  }
+
+  function isOpenJob(job, statuses) {
+    const current = statuses[job.id] && statuses[job.id].status;
+    return !current || current === 'open';
+  }
+
+  async function syncForWorker(allowDirtyRequests) {
     const gitOptions = {
       cwd: config.root,
       timeout: 30000,
@@ -1055,8 +1067,21 @@ function createRuntime(config) {
       env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
     };
     const status = await execFileAsync('git', ['status', '--porcelain'], gitOptions);
-    if (String(status.stdout || '').trim()) {
-      throw new Error('working tree has uncommitted changes');
+    const dirty = String(status.stdout || '')
+      .split(/\r?\n/)
+      .map((line) => line.trimEnd())
+      .filter(Boolean);
+    if (dirty.length) {
+      const onlyRequestFile = dirty.every((line) => {
+        const raw = line.slice(3).trim();
+        const target = raw.includes(' -> ') ? raw.split(' -> ').pop() : raw;
+        return target.replace(/\\/g, '/') === 'catalog/generation-requests.jsonl';
+      });
+      if (!allowDirtyRequests || !onlyRequestFile) {
+        throw new Error('working tree has uncommitted changes');
+      }
+      autoState.lastSync = new Date().toISOString();
+      return;
     }
     await execFileAsync('git', ['pull', '--ff-only', 'origin', 'main'], gitOptions);
     autoState.lastSync = new Date().toISOString();
@@ -1069,16 +1094,17 @@ function createRuntime(config) {
     autoWorkerBusy = true;
     autoState.lastTick = new Date().toISOString();
     try {
-      await syncForWorker();
       const generation = await requireGeneration();
-      const requests = generation.readGenerationRequests(config.root);
-      const statuses = generation.readGenerationStatus(config.root).requests || {};
-      const candidate = requests.find((job) => {
-        if (!job || job.source !== 'create-page') return false;
-        if (!trustedContributor(job)) return false;
-        const current = statuses[job.id] && statuses[job.id].status;
-        return !current || current === 'open';
-      });
+      let requests = generation.readGenerationRequests(config.root);
+      let statuses = generation.readGenerationStatus(config.root).requests || {};
+      const hasOpenAnonymous = requests.some(
+        (job) => job.source === 'anonymous-local' && isOpenJob(job, statuses),
+      );
+      await syncForWorker(hasOpenAnonymous);
+      requests = generation.readGenerationRequests(config.root);
+      statuses = generation.readGenerationStatus(config.root).requests || {};
+      const open = requests.filter((job) => autoProcessJob(job) && isOpenJob(job, statuses));
+      const candidate = open.find((job) => job.source === 'anonymous-local') || open[0];
       if (!candidate) {
         autoState.lastError = '';
         return;
@@ -1086,6 +1112,7 @@ function createRuntime(config) {
       autoState.lastJob = {
         id: candidate.id,
         requested_by: candidate.requested_by,
+        source: candidate.source,
         at: new Date().toISOString(),
       };
       console.log(
@@ -1788,7 +1815,7 @@ function createRuntime(config) {
     const trusted = config.trustedContributors.length
       ? config.trustedContributors.join(', ')
       : 'all repo collaborators';
-    console.log('Auto-process: on; checking every ' + config.autoProcessInterval + 's for ' + trusted + '.');
+    console.log('Auto-process: on; checking every ' + config.autoProcessInterval + 's for ' + trusted + ' and local anonymous jobs.');
     setTimeout(() => {
       autoWorkerTick();
     }, 4000);

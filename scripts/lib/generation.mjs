@@ -81,9 +81,10 @@ export const GENERATION_MODES = Object.freeze({
     role: "prop",
     use: "reference",
     format: "ply",
-    template: "image-to-3d",
+    template: "image-to-3d-direct",
     outputNode: null,
-    tool: "ComfyUI TripoSplat / Flux.2 Klein",
+    promptOptional: true,
+    tool: "ComfyUI TripoSplat",
     summary: "Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
   },
   music: {
@@ -183,7 +184,7 @@ export function normalizeGenerationJob(raw) {
   const config = GENERATION_MODES[mode];
   if (!config) throw new Error(`unknown generation mode: ${mode}`);
   const prompt = oneLine(raw.prompt).slice(0, 2000);
-  if (!prompt) throw new Error("prompt is empty");
+  if (!prompt && !config.promptOptional) throw new Error("prompt is empty");
   const sources = unique(
     (Array.isArray(raw.sources) ? raw.sources : [])
       .map((value) => String(value || "").trim().toUpperCase())
@@ -457,7 +458,6 @@ function patchTemplate(api, job, config, sourceNames, seed, prefix) {
     return;
   }
   if (job.mode === "3d") {
-    setInput(api, "138", "value", job.prompt);
     setInput(api, "132", "image", sourceNames[0]);
     setInput(api, "101", "seed", seed);
     setInput(api, "107", "seed", seed + 1);
@@ -492,6 +492,11 @@ export async function generateJob(rawJob, opts = {}) {
   const repo = path.resolve(opts.repo || DEFAULT_REPO);
   const job = normalizeGenerationJob(rawJob);
   const config = GENERATION_MODES[job.mode];
+  if (job.mode === "3d" && !job.prompt) {
+    const entry = readCatalogEntry(repo, job.sources[0]);
+    const label = entry && entry.title ? oneLine(entry.title) : job.sources[0];
+    job.prompt = `${label} - 3D splat`;
+  }
   const comfyUrl = opts.comfyUrl || process.env.COMFYUI_URL || "http://127.0.0.1:8188";
   const comfyRoot = path.resolve(opts.comfyRoot || process.env.COMFYUI_ROOT || "D:\\ComfyUIPortable\\ComfyUI");
   const python = opts.python || process.env.PYTHON || "D:\\ComfyUIPortable\\python_embeded\\python.exe";

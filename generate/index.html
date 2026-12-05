@@ -116,7 +116,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     </div>
     <div id="auth-status" class="notice" hidden></div>
     <div id="anon-local" class="notice info" hidden>
-      <strong>Local anonymous test mode.</strong> No GitHub token is needed on this machine. The job goes to the local admin console and requires manual Publish. Public anonymous submissions need a hosted queue.
+      <strong>Local anonymous test mode.</strong> No GitHub token is needed on this machine. The job goes to the local admin console, which generates and publishes it automatically. Public anonymous submissions need a hosted queue.
     </div>
   </section>
 
@@ -134,7 +134,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
         </div>
         <div class="field full">
           <label for="prompt">Prompt</label>
-          <textarea id="prompt" maxlength="2000" placeholder="Describe the asset, style, framing, mood and what to avoid"></textarea>
+          <textarea id="prompt" maxlength="2000" placeholder="Describe the asset, style, framing, mood and what to avoid" aria-describedby="prompt-hint"></textarea>
+          <p id="prompt-hint" class="hint">Required for most modes.</p>
         </div>
         <div class="field full">
           <label for="note">Note (optional)</label>
@@ -175,7 +176,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     image: { label: 'Image (text-to-image)', sources: 0, seconds: 0 },
     'image-edit': { label: 'Image edit (reference image)', sources: 1 },
     video: { label: 'Video (two reference images)', sources: 2, seconds: 5 },
-    '3d': { label: '3D splat (reference image)', sources: 1 },
+    '3d': { label: '3D splat (reference image)', sources: 1, promptOptional: true },
     music: { label: 'Music', sources: 0, seconds: 30 },
     sfx: { label: 'Sound effect', sources: 0, seconds: 3 }
   };
@@ -189,7 +190,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     busy: false
   };
   var dom = {};
-  var ids = ['auth-panel','token','connect','signout','auth-status','anon-local','form','mode','seconds-field','seconds','prompt','note','source-slots','form-status','submit','submit-hint','refresh','jobs'];
+  var ids = ['auth-panel','token','connect','signout','auth-status','anon-local','form','mode','seconds-field','seconds','prompt','prompt-hint','note','source-slots','form-status','submit','submit-hint','refresh','jobs'];
   ids.forEach(function (id) {
     dom[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = document.getElementById(id);
   });
@@ -300,6 +301,13 @@ button:disabled{opacity:.5;cursor:not-allowed}
     if (config.seconds) {
       dom.seconds.value = String(config.seconds);
       dom.seconds.max = dom.mode.value === 'music' ? '300' : '10';
+    }
+    if (config.promptOptional) {
+      dom.prompt.placeholder = 'Optional: the source image goes straight to TripoSplat.';
+      dom.promptHint.textContent = 'Optional for 3D splat. If left blank, the source image title is used.';
+    } else {
+      dom.prompt.placeholder = 'Describe the asset, style, framing, mood and what to avoid';
+      dom.promptHint.textContent = 'Required. Describe the asset, style, framing, mood and what to avoid.';
     }
     for (var index = 0; index < count; index += 1) {
       var slot = document.createElement('div');
@@ -564,14 +572,22 @@ button:disabled{opacity:.5;cursor:not-allowed}
     }
     var mode = dom.mode.value;
     var config = MODES[mode];
-    var prompt = dom.prompt.value.trim();
-    if (!prompt) {
-      setFormStatus('Write a prompt first.', 'error');
-      return;
-    }
     var sources = [...dom.sourceSlots.querySelectorAll('select')].map(function (select) { return select.value; }).filter(Boolean);
     if (config.sources && sources.length !== config.sources) {
       setFormStatus('Select ' + config.sources + ' library image' + (config.sources === 1 ? '' : 's') + '.', 'error');
+      return;
+    }
+    var prompt = dom.prompt.value.trim();
+    if (!prompt && config.promptOptional) {
+      var sourceAsset = sources.length
+        ? state.catalog.find(function (asset) { return asset.id === sources[0]; })
+        : null;
+      prompt = sourceAsset && sourceAsset.title
+        ? sourceAsset.title + ' - 3D splat'
+        : (sources[0] ? '3D splat from ' + sources[0] : '3D splat');
+    }
+    if (!prompt) {
+      setFormStatus('Write a prompt first.', 'error');
       return;
     }
     state.busy = true;
@@ -592,7 +608,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
       dom.note.value = '';
       setFormStatus(
         result.anonymous
-          ? 'Queued anonymously as ' + result.job.id + '. The admin console can review it; publishing is manual.'
+          ? 'Queued anonymously as ' + result.job.id + '. The local worker will generate and publish it automatically.'
           : 'Queued ' + result.job.id + '. An admin will review it. The public file updates after Pages deploys.',
         'ok',
       );
