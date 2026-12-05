@@ -126,9 +126,19 @@ immediately after the button press. Admin drafts use **Publish** after review.
 
 Contributor jobs (`source: create-page`) auto-publish after a successful
 generation: the server commits and pushes the bundle, status and rebuilt
-catalog automatically. The Publish button remains available to retry a failed
-auto-publish. This does not give contributors direct ComfyUI access; the admin
-still presses **Approve & generate**.
+catalog automatically. This does not give contributors direct ComfyUI access.
+
+With `AUTO_PROCESS=1` in `admin/.env.local`, the console also becomes a local
+worker: every `AUTO_PROCESS_INTERVAL` seconds it pulls `origin main` when the
+working tree is clean, finds the oldest unprocessed `create-page` job, and runs
+it automatically. Contributor jobs are therefore generated and published with
+no admin click. `TRUSTED_CONTRIBUTORS` is an optional comma-separated login
+allowlist; empty means any repository collaborator with Contents write. Admin
+drafts, anonymous-local jobs and failed jobs are never auto-processed.
+
+Auto-processing requires ComfyUI running, a clean git checkout and working
+local push credentials. If the tree is dirty or the pull fails, the worker
+pauses and reports the reason in `/generate`.
 
 Local anonymous testing: opening `http://127.0.0.1:4173/generate/` on the
 console machine enables a no-token mode. Submissions go to the local admin

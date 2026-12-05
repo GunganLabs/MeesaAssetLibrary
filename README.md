@@ -47,7 +47,9 @@ video needs two. The prompt is queued publicly and only runs after the admin
 approves it in the local console (`/generate` on the pack console). The console
 runs the matching ComfyUI workflow, ingests the result as a normal bundle, and
 for contributor jobs auto-publishes it. Admin drafts use the explicit Publish
-button.
+button. With `AUTO_PROCESS=1`, the console also polls `origin main` and
+processes trusted contributor jobs automatically, so no admin click is needed
+while the machine and ComfyUI are running.
 
 On the machine running the console, `http://127.0.0.1:4173/generate/` also
 offers a no-token local anonymous test mode. Those jobs appear in the admin

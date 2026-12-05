@@ -122,12 +122,34 @@ async function loadConfig(overrides = {}) {
     overrides.mock !== undefined
       ? Boolean(overrides.mock)
       : String(pick('MEESA_MOCK') || '') === '1';
+  const autoProcessRaw =
+    overrides.autoProcess !== undefined ? overrides.autoProcess : pick('AUTO_PROCESS');
+  const autoProcess = /^(1|true|yes|on)$/i.test(String(autoProcessRaw || ''));
+  const autoProcessIntervalRaw =
+    overrides.autoProcessInterval !== undefined
+      ? overrides.autoProcessInterval
+      : pick('AUTO_PROCESS_INTERVAL');
+  const autoProcessInterval = Math.max(
+    5,
+    Math.min(3600, Number(autoProcessIntervalRaw) > 0 ? Number(autoProcessIntervalRaw) : 30),
+  );
+  const trustedContributors = String(
+    overrides.trustedContributors !== undefined
+      ? overrides.trustedContributors
+      : pick('TRUSTED_CONTRIBUTORS') || '',
+  )
+    .split(',')
+    .map((value) => value.trim().toLowerCase())
+    .filter(Boolean);
 
   return {
     root,
     port,
     token,
     mock,
+    autoProcess,
+    autoProcessInterval,
+    trustedContributors,
     ollamaUrl: trimUrl(
       overrides.ollamaUrl !== undefined ? overrides.ollamaUrl : pick('OLLAMA_URL') || DEFAULT_OLLAMA_URL,
     ),
@@ -557,6 +579,15 @@ function createRuntime(config) {
   const overrides = new Map();
   const publishing = new Set();
   let autoPublishChain = Promise.resolve();
+  let autoWorkerBusy = false;
+  const autoState = {
+    enabled: Boolean(config.autoProcess && !config.mock),
+    interval: config.autoProcessInterval,
+    lastTick: null,
+    lastSync: null,
+    lastJob: null,
+    lastError: '',
+  };
   let gitCache = { at: 0, value: { dirty: false, commit: null } };
 
   async function getEngine() {
@@ -892,6 +923,7 @@ function createRuntime(config) {
       modes: generation.GENERATION_MODES,
       images,
       updated: document.updated || null,
+      auto: { ...autoState, trusted: [...config.trustedContributors] },
       requests: requests
         .map((job) => {
           const status = statuses[job.id] || { status: 'open' };
@@ -1005,6 +1037,68 @@ function createRuntime(config) {
       runGenerationJob(runtimeJob, job, generation);
     }, 20);
     return runtimeJob;
+  }
+
+  function trustedContributor(job) {
+    const login = String(job.requested_by || '').trim().toLowerCase();
+    if (!login) return false;
+    if (!config.trustedContributors.length) return true;
+    return config.trustedContributors.includes(login);
+  }
+
+  async function syncForWorker() {
+    const gitOptions = {
+      cwd: config.root,
+      timeout: 30000,
+      windowsHide: true,
+      maxBuffer: 1024 * 1024,
+      env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
+    };
+    const status = await execFileAsync('git', ['status', '--porcelain'], gitOptions);
+    if (String(status.stdout || '').trim()) {
+      throw new Error('working tree has uncommitted changes');
+    }
+    await execFileAsync('git', ['pull', '--ff-only', 'origin', 'main'], gitOptions);
+    autoState.lastSync = new Date().toISOString();
+    invalidateGitCache();
+  }
+
+  async function autoWorkerTick() {
+    if (!config.autoProcess || config.mock || autoWorkerBusy) return;
+    if ([...jobs.values()].some(isRunning)) return;
+    autoWorkerBusy = true;
+    autoState.lastTick = new Date().toISOString();
+    try {
+      await syncForWorker();
+      const generation = await requireGeneration();
+      const requests = generation.readGenerationRequests(config.root);
+      const statuses = generation.readGenerationStatus(config.root).requests || {};
+      const candidate = requests.find((job) => {
+        if (!job || job.source !== 'create-page') return false;
+        if (!trustedContributor(job)) return false;
+        const current = statuses[job.id] && statuses[job.id].status;
+        return !current || current === 'open';
+      });
+      if (!candidate) {
+        autoState.lastError = '';
+        return;
+      }
+      autoState.lastJob = {
+        id: candidate.id,
+        requested_by: candidate.requested_by,
+        at: new Date().toISOString(),
+      };
+      console.log(
+        '[auto] queued ' + candidate.id + ' by @' + candidate.requested_by + ' (' + candidate.mode + ')',
+      );
+      await startGenerationJob(candidate);
+      autoState.lastError = '';
+    } catch (error) {
+      autoState.lastError = safeMessage(error);
+      console.error('[auto] ' + autoState.lastError);
+    } finally {
+      autoWorkerBusy = false;
+    }
   }
 
   async function buildState() {
@@ -1687,6 +1781,20 @@ function createRuntime(config) {
     }
 
     throw new HttpError(404, 'Not found.', 'NOT_FOUND');
+  }
+
+  if (config.autoProcess && !config.mock) {
+    const intervalMs = config.autoProcessInterval * 1000;
+    const trusted = config.trustedContributors.length
+      ? config.trustedContributors.join(', ')
+      : 'all repo collaborators';
+    console.log('Auto-process: on; checking every ' + config.autoProcessInterval + 's for ' + trusted + '.');
+    setTimeout(() => {
+      autoWorkerTick();
+    }, 4000);
+    setInterval(() => {
+      autoWorkerTick();
+    }, intervalMs);
   }
 
   return { handleRequest };

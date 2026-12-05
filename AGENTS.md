@@ -176,6 +176,12 @@ Prompt jobs are a separate append-only log from one-word demand requests.
   jobs (`source: anonymous-local`) remain manual until Publish. Auto-publish
   commits the generated bundle, status and rebuilt catalog; it does not give
   contributors access to ComfyUI.
+- With `AUTO_PROCESS=1`, the local console also pulls `origin main` when the
+  tree is clean and processes unprocessed `create-page` jobs automatically. An
+  optional `TRUSTED_CONTRIBUTORS` allowlist can restrict this; empty means any
+  repository collaborator with Contents write. The machine, ComfyUI and push
+  credentials must be online. Admin, anonymous-local and failed jobs are not
+  auto-processed.
 - Local anonymous mode only works on the machine running the admin console:
   the local Generate page posts to a local-only endpoint, which appends an
   `anonymous-local` job. Public anonymous submissions require a hosted queue.

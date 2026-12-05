@@ -103,6 +103,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
       <button id="refresh" class="small" type="button">Refresh</button>
     </div>
     <p id="job-count" class="muted small">Loading...</p>
+    <p id="auto-status" class="muted small"></p>
     <div id="job-list" class="job-list"></div>
   </aside>
 
@@ -165,13 +166,14 @@ button:disabled{opacity:.5;cursor:not-allowed}
     modes: {},
     images: [],
     requests: [],
+    auto: null,
     selectedId: '',
     runtimeJobId: '',
     pollTimer: 0,
     tokenRequired: false
   };
   var dom = {};
-  var ids = ['token-form','token-input','refresh','job-count','job-list','error','draft-form','mode','seconds-field','seconds','prompt','source-fields','draft-submit','draft-hint','detail','detail-title','detail-status','detail-meta','detail-prompt','detail-sources','detail-progress','detail-assets','run-button','reject-button','publish-button','detail-notice'];
+  var ids = ['token-form','token-input','refresh','job-count','auto-status','job-list','error','draft-form','mode','seconds-field','seconds','prompt','source-fields','draft-submit','draft-hint','detail','detail-title','detail-status','detail-meta','detail-prompt','detail-sources','detail-progress','detail-assets','run-button','reject-button','publish-button','detail-notice'];
   ids.forEach(function (id) {
     dom[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = document.getElementById(id);
   });
@@ -277,6 +279,23 @@ button:disabled{opacity:.5;cursor:not-allowed}
     dom.draftHint.textContent = config.sources
       ? 'This mode needs ' + config.sources + ' library reference image' + (config.sources === 1 ? '' : 's') + '.'
       : 'This mode runs from the prompt alone.';
+  }
+
+  function renderAuto() {
+    var auto = state.auto;
+    if (!auto || !auto.enabled) {
+      dom.autoStatus.textContent = 'Auto-process: off';
+      dom.autoStatus.style.color = '';
+      return;
+    }
+    var text = 'Auto-process: on (' + auto.interval + 's)';
+    if (auto.trusted && auto.trusted.length) {
+      text += ' - ' + auto.trusted.map(function (login) { return '@' + login; }).join(', ');
+    }
+    if (auto.lastError) text += ' - paused: ' + auto.lastError;
+    else if (auto.lastJob) text += ' - last: ' + auto.lastJob.id;
+    dom.autoStatus.textContent = text;
+    dom.autoStatus.style.color = auto.lastError ? 'var(--warn)' : 'var(--muted)';
   }
 
   function renderJobs() {
@@ -463,6 +482,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
       state.modes = data.modes || {};
       state.images = data.images || [];
       state.requests = data.requests || [];
+      state.auto = data.auto || null;
+      renderAuto();
       renderModeOptions();
       if (!dom.mode.value) dom.mode.value = 'image';
       renderSourceFields();
