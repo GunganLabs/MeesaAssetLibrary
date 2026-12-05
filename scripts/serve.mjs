@@ -127,6 +127,22 @@ async function handleRequest(request, response, root) {
     return;
   }
 
+  // The admin console is a separate server on port 4310. Never serve its files
+  // (including admin/.env.local) from the public static site; send the browser
+  // to the live console instead.
+  if (segments[0] === 'admin') {
+    const adminPort = process.env.ADMIN_PORT || '4310';
+    const target = pathname === '/admin/generate' || pathname === '/admin/generate.html'
+      ? '/generate'
+      : '/';
+    response.writeHead(302, {
+      Location: 'http://127.0.0.1:' + adminPort + target + url.search,
+      'Cache-Control': 'no-store',
+    });
+    response.end();
+    return;
+  }
+
   let filePath = path.join(root, ...segments);
   if (!isInside(root, filePath)) {
     sendText(response, 403, 'Forbidden\n', request.method === 'HEAD');
