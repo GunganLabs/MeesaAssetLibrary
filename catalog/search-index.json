@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T19:41:09.288Z",
+  "generated": "2026-12-05T19:59:51.749Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -223,6 +223,86 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000035",
+      "kind": "image",
+      "role": "concept",
+      "title": "A green amazon parrot, on a wood perch, black...",
+      "summary": "Generated from the prompt: \"a green amazon parrot, on a wood perch, black background.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/a-green-amazon-parrot-on-a-wood-perch",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "green",
+        "amazon",
+        "parrot",
+        "wood",
+        "perch",
+        "black",
+        "background"
+      ],
+      "prompt": "a green amazon parrot, on a wood perch, black background.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000035-a-green-amazon-parrot-on-a-wood-perch-bl/src/adm-mxau6a4c-3161.png",
+      "mime": "image/png",
+      "bytes": 1400499,
+      "sha256": null,
+      "dir": "assets/image/concept/000035-a-green-amazon-parrot-on-a-wood-perch-bl",
+      "added": "2026-12-05",
+      "text": "A green amazon parrot, on a wood perch, black. Generated from the prompt: \"a green amazon parrot, on a wood perch, black background.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/a-green-amazon-parrot-on-a-wood-perch, use:concept-art, format:png, engine:any. green, amazon, parrot, wood, perch, black, background. a green amazon parrot, on a wood perch, black background",
+      "tokens": [
+        "green",
+        "amazon",
+        "parrot",
+        "on",
+        "wood",
+        "perch",
+        "black",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "background",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 4,
+        "clipText": 5,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -352,8 +432,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 4,
-        "clipText": 5,
+        "clipImage": 6,
+        "clipText": 7,
         "clapAudio": null,
         "clapText": null
       }
@@ -470,7 +550,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 6,
+        "clipText": 8,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -509,6 +589,9 @@
     "age": [
       "IMG-CONCEPT-000031"
     ],
+    "amazon": [
+      "IMG-CONCEPT-000035"
+    ],
     "an": [
       "IMG-CONCEPT-000031"
     ],
@@ -523,6 +606,7 @@
     "any": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -532,11 +616,13 @@
     "art": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "as": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "at": [
@@ -545,17 +631,20 @@
     "avoid": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "background": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "black": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "blade": [
@@ -586,6 +675,7 @@
     "clean": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "cleanly": [
@@ -601,11 +691,13 @@
       "SND-SFX-000032"
     ],
     "composition": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "concept": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "crafting": [
@@ -617,7 +709,8 @@
     ],
     "cutout": [
       "IMG-CONCEPT-000031",
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "dark": [
       "IMG-CONCEPT-000031"
@@ -652,6 +745,7 @@
     "engine": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -660,7 +754,8 @@
       "MDL-PROP-000033"
     ],
     "exact": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -676,6 +771,7 @@
     ],
     "first": [
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "SND-SFX-000032"
     ],
     "five": [
@@ -702,11 +798,13 @@
     "format": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "from": [
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "gallery": [
@@ -721,10 +819,14 @@
     ],
     "generated": [
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "geometry": [
       "MDL-PROP-000033"
+    ],
+    "green": [
+      "IMG-CONCEPT-000035"
     ],
     "grip": [
       "IMG-CONCEPT-000031",
@@ -745,7 +847,8 @@
       "MDL-PROP-000033"
     ],
     "illustration": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "image": [
       "MDL-PROP-000033"
@@ -770,6 +873,7 @@
     ],
     "is": [
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033"
     ],
     "isolated": [
@@ -787,7 +891,8 @@
     ],
     "key": [
       "IMG-CONCEPT-000031",
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "leather": [
       "SND-SFX-000032"
@@ -853,6 +958,7 @@
     "on": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "SND-SFX-000032"
     ],
     "onto": [
@@ -861,6 +967,7 @@
     "or": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -874,12 +981,19 @@
     "palette": [
       "IMG-CONCEPT-000031"
     ],
+    "parrot": [
+      "IMG-CONCEPT-000035"
+    ],
     "pass": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "patina": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "perch": [
+      "IMG-CONCEPT-000035"
     ],
     "perspective": [
       "SND-SFX-000032"
@@ -895,7 +1009,8 @@
     ],
     "png": [
       "IMG-CONCEPT-000031",
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "polished": [
       "IMG-CONCEPT-000031",
@@ -906,7 +1021,8 @@
       "MDL-PROP-000033"
     ],
     "prompt": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "prop": [
       "MDL-PROP-000033"
@@ -937,10 +1053,12 @@
       "MDL-PROP-000033"
     ],
     "request": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "required": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "resonant": [
       "SND-SFX-000032"
@@ -993,7 +1111,8 @@
       "SND-SFX-000032"
     ],
     "specific": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "splat": [
       "MDL-PROP-000033"
@@ -1011,6 +1130,7 @@
     "style": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1020,6 +1140,7 @@
     "subject": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1041,6 +1162,7 @@
     "the": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1079,6 +1201,7 @@
     "use": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1112,7 +1235,8 @@
     ],
     "when": [
       "IMG-CONCEPT-000031",
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "where": [
       "MDL-PROP-000033"
@@ -1123,7 +1247,8 @@
       "SND-SFX-000032"
     ],
     "wood": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "IMG-CONCEPT-000035"
     ],
     "you": [
       "IMG-CONCEPT-000031",
@@ -1136,6 +1261,13 @@
     ]
   },
   "concepts": [
+    {
+      "id": "a-green-amazon-parrot-on-a-wood-perch",
+      "label": "a-green-amazon-parrot-on-a-wood-perch",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
     {
       "id": "a-medieval-platemail-armor-set-on-a-wood",
       "label": "a-medieval-platemail-armor-set-on-a-wood",
@@ -5617,8 +5749,8 @@
     }
   ],
   "stats": {
-    "assets": 4,
+    "assets": 5,
     "families": 1,
-    "concepts": 449
+    "concepts": 450
   }
 }

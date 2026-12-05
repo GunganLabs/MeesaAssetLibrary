@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000035",
+  "kind": "image",
+  "role": "concept",
+  "title": "A green amazon parrot, on a wood perch, black...",
+  "summary": "Generated from the prompt: \"a green amazon parrot, on a wood perch, black background.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-green-amazon-parrot-on-a-wood-perch",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "green",
+    "amazon",
+    "parrot",
+    "wood",
+    "perch",
+    "black",
+    "background"
+  ],
+  "prompt": "a green amazon parrot, on a wood perch, black background.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxau6a4c-3161.png",
+      "bytes": 1400499,
+      "mime": "image/png",
+      "sha256": "3d4572cd51376e01127421dd570e609b2966190119ae29c7e89432999259fafb"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXAU6A4C-3161; mode image; workflow sdxl; sources none."
+}

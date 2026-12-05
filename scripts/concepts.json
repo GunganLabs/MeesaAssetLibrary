@@ -1,5 +1,12 @@
 [
   {
+    "id": "a-green-amazon-parrot-on-a-wood-perch",
+    "label": "a-green-amazon-parrot-on-a-wood-perch",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "a-medieval-platemail-armor-set-on-a-wood",
     "label": "a-medieval-platemail-armor-set-on-a-wood",
     "synonyms": [],
