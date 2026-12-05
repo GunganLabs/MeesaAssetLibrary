@@ -49,7 +49,8 @@
   "relations": {
     "parent": null,
     "variants": [
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "MDL-PROP-000039"
     ],
     "collections": []
   },

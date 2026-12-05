@@ -5,3 +5,4 @@ Generated from the prompt: "A medieval platemail armor set on a wood stand, blac
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Generation job ADM-MXATEG1K-FA3C; mode image; workflow sdxl; sources none.
 Edited image: `IMG-CONCEPT-000037`.
+3D splat: `MDL-PROP-000039`.

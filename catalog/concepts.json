@@ -2,6 +2,13 @@
   "version": 1,
   "concepts": [
     {
+      "id": "a-full-set-of-platemail-armor-set-on",
+      "label": "a-full-set-of-platemail-armor-set-on",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "a-green-amazon-parrot-on-a-wood-perch",
       "label": "a-green-amazon-parrot-on-a-wood-perch",
       "synonyms": [],

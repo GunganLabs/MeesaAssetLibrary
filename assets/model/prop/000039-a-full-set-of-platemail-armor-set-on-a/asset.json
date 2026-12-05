@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000039",
+  "kind": "model",
+  "role": "prop",
+  "title": "A full set of platemail armor set on a...",
+  "summary": "Generated from the prompt: \"a full set of platemail armor set on a wood stand, black background.\". Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "set",
+    "platemail",
+    "armor",
+    "wood",
+    "stand",
+    "black",
+    "background"
+  ],
+  "prompt": "a full set of platemail armor set on a wood stand, black background.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/anon-mxaxozuh-6d8d.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "979b20675235c6df66ef2cd0f6caca8e973974ad41e5d6664f4aa74df816165c"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000034",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ANON-MXAXOZUH-6D8D; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000034."
+}

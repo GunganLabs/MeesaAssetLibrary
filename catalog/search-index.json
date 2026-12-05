@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T21:31:05.967Z",
+  "generated": "2026-12-05T21:49:19.329Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -601,6 +601,97 @@
       }
     },
     {
+      "id": "MDL-PROP-000039",
+      "kind": "model",
+      "role": "prop",
+      "title": "A full set of platemail armor set on a...",
+      "summary": "Generated from the prompt: \"a full set of platemail armor set on a wood stand, black background.\". Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+      "tags": [
+        "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+        "use:reference",
+        "format:ply",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "set",
+        "platemail",
+        "armor",
+        "wood",
+        "stand",
+        "black",
+        "background"
+      ],
+      "prompt": "a full set of platemail armor set on a wood stand, black background.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/model/prop/000039-a-full-set-of-platemail-armor-set-on-a/src/anon-mxaxozuh-6d8d.ply",
+      "mime": "application/octet-stream",
+      "bytes": 4456863,
+      "sha256": null,
+      "dir": "assets/model/prop/000039-a-full-set-of-platemail-armor-set-on-a",
+      "added": "2026-12-05",
+      "text": "A full set of platemail armor set on a. Generated from the prompt: \"a full set of platemail armor set on a wood stand, black background.\". Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry. subject:request/a-medieval-platemail-armor-set-on-a-wood, use:reference, format:ply, engine:any. full, set, platemail, armor, wood, stand, black, background. a full set of platemail armor set on a wood stand, black background",
+      "tokens": [
+        "full",
+        "set",
+        "of",
+        "platemail",
+        "armor",
+        "on",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "wood",
+        "stand",
+        "black",
+        "background",
+        "use",
+        "in",
+        "gallery",
+        "splat",
+        "viewer",
+        "or",
+        "as",
+        "3d",
+        "reference",
+        "it",
+        "is",
+        "gaussian",
+        "not",
+        "textured",
+        "rigged",
+        "mesh",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "clean",
+        "topology",
+        "uvs",
+        "animation",
+        "ready",
+        "geometry",
+        "subject",
+        "request",
+        "medieval",
+        "format",
+        "ply",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 12,
+        "clipText": 13,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "SND-SFX-000032",
       "kind": "audio",
       "role": "sfx",
@@ -712,7 +803,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 12,
+        "clipText": 14,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -803,8 +894,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 13,
-        "clipText": 14,
+        "clipImage": 15,
+        "clipText": 16,
         "clapAudio": null,
         "clapText": null
       }
@@ -824,7 +915,8 @@
       "IMG-CONCEPT-000031"
     ],
     "3d": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "4k": [
       "IMG-CONCEPT-000034"
@@ -857,7 +949,8 @@
       "SND-SFX-000032"
     ],
     "animation": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "any": [
       "IMG-CONCEPT-000031",
@@ -866,12 +959,14 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
     "armor": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "art": [
@@ -889,6 +984,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "at": [
@@ -904,6 +1000,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -915,14 +1012,16 @@
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "black": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "blade": [
       "IMG-CONCEPT-000031",
@@ -964,6 +1063,7 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "cleanly": [
@@ -1047,6 +1147,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1112,6 +1213,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1121,17 +1223,23 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
+    "full": [
+      "MDL-PROP-000039"
+    ],
     "gallery": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "game": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
     "gaussian": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "generated": [
       "IMG-CONCEPT-000034",
@@ -1139,10 +1247,12 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "geometry": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "green": [
       "IMG-CONCEPT-000035"
@@ -1185,6 +1295,7 @@
     ],
     "in": [
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032"
     ],
     "intricate": [
@@ -1200,7 +1311,8 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "isolated": [
       "IMG-CONCEPT-000031"
@@ -1208,6 +1320,7 @@
     "it": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032"
     ],
     "item": [
@@ -1247,6 +1360,7 @@
     "medieval": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "melee": [
@@ -1256,7 +1370,8 @@
       "IMG-CONCEPT-000031"
     ],
     "mesh": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "metal": [
       "SND-SFX-000032"
@@ -1295,17 +1410,20 @@
     "need": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "no": [
       "SND-SFX-000032"
     ],
     "not": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "of": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1314,6 +1432,7 @@
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1326,6 +1445,7 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1380,10 +1500,12 @@
     "platemail": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "ply": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "png": [
       "IMG-CONCEPT-000031",
@@ -1411,6 +1533,7 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "prop": [
@@ -1427,7 +1550,8 @@
       "SND-SFX-000032"
     ],
     "ready": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "realistic": [
       "IMG-CONCEPT-000031",
@@ -1440,6 +1564,7 @@
     ],
     "reference": [
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "request": [
@@ -1447,6 +1572,7 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "requested": [
@@ -1459,6 +1585,9 @@
     ],
     "resonant": [
       "SND-SFX-000032"
+    ],
+    "rigged": [
+      "MDL-PROP-000039"
     ],
     "rim": [
       "IMG-CONCEPT-000031",
@@ -1479,6 +1608,7 @@
     "set": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "sfx": [
@@ -1528,10 +1658,12 @@
       "IMG-CONCEPT-000036"
     ],
     "splat": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "stand": [
-      "IMG-CONCEPT-000034"
+      "IMG-CONCEPT-000034",
+      "MDL-PROP-000039"
     ],
     "steel": [
       "IMG-CONCEPT-000031",
@@ -1558,6 +1690,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1575,7 +1708,8 @@
       "VID-CAPTURE-000038"
     ],
     "textured": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -1584,6 +1718,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1597,7 +1732,8 @@
       "VID-CAPTURE-000038"
     ],
     "topology": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "trailer": [
       "IMG-CONCEPT-000031",
@@ -1636,11 +1772,13 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
     "uvs": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "variant": [
       "IMG-CONCEPT-000037"
@@ -1654,7 +1792,8 @@
       "VID-CAPTURE-000038"
     ],
     "viewer": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "voice": [
       "SND-SFX-000032"
@@ -1677,6 +1816,7 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "where": [
@@ -1695,11 +1835,13 @@
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000037",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "you": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ]
   },
@@ -1709,6 +1851,13 @@
     ]
   },
   "concepts": [
+    {
+      "id": "a-full-set-of-platemail-armor-set-on",
+      "label": "a-full-set-of-platemail-armor-set-on",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
     {
       "id": "a-green-amazon-parrot-on-a-wood-perch",
       "label": "a-green-amazon-parrot-on-a-wood-perch",
@@ -6218,8 +6367,8 @@
     }
   ],
   "stats": {
-    "assets": 8,
+    "assets": 9,
     "families": 1,
-    "concepts": 453
+    "concepts": 454
   }
 }
