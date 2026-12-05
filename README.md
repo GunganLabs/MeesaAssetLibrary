@@ -51,7 +51,8 @@ workflow, ingests the result as a normal bundle, and auto-publishes contributor
 and local anonymous jobs. Admin drafts use the explicit Publish button. With
 `AUTO_PROCESS=1`, the console also polls `origin main` and processes trusted
 contributor jobs automatically, so no admin click is needed while the machine
-and ComfyUI are running.
+and ComfyUI are running. On any curated image in the gallery, **Use Image 2
+Image** opens the generator in image-edit mode with that image selected.
 
 On the machine running the console, `http://127.0.0.1:4173/generate/` also
 offers a no-token local anonymous test mode. Those jobs appear in the admin
