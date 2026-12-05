@@ -143,9 +143,11 @@ on it for a deadline.
 ## Windows launcher
 
 `StartMeesaAssetServices.bat` in the repository root closes anything listening
-on 8188 (ComfyUI) and 4310 (this console), then starts ComfyUI and the console
-in separate windows. It reads `admin/.env.local`, so set `ADMIN_TOKEN` there.
-The console opens at `http://127.0.0.1:4310/generate`.
+on 8188 (ComfyUI), 4310 (this console) and 4173 (the local static site), then
+starts ComfyUI, the console and `npm run serve` in separate windows. It reads
+`admin/.env.local`, so set `ADMIN_TOKEN` there. The console opens at
+`http://127.0.0.1:4310/generate`; the local gallery is at
+`http://127.0.0.1:4173/gallery/`.
 
 ## API
 

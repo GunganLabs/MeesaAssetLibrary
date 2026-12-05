@@ -81,8 +81,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
   </div>
   <nav>
     <a href="/">Pack console</a>
-    <a href="/queue/">Public queue</a>
-    <a href="/gallery/">Gallery</a>
+    <a href="http://127.0.0.1:4173/queue/">Public queue</a>
+    <a href="http://127.0.0.1:4173/gallery/">Gallery</a>
   </nav>
   <form id="token-form" class="token-form" hidden>
     <div>
@@ -336,7 +336,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     var assets = (job.status && Array.isArray(job.status.assets)) ? job.status.assets : [];
     assets.forEach(function (id) {
       var link = document.createElement('a');
-      link.href = '/gallery/#asset=' + encodeURIComponent(id);
+      link.href = 'http://127.0.0.1:4173/gallery/#asset=' + encodeURIComponent(id);
       link.textContent = id;
       dom.detailAssets.appendChild(link);
     });

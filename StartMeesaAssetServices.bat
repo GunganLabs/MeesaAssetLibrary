@@ -7,9 +7,10 @@ set "COMFY=D:\ComfyUIPortable"
 set "COMFY_LAUNCHER=%COMFY%\run_nvidia_gpu.bat"
 
 echo.
-echo Stopping listeners on 8188 (ComfyUI) and 4310 (admin console)...
+echo Stopping listeners on 8188 (ComfyUI), 4310 (admin console) and 4173 (local site)...
 call :killport 8188
 call :killport 4310
+call :killport 4173
 ping -n 2 127.0.0.1 >nul
 
 if not exist "%COMFY_LAUNCHER%" (
@@ -33,6 +34,10 @@ rem Do not inherit an old token; the console reads admin\.env.local.
 set "ADMIN_TOKEN="
 start "Meesa Admin" /D "%REPO%" cmd /k "npm run admin"
 
+echo Starting local static site...
+cd /d "%REPO%"
+start "Meesa Site" cmd /k "npm run serve"
+
 echo Waiting for ComfyUI on port 8188...
 for /l %%I in (1,1,90) do (
   netstat -ano | findstr /R /C:":8188 .*LISTENING" >nul 2>&1 && goto :comfy_ready
@@ -48,7 +53,8 @@ ping -n 3 127.0.0.1 >nul
 start "" "http://127.0.0.1:4310/generate"
 echo.
 echo Done. Enter the ADMIN_TOKEN from admin\.env.local on the page.
-echo Close the ComfyUI and Meesa Admin windows to stop the services.
+echo Local gallery: http://127.0.0.1:4173/gallery/
+echo Close the ComfyUI, Meesa Admin and Meesa Site windows to stop the services.
 exit /b 0
 
 :killport

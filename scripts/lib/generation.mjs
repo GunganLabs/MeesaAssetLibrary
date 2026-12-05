@@ -494,6 +494,7 @@ export async function generateJob(rawJob, opts = {}) {
   const config = GENERATION_MODES[job.mode];
   const comfyUrl = opts.comfyUrl || process.env.COMFYUI_URL || "http://127.0.0.1:8188";
   const comfyRoot = path.resolve(opts.comfyRoot || process.env.COMFYUI_ROOT || "D:\\ComfyUIPortable\\ComfyUI");
+  const python = opts.python || process.env.PYTHON || "D:\\ComfyUIPortable\\python_embeded\\python.exe";
   const workDir = path.resolve(opts.workDir || path.join(os.tmpdir(), "opencode", `mesa-generation-${job.id}-${Date.now()}`));
   const seed = Number.isFinite(Number(opts.seed)) ? Math.trunc(Number(opts.seed)) : 100000 + Math.floor(Math.random() * 900000);
   const emit = (stage, message) => {
@@ -502,6 +503,15 @@ export async function generateJob(rawJob, opts = {}) {
         opts.onProgress({ stage, message });
       } catch { /* progress callbacks must not break generation */ }
     }
+  };
+  const runStage = async (name, command, args) => {
+    emit(name, `running ${path.basename(command)}`);
+    await run(command, args, {
+      cwd: repo,
+      onLine(line) {
+        if (line.trim()) emit(name, line.trim());
+      },
+    });
   };
   const slug = slugify(job.id.toLowerCase());
   const promptSlug = slugify(job.prompt.split(/\s+/).slice(0, 8).join(" "));
@@ -623,6 +633,15 @@ export async function generateJob(rawJob, opts = {}) {
     } catch {
       // A concept is a search aid, not a generation requirement.
     }
+
+    stage = "embed";
+    await runStage("embed", python, [path.join(repo, "scripts", "embed.py"), "--root", repo]);
+    stage = "index";
+    await runStage("index", process.execPath, [path.join(repo, "scripts", "build-search-index.mjs"), "--root", repo]);
+    stage = "gallery";
+    await runStage("gallery", process.execPath, [path.join(repo, "scripts", "build-gallery.mjs"), "--root", repo]);
+    stage = "check";
+    await runStage("check", process.execPath, [path.join(repo, "scripts", "check-library.mjs"), "--root", repo]);
 
     const status = writeGenerationStatus(repo, job.id, {
       status: "fulfilled",
