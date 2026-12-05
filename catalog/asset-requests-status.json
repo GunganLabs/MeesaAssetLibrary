@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T17:49:49.150Z",
+  "updated": "2026-12-05T23:04:14.955Z",
   "requests": {
     "3d-img-concept-000031": {
       "status": "fulfilled",
@@ -9,6 +9,13 @@
       ],
       "at": "2026-12-01T17:49:49.150Z",
       "prototype": true
+    },
+    "3d-img-concept-000037": {
+      "status": "rejected",
+      "assets": [],
+      "at": "2026-12-05T23:04:14.955Z",
+      "prototype": true,
+      "reason": "no"
     }
   }
 }

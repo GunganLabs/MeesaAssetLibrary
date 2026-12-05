@@ -753,9 +753,18 @@ function createRuntime(config) {
     const assets = Array.isArray(entry.assets)
       ? entry.assets.map((value) => String(value))
       : request.assets;
+    const status = persistedStatus(entry.status);
+    const statusAt = Date.parse(entry.at);
+    const lastAt = Date.parse(request.last);
+    const reRequested =
+      (status === 'rejected' || status === 'failed') &&
+      Number.isFinite(statusAt) &&
+      Number.isFinite(lastAt) &&
+      lastAt > statusAt;
     return {
       ...request,
-      status: persistedStatus(entry.status),
+      status: reRequested ? 'open' : status,
+      reRequested,
       assets,
     };
   }

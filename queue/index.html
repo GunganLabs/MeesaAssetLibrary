@@ -1107,6 +1107,7 @@ pre.line{
       return {
         query: entry.query,
         status: entry.status,
+        reRequested: entry.last ? reRequestedAfter(entry.status, entry.last.time) : false,
         requests: entry.requests,
         requesters: Array.from(entry.requesters.values()).sort(function (a, b) {
           return a.login.toLowerCase().localeCompare(b.login.toLowerCase());
@@ -1181,6 +1182,7 @@ pre.line{
         sourceAsset: job.sourceAsset,
         key: job.key,
         status: job.status,
+        reRequested: job.last ? reRequestedAfter(job.status, job.last.time) : false,
         requests: job.requests,
         requesters: Array.from(job.requesters.values()).sort(function (a, b) {
           return a.login.toLowerCase().localeCompare(b.login.toLowerCase());
@@ -1337,6 +1339,7 @@ pre.line{
   function jobStatusBadge(job) {
     var entry = job.status && typeof job.status === 'object' ? job.status : null;
     var key = entry && typeof entry.status === 'string' ? entry.status.trim().toLowerCase() : '';
+    if (job.reRequested) key = 'open';
     var wrap = document.createElement('span');
 
     if (key === 'fulfilled') {
@@ -1425,6 +1428,7 @@ pre.line{
   function statusBadge(topic) {
     var entry = topic.status && typeof topic.status === 'object' ? topic.status : null;
     var key = entry && typeof entry.status === 'string' ? entry.status.trim().toLowerCase() : '';
+    if (topic.reRequested) key = 'open';
     var reason = entry && typeof entry.reason === 'string' ? entry.reason.trim() : '';
 
     if (key === 'fulfilled') {
@@ -1639,6 +1643,27 @@ pre.line{
       .toLowerCase();
   }
 
+  function retryableStatus(entry) {
+    if (!entry || typeof entry !== 'object') return false;
+    var status = String(entry.status || '').trim().toLowerCase();
+    return status === 'rejected' || status === 'failed';
+  }
+
+  function rejectionCoversRecord(record, entry) {
+    if (!retryableStatus(entry)) return false;
+    var recordTime = Date.parse(record.requested_at);
+    var statusTime = Date.parse(entry.at);
+    if (!isFinite(recordTime) || !isFinite(statusTime)) return true;
+    return recordTime <= statusTime;
+  }
+
+  function reRequestedAfter(entry, lastTime) {
+    if (!retryableStatus(entry)) return false;
+    var statusTime = Date.parse(entry.at);
+    if (!isFinite(statusTime) || !isFinite(lastTime)) return false;
+    return lastTime > statusTime;
+  }
+
   function validateQuery(query, note) {
     if (!query) {
       throw new Error('Enter a query to request.');
@@ -1705,6 +1730,7 @@ pre.line{
   }
 
   async function appendRequest(query, note) {
+    await loadStatus();
     var attempt = 0;
     while (true) {
       var current = await readQueueFile();
@@ -1799,8 +1825,12 @@ pre.line{
         if (recordUser !== wantedUser) continue;
         if (jobSource) {
           var recordSource = typeof record.source_asset === 'string' ? record.source_asset.trim().toUpperCase() : '';
-          if (record.type === '3d' && recordSource === jobSource) return record;
+          if (record.type === '3d' && recordSource === jobSource) {
+            if (rejectionCoversRecord(record, state.status['3d-' + jobSource.toLowerCase()])) continue;
+            return record;
+          }
         } else if (recordQuery === query) {
+          if (rejectionCoversRecord(record, state.status[recordQuery])) continue;
           return record;
         }
       } catch (error) {

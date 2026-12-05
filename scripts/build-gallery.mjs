@@ -1202,6 +1202,7 @@ audio{width:100%}
       <div class="v-cart-row">
         <button type="button" class="button" id="v-cart">Add to cart</button>
         <button type="button" class="button subtle" id="v-splat" hidden>Queue 3D splat</button>
+        <button type="button" class="button subtle" id="v-img2img" hidden>Use Image 2 Image</button>
       </div>
       <p class="muted" id="v-splat-hint" style="font-size:.78rem;margin:.45rem 0 0" hidden>Records an image-to-3D request for the admin console; it does not generate immediately.</p>
       <h3 id="v-similar-heading" hidden>More like this</h3>
@@ -1383,6 +1384,7 @@ const ASSETS = ${data};
   var vCart = document.getElementById('v-cart');
   var vSplat = document.getElementById('v-splat');
   var vSplatHint = document.getElementById('v-splat-hint');
+  var vImg2Img = document.getElementById('v-img2img');
   var vSimilarHeading = document.getElementById('v-similar-heading');
   var vSimilar = document.getElementById('v-similar');
   var cartPanel = document.getElementById('cart-panel');
@@ -2418,6 +2420,10 @@ const ASSETS = ${data};
     vSplat.title = 'Queue a TripoSplat reconstruction of this image';
     vSplat.onclick = canSplat ? function () { queueSplat(asset); } : null;
 
+    vImg2Img.hidden = !canSplat;
+    vImg2Img.title = 'Open the generator with this image as the image-edit reference';
+    vImg2Img.onclick = canSplat ? function () { imageToImage(asset); } : null;
+
     vPos.textContent = (viewerIndex + 1) + ' / ' + viewerList.length;
     vPrev.disabled = viewerList.length < 2;
     vNext.disabled = viewerList.length < 2;
@@ -2445,6 +2451,10 @@ const ASSETS = ${data};
     var topic = splatTopic(asset);
     window.location.href = '../queue/?job=3d&source=' + encodeURIComponent(asset.id) +
       '&q=' + encodeURIComponent(topic);
+  }
+
+  function imageToImage(asset) {
+    window.location.href = '../generate/?mode=image-edit&source=' + encodeURIComponent(asset.id);
   }
 
   function fillVariants(asset) {    clear(vVariantStrip);

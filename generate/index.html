@@ -342,6 +342,18 @@ button:disabled{opacity:.5;cursor:not-allowed}
     renderSources();
   }
 
+  function applySourcePrefill(sourceId) {
+    if (!sourceId) return;
+    var select = dom.sourceSlots.querySelector('select');
+    if (!select) return;
+    for (var i = 0; i < select.options.length; i += 1) {
+      if (select.options[i].value === sourceId) {
+        select.value = sourceId;
+        return;
+      }
+    }
+  }
+
   function nextId(text) {
     var max = 0;
     String(text || '').split(/\r?\n/).forEach(function (line) {
@@ -622,11 +634,17 @@ button:disabled{opacity:.5;cursor:not-allowed}
   }
 
   function boot() {
+    var params = new URLSearchParams(location.search);
+    var initialMode = String(params.get('mode') || '').toLowerCase();
     renderModes();
+    if (initialMode && MODES[initialMode]) dom.mode.value = initialMode;
     renderSources();
     if (LOCAL) dom.anonLocal.hidden = false;
     updateSubmit();
-    loadCatalog().then(loadJobs);
+    loadCatalog().then(function () {
+      applySourcePrefill(params.get('source'));
+      loadJobs();
+    });
     var saved = sessionStorage.getItem(SESSION_KEY);
     if (saved) {
       dom.token.value = saved;
