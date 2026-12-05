@@ -554,7 +554,7 @@ One JSON object per line, newline-terminated, with keys in this order:
 | `note` | string | optional; max 280 characters |
 | `requested_at` | string | required; ISO 8601 timestamp |
 | `requested_by` | string | required; GitHub login, or `admin` for an admin draft |
-| `source` | string | required; `create-page` or `admin` |
+| `source` | string | required; `create-page`, `admin` or `anonymous-local` |
 
 ```json
 {"id":"GEN-000001","mode":"sfx","prompt":"a heavy wooden door creaking open slowly, dry, close perspective","sources":[],"settings":{"seconds":3},"requested_at":"2026-12-05T19:21:49.611Z","requested_by":"octocat","source":"create-page"}

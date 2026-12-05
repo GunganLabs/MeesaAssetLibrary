@@ -1362,6 +1362,50 @@ function createRuntime(config) {
       return;
     }
 
+    if (pathname === '/api/anonymous-generation') {
+      const origin = String(request.headers.origin || '');
+      const allowedOrigin = /^http:\/\/(127\.0\.0\.1|localhost):4173$/.test(origin) ? origin : '';
+      const allowAnyLocal = !origin;
+      const cors = {
+        ...(allowedOrigin ? { 'access-control-allow-origin': allowedOrigin } : {}),
+        'access-control-allow-headers': 'content-type',
+        'access-control-allow-methods': 'POST, OPTIONS',
+        vary: 'Origin',
+      };
+      if (method === 'OPTIONS') {
+        response.writeHead(204, cors);
+        response.end();
+        return;
+      }
+      if (!allowedOrigin && !allowAnyLocal) {
+        sendJson(response, 403, { error: 'Anonymous local submissions are only accepted from the local site.', code: 'ANON_LOCAL_ONLY' }, cors);
+        return;
+      }
+      if (method !== 'POST') {
+        sendJson(response, 405, { error: 'Method not allowed.', code: 'METHOD_NOT_ALLOWED' }, { ...cors, allow: 'POST, OPTIONS' });
+        return;
+      }
+      const body = await readJsonBody(request);
+      const generation = await requireGeneration();
+      const id = 'ANON-' + Date.now().toString(36).toUpperCase() + '-' + randomUUID().slice(0, 4).toUpperCase();
+      let job;
+      try {
+        job = generation.normalizeGenerationJob({
+          ...body,
+          id,
+          requested_at: new Date().toISOString(),
+          requested_by: 'anonymous',
+          source: 'anonymous-local',
+        });
+      } catch (error) {
+        sendJson(response, 400, { error: safeMessage(error), code: 'BAD_ANONYMOUS_JOB' }, cors);
+        return;
+      }
+      generation.appendGenerationRequest(config.root, job);
+      sendJson(response, 200, { ok: true, id: job.id }, cors);
+      return;
+    }
+
     if (pathname.startsWith('/api/')) {
       if (!isAuthorized(request)) {
         sendJson(

@@ -49,6 +49,11 @@ runs the matching ComfyUI workflow, ingests the result as a normal bundle, and
 for contributor jobs auto-publishes it. Admin drafts use the explicit Publish
 button.
 
+On the machine running the console, `http://127.0.0.1:4173/generate/` also
+offers a no-token local anonymous test mode. Those jobs appear in the admin
+console as `anonymous-local` and require manual Publish. Public anonymous
+submissions need a hosted queue; GitHub Pages cannot store them by itself.
+
 ## Asset requests
 
 The request queue at

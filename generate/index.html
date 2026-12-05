@@ -94,6 +94,9 @@ button:disabled{opacity:.5;cursor:not-allowed}
       <p class="muted small">The token stays in this tab's sessionStorage and is sent only to api.github.com. It needs Contents: Read and write on MeesaAssetLibrary.</p>
     </div>
     <div id="auth-status" class="notice" hidden></div>
+    <div id="anon-local" class="notice info" hidden>
+      <strong>Local anonymous test mode.</strong> No GitHub token is needed on this machine. The job goes to the local admin console and requires manual Publish. Public anonymous submissions need a hosted queue.
+    </div>
   </section>
 
   <section class="panel">
@@ -143,6 +146,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
   var BRANCH = 'main';
   var API = 'https://api.github.com';
   var SESSION_KEY = 'mesa.assetlibrary.queue.token';
+  var LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
   var GEN_PATH = 'catalog/generation-requests.jsonl';
   var STATUS_PATH = 'catalog/generation-status.json';
   var RETRY_LIMIT = 2;
@@ -164,7 +168,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     busy: false
   };
   var dom = {};
-  var ids = ['auth-panel','token','connect','signout','auth-status','form','mode','seconds-field','seconds','prompt','note','source-slots','form-status','submit','submit-hint','refresh','jobs'];
+  var ids = ['auth-panel','token','connect','signout','auth-status','anon-local','form','mode','seconds-field','seconds','prompt','note','source-slots','form-status','submit','submit-hint','refresh','jobs'];
   ids.forEach(function (id) {
     dom[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = document.getElementById(id);
   });
@@ -207,10 +211,13 @@ button:disabled{opacity:.5;cursor:not-allowed}
     dom.formStatus.textContent = message || '';
   }
   function updateSubmit() {
-    dom.submit.disabled = state.busy || !state.canPush;
+    var canSubmit = state.canPush || LOCAL;
+    dom.submit.disabled = state.busy || !canSubmit;
     dom.submitHint.textContent = state.canPush
       ? 'An admin approves the job before it runs.'
-      : 'Connect a collaborator token to submit.';
+      : LOCAL
+        ? 'Local anonymous test: no PAT required.'
+        : 'Connect a collaborator token to submit.';
   }
 
   async function connect() {
@@ -387,6 +394,33 @@ button:disabled{opacity:.5;cursor:not-allowed}
     }
   }
 
+  async function appendAnonymous(record) {
+    var response = await fetch('http://127.0.0.1:4310/api/anonymous-generation', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(record)
+    });
+    var data = await response.json().catch(function () { return {}; });
+    if (!response.ok) {
+      throw new Error(data.error || ('Anonymous submission failed (HTTP ' + response.status + ').'));
+    }
+    if (!data.id) throw new Error('Anonymous queue did not return a job id.');
+    return {
+      anonymous: true,
+      job: {
+        id: data.id,
+        mode: record.mode,
+        prompt: record.prompt,
+        sources: record.sources,
+        settings: record.settings,
+        note: record.note,
+        requested_at: new Date().toISOString(),
+        requested_by: 'anonymous',
+        source: 'anonymous-local'
+      }
+    };
+  }
+
   async function loadJobs() {
     try {
       var text = await fetch('../catalog/generation-requests.jsonl', { cache: 'no-store' }).then(function (response) {
@@ -503,7 +537,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
   async function onSubmit(event) {
     event.preventDefault();
     if (state.busy) return;
-    if (!state.canPush || !state.user) {
+    if (!state.canPush && !LOCAL) {
       setFormStatus('Connect a collaborator token before submitting.', 'error');
       return;
     }
@@ -521,20 +555,26 @@ button:disabled{opacity:.5;cursor:not-allowed}
     }
     state.busy = true;
     updateSubmit();
-    setFormStatus('Appending the job to the queue file...', 'info');
+    setFormStatus(state.canPush ? 'Appending the job to the queue file...' : 'Sending the job to the local anonymous queue...', 'info');
     try {
-      var result = await appendGeneration({
+      var record = {
         mode: mode,
         prompt: prompt,
         sources: sources,
         settings: config.seconds ? { seconds: Number(dom.seconds.value) || config.seconds } : {},
         note: dom.note.value.trim()
-      });
+      };
+      var result = state.canPush ? await appendGeneration(record) : await appendAnonymous(record);
       state.jobs.push(result.job);
       state.status[result.job.id] = { status: 'open', assets: [] };
       dom.prompt.value = '';
       dom.note.value = '';
-      setFormStatus('Queued ' + result.job.id + '. An admin will review it. The public file updates after Pages deploys.', 'ok');
+      setFormStatus(
+        result.anonymous
+          ? 'Queued anonymously as ' + result.job.id + '. The admin console can review it; publishing is manual.'
+          : 'Queued ' + result.job.id + '. An admin will review it. The public file updates after Pages deploys.',
+        'ok',
+      );
       renderJobs();
     } catch (error) {
       setFormStatus(error.message, 'error');
@@ -547,6 +587,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
   function boot() {
     renderModes();
     renderSources();
+    if (LOCAL) dom.anonLocal.hidden = false;
     updateSubmit();
     loadCatalog().then(loadJobs);
     var saved = sessionStorage.getItem(SESSION_KEY);

@@ -130,6 +130,11 @@ catalog automatically. The Publish button remains available to retry a failed
 auto-publish. This does not give contributors direct ComfyUI access; the admin
 still presses **Approve & generate**.
 
+Local anonymous testing: opening `http://127.0.0.1:4173/generate/` on the
+console machine enables a no-token mode. Submissions go to the local admin
+server's `anonymous-local` queue and require manual Publish. Public anonymous
+submissions need a hosted queue; a static Pages site cannot store them.
+
 Modes and API templates:
 
 | Mode | Template | Notes |

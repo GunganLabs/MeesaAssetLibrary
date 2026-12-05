@@ -172,9 +172,13 @@ Prompt jobs are a separate append-only log from one-word demand requests.
   Contributors can submit prompts there; the local admin `/generate` page uses
   `ADMIN_TOKEN` and is the only place that can run generation.
 - Contributor jobs (`source: create-page`) auto-publish after a successful
-  admin-generated run. Admin drafts (`source: admin`) remain manual until
-  Publish. Auto-publish commits the generated bundle, status and rebuilt
-  catalog; it does not give contributors access to ComfyUI.
+  admin-generated run. Admin drafts (`source: admin`) and local anonymous test
+  jobs (`source: anonymous-local`) remain manual until Publish. Auto-publish
+  commits the generated bundle, status and rebuilt catalog; it does not give
+  contributors access to ComfyUI.
+- Local anonymous mode only works on the machine running the admin console:
+  the local Generate page posts to a local-only endpoint, which appends an
+  `anonymous-local` job. Public anonymous submissions require a hosted queue.
 
 ## Asset requests
 
