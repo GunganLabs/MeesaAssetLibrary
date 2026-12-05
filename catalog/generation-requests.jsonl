@@ -1,3 +1,4 @@
 {"mode":"image","prompt":"A medieval platemail armor set on a wood stand, black background, ultra realistic 4k","sources":[],"settings":{},"id":"ADM-MXATEG1K-FA3C","requested_at":"2026-12-05T19:37:51.800Z","requested_by":"admin","source":"admin"}
 {"mode":"image","prompt":"a green amazon parrot, on a wood perch, black background.","sources":[],"settings":{},"id":"ADM-MXAU6A4C-3161","requested_at":"2026-12-05T19:59:30.492Z","requested_by":"admin","source":"admin"}
 {"id":"GEN-000001","mode":"image","prompt":"a parrot holding a peanut, black background.","sources":[],"settings":{},"note":"","requested_at":"2026-12-05T21:14:20.161Z","requested_by":"MeesaJarJar","source":"create-page"}
+{"id":"GEN-000002","mode":"image-edit","prompt":"show this same armor but made of wood","sources":["IMG-CONCEPT-000034"],"settings":{},"note":"","requested_at":"2026-12-05T21:17:05.788Z","requested_by":"MeesaJarJar","source":"create-page"}
