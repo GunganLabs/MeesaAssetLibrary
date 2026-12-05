@@ -3404,6 +3404,13 @@
     "modality": "both"
   },
   {
+    "id": "show-this-same-armor-but-made-of-wood",
+    "label": "show-this-same-armor-but-made-of-wood",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "side-view",
     "label": "side view",
     "synonyms": [

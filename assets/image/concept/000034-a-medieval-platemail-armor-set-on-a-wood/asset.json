@@ -48,7 +48,9 @@
   },
   "relations": {
     "parent": null,
-    "variants": [],
+    "variants": [
+      "IMG-CONCEPT-000037"
+    ],
     "collections": []
   },
   "notes": "Generation job ADM-MXATEG1K-FA3C; mode image; workflow sdxl; sources none."

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000037",
+  "kind": "image",
+  "role": "concept",
+  "title": "Show this same armor but made of wood",
+  "summary": "Generated from the prompt: \"show this same armor but made of wood\". Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change.",
+  "tags": [
+    "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "show",
+    "same",
+    "armor",
+    "but",
+    "made",
+    "wood"
+  ],
+  "prompt": "show this same armor but made of wood",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000002.png",
+      "bytes": 1674463,
+      "mime": "image/png",
+      "sha256": "83dc470893a1696384e89616493af1171275c6222e20dad1071970686ae45311"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Flux.2 Klein image edit",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000034",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000002; mode image-edit; workflow image-edit; sources IMG-CONCEPT-000034."
+}

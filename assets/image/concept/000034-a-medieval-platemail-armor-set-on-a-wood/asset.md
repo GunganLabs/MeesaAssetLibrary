@@ -4,3 +4,4 @@ Generated from the prompt: "A medieval platemail armor set on a wood stand, blac
 - Use for: concept-art
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Generation job ADM-MXATEG1K-FA3C; mode image; workflow sdxl; sources none.
+Edited image: `IMG-CONCEPT-000037`.
