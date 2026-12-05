@@ -535,6 +535,65 @@ present. The overlay is not a catalog: resolve `assets` against
 `catalog/index.jsonl` and `catalog/community.jsonl` before using a file, and
 never promote or retire an asset based on a status entry.
 
+## Generation requests
+
+`catalog/generation-requests.jsonl` is a public, append-only log of prompt
+generation jobs. The public `generate/` page appends collaborator jobs; the
+local admin console may append an `ADM-` job drafted by the admin. It is not a
+catalog and its lines are never ingested as assets.
+
+One JSON object per line, newline-terminated, with keys in this order:
+
+| Key | Type | Notes |
+| --- | --- | --- |
+| `id` | string | required; `GEN-000001` for contributor jobs or `ADM-...` for admin drafts |
+| `mode` | string | required; `image`, `image-edit`, `video`, `3d`, `music` or `sfx` |
+| `prompt` | string | required; the full generation prompt, max 2000 characters |
+| `sources` | string[] | required; curated catalog image IDs. Empty for text-only modes; one for `image-edit` and `3d`; two for `video` |
+| `settings` | object | optional; mode-specific settings such as `{ "seconds": 30 }` |
+| `note` | string | optional; max 280 characters |
+| `requested_at` | string | required; ISO 8601 timestamp |
+| `requested_by` | string | required; GitHub login, or `admin` for an admin draft |
+| `source` | string | required; `create-page` or `admin` |
+
+```json
+{"id":"GEN-000001","mode":"sfx","prompt":"a heavy wooden door creaking open slowly, dry, close perspective","sources":[],"settings":{"seconds":3},"requested_at":"2026-12-05T19:21:49.611Z","requested_by":"octocat","source":"create-page"}
+```
+
+`catalog/generation-status.json` is the console-written overlay, keyed by job
+ID. The queue pages only read it.
+
+```json
+{
+  "version": 1,
+  "updated": "2026-12-05T19:22:30.000Z",
+  "requests": {
+    "GEN-000001": {
+      "status": "fulfilled",
+      "mode": "sfx",
+      "workflow": "sfx",
+      "assets": ["SND-SFX-000034"],
+      "at": "2026-12-05T19:22:30.000Z"
+    }
+  }
+}
+```
+
+| Key | Type | Notes |
+| --- | --- | --- |
+| `status` | string | `open`, `generating`, `fulfilled`, `failed` or `rejected` |
+| `mode` | string | the generation mode |
+| `workflow` | string | the API template (`sdxl`, `image-edit`, `video-reference`, `image-to-3d`, `music`, `sfx`) |
+| `assets` | string[] | bundle IDs produced by a `fulfilled` job |
+| `error` / `stage` | string | failure detail and the failing stage |
+| `reason` | string | rejection reason |
+| `at` | string | ISO 8601 timestamp of the last write |
+
+Jobs are approved only by the local admin console. Do not generate from a
+queue line in a background agent, do not edit or delete job history, and do not
+use a community image as a source. The generated result is a normal bundle and
+must pass `check-library.mjs`.
+
 ## Extension rules
 
 - New tag namespace: use it immediately, then document it in

@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generate - Meesa Asset Library</title>
+<style>
+:root{
+  --bg:#0b0e14;--bg2:#11161f;--panel:#151b26;--panel2:#1b2331;--text:#e6edf3;
+  --muted:#9aa7b8;--line:#2a3444;--accent:#7cc4ff;--accent-soft:#24384d;
+  --ok:#7ee2a8;--bad:#ff9b9b;--warn:#ffd166;--chip:#1d2735;--shadow:0 12px 32px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 560px at 18% -12%,var(--panel2),transparent 70%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.muted{color:var(--muted)}
+.small{font-size:.82rem}
+header{display:flex;gap:1rem;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;padding:1rem clamp(1rem,3vw,2rem);background:var(--bg2);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand h1{margin:0;font-size:1.25rem}
+.brand p{margin:.15rem 0 0;color:var(--muted);font-size:.85rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap;font-size:.88rem}
+main{max-width:1100px;margin:0 auto;padding:1rem clamp(1rem,3vw,2rem) 3rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1rem;margin-bottom:1rem}
+.panel h2{margin:0 0 .4rem;font-size:1.1rem}
+.panel p{margin:.3rem 0}
+input,select,textarea{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:.5rem .6rem;width:100%}
+textarea{min-height:120px;resize:vertical}
+button{border:1px solid var(--line);border-radius:8px;background:var(--panel2);padding:.45rem .8rem}
+button.primary{border-color:var(--accent);background:var(--accent-soft)}
+button:disabled{opacity:.5;cursor:not-allowed}
+.field{display:flex;flex-direction:column;gap:.2rem}
+.field label{font-size:.7rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.form-grid .full{grid-column:1/-1}
+.source-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:.7rem 0}
+.source-slot{border:1px solid var(--line);border-radius:9px;padding:.5rem;background:#0f151f}
+.source-slot label{font-size:.7rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);display:block;margin-bottom:.25rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.7rem}
+.notice{border:1px solid var(--line);border-radius:9px;padding:.6rem .75rem;margin:.7rem 0;background:var(--panel2);font-size:.86rem}
+.notice.error{border-color:#7b3b3b;background:#2a1717;color:#ffc4c4}
+.notice.ok{border-color:#2e6247;background:#12251a;color:#c9f7d9}
+.notice.warn{border-color:#63511f;background:#332b12;color:#ffe6a2}
+.auth-row{display:flex;gap:.6rem;align-items:flex-end;flex-wrap:wrap}
+.auth-row .field{flex:1 1 320px}
+.badge{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:.02rem .45rem;font-size:.68rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--chip);white-space:nowrap}
+.badge.open{color:#c4d0df}
+.badge.generating{color:#ffe6a2;border-color:#63511f;background:#332b12}
+.badge.fulfilled{color:#c9f7d9;border-color:#2e6247;background:#12251a}
+.badge.failed,.badge.rejected{color:#ffc4c4;border-color:#7b3b3b;background:#2a1717}
+.jobs{display:grid;gap:.6rem}
+.job{border:1px solid var(--line);border-radius:10px;background:#0f151f;padding:.7rem}
+.job-top{display:flex;gap:.5rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.job-mode{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-weight:700}
+.job-id{font-size:.72rem;color:var(--muted)}
+.job-prompt{white-space:pre-wrap;overflow-wrap:anywhere;margin:.35rem 0;font-size:.9rem}
+.job-meta{display:flex;gap:.7rem;flex-wrap:wrap;color:var(--muted);font-size:.76rem}
+.job-sources{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.4rem}
+.job-source{display:flex;gap:.35rem;align-items:center;border:1px solid var(--line);border-radius:7px;padding:.15rem .4rem;font-size:.74rem;background:var(--panel2)}
+.job-source img{width:32px;height:32px;object-fit:cover;border-radius:4px}
+.job-assets{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.4rem}
+.job-assets a{border:1px solid var(--line);border-radius:6px;padding:.2rem .45rem;font-size:.76rem;background:var(--panel2);text-decoration:none}
+@media(max-width:700px){.form-grid{grid-template-columns:1fr}.source-slots{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Generate</h1>
+    <p>Write a prompt, pick a type, and request a generation.</p>
+  </div>
+  <nav>
+    <a href="../gallery/">Gallery</a>
+    <a href="../queue/">Requests</a>
+    <a href="../contribute/">Contribute</a>
+    <a href="https://github.com/MeesaJarJar/MeesaAssetLibrary" target="_blank" rel="noopener noreferrer">Repository</a>
+  </nav>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Contributor access</h2>
+    <p class="muted small">Generating is limited to invited collaborators. Your prompt becomes a public queue line; an admin runs it in the local ComfyUI console and publishes the result.</p>
+    <div id="auth-panel">
+      <div class="auth-row">
+        <div class="field">
+          <label for="token">Personal access token</label>
+          <input id="token" type="password" autocomplete="new-password" spellcheck="false" placeholder="github_pat_...">
+        </div>
+        <button id="connect" class="primary" type="button">Connect token</button>
+        <button id="signout" type="button" hidden>Sign out</button>
+      </div>
+      <p class="muted small">The token stays in this tab's sessionStorage and is sent only to api.github.com. It needs Contents: Read and write on MeesaAssetLibrary.</p>
+    </div>
+    <div id="auth-status" class="notice" hidden></div>
+  </section>
+
+  <section class="panel">
+    <h2>Request a generation</h2>
+    <form id="form">
+      <div class="form-grid">
+        <div class="field">
+          <label for="mode">Type</label>
+          <select id="mode"></select>
+        </div>
+        <div class="field" id="seconds-field" hidden>
+          <label for="seconds">Duration (seconds)</label>
+          <input id="seconds" type="number" min="1" max="300" step="1">
+        </div>
+        <div class="field full">
+          <label for="prompt">Prompt</label>
+          <textarea id="prompt" maxlength="2000" placeholder="Describe the asset, style, framing, mood and what to avoid"></textarea>
+        </div>
+        <div class="field full">
+          <label for="note">Note (optional)</label>
+          <input id="note" maxlength="280" placeholder="How will you use it?">
+        </div>
+      </div>
+      <div id="source-slots" class="source-slots"></div>
+      <div id="form-status" class="notice" hidden></div>
+      <div class="actions">
+        <button id="submit" class="primary" type="submit">Queue generation</button>
+        <span class="muted small" id="submit-hint">Connect a collaborator token to submit.</span>
+      </div>
+    </form>
+  </section>
+
+  <section class="panel">
+    <div class="job-top">
+      <h2>Generation queue</h2>
+      <button id="refresh" type="button">Refresh</button>
+    </div>
+    <p class="muted small">Prompt jobs are public. The admin approves and runs them; the published asset appears here when done.</p>
+    <div id="jobs" class="jobs"></div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var OWNER = 'MeesaJarJar';
+  var REPO = 'MeesaAssetLibrary';
+  var BRANCH = 'main';
+  var API = 'https://api.github.com';
+  var SESSION_KEY = 'mesa.assetlibrary.queue.token';
+  var GEN_PATH = 'catalog/generation-requests.jsonl';
+  var STATUS_PATH = 'catalog/generation-status.json';
+  var RETRY_LIMIT = 2;
+  var MODES = {
+    image: { label: 'Image (text-to-image)', sources: 0, seconds: 0 },
+    'image-edit': { label: 'Image edit (reference image)', sources: 1 },
+    video: { label: 'Video (two reference images)', sources: 2, seconds: 5 },
+    '3d': { label: '3D splat (reference image)', sources: 1 },
+    music: { label: 'Music', sources: 0, seconds: 30 },
+    sfx: { label: 'Sound effect', sources: 0, seconds: 3 }
+  };
+  var state = {
+    token: '',
+    user: null,
+    canPush: false,
+    catalog: [],
+    jobs: [],
+    status: {},
+    busy: false
+  };
+  var dom = {};
+  var ids = ['auth-panel','token','connect','signout','auth-status','form','mode','seconds-field','seconds','prompt','note','source-slots','form-status','submit','submit-hint','refresh','jobs'];
+  ids.forEach(function (id) {
+    dom[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = document.getElementById(id);
+  });
+
+  function apiHeaders(token) {
+    return {
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      Authorization: 'Bearer ' + token
+    };
+  }
+  function ghFetch(path, options) {
+    options = options || {};
+    var headers = apiHeaders(options.token);
+    var init = { method: options.method || 'GET', headers: headers, cache: 'no-store' };
+    if (options.body !== undefined) {
+      headers['Content-Type'] = 'application/json';
+      init.body = JSON.stringify(options.body);
+    }
+    return fetch(API + path, init);
+  }
+  async function ghJson(path, options) {
+    var response = await ghFetch(path, options);
+    if (!response.ok) {
+      var text = await response.text();
+      var error = new Error('GitHub ' + response.status + ': ' + text.slice(0, 300));
+      error.status = response.status;
+      throw error;
+    }
+    return response.json();
+  }
+  function setAuthNotice(message, kind) {
+    dom.authStatus.hidden = !message;
+    dom.authStatus.className = 'notice ' + (kind || '');
+    dom.authStatus.textContent = message || '';
+  }
+  function setFormStatus(message, kind) {
+    dom.formStatus.hidden = !message;
+    dom.formStatus.className = 'notice ' + (kind || '');
+    dom.formStatus.textContent = message || '';
+  }
+  function updateSubmit() {
+    dom.submit.disabled = state.busy || !state.canPush;
+    dom.submitHint.textContent = state.canPush
+      ? 'An admin approves the job before it runs.'
+      : 'Connect a collaborator token to submit.';
+  }
+
+  async function connect() {
+    var token = dom.token.value.trim();
+    if (!token) {
+      setAuthNotice('Paste a personal access token first.', 'error');
+      return;
+    }
+    dom.connect.disabled = true;
+    setAuthNotice('Checking the token with GitHub...', 'info');
+    try {
+      var user = await ghJson('/user', { token: token });
+      var repo = await ghJson('/repos/' + OWNER + '/' + REPO, { token: token });
+      if (!repo.permissions || repo.permissions.push !== true) {
+        throw new Error('This token does not report Contents: Read and write for the repository.');
+      }
+      state.token = token;
+      state.user = user;
+      state.canPush = true;
+      sessionStorage.setItem(SESSION_KEY, token);
+      dom.token.value = '';
+      dom.signout.hidden = false;
+      setAuthNotice('Connected as ' + user.login + '. Write access confirmed.', 'ok');
+      updateSubmit();
+    } catch (error) {
+      state.canPush = false;
+      setAuthNotice(error.message, 'error');
+      updateSubmit();
+    } finally {
+      dom.connect.disabled = false;
+    }
+  }
+
+  function signOut() {
+    sessionStorage.removeItem(SESSION_KEY);
+    state.token = '';
+    state.user = null;
+    state.canPush = false;
+    dom.signout.hidden = true;
+    setAuthNotice('Signed out of this tab.', 'info');
+    updateSubmit();
+  }
+
+  function renderModes() {
+    dom.mode.replaceChildren();
+    Object.keys(MODES).forEach(function (mode) {
+      var option = document.createElement('option');
+      option.value = mode;
+      option.textContent = MODES[mode].label;
+      dom.mode.appendChild(option);
+    });
+  }
+
+  function renderSources() {
+    var config = MODES[dom.mode.value];
+    var count = config.sources || 0;
+    dom.sourceSlots.replaceChildren();
+    dom.secondsField.hidden = !config.seconds;
+    if (config.seconds) {
+      dom.seconds.value = String(config.seconds);
+      dom.seconds.max = dom.mode.value === 'music' ? '300' : '10';
+    }
+    for (var index = 0; index < count; index += 1) {
+      var slot = document.createElement('div');
+      slot.className = 'source-slot';
+      var label = document.createElement('label');
+      label.textContent = count === 2 ? 'Reference frame ' + (index + 1) : 'Source image';
+      var select = document.createElement('select');
+      select.dataset.index = String(index);
+      state.catalog.forEach(function (asset) {
+        var option = document.createElement('option');
+        option.value = asset.id;
+        option.textContent = asset.title + ' (' + asset.id + ')';
+        select.appendChild(option);
+      });
+      slot.appendChild(label);
+      slot.appendChild(select);
+      dom.sourceSlots.appendChild(slot);
+    }
+  }
+
+  async function loadCatalog() {
+    try {
+      var text = await fetch('../catalog/index.jsonl', { cache: 'no-store' }).then(function (response) { return response.text(); });
+      state.catalog = text.split(/\r?\n/).filter(Boolean).map(function (line) {
+        try { return JSON.parse(line); } catch (error) { return null; }
+      }).filter(function (entry) {
+        return entry && entry.kind === 'image';
+      });
+    } catch (error) {
+      state.catalog = [];
+    }
+    renderSources();
+  }
+
+  function nextId(text) {
+    var max = 0;
+    String(text || '').split(/\r?\n/).forEach(function (line) {
+      try {
+        var row = JSON.parse(line);
+        var match = /^GEN-(\d{3,})$/.exec(String(row.id || ''));
+        if (match) max = Math.max(max, Number(match[1]));
+      } catch (error) { /* ignore */ }
+    });
+    return 'GEN-' + String(max + 1).padStart(6, '0');
+  }
+
+  async function readRepoFile(path) {
+    var response = await ghFetch('/repos/' + OWNER + '/' + REPO + '/contents/' + path + '?ref=' + encodeURIComponent(BRANCH), { token: state.token });
+    if (response.status === 404) return { text: '', sha: null };
+    if (!response.ok) throw new Error('GitHub ' + response.status + ' reading ' + path);
+    var data = await response.json();
+    var text = '';
+    if (data && data.encoding === 'base64' && typeof data.content === 'string') {
+      text = decodeBase64(data.content);
+    } else if (data && data.sha) {
+      var blob = await ghJson('/repos/' + OWNER + '/' + REPO + '/git/blobs/' + encodeURIComponent(data.sha), { token: state.token });
+      text = decodeBase64(blob.content);
+    }
+    return { text: text, sha: data && data.sha ? data.sha : null };
+  }
+  function decodeBase64(value) {
+    var binary = atob(String(value).replace(/\s+/g, ''));
+    var bytes = new Uint8Array(binary.length);
+    for (var i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
+    return new TextDecoder('utf-8').decode(bytes);
+  }
+  function encodeBase64(text) {
+    var bytes = new TextEncoder().encode(text);
+    var binary = '';
+    for (var i = 0; i < bytes.length; i += 0x8000) {
+      binary += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    }
+    return btoa(binary);
+  }
+
+  async function appendGeneration(record) {
+    var attempt = 0;
+    while (true) {
+      var current = await readRepoFile(GEN_PATH);
+      var id = nextId(current.text);
+      var job = {
+        id: id,
+        mode: record.mode,
+        prompt: record.prompt,
+        sources: record.sources,
+        settings: record.settings,
+        note: record.note,
+        requested_at: new Date().toISOString(),
+        requested_by: state.user.login,
+        source: 'create-page'
+      };
+      var line = JSON.stringify(job);
+      var next = current.text ? (current.text.endsWith('\n') ? current.text : current.text + '\n') + line + '\n' : line + '\n';
+      var response = await ghFetch('/repos/' + OWNER + '/' + REPO + '/contents/' + GEN_PATH, {
+        method: 'PUT',
+        token: state.token,
+        body: {
+          message: 'generation: ' + job.mode + ' by @' + state.user.login,
+          content: encodeBase64(next),
+          branch: BRANCH,
+          ...(current.sha ? { sha: current.sha } : {})
+        }
+      });
+      if (response.ok) {
+        var data = await response.json();
+        return { job: job, commit: data && data.commit ? data.commit.sha : '' };
+      }
+      if ((response.status === 409 || response.status === 422) && attempt < RETRY_LIMIT) {
+        attempt += 1;
+        continue;
+      }
+      throw new Error('GitHub ' + response.status + ' writing ' + GEN_PATH);
+    }
+  }
+
+  async function loadJobs() {
+    try {
+      var text = await fetch('../catalog/generation-requests.jsonl', { cache: 'no-store' }).then(function (response) {
+        return response.ok ? response.text() : '';
+      });
+      state.jobs = text.split(/\r?\n/).filter(Boolean).map(function (line) {
+        try { return JSON.parse(line); } catch (error) { return null; }
+      }).filter(Boolean);
+    } catch (error) {
+      state.jobs = [];
+    }
+    try {
+      var status = await fetch('../catalog/generation-status.json', { cache: 'no-store' }).then(function (response) {
+        return response.ok ? response.json() : { requests: {} };
+      });
+      state.status = status && status.requests ? status.requests : {};
+    } catch (error) {
+      state.status = {};
+    }
+    renderJobs();
+  }
+
+  function jobStatus(job) {
+    var entry = state.status[job.id];
+    return entry && entry.status ? entry.status : 'open';
+  }
+
+  function renderJobs() {
+    dom.jobs.replaceChildren();
+    if (!state.jobs.length) {
+      var empty = document.createElement('p');
+      empty.className = 'muted small';
+      empty.textContent = 'No generation jobs yet.';
+      dom.jobs.appendChild(empty);
+      return;
+    }
+    state.jobs.slice().sort(function (a, b) {
+      return String(b.requested_at || '').localeCompare(String(a.requested_at || ''));
+    }).forEach(function (job) {
+      var entry = state.status[job.id] || {};
+      var card = document.createElement('article');
+      card.className = 'job';
+      var top = document.createElement('div');
+      top.className = 'job-top';
+      var left = document.createElement('div');
+      var mode = document.createElement('span');
+      mode.className = 'job-mode';
+      mode.textContent = MODES[job.mode] ? MODES[job.mode].label : job.mode;
+      var id = document.createElement('span');
+      id.className = 'job-id';
+      id.textContent = ' ' + job.id;
+      left.appendChild(mode);
+      left.appendChild(id);
+      top.appendChild(left);
+      var status = document.createElement('span');
+      status.className = 'badge ' + jobStatus(job);
+      status.textContent = jobStatus(job);
+      top.appendChild(status);
+      card.appendChild(top);
+      var prompt = document.createElement('div');
+      prompt.className = 'job-prompt';
+      prompt.textContent = job.prompt;
+      card.appendChild(prompt);
+      var meta = document.createElement('div');
+      meta.className = 'job-meta';
+      var by = document.createElement('span');
+      by.textContent = '@' + (job.requested_by || 'unknown');
+      var when = document.createElement('span');
+      when.textContent = job.requested_at ? new Date(job.requested_at).toLocaleString() : '';
+      meta.appendChild(by);
+      meta.appendChild(when);
+      card.appendChild(meta);
+      if (Array.isArray(job.sources) && job.sources.length) {
+        var sources = document.createElement('div');
+        sources.className = 'job-sources';
+        job.sources.forEach(function (sourceId) {
+          var asset = state.catalog.find(function (entryAsset) { return entryAsset.id === sourceId; });
+          var chip = document.createElement('span');
+          chip.className = 'job-source';
+          if (asset && asset.preview) {
+            var img = document.createElement('img');
+            img.src = '../' + asset.dir + '/' + asset.preview;
+            img.alt = '';
+            chip.appendChild(img);
+          }
+          var label = document.createElement('span');
+          label.textContent = asset ? asset.title : sourceId;
+          chip.appendChild(label);
+          sources.appendChild(chip);
+        });
+        card.appendChild(sources);
+      }
+      if (Array.isArray(entry.assets) && entry.assets.length) {
+        var assets = document.createElement('div');
+        assets.className = 'job-assets';
+        entry.assets.forEach(function (assetId) {
+          var link = document.createElement('a');
+          link.href = '../gallery/#asset=' + encodeURIComponent(assetId);
+          link.textContent = assetId;
+          assets.appendChild(link);
+        });
+        card.appendChild(assets);
+      }
+      if (entry.error) {
+        var error = document.createElement('p');
+        error.className = 'notice error';
+        error.textContent = entry.error;
+        card.appendChild(error);
+      }
+      dom.jobs.appendChild(card);
+    });
+  }
+
+  async function onSubmit(event) {
+    event.preventDefault();
+    if (state.busy) return;
+    if (!state.canPush || !state.user) {
+      setFormStatus('Connect a collaborator token before submitting.', 'error');
+      return;
+    }
+    var mode = dom.mode.value;
+    var config = MODES[mode];
+    var prompt = dom.prompt.value.trim();
+    if (!prompt) {
+      setFormStatus('Write a prompt first.', 'error');
+      return;
+    }
+    var sources = [...dom.sourceSlots.querySelectorAll('select')].map(function (select) { return select.value; }).filter(Boolean);
+    if (config.sources && sources.length !== config.sources) {
+      setFormStatus('Select ' + config.sources + ' library image' + (config.sources === 1 ? '' : 's') + '.', 'error');
+      return;
+    }
+    state.busy = true;
+    updateSubmit();
+    setFormStatus('Appending the job to the queue file...', 'info');
+    try {
+      var result = await appendGeneration({
+        mode: mode,
+        prompt: prompt,
+        sources: sources,
+        settings: config.seconds ? { seconds: Number(dom.seconds.value) || config.seconds } : {},
+        note: dom.note.value.trim()
+      });
+      state.jobs.push(result.job);
+      state.status[result.job.id] = { status: 'open', assets: [] };
+      dom.prompt.value = '';
+      dom.note.value = '';
+      setFormStatus('Queued ' + result.job.id + '. An admin will review it. The public file updates after Pages deploys.', 'ok');
+      renderJobs();
+    } catch (error) {
+      setFormStatus(error.message, 'error');
+    } finally {
+      state.busy = false;
+      updateSubmit();
+    }
+  }
+
+  function boot() {
+    renderModes();
+    renderSources();
+    updateSubmit();
+    loadCatalog().then(loadJobs);
+    var saved = sessionStorage.getItem(SESSION_KEY);
+    if (saved) {
+      dom.token.value = saved;
+      connect().then(function () { dom.token.value = ''; });
+    }
+    dom.mode.addEventListener('change', renderSources);
+    dom.connect.addEventListener('click', connect);
+    dom.signout.addEventListener('click', signOut);
+    dom.form.addEventListener('submit', onSubmit);
+    dom.refresh.addEventListener('click', loadJobs);
+  }
+  boot();
+})();
+</script>
+</body>
+</html>

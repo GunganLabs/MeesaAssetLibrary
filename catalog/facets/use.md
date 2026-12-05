@@ -13,6 +13,7 @@ Counts are from the current catalog (3 bundles).
 | `use:tileset` | 0 | designed to repeat as terrain or floor |
 | `use:ambience` | 0 | a background bed that loops under play |
 | `use:sfx` | 1 | a one-shot sound effect triggered by an event |
+| `use:music` | 0 | a composed music cue, theme or bed |
 | `use:concept-art` | 1 | mood, composition or design reference |
 | `use:reference` | 1 | a plate or model kept to check proportions, colour or motion |
 | `use:ui-icon` | 0 | small HUD, inventory or menu icon |

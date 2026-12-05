@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generate - Meesa Asset Library</title>
+<style>
+:root{
+  --bg:#0b0e14;--bg2:#11161f;--panel:#151b26;--panel2:#1b2331;--text:#e6edf3;
+  --muted:#9aa7b8;--line:#2a3444;--accent:#7cc4ff;--accent-soft:#24384d;
+  --ok:#7ee2a8;--bad:#ff9b9b;--warn:#ffd166;--chip:#1d2735;--shadow:0 12px 32px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 560px at 18% -12%,var(--panel2),transparent 70%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.muted{color:var(--muted)}
+.small{font-size:.82rem}
+header{display:flex;gap:1rem;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;padding:1rem clamp(1rem,3vw,2rem);background:var(--bg2);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand h1{margin:0;font-size:1.25rem}
+.brand p{margin:.15rem 0 0;color:var(--muted);font-size:.85rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap;font-size:.88rem}
+.token-form{display:flex;gap:.5rem;align-items:flex-end;flex-wrap:wrap}
+.token-form label{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.2rem}
+.token-form input{min-width:260px}
+input,select,textarea{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:.5rem .6rem}
+textarea{width:100%;min-height:110px;resize:vertical}
+button{border:1px solid var(--line);border-radius:8px;background:var(--panel2);padding:.45rem .8rem}
+button.primary{border-color:var(--accent);background:var(--accent-soft)}
+button.danger{border-color:#7b3b3b;background:#2a1717;color:#ffc4c4}
+button:disabled{opacity:.5;cursor:not-allowed}
+.layout{display:grid;grid-template-columns:340px minmax(0,1fr);gap:1rem;max-width:1500px;margin:0 auto;padding:1rem clamp(1rem,3vw,2rem) 3rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.panel h2{margin:0 0 .5rem;font-size:1.1rem}
+.panel h3{margin:1rem 0 .35rem;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.sidebar{position:sticky;top:6rem;align-self:start;max-height:calc(100vh - 7rem);overflow:auto}
+.job-list{display:grid;gap:.45rem;margin-top:.7rem}
+.job-card{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:9px;background:#0f151f;padding:.55rem .65rem}
+.job-card:hover{border-color:var(--accent)}
+.job-card.selected{border-color:var(--accent);background:var(--accent-soft)}
+.job-top{display:flex;justify-content:space-between;gap:.5rem;align-items:center}
+.job-mode{font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-weight:700}
+.job-prompt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.85rem;margin-top:.2rem}
+.job-meta{color:var(--muted);font-size:.72rem;margin-top:.2rem}
+.badge{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:.02rem .45rem;font-size:.68rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--chip);white-space:nowrap}
+.badge.open{color:#c4d0df}
+.badge.generating{color:#ffe6a2;border-color:#63511f;background:#332b12}
+.badge.fulfilled{color:#c9f7d9;border-color:#2e6247;background:#12251a}
+.badge.failed,.badge.rejected{color:#ffc4c4;border-color:#7b3b3b;background:#2a1717}
+.notice{border:1px solid var(--line);border-radius:9px;padding:.6rem .75rem;margin:.6rem 0;background:var(--panel2);font-size:.86rem}
+.notice.error{border-color:#7b3b3b;background:#2a1717;color:#ffc4c4}
+.notice.ok{border-color:#2e6247;background:#12251a;color:#c9f7d9}
+.notice.warn{border-color:#63511f;background:#332b12;color:#ffe6a2}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.field{display:flex;flex-direction:column;gap:.2rem}
+.field label{font-size:.7rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.field.full{grid-column:1/-1}
+.source-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:.5rem}
+.source-card{border:1px solid var(--line);border-radius:9px;padding:.5rem;background:#0f151f}
+.source-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:7px;background:#05080d;display:block;margin-bottom:.35rem}
+.source-card select{width:100%}
+.sources{display:flex;gap:.6rem;flex-wrap:wrap}
+.source-thumb{width:92px;height:92px;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#05080d}
+.detail-prompt{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f151f;border:1px solid var(--line);border-radius:9px;padding:.65rem;margin:.4rem 0}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.progress{background:#0b1018;border:1px solid var(--line);border-radius:9px;padding:.5rem;max-height:280px;overflow:auto;font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace}
+.progress p{margin:0;padding:.12rem 0;border-bottom:1px solid #1a2330;overflow-wrap:anywhere}
+.progress p:last-child{border-bottom:0}
+.progress .stage{color:#9ed0ff}
+.asset-links{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.5rem}
+.asset-links a{border:1px solid var(--line);border-radius:7px;padding:.25rem .5rem;font-size:.8rem;background:var(--panel2);text-decoration:none}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static;max-height:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Generate</h1>
+    <p>Prompt jobs and ComfyUI workflows</p>
+  </div>
+  <nav>
+    <a href="/">Pack console</a>
+    <a href="/queue/">Public queue</a>
+    <a href="/gallery/">Gallery</a>
+  </nav>
+  <form id="token-form" class="token-form" hidden>
+    <div>
+      <label for="token-input">Admin token</label>
+      <input id="token-input" type="password" autocomplete="new-password" placeholder="ADMIN_TOKEN">
+    </div>
+    <button class="primary" type="submit">Unlock</button>
+  </form>
+</header>
+
+<main class="layout">
+  <aside class="panel sidebar">
+    <div class="job-top">
+      <h2>Generation jobs</h2>
+      <button id="refresh" class="small" type="button">Refresh</button>
+    </div>
+    <p id="job-count" class="muted small">Loading...</p>
+    <div id="job-list" class="job-list"></div>
+  </aside>
+
+  <div>
+    <div id="error" class="notice error" hidden></div>
+
+    <section class="panel">
+      <h2>New prompt</h2>
+      <p class="muted small">Admin generation runs immediately. Contributor prompts appear in the left column and need approval.</p>
+      <form id="draft-form">
+        <div class="grid">
+          <div class="field">
+            <label for="mode">Mode</label>
+            <select id="mode"></select>
+          </div>
+          <div class="field" id="seconds-field" hidden>
+            <label for="seconds">Duration (seconds)</label>
+            <input id="seconds" type="number" min="1" max="300" step="1">
+          </div>
+          <div class="field full">
+            <label for="prompt">Prompt</label>
+            <textarea id="prompt" maxlength="2000" placeholder="Describe the asset, style, framing, mood and what to avoid"></textarea>
+          </div>
+        </div>
+        <div id="source-fields" class="source-grid"></div>
+        <div class="actions">
+          <button id="draft-submit" class="primary" type="submit">Generate now</button>
+          <span id="draft-hint" class="muted small"></span>
+        </div>
+      </form>
+    </section>
+
+    <section id="detail" class="panel" hidden>
+      <h2 id="detail-title">Generation</h2>
+      <div id="detail-status" class="badge">open</div>
+      <p id="detail-meta" class="muted small"></p>
+      <h3>Prompt</h3>
+      <div id="detail-prompt" class="detail-prompt"></div>
+      <h3>Sources</h3>
+      <div id="detail-sources" class="sources"></div>
+      <h3>Progress</h3>
+      <div id="detail-progress" class="progress"><p class="muted">No progress yet.</p></div>
+      <div id="detail-assets" class="asset-links"></div>
+      <div class="actions">
+        <button id="run-button" class="primary" type="button">Approve &amp; generate</button>
+        <button id="reject-button" class="danger" type="button">Reject</button>
+        <button id="publish-button" class="primary" type="button" disabled>Publish</button>
+      </div>
+      <div id="detail-notice" class="notice" hidden></div>
+    </section>
+  </div>
+</main>
+
+<script>
+(function () {
+  var TOKEN_KEY = 'meesa-admin-token';
+  var state = {
+    token: '',
+    modes: {},
+    images: [],
+    requests: [],
+    selectedId: '',
+    runtimeJobId: '',
+    pollTimer: 0,
+    tokenRequired: false
+  };
+  var dom = {};
+  var ids = ['token-form','token-input','refresh','job-count','job-list','error','draft-form','mode','seconds-field','seconds','prompt','source-fields','draft-submit','draft-hint','detail','detail-title','detail-status','detail-meta','detail-prompt','detail-sources','detail-progress','detail-assets','run-button','reject-button','publish-button','detail-notice'];
+  ids.forEach(function (id) {
+    dom[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = document.getElementById(id);
+  });
+
+  function token() { return sessionStorage.getItem(TOKEN_KEY) || ''; }
+  function setError(message) {
+    dom.error.hidden = !message;
+    dom.error.textContent = message || '';
+  }
+  function showNotice(message, kind) {
+    dom.detailNotice.hidden = !message;
+    dom.detailNotice.className = 'notice ' + (kind || '');
+    dom.detailNotice.textContent = message || '';
+  }
+  function api(path, options) {
+    options = options || {};
+    var headers = { accept: 'application/json' };
+    if (options.body !== undefined) headers['content-type'] = 'application/json';
+    var current = token();
+    if (current) headers.authorization = 'Bearer ' + current;
+    return fetch(path, {
+      method: options.method || 'GET',
+      headers: headers,
+      body: options.body === undefined ? undefined : JSON.stringify(options.body),
+      cache: 'no-store'
+    }).then(function (response) {
+      return response.text().then(function (text) {
+        var data = null;
+        try { data = text ? JSON.parse(text) : null; } catch (error) { data = null; }
+        if (!response.ok) {
+          var error = new Error((data && data.error) || ('HTTP ' + response.status));
+          error.status = response.status;
+          throw error;
+        }
+        return data;
+      });
+    });
+  }
+
+  function modeLabel(mode) {
+    return state.modes[mode] ? state.modes[mode].label : mode;
+  }
+  function modeConfig(mode) {
+    return state.modes[mode] || { sources: 0, defaultSeconds: 0 };
+  }
+  function statusKey(job) {
+    return job.status && job.status.status ? job.status.status : 'open';
+  }
+  function badge(status) {
+    var span = document.createElement('span');
+    span.className = 'badge ' + status;
+    span.textContent = status;
+    return span;
+  }
+
+  function renderModeOptions() {
+    dom.mode.replaceChildren();
+    Object.keys(state.modes).forEach(function (mode) {
+      var option = document.createElement('option');
+      option.value = mode;
+      option.textContent = state.modes[mode].label;
+      dom.mode.appendChild(option);
+    });
+  }
+
+  function renderSourceFields() {
+    var mode = dom.mode.value;
+    var config = modeConfig(mode);
+    var count = config.sources || 0;
+    dom.sourceFields.replaceChildren();
+    dom.secondsField.hidden = !config.defaultSeconds;
+    if (config.defaultSeconds) {
+      dom.seconds.max = mode === 'music' ? 300 : mode === 'video' ? 10 : 10;
+      dom.seconds.value = String(config.defaultSeconds);
+    }
+    if (!count) return;
+    for (var index = 0; index < count; index += 1) {
+      var card = document.createElement('div');
+      card.className = 'source-card';
+      var label = document.createElement('label');
+      label.textContent = count === 2 ? 'Reference frame ' + (index + 1) : 'Source image';
+      var select = document.createElement('select');
+      select.dataset.index = String(index);
+      state.images.forEach(function (image) {
+        var option = document.createElement('option');
+        option.value = image.id;
+        option.textContent = image.title + ' (' + image.id + ')';
+        select.appendChild(option);
+      });
+      card.appendChild(label);
+      card.appendChild(select);
+      dom.sourceFields.appendChild(card);
+    }
+    updateDraftHint();
+  }
+
+  function selectedSources() {
+    return [...dom.sourceFields.querySelectorAll('select')].map(function (select) { return select.value; }).filter(Boolean);
+  }
+
+  function updateDraftHint() {
+    var config = modeConfig(dom.mode.value);
+    dom.draftHint.textContent = config.sources
+      ? 'This mode needs ' + config.sources + ' library reference image' + (config.sources === 1 ? '' : 's') + '.'
+      : 'This mode runs from the prompt alone.';
+  }
+
+  function renderJobs() {
+    dom.jobList.replaceChildren();
+    dom.jobCount.textContent = state.requests.length + (state.requests.length === 1 ? ' job' : ' jobs');
+    if (!state.requests.length) {
+      var empty = document.createElement('p');
+      empty.className = 'muted small';
+      empty.textContent = 'No generation jobs yet. Use the composer, or invite contributors to the public queue.';
+      dom.jobList.appendChild(empty);
+      return;
+    }
+    state.requests.forEach(function (job) {
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'job-card' + (job.id === state.selectedId ? ' selected' : '');
+      var top = document.createElement('div');
+      top.className = 'job-top';
+      var mode = document.createElement('span');
+      mode.className = 'job-mode';
+      mode.textContent = modeLabel(job.mode);
+      top.appendChild(mode);
+      top.appendChild(badge(statusKey(job)));
+      button.appendChild(top);
+      var prompt = document.createElement('div');
+      prompt.className = 'job-prompt';
+      prompt.textContent = job.prompt;
+      button.appendChild(prompt);
+      var meta = document.createElement('div');
+      meta.className = 'job-meta';
+      meta.textContent = job.id + ' - @' + (job.requested_by || 'unknown');
+      button.appendChild(meta);
+      button.addEventListener('click', function () { selectJob(job.id); });
+      dom.jobList.appendChild(button);
+    });
+  }
+
+  function renderDetail() {
+    var job = state.requests.find(function (item) { return item.id === state.selectedId; });
+    if (!job) {
+      dom.detail.hidden = true;
+      return;
+    }
+    dom.detail.hidden = false;
+    dom.detailTitle.textContent = modeLabel(job.mode) + ' - ' + job.id;
+    var status = statusKey(job);
+    dom.detailStatus.className = 'badge ' + status;
+    dom.detailStatus.textContent = status;
+    dom.detailMeta.textContent = '@' + (job.requested_by || 'unknown') + ' - ' + (job.requested_at || '');
+    dom.detailPrompt.textContent = job.prompt;
+    dom.detailSources.replaceChildren();
+    (job.sources || []).forEach(function (source) {
+      var img = document.createElement('img');
+      img.className = 'source-thumb';
+      img.src = source.preview;
+      img.alt = source.title || source.id;
+      img.title = (source.title || source.id) + ' (' + source.id + ')';
+      dom.detailSources.appendChild(img);
+    });
+    dom.detailAssets.replaceChildren();
+    var assets = (job.status && Array.isArray(job.status.assets)) ? job.status.assets : [];
+    assets.forEach(function (id) {
+      var link = document.createElement('a');
+      link.href = '/gallery/#asset=' + encodeURIComponent(id);
+      link.textContent = id;
+      dom.detailAssets.appendChild(link);
+    });
+    dom.runButton.disabled = status === 'generating' || status === 'fulfilled';
+    dom.rejectButton.disabled = status === 'generating';
+    dom.publishButton.disabled = status !== 'fulfilled';
+    dom.detailProgress.replaceChildren();
+    if (job.status && job.status.error) {
+      var error = document.createElement('p');
+      error.className = 'notice error';
+      error.textContent = job.status.error;
+      dom.detailProgress.appendChild(error);
+    } else {
+      var waiting = document.createElement('p');
+      waiting.className = 'muted';
+      waiting.textContent = status === 'open' ? 'Waiting for admin approval.' : status;
+      dom.detailProgress.appendChild(waiting);
+    }
+    if (state.runtimeJobId) pollRuntime();
+  }
+
+  function selectJob(id) {
+    state.selectedId = id;
+    state.runtimeJobId = '';
+    showNotice('');
+    renderJobs();
+    renderDetail();
+    var job = state.requests.find(function (item) { return item.id === id; });
+    if (job && job.runtimeJobId) {
+      state.runtimeJobId = job.runtimeJobId;
+      pollRuntime();
+    }
+  }
+
+  function renderProgress(runtime) {
+    dom.detailProgress.replaceChildren();
+    (runtime.progress || []).forEach(function (line) {
+      var p = document.createElement('p');
+      var stage = document.createElement('span');
+      stage.className = 'stage';
+      stage.textContent = line.stage + ' ';
+      p.appendChild(stage);
+      p.appendChild(document.createTextNode(line.message));
+      dom.detailProgress.appendChild(p);
+    });
+    if (!dom.detailProgress.children.length) {
+      var empty = document.createElement('p');
+      empty.className = 'muted';
+      empty.textContent = 'Waiting for output...';
+      dom.detailProgress.appendChild(empty);
+    }
+    dom.detailProgress.scrollTop = dom.detailProgress.scrollHeight;
+  }
+
+  function pollRuntime() {
+    if (!state.runtimeJobId) return;
+    clearTimeout(state.pollTimer);
+    api('/api/jobs/' + encodeURIComponent(state.runtimeJobId)).then(function (runtime) {
+      renderProgress(runtime);
+      if (runtime.state === 'fulfilled') {
+        showNotice('Generation finished with ' + runtime.assets.length + ' asset(s).', 'ok');
+        state.runtimeJobId = '';
+        refresh();
+        return;
+      }
+      if (runtime.state === 'failed') {
+        showNotice('Generation failed: ' + (runtime.error || 'unknown error'), 'error');
+        state.runtimeJobId = '';
+        refresh();
+        return;
+      }
+      state.pollTimer = setTimeout(pollRuntime, 2200);
+    }).catch(function (error) {
+      showNotice('Could not read generation progress: ' + error.message, 'error');
+    });
+  }
+
+  function refresh() {
+    setError('');
+    return api('/api/generation/jobs').then(function (data) {
+      state.modes = data.modes || {};
+      state.images = data.images || [];
+      state.requests = data.requests || [];
+      renderModeOptions();
+      if (!dom.mode.value) dom.mode.value = 'image';
+      renderSourceFields();
+      renderJobs();
+      var selected = state.requests.find(function (job) { return job.id === state.selectedId; });
+      if (!selected && state.requests.length) state.selectedId = state.requests[0].id;
+      renderDetail();
+      if (!selected && state.requests.length) renderDetail();
+    }).catch(function (error) {
+      if (error.status === 401) {
+        dom.tokenForm.hidden = false;
+        setError('Unlock with the admin token to load generation jobs.');
+      } else {
+        setError(error.message);
+      }
+    });
+  }
+
+  function startDraft(event) {
+    event.preventDefault();
+    var mode = dom.mode.value;
+    var prompt = dom.prompt.value.trim();
+    var config = modeConfig(mode);
+    var sources = selectedSources();
+    if (!prompt) {
+      setError('Write a prompt first.');
+      dom.prompt.focus();
+      return;
+    }
+    if (config.sources && sources.length !== config.sources) {
+      setError('Select ' + config.sources + ' source image' + (config.sources === 1 ? '' : 's') + '.');
+      return;
+    }
+    dom.draftSubmit.disabled = true;
+    setError('');
+    api('/api/generation/run', {
+      method: 'POST',
+      body: {
+        draft: {
+          mode: mode,
+          prompt: prompt,
+          sources: sources,
+          settings: config.defaultSeconds ? { seconds: Number(dom.seconds.value) || config.defaultSeconds } : {}
+        }
+      }
+    }).then(function (result) {
+      state.selectedId = result.id;
+      state.runtimeJobId = result.jobId;
+      dom.prompt.value = '';
+      refresh().then(function () { selectJob(result.id); });
+    }).catch(function (error) {
+      setError(error.message);
+    }).finally(function () {
+      dom.draftSubmit.disabled = false;
+    });
+  }
+
+  function runSelected() {
+    var job = state.requests.find(function (item) { return item.id === state.selectedId; });
+    if (!job) return;
+    dom.runButton.disabled = true;
+    showNotice('');
+    api('/api/generation/run', { method: 'POST', body: { id: job.id } }).then(function (result) {
+      state.runtimeJobId = result.jobId;
+      showNotice('Generation started. Progress is shown below.', 'ok');
+      pollRuntime();
+    }).catch(function (error) {
+      dom.runButton.disabled = false;
+      showNotice(error.message, 'error');
+    });
+  }
+
+  function rejectSelected() {
+    var job = state.requests.find(function (item) { return item.id === state.selectedId; });
+    if (!job) return;
+    var reason = window.prompt('Reject "' + job.id + '" - reason:', '');
+    if (reason === null) return;
+    api('/api/generation/reject', { method: 'POST', body: { id: job.id, reason: reason } }).then(function () {
+      showNotice('Generation rejected.', 'ok');
+      refresh();
+    }).catch(function (error) { showNotice(error.message, 'error'); });
+  }
+
+  function publishSelected() {
+    var job = state.requests.find(function (item) { return item.id === state.selectedId; });
+    if (!job) return;
+    dom.publishButton.disabled = true;
+    api('/api/generation/publish', { method: 'POST', body: { id: job.id } }).then(function (result) {
+      showNotice('Published commit ' + String(result.commit).slice(0, 12) + '.', 'ok');
+      refresh();
+    }).catch(function (error) {
+      dom.publishButton.disabled = false;
+      showNotice(error.message, 'error');
+    });
+  }
+
+  function boot() {
+    var stored = token();
+    dom.tokenInput.value = '';
+    if (stored) {
+      dom.tokenForm.hidden = true;
+      refresh();
+    } else {
+      dom.tokenForm.hidden = false;
+      setError('Unlock with the admin token to use generation.');
+    }
+  }
+
+  dom.tokenForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var value = dom.tokenInput.value.trim();
+    if (!value) return;
+    sessionStorage.setItem(TOKEN_KEY, value);
+    dom.tokenInput.value = '';
+    dom.tokenForm.hidden = true;
+    refresh();
+  });
+  dom.refresh.addEventListener('click', refresh);
+  dom.mode.addEventListener('change', renderSourceFields);
+  dom.draftForm.addEventListener('submit', startDraft);
+  dom.runButton.addEventListener('click', runSelected);
+  dom.rejectButton.addEventListener('click', rejectSelected);
+  dom.publishButton.addEventListener('click', publishSelected);
+  boot();
+})();
+</script>
+</body>
+</html>

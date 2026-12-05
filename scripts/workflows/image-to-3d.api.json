@@ -1,0 +1,673 @@
+{
+  "92": {
+    "inputs": {
+      "format": "ply",
+      "splat": [
+        "107",
+        0
+      ]
+    },
+    "class_type": "SplatToFile3D",
+    "_meta": {
+      "title": "Create 3D File (from Splat)"
+    }
+  },
+  "100": {
+    "inputs": {
+      "clip_vision": [
+        "104",
+        0
+      ],
+      "vae": [
+        "106",
+        0
+      ],
+      "image": [
+        "103",
+        0
+      ]
+    },
+    "class_type": "TripoSplatConditioning",
+    "_meta": {
+      "title": "TripoSplat Conditioning"
+    }
+  },
+  "101": {
+    "inputs": {
+      "seed": 425683882454477,
+      "steps": 20,
+      "cfg": 3,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "111",
+        0
+      ],
+      "positive": [
+        "100",
+        0
+      ],
+      "negative": [
+        "100",
+        1
+      ],
+      "latent_image": [
+        "100",
+        2
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "102": {
+    "inputs": {
+      "switch": true,
+      "on_true": [
+        "113",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch"
+    }
+  },
+  "103": {
+    "inputs": {
+      "erode_radius": 1,
+      "size": 1024,
+      "image": [
+        "131:65",
+        0
+      ],
+      "mask": [
+        "102",
+        0
+      ]
+    },
+    "class_type": "TripoSplatPreprocessImage",
+    "_meta": {
+      "title": "TripoSplat Preprocess Image"
+    }
+  },
+  "104": {
+    "inputs": {
+      "clip_name": "dino_v3_vit_h.safetensors"
+    },
+    "class_type": "CLIPVisionLoader",
+    "_meta": {
+      "title": "Load CLIP Vision"
+    }
+  },
+  "105": {
+    "inputs": {
+      "vae_name": "triposplat_vae_decoder_fp16.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "106": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "107": {
+    "inputs": {
+      "num_gaussians": 64800,
+      "seed": 790219963981400,
+      "samples": [
+        "101",
+        0
+      ],
+      "vae": [
+        "105",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTripoSplat",
+    "_meta": {
+      "title": "TripoSplat Decode"
+    }
+  },
+  "110": {
+    "inputs": {
+      "unet_name": "triposplat_fp16.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "111": {
+    "inputs": {
+      "switch": true,
+      "on_false": [
+        "110",
+        0
+      ],
+      "on_true": [
+        "112",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch"
+    }
+  },
+  "112": {
+    "inputs": {
+      "octree_level": 5,
+      "num_gaussians": 36000,
+      "yaw": 90,
+      "pitch": 15,
+      "point_size": 2,
+      "model": [
+        "110",
+        0
+      ],
+      "vae": [
+        "105",
+        0
+      ]
+    },
+    "class_type": "TripoSplatSamplingPreview",
+    "_meta": {
+      "title": "TripoSplat Sampling Preview"
+    }
+  },
+  "113": {
+    "inputs": {
+      "bg_removal_model": [
+        "114",
+        0
+      ],
+      "image": [
+        "131:65",
+        0
+      ]
+    },
+    "class_type": "RemoveBackground",
+    "_meta": {
+      "title": "Remove Background"
+    }
+  },
+  "114": {
+    "inputs": {
+      "bg_removal_name": "birefnet.safetensors"
+    },
+    "class_type": "LoadBackgroundRemovalModel",
+    "_meta": {
+      "title": "Load Background Removal Model"
+    }
+  },
+  "115": {
+    "inputs": {
+      "mask": [
+        "113",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "Invert Mask"
+    }
+  },
+  "116": {
+    "inputs": {
+      "image": [
+        "131:65",
+        0
+      ],
+      "alpha": [
+        "115",
+        0
+      ]
+    },
+    "class_type": "JoinImageWithAlpha",
+    "_meta": {
+      "title": "Join Image with Alpha"
+    }
+  },
+  "132": {
+    "inputs": {
+      "image": "512bw.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "133": {
+    "inputs": {
+      "images": [
+        "131:65",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "138": {
+    "inputs": {
+      "value": "a full set of Plate armor on a wood stand, medieval, black background"
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Text (Multiline)"
+    }
+  },
+  "144": {
+    "inputs": {
+      "viewport_state": {
+        "image": "",
+        "mask": "",
+        "normal": "",
+        "camera_info": {
+          "position": {
+            "x": 2.4515177341659466,
+            "y": 1.0277841583606087,
+            "z": -0.005291268123975252
+          },
+          "target": {
+            "x": -0.036254662841346146,
+            "y": 0.009221848915945031,
+            "z": 0.019554397754070033
+          },
+          "zoom": 1,
+          "cameraType": "perspective",
+          "quaternion": {
+            "x": -0.1358409395007144,
+            "y": 0.6972576768576492,
+            "z": 0.1372043727980173,
+            "w": 0.6903288573598384
+          },
+          "fov": 35,
+          "aspect": 1,
+          "near": 0.01,
+          "far": 10000,
+          "frustum": {
+            "left": -5,
+            "right": 5,
+            "top": 5,
+            "bottom": -5
+          }
+        },
+        "recording": "",
+        "model_3d_info": []
+      },
+      "width": 1024,
+      "height": 1024,
+      "model_3d": [
+        "92",
+        0
+      ]
+    },
+    "class_type": "PreviewGaussianSplat",
+    "_meta": {
+      "title": "Preview Splat"
+    }
+  },
+  "145": {
+    "inputs": {
+      "images": [
+        "116",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "148": {
+    "inputs": {
+      "resolution": 768,
+      "kernel": 7,
+      "smooth": 0,
+      "level": 0.01,
+      "min_component": 250,
+      "min_opacity": 0.02,
+      "color_sharpen": 2.5,
+      "splat": [
+        "107",
+        0
+      ]
+    },
+    "class_type": "SplatToMesh",
+    "_meta": {
+      "title": "Extract Mesh from Splat"
+    }
+  },
+  "154": {
+    "inputs": {
+      "file_path": "",
+      "format": "glb",
+      "output_folder": "output/3d",
+      "filename": "BB_DOG1",
+      "opacity_cutoff": 0.05,
+      "poisson_depth": 10,
+      "max_points": 259200,
+      "rotate_x": 180,
+      "rotate_y": 180,
+      "rotate_z": 0,
+      "decimate_enable": true,
+      "target_faces": 200000,
+      "preserve_topology": true,
+      "quality_threshold": 0.3,
+      "bake_texture": true,
+      "texture_size": 4096,
+      "flip_faces": false,
+      "poisson_max_faces": 0,
+      "reconstruction": "poisson",
+      "poisson_preclean": false,
+      "poisson_samples_per_node": 1.5,
+      "poisson_point_weight": 4,
+      "min_component": 500,
+      "model_3d": [
+        "144",
+        0
+      ]
+    },
+    "class_type": "JarJarSplatToMesh",
+    "_meta": {
+      "title": "JarJar: Splat PLY to Textured Mesh"
+    }
+  },
+  "155": {
+    "inputs": {
+      "width": 768,
+      "height": 768,
+      "yaw_deg": 95,
+      "pitch_deg": 15,
+      "zoom": 1,
+      "background": "dark",
+      "shading": true,
+      "ambient": 0.35,
+      "flip_texture_v": true,
+      "supersample": 2,
+      "mesh": [
+        "154",
+        0
+      ]
+    },
+    "class_type": "JarJarMeshRenderImage",
+    "_meta": {
+      "title": "JarJar: Render Mesh Image"
+    }
+  },
+  "156": {
+    "inputs": {
+      "images": [
+        "155",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "131:61": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect"
+    }
+  },
+  "131:70": {
+    "inputs": {
+      "unet_name": "flux-2-klein-4b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "131:71": {
+    "inputs": {
+      "clip_name": "qwen_3_4b.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP"
+    }
+  },
+  "131:72": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "131:66": {
+    "inputs": {
+      "width": [
+        "131:130",
+        0
+      ],
+      "height": [
+        "131:130",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent"
+    }
+  },
+  "131:62": {
+    "inputs": {
+      "steps": 4,
+      "width": [
+        "131:130",
+        0
+      ],
+      "height": [
+        "131:130",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler"
+    }
+  },
+  "131:74": {
+    "inputs": {
+      "text": [
+        "138",
+        0
+      ],
+      "clip": [
+        "131:71",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)"
+    }
+  },
+  "131:82": {
+    "inputs": {
+      "conditioning": [
+        "131:74",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "Conditioning Zero Out"
+    }
+  },
+  "131:121": {
+    "inputs": {
+      "conditioning": [
+        "131:82",
+        0
+      ],
+      "latent": [
+        "131:122",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent"
+    }
+  },
+  "131:130": {
+    "inputs": {
+      "image": [
+        "131:80",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size"
+    }
+  },
+  "131:123": {
+    "inputs": {
+      "conditioning": [
+        "131:74",
+        0
+      ],
+      "latent": [
+        "131:122",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent"
+    }
+  },
+  "131:122": {
+    "inputs": {
+      "pixels": [
+        "131:80",
+        0
+      ],
+      "vae": [
+        "131:72",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode"
+    }
+  },
+  "131:64": {
+    "inputs": {
+      "noise": [
+        "131:73",
+        0
+      ],
+      "guider": [
+        "131:63",
+        0
+      ],
+      "sampler": [
+        "131:61",
+        0
+      ],
+      "sigmas": [
+        "131:62",
+        0
+      ],
+      "latent_image": [
+        "131:66",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced"
+    }
+  },
+  "131:65": {
+    "inputs": {
+      "samples": [
+        "131:64",
+        0
+      ],
+      "vae": [
+        "131:72",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "131:73": {
+    "inputs": {
+      "noise_seed": 331415740159777
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise"
+    }
+  },
+  "131:63": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "131:70",
+        0
+      ],
+      "positive": [
+        "131:123",
+        0
+      ],
+      "negative": [
+        "131:121",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider"
+    }
+  },
+  "131:80": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "megapixels": 0.25,
+      "resolution_steps": 1,
+      "image": [
+        "132",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels"
+    }
+  }
+}

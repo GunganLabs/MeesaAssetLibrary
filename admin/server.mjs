@@ -22,6 +22,7 @@ const execFileAsync = promisify(execFile);
 const ADMIN_DIR = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_REPO = path.resolve(ADMIN_DIR, '..');
 const INDEX_PATH = path.join(ADMIN_DIR, 'index.html');
+const GENERATE_PATH = path.join(ADMIN_DIR, 'generate.html');
 const ENV_PATH = path.join(ADMIN_DIR, '.env.local');
 
 const HOST = '127.0.0.1';
@@ -479,6 +480,8 @@ function createEngineLoader(config) {
   let loaded = null;
   let lastError = '';
   let lastAttempt = 0;
+  let generation = null;
+  let generationError = '';
 
   async function getEngine() {
     if (config.mock) return null;
@@ -513,9 +516,32 @@ function createEngineLoader(config) {
     }
   }
 
+  async function getGeneration() {
+    if (config.mock) return null;
+    if (generation) return generation;
+    const file = path.join(config.root, 'scripts/lib/generation.mjs');
+    try {
+      const info = await stat(file);
+      if (!info.isFile()) throw new Error('not a file');
+      const moduleUrl = pathToFileURL(file).href + '?v=' + Date.now();
+      const imported = await import(moduleUrl);
+      for (const name of ['generateJob', 'readGenerationRequests', 'readGenerationStatus', 'rejectGeneration', 'publishGeneration', 'GENERATION_MODES']) {
+        if (imported[name] === undefined) throw new Error('scripts/lib/generation.mjs does not export ' + name);
+      }
+      generation = imported;
+      generationError = '';
+      return generation;
+    } catch (error) {
+      generationError = safeMessage(error);
+      return null;
+    }
+  }
+
   return {
     getEngine,
+    getGeneration,
     getError: () => lastError,
+    getGenerationError: () => generationError,
   };
 }
 
@@ -835,6 +861,112 @@ function createRuntime(config) {
     return requests.find((request) => request.query === query) || null;
   }
 
+  async function requireGeneration() {
+    const generation = await engineLoader.getGeneration();
+    if (!generation) {
+      throw new HttpError(
+        503,
+        'Generation engine not ready. ' + (engineLoader.getGenerationError() || 'scripts/lib/generation.mjs is missing or failed to load.'),
+        'GENERATION_NOT_READY',
+      );
+    }
+    return generation;
+  }
+
+  async function generationState() {
+    const generation = await requireGeneration();
+    const requests = generation.readGenerationRequests(config.root);
+    const document = generation.readGenerationStatus(config.root);
+    const statuses = document && document.requests && typeof document.requests === 'object' ? document.requests : {};
+    const entries = await catalogEntries();
+    const images = [...entries.values()]
+      .filter((entry) => entry.kind === 'image' && !String(entry.id).startsWith('COM-'))
+      .map((entry) => ({
+        id: entry.id,
+        title: entry.title,
+        preview: '/asset-preview?id=' + encodeURIComponent(entry.id),
+      }))
+      .sort((a, b) => String(a.title || '').localeCompare(String(b.title || '')));
+    return {
+      modes: generation.GENERATION_MODES,
+      images,
+      updated: document.updated || null,
+      requests: requests
+        .map((job) => ({
+          ...job,
+          runtimeJobId: queryJobs.get(job.id) || null,
+          status: statuses[job.id] || { status: 'open' },
+          sources: (Array.isArray(job.sources) ? job.sources : []).map((id) => {
+            const entry = entries.get(String(id).toUpperCase());
+            return {
+              id,
+              title: entry?.title || id,
+              preview: '/asset-preview?id=' + encodeURIComponent(id),
+            };
+          }),
+        }))
+        .sort((a, b) => String(b.requested_at || '').localeCompare(String(a.requested_at || ''))),
+    };
+  }
+
+  async function runGenerationJob(runtimeJob, job, generation) {
+    try {
+      const result = await generation.generateJob(job, {
+        ...engineOptions(),
+        onProgress(...args) {
+          let stage = 'progress';
+          let message = '';
+          if (args.length === 1 && args[0] && typeof args[0] === 'object') {
+            stage = args[0].stage;
+            message = args[0].message;
+          } else {
+            stage = args[0];
+            message = args[1];
+          }
+          pushProgress(runtimeJob, stage, message);
+        },
+      });
+      const assets = normalizeAssets(result && result.assets);
+      runtimeJob.assets = assets;
+      runtimeJob.state = 'fulfilled';
+      runtimeJob.finishedAt = new Date().toISOString();
+      pushProgress(runtimeJob, 'done', 'Generation finished with ' + assets.length + ' asset(s).');
+    } catch (error) {
+      runtimeJob.state = 'failed';
+      runtimeJob.error = safeMessage(error) + (error && error.stage ? ' (stage: ' + error.stage + ')' : '');
+      runtimeJob.finishedAt = new Date().toISOString();
+      pushProgress(runtimeJob, (error && error.stage) || 'error', runtimeJob.error);
+    } finally {
+      if (queryJobs.get(job.id) === runtimeJob.id) queryJobs.delete(job.id);
+    }
+  }
+
+  async function startGenerationJob(job) {
+    const activeId = queryJobs.get(job.id);
+    if (isRunning(activeId ? jobs.get(activeId) : null)) {
+      throw new HttpError(409, 'A generation job is already running for ' + job.id + '.', 'GENERATION_ACTIVE');
+    }
+    const generation = await requireGeneration();
+    const id = 'job-' + Date.now().toString(36) + '-' + randomUUID().slice(0, 8);
+    const runtimeJob = {
+      id,
+      query: job.id,
+      state: 'generating',
+      progress: [],
+      error: null,
+      assets: [],
+      startedAt: new Date().toISOString(),
+      finishedAt: null,
+    };
+    jobs.set(id, runtimeJob);
+    queryJobs.set(job.id, id);
+    pushProgress(runtimeJob, 'queued', 'Generation job queued for ' + job.id + '.');
+    setTimeout(() => {
+      runGenerationJob(runtimeJob, job, generation);
+    }, 20);
+    return runtimeJob;
+  }
+
   async function buildState() {
     const engine = await getEngine();
     let requests = [];
@@ -1053,6 +1185,26 @@ function createRuntime(config) {
     response.end(request.method === 'HEAD' ? undefined : html);
   }
 
+  async function serveGenerate(request, response) {
+    let html;
+    try {
+      html = await readFile(GENERATE_PATH, 'utf8');
+    } catch (error) {
+      throw new HttpError(500, 'admin/generate.html could not be read: ' + safeMessage(error), 'NO_GENERATE');
+    }
+    response.writeHead(200, {
+      'content-type': 'text/html; charset=utf-8',
+      'content-length': Buffer.byteLength(html),
+      'cache-control': 'no-store',
+      'x-content-type-options': 'nosniff',
+      'referrer-policy': 'no-referrer',
+      'x-frame-options': 'DENY',
+      'content-security-policy':
+        "default-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'",
+    });
+    response.end(request.method === 'HEAD' ? undefined : html);
+  }
+
   async function handleRequest(request, response) {
     try {
       await route(request, response);
@@ -1091,6 +1243,15 @@ function createRuntime(config) {
         return;
       }
       await serveIndex(request, response);
+      return;
+    }
+
+    if (pathname === '/generate' || pathname === '/generate.html') {
+      if (method !== 'GET' && method !== 'HEAD') {
+        sendJson(response, 405, { error: 'Method not allowed.', code: 'METHOD_NOT_ALLOWED' }, { allow: 'GET, HEAD' });
+        return;
+      }
+      await serveGenerate(request, response);
       return;
     }
 
@@ -1181,6 +1342,98 @@ function createRuntime(config) {
           return;
         }
         sendJson(response, 200, await buildState());
+        return;
+      }
+
+      if (pathname === '/api/generation/jobs') {
+        if (method !== 'GET') {
+          sendJson(response, 405, { error: 'Method not allowed.', code: 'METHOD_NOT_ALLOWED' }, { allow: 'GET' });
+          return;
+        }
+        sendJson(response, 200, await generationState());
+        return;
+      }
+
+      if (pathname === '/api/generation/run') {
+        if (method !== 'POST') {
+          sendJson(response, 405, { error: 'Method not allowed.', code: 'METHOD_NOT_ALLOWED' }, { allow: 'POST' });
+          return;
+        }
+        const body = await readJsonBody(request);
+        const generation = await requireGeneration();
+        let job = null;
+        if (body.id) {
+          const requests = generation.readGenerationRequests(config.root);
+          job = requests.find((item) => item.id === String(body.id)) || null;
+          if (!job) throw new HttpError(404, 'Generation request not found.', 'GENERATION_NOT_FOUND');
+          const current = generation.readGenerationStatus(config.root).requests?.[job.id];
+          if (current && (current.status === 'generating' || current.status === 'fulfilled')) {
+            throw new HttpError(409, 'This generation is already running or fulfilled.', 'GENERATION_NOT_READY');
+          }
+        } else if (body.draft && typeof body.draft === 'object') {
+          const id = 'ADM-' + Date.now().toString(36).toUpperCase() + '-' + randomUUID().slice(0, 4).toUpperCase();
+          try {
+            job = generation.normalizeGenerationJob({
+              ...body.draft,
+              id,
+              requested_at: new Date().toISOString(),
+              requested_by: 'admin',
+              source: 'admin',
+            });
+          } catch (error) {
+            throw new HttpError(400, safeMessage(error), 'BAD_GENERATION');
+          }
+          generation.appendGenerationRequest(config.root, job);
+        } else {
+          throw new HttpError(400, 'Provide a generation id or a draft.', 'BAD_GENERATION');
+        }
+        const runtime = await startGenerationJob(job);
+        sendJson(response, 200, { jobId: runtime.id, id: job.id });
+        return;
+      }
+
+      if (pathname === '/api/generation/reject') {
+        if (method !== 'POST') {
+          sendJson(response, 405, { error: 'Method not allowed.', code: 'METHOD_NOT_ALLOWED' }, { allow: 'POST' });
+          return;
+        }
+        const body = await readJsonBody(request);
+        const id = String(body.id || '').trim();
+        if (!id) throw new HttpError(400, 'A generation id is required.', 'BAD_GENERATION');
+        const activeId = queryJobs.get(id);
+        if (isRunning(activeId ? jobs.get(activeId) : null)) {
+          throw new HttpError(409, 'Wait for the generation to finish before rejecting it.', 'GENERATION_ACTIVE');
+        }
+        const generation = await requireGeneration();
+        const result = await generation.rejectGeneration(config.root, id, String(body.reason || '').slice(0, 500));
+        sendJson(response, 200, { ok: true, status: result });
+        return;
+      }
+
+      if (pathname === '/api/generation/publish') {
+        if (method !== 'POST') {
+          sendJson(response, 405, { error: 'Method not allowed.', code: 'METHOD_NOT_ALLOWED' }, { allow: 'POST' });
+          return;
+        }
+        const body = await readJsonBody(request);
+        const id = String(body.id || '').trim();
+        if (!id) throw new HttpError(400, 'A generation id is required.', 'BAD_GENERATION');
+        const generation = await requireGeneration();
+        const current = generation.readGenerationStatus(config.root).requests?.[id];
+        if (!current || current.status !== 'fulfilled') {
+          throw new HttpError(409, 'Only a fulfilled generation can be published.', 'NOT_FULFILLED');
+        }
+        const repo = await getGitInfo();
+        if (!repo.dirty) {
+          throw new HttpError(409, 'There are no uncommitted changes to publish.', 'NOTHING_TO_PUBLISH');
+        }
+        const result = await generation.publishGeneration(config.root, id, {
+          message: 'Add generation ' + id,
+        });
+        let commit = result && typeof result.commit === 'string' ? result.commit.trim() : '';
+        if (!commit) throw new HttpError(409, 'There are no uncommitted changes to publish.', 'NOTHING_TO_PUBLISH');
+        invalidateGitCache();
+        sendJson(response, 200, { ok: true, commit });
         return;
       }
 

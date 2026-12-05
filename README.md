@@ -38,6 +38,16 @@ local pack console, and ComfyUI runs the TripoSplat workflow to produce a
 65,536-gaussian PLY. The model is published as a normal `MDL-` bundle and linked
 back to its source image.
 
+## Prompt generation
+
+Invited collaborators can use the [generate page](generate/) to request an
+image, image edit, video, 3D splat, music track or sound effect from a prompt.
+Text-only modes need no reference; image edit and 3D need one library image;
+video needs two. The prompt is queued publicly and only runs after the admin
+approves it in the local console (`/generate` on the pack console). The console
+runs the matching ComfyUI workflow, ingests the result as a normal bundle, and
+publishes it.
+
 ## Asset requests
 
 The request queue at

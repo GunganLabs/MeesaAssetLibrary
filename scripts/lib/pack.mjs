@@ -363,7 +363,7 @@ function planPrompt(query, counts) {
  * Find one catalog entry by ID in the curated and community indexes.
  * Returns null when the ID is unknown; callers decide whether that is fatal.
  */
-function readCatalogEntry(repo, assetId) {
+export function readCatalogEntry(repo, assetId) {
   const id = oneLine(assetId);
   if (!id) return null;
   for (const name of ["index.jsonl", "community.jsonl"]) {
@@ -389,16 +389,16 @@ function readCatalogEntry(repo, assetId) {
 }
 
 /**
- * Link a generated splat to the catalog image it came from. The model gets a
- * parent, and the source records the model as a variant. Relations are not in
- * the flat index, so no index line changes.
+ * Link a derived asset (splat, edited image, ...) to the catalog image it came
+ * from. The derived asset gets a parent, and the source records it as a
+ * variant. Relations are not in the flat index, so no index line changes.
  */
-function linkSplatToSource(repo, sourceAsset, modelDir, modelId) {
+export function linkDerivedToSource(repo, sourceAsset, derivedDir, derivedId, label = "3D splat") {
   const root = path.resolve(repo || DEFAULT_REPO);
   const entry = readCatalogEntry(root, sourceAsset);
-  if (!entry || !modelDir) return;
+  if (!entry || !derivedDir) return;
   const sourcePath = path.join(root, entry.dir, "asset.json");
-  const modelPath = path.join(root, modelDir, "asset.json");
+  const derivedPath = path.join(root, derivedDir, "asset.json");
   const read = (file) => JSON.parse(fs.readFileSync(file, "utf8").replace(/^\uFEFF/, ""));
   const write = (file, data) => fs.writeFileSync(file, JSON.stringify(data, null, 2) + "\n", "utf8");
 
@@ -408,22 +408,22 @@ function linkSplatToSource(repo, sourceAsset, modelDir, modelId) {
     : { parent: null, variants: [], collections: [] };
   source.relations.variants = unique([
     ...(Array.isArray(source.relations.variants) ? source.relations.variants : []),
-    modelId,
+    derivedId,
   ]);
   write(sourcePath, source);
 
-  const model = read(modelPath);
-  model.relations = model.relations && typeof model.relations === "object"
-    ? model.relations
+  const derived = read(derivedPath);
+  derived.relations = derived.relations && typeof derived.relations === "object"
+    ? derived.relations
     : { parent: null, variants: [], collections: [] };
-  model.relations.parent = entry.id;
-  write(modelPath, model);
+  derived.relations.parent = entry.id;
+  write(derivedPath, derived);
 
   const sourceMdPath = path.join(root, entry.dir, "asset.md");
   try {
     let digest = fs.readFileSync(sourceMdPath, "utf8").replace(/\s+$/, "");
-    if (!digest.includes(modelId)) {
-      digest += `\n3D splat: \`${modelId}\` (TripoSplat reconstruction).\n`;
+    if (!digest.includes(derivedId)) {
+      digest += `\n${label}: \`${derivedId}\`.\n`;
       fs.writeFileSync(sourceMdPath, digest, "utf8");
     }
   } catch {
@@ -826,7 +826,7 @@ export function addQueryConcept(repo = DEFAULT_REPO, query) {
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-function run(command, args, options = {}) {
+export function run(command, args, options = {}) {
   return new Promise((resolve, reject) => {
     const child = spawn(command, args, {
       cwd: options.cwd,
@@ -907,7 +907,7 @@ async function comfyJson(url, options = {}) {
   return data;
 }
 
-async function enqueueComfy(comfyUrl, graph, label) {
+export async function enqueueComfy(comfyUrl, graph, label) {
   const body = await comfyJson(`${comfyBase(comfyUrl)}/prompt`, {
     method: "POST",
     body: { prompt: graph, client_id: `mesa-pack-${label}-${Date.now()}` },
@@ -917,7 +917,7 @@ async function enqueueComfy(comfyUrl, graph, label) {
   return body.prompt_id;
 }
 
-async function waitForComfy(comfyUrl, promptId, label, options = {}) {
+export async function waitForComfy(comfyUrl, promptId, label, options = {}) {
   const pollMs = Math.max(250, Number(options.pollMs ?? 2000));
   const timeoutMs = Math.max(1000, Number(options.timeoutMs ?? 1800000));
   const deadline = Date.now() + timeoutMs;
@@ -947,7 +947,7 @@ async function waitForComfy(comfyUrl, promptId, label, options = {}) {
   throw new Error(`${label} timed out after ${Math.round(timeoutMs / 1000)} s${lastError ? ` (${lastError.message})` : ""}`);
 }
 
-function resolveComfyOutput(comfyRoot, outputs, nodeId, field) {
+export function resolveComfyOutput(comfyRoot, outputs, nodeId, field) {
   const list = outputs?.[nodeId]?.[field];
   if (!Array.isArray(list) || !list.length) throw new Error(`no ${field} output in ComfyUI node ${nodeId}`);
   const item = list[0];
@@ -982,12 +982,12 @@ async function walkFiles(directory) {
   return files;
 }
 
-async function listPlyFiles(comfyRoot) {
+export async function listPlyFiles(comfyRoot) {
   const files = await walkFiles(path.join(comfyRoot, "output", "3d"));
   return files.filter((file) => file.path.toLowerCase().endsWith(".ply"));
 }
 
-async function waitForNewPly(comfyRoot, before, startedAt, options = {}) {
+export async function waitForNewPly(comfyRoot, before, startedAt, options = {}) {
   const pollMs = Math.max(250, Number(options.pollMs ?? 2000));
   const timeoutMs = Math.max(1000, Number(options.timeoutMs ?? 120000));
   const known = new Set(before.map((file) => file.path.toLowerCase()));
@@ -1004,7 +1004,7 @@ async function waitForNewPly(comfyRoot, before, startedAt, options = {}) {
   throw new Error(`no new PLY appeared in ${path.join(comfyRoot, "output", "3d")} within ${Math.round(timeoutMs / 1000)} s`);
 }
 
-async function uploadInputImage(comfyUrl, comfyRoot, file, name) {
+export async function uploadInputImage(comfyUrl, comfyRoot, file, name) {
   const bytes = await fsp.readFile(file);
   try {
     const form = new FormData();

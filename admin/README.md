@@ -113,6 +113,33 @@ image, and writes the usual `fulfilled` status under the job key
 Publishing works exactly like a pack: the console commits the new bundle,
 status, catalog, embeddings and gallery, then pushes.
 
+## Prompt generation console
+
+`GET /generate` serves a second local page for prompt jobs submitted through
+the public `generate/` page. It shows the mode, prompt, requester, source
+images and status; **Approve & generate** runs the matching workflow,
+**Reject** closes the job, and **Publish** commits/pushes the resulting bundle.
+
+The same page has a **New prompt** composer for the admin. Admin drafts are
+appended to `catalog/generation-requests.jsonl` with an `ADM-` id and run
+immediately after the button press.
+
+Modes and API templates:
+
+| Mode | Template | Notes |
+| --- | --- | --- |
+| `image` | SDXL builder | 1024×1024, 30 steps |
+| `image-edit` | `scripts/workflows/image-edit.api.json` | one source image |
+| `video` | `scripts/workflows/video-reference.api.json` | two source images; MiniMax H3 turbo branch |
+| `3d` | `scripts/workflows/image-to-3d.api.json` | one source image; Flux edit + TripoSplat |
+| `music` | `scripts/workflows/music.api.json` | direct prompt; Stable Audio |
+| `sfx` | `scripts/workflows/sfx.api.json` | direct prompt; Stable Audio |
+
+The music and SFX graphs are patched to use the user's prompt directly; the
+LLM-expansion/template branches in those examples stay unselected. The video
+workflow is the heaviest and should be tested on the local GPU before relying
+on it for a deadline.
+
 ## API
 
 All API routes are on `127.0.0.1` and require the bearer token when
