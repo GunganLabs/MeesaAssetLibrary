@@ -553,7 +553,7 @@ One JSON object per line, newline-terminated, with keys in this order:
 | `settings` | object | optional; mode-specific settings such as `{ "seconds": 30 }` |
 | `note` | string | optional; max 280 characters |
 | `requested_at` | string | required; ISO 8601 timestamp |
-| `requested_by` | string | required; GitHub login, or `admin` for an admin draft |
+| `requested_by` | string | required; GitHub login, `admin` for an admin draft, or `anonymous` for a local anonymous job |
 | `source` | string | required; `create-page`, `admin` or `anonymous-local` |
 
 ```json
