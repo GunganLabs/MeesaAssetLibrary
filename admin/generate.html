@@ -68,8 +68,11 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .progress p{margin:0;padding:.12rem 0;border-bottom:1px solid #1a2330;overflow-wrap:anywhere}
 .progress p:last-child{border-bottom:0}
 .progress .stage{color:#9ed0ff}
-.asset-links{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.5rem}
-.asset-links a{border:1px solid var(--line);border-radius:7px;padding:.25rem .5rem;font-size:.8rem;background:var(--panel2);text-decoration:none}
+.asset-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem;margin-top:.5rem}
+.asset-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--text);text-decoration:none;overflow:hidden}
+.asset-card:hover{border-color:var(--accent)}
+.asset-card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#05080d;display:block}
+.asset-card span{padding:.35rem .45rem;font-size:.75rem;overflow-wrap:anywhere}
 @media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static;max-height:none}}
 </style>
 </head>
@@ -136,13 +139,14 @@ button:disabled{opacity:.5;cursor:not-allowed}
       <h2 id="detail-title">Generation</h2>
       <div id="detail-status" class="badge">open</div>
       <p id="detail-meta" class="muted small"></p>
+      <h3>Output</h3>
+      <div id="detail-assets" class="asset-links"></div>
       <h3>Prompt</h3>
       <div id="detail-prompt" class="detail-prompt"></div>
       <h3>Sources</h3>
       <div id="detail-sources" class="sources"></div>
       <h3>Progress</h3>
       <div id="detail-progress" class="progress"><p class="muted">No progress yet.</p></div>
-      <div id="detail-assets" class="asset-links"></div>
       <div class="actions">
         <button id="run-button" class="primary" type="button">Approve &amp; generate</button>
         <button id="reject-button" class="danger" type="button">Reject</button>
@@ -333,13 +337,36 @@ button:disabled{opacity:.5;cursor:not-allowed}
       dom.detailSources.appendChild(img);
     });
     dom.detailAssets.replaceChildren();
-    var assets = (job.status && Array.isArray(job.status.assets)) ? job.status.assets : [];
-    assets.forEach(function (id) {
-      var link = document.createElement('a');
-      link.href = 'http://127.0.0.1:4173/gallery/#asset=' + encodeURIComponent(id);
-      link.textContent = id;
-      dom.detailAssets.appendChild(link);
-    });
+    var assetDetails = (job.status && Array.isArray(job.status.assetDetails)) ? job.status.assetDetails : [];
+    if (assetDetails.length) {
+      assetDetails.forEach(function (detail) {
+        var link = document.createElement('a');
+        link.className = 'asset-card';
+        link.href = 'http://127.0.0.1:4173/gallery/#asset=' + encodeURIComponent(detail.id);
+        link.target = '_blank';
+        link.rel = 'noopener';
+        if (detail.preview) {
+          var img = document.createElement('img');
+          img.src = detail.preview;
+          img.alt = detail.title || detail.id;
+          img.loading = 'lazy';
+          link.appendChild(img);
+        }
+        var label = document.createElement('span');
+        label.textContent = detail.id + (detail.title && detail.title !== detail.id ? ' - ' + detail.title : '');
+        link.appendChild(label);
+        dom.detailAssets.appendChild(link);
+      });
+    } else {
+      var assets = (job.status && Array.isArray(job.status.assets)) ? job.status.assets : [];
+      assets.forEach(function (id) {
+        var link = document.createElement('a');
+        link.className = 'asset-card';
+        link.href = 'http://127.0.0.1:4173/gallery/#asset=' + encodeURIComponent(id);
+        link.textContent = id;
+        dom.detailAssets.appendChild(link);
+      });
+    }
     dom.runButton.disabled = status === 'generating' || status === 'fulfilled';
     dom.rejectButton.disabled = status === 'generating';
     dom.publishButton.disabled = status !== 'fulfilled';

@@ -893,19 +893,34 @@ function createRuntime(config) {
       images,
       updated: document.updated || null,
       requests: requests
-        .map((job) => ({
-          ...job,
-          runtimeJobId: queryJobs.get(job.id) || null,
-          status: statuses[job.id] || { status: 'open' },
-          sources: (Array.isArray(job.sources) ? job.sources : []).map((id) => {
-            const entry = entries.get(String(id).toUpperCase());
-            return {
-              id,
-              title: entry?.title || id,
-              preview: '/asset-preview?id=' + encodeURIComponent(id),
-            };
-          }),
-        }))
+        .map((job) => {
+          const status = statuses[job.id] || { status: 'open' };
+          const assetIds = Array.isArray(status.assets) ? status.assets : [];
+          return {
+            ...job,
+            runtimeJobId: queryJobs.get(job.id) || null,
+            status: {
+              ...status,
+              assetDetails: assetIds.map((id) => {
+                const entry = entries.get(String(id).toUpperCase());
+                return {
+                  id,
+                  title: entry && entry.title ? String(entry.title) : id,
+                  kind: entry && entry.kind ? String(entry.kind) : '',
+                  preview: '/asset-preview?id=' + encodeURIComponent(id),
+                };
+              }),
+            },
+            sources: (Array.isArray(job.sources) ? job.sources : []).map((id) => {
+              const entry = entries.get(String(id).toUpperCase());
+              return {
+                id,
+                title: entry?.title || id,
+                preview: '/asset-preview?id=' + encodeURIComponent(id),
+              };
+            }),
+          };
+        })
         .sort((a, b) => String(b.requested_at || '').localeCompare(String(a.requested_at || ''))),
     };
   }
@@ -1310,7 +1325,7 @@ function createRuntime(config) {
       }
       const entries = await catalogEntries();
       const entry = entries.get(id);
-      if (!entry || entry.kind !== 'image' || !entry.preview || !entry.dir) {
+      if (!entry || !entry.preview || !entry.dir) {
         throw new HttpError(404, 'Preview not found.', 'PREVIEW_NOT_FOUND');
       }
       const root = path.resolve(config.root);
