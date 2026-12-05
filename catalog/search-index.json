@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T21:49:19.329Z",
+  "generated": "2026-12-05T21:51:23.488Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -605,7 +605,7 @@
       "kind": "model",
       "role": "prop",
       "title": "A full set of platemail armor set on a...",
-      "summary": "Generated from the prompt: \"a full set of platemail armor set on a wood stand, black background.\". Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+      "summary": "Generated from IMG-CONCEPT-000034 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
       "tags": [
         "subject:request/a-medieval-platemail-armor-set-on-a-wood",
         "use:reference",
@@ -634,7 +634,7 @@
       "sha256": null,
       "dir": "assets/model/prop/000039-a-full-set-of-platemail-armor-set-on-a",
       "added": "2026-12-05",
-      "text": "A full set of platemail armor set on a. Generated from the prompt: \"a full set of platemail armor set on a wood stand, black background.\". Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry. subject:request/a-medieval-platemail-armor-set-on-a-wood, use:reference, format:ply, engine:any. full, set, platemail, armor, wood, stand, black, background. a full set of platemail armor set on a wood stand, black background",
+      "text": "A full set of platemail armor set on a. Generated from IMG-CONCEPT-000034 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry. subject:request/a-medieval-platemail-armor-set-on-a-wood, use:reference, format:ply, engine:any. full, set, platemail, armor, wood, stand, black, background. a full set of platemail armor set on a wood stand, black background",
       "tokens": [
         "full",
         "set",
@@ -644,14 +644,14 @@
         "on",
         "generated",
         "from",
-        "the",
-        "prompt",
-        "wood",
-        "stand",
-        "black",
-        "background",
+        "img",
+        "concept",
+        "000034",
+        "with",
+        "triposplat",
         "use",
         "in",
+        "the",
         "gallery",
         "splat",
         "viewer",
@@ -679,10 +679,14 @@
         "subject",
         "request",
         "medieval",
+        "wood",
         "format",
         "ply",
         "engine",
-        "any"
+        "any",
+        "stand",
+        "black",
+        "background"
       ],
       "embeddings": {
         "clipImage": 12,
@@ -911,6 +915,9 @@
     "000031": [
       "MDL-PROP-000033"
     ],
+    "000034": [
+      "MDL-PROP-000039"
+    ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
     ],
@@ -1089,7 +1096,8 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "crafting": [
       "SND-SFX-000032"
@@ -1288,7 +1296,8 @@
       "MDL-PROP-000033"
     ],
     "img": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "impact": [
       "SND-SFX-000032"
@@ -1533,7 +1542,6 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
-      "MDL-PROP-000039",
       "VID-CAPTURE-000038"
     ],
     "prop": [
@@ -1747,7 +1755,8 @@
       "SND-SFX-000032"
     ],
     "triposplat": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000039"
     ],
     "twice": [
       "SND-SFX-000032"
@@ -1825,6 +1834,7 @@
     "with": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
+      "MDL-PROP-000039",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],

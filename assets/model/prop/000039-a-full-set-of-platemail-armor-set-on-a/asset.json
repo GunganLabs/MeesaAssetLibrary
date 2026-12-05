@@ -4,7 +4,7 @@
   "kind": "model",
   "role": "prop",
   "title": "A full set of platemail armor set on a...",
-  "summary": "Generated from the prompt: \"a full set of platemail armor set on a wood stand, black background.\". Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "summary": "Generated from IMG-CONCEPT-000034 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
   "tags": [
     "subject:request/a-medieval-platemail-armor-set-on-a-wood",
     "use:reference",

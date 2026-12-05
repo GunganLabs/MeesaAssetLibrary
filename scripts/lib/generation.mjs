@@ -608,7 +608,9 @@ export async function generateJob(rawJob, opts = {}) {
 
     const assets = [];
     const title = titleFromPrompt(job.prompt, job.mode);
-    const summary = `Generated from the prompt: "${job.prompt.slice(0, 500)}". ${config.summary}`;
+    const summary = job.mode === "3d"
+      ? `Generated from ${job.sources[0]} with TripoSplat. ${config.summary}`
+      : `Generated from the prompt: "${job.prompt.slice(0, 500)}". ${config.summary}`;
     const tags = unique([
       ...(job.sources.length ? sourceTags(repo, job.sources) : [`subject:request/${promptSlug}`]),
       `use:${config.use}`,
