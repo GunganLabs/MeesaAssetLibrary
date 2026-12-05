@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000034",
+  "kind": "image",
+  "role": "concept",
+  "title": "A medieval platemail armor set on a wood stand,...",
+  "summary": "Generated from the prompt: \"A medieval platemail armor set on a wood stand, black background, ultra realistic 4k\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "medieval",
+    "platemail",
+    "armor",
+    "set",
+    "wood",
+    "stand",
+    "black",
+    "background",
+    "ultra",
+    "realistic"
+  ],
+  "prompt": "A medieval platemail armor set on a wood stand, black background, ultra realistic 4k",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxateg1k-fa3c.png",
+      "bytes": 1400992,
+      "mime": "image/png",
+      "sha256": "6708f13d2f24c3b415b8072044d3581e7f55db5bdde1dd93ffaaba1dd8c5bb33"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXATEG1K-FA3C; mode image; workflow sdxl; sources none."
+}

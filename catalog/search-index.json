@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-01T17:59:52.083Z",
+  "generated": "2026-12-05T19:41:09.288Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -136,6 +136,93 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000034",
+      "kind": "image",
+      "role": "concept",
+      "title": "A medieval platemail armor set on a wood stand,...",
+      "summary": "Generated from the prompt: \"A medieval platemail armor set on a wood stand, black background, ultra realistic 4k\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "platemail",
+        "armor",
+        "set",
+        "wood",
+        "stand",
+        "black",
+        "background",
+        "ultra",
+        "realistic"
+      ],
+      "prompt": "A medieval platemail armor set on a wood stand, black background, ultra realistic 4k",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000034-a-medieval-platemail-armor-set-on-a-wood/src/adm-mxateg1k-fa3c.png",
+      "mime": "image/png",
+      "bytes": 1400992,
+      "sha256": null,
+      "dir": "assets/image/concept/000034-a-medieval-platemail-armor-set-on-a-wood",
+      "added": "2026-12-05",
+      "text": "A medieval platemail armor set on a wood stand,. Generated from the prompt: \"A medieval platemail armor set on a wood stand, black background, ultra realistic 4k\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/a-medieval-platemail-armor-set-on-a-wood, use:concept-art, format:png, engine:any. medieval, platemail, armor, set, wood, stand, black, background, ultra, realistic. A medieval platemail armor set on a wood stand, black background, ultra realistic 4k",
+      "tokens": [
+        "medieval",
+        "platemail",
+        "armor",
+        "set",
+        "on",
+        "wood",
+        "stand",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "black",
+        "background",
+        "ultra",
+        "realistic",
+        "4k",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 2,
+        "clipText": 3,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -265,8 +352,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 2,
-        "clipText": 3,
+        "clipImage": 4,
+        "clipText": 5,
         "clapAudio": null,
         "clapText": null
       }
@@ -383,7 +470,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 4,
+        "clipText": 6,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -404,6 +491,9 @@
     ],
     "3d": [
       "MDL-PROP-000033"
+    ],
+    "4k": [
+      "IMG-CONCEPT-000034"
     ],
     "8k": [
       "IMG-CONCEPT-000031",
@@ -432,15 +522,21 @@
     ],
     "any": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
+    "armor": [
+      "IMG-CONCEPT-000034"
+    ],
     "art": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "as": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "at": [
@@ -448,15 +544,18 @@
     ],
     "avoid": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "background": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "black": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "blade": [
@@ -486,6 +585,7 @@
     ],
     "clean": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "cleanly": [
@@ -500,8 +600,12 @@
     "combat": [
       "SND-SFX-000032"
     ],
+    "composition": [
+      "IMG-CONCEPT-000034"
+    ],
     "concept": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "crafting": [
@@ -512,7 +616,8 @@
       "MDL-PROP-000033"
     ],
     "cutout": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034"
     ],
     "dark": [
       "IMG-CONCEPT-000031"
@@ -546,12 +651,16 @@
     ],
     "engine": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "engraved": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "exact": [
+      "IMG-CONCEPT-000034"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -566,6 +675,7 @@
       "SND-SFX-000032"
     ],
     "first": [
+      "IMG-CONCEPT-000034",
       "SND-SFX-000032"
     ],
     "five": [
@@ -591,10 +701,12 @@
     ],
     "format": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
     "from": [
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "gallery": [
@@ -608,6 +720,7 @@
       "MDL-PROP-000033"
     ],
     "generated": [
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "geometry": [
@@ -631,6 +744,9 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "illustration": [
+      "IMG-CONCEPT-000034"
+    ],
     "image": [
       "MDL-PROP-000033"
     ],
@@ -653,6 +769,7 @@
       "MDL-PROP-000033"
     ],
     "is": [
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033"
     ],
     "isolated": [
@@ -669,7 +786,8 @@
       "SND-SFX-000032"
     ],
     "key": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034"
     ],
     "leather": [
       "SND-SFX-000032"
@@ -680,6 +798,9 @@
     "lighting": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "medieval": [
+      "IMG-CONCEPT-000034"
     ],
     "melee": [
       "SND-SFX-000032"
@@ -731,6 +852,7 @@
     ],
     "on": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "SND-SFX-000032"
     ],
     "onto": [
@@ -738,6 +860,7 @@
     ],
     "or": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -751,6 +874,9 @@
     "palette": [
       "IMG-CONCEPT-000031"
     ],
+    "pass": [
+      "IMG-CONCEPT-000034"
+    ],
     "patina": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
@@ -761,11 +887,15 @@
     "plate": [
       "IMG-CONCEPT-000031"
     ],
+    "platemail": [
+      "IMG-CONCEPT-000034"
+    ],
     "ply": [
       "MDL-PROP-000033"
     ],
     "png": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034"
     ],
     "polished": [
       "IMG-CONCEPT-000031",
@@ -774,6 +904,9 @@
     "pommel": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "prompt": [
+      "IMG-CONCEPT-000034"
     ],
     "prop": [
       "MDL-PROP-000033"
@@ -793,6 +926,7 @@
     ],
     "realistic": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -801,6 +935,12 @@
     ],
     "reference": [
       "MDL-PROP-000033"
+    ],
+    "request": [
+      "IMG-CONCEPT-000034"
+    ],
+    "required": [
+      "IMG-CONCEPT-000034"
     ],
     "resonant": [
       "SND-SFX-000032"
@@ -817,6 +957,9 @@
     ],
     "second": [
       "SND-SFX-000032"
+    ],
+    "set": [
+      "IMG-CONCEPT-000034"
     ],
     "sfx": [
       "SND-SFX-000032"
@@ -849,8 +992,14 @@
     "sound": [
       "SND-SFX-000032"
     ],
+    "specific": [
+      "IMG-CONCEPT-000034"
+    ],
     "splat": [
       "MDL-PROP-000033"
+    ],
+    "stand": [
+      "IMG-CONCEPT-000034"
     ],
     "steel": [
       "IMG-CONCEPT-000031",
@@ -861,6 +1010,7 @@
     ],
     "style": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -869,6 +1019,7 @@
     ],
     "subject": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -889,6 +1040,7 @@
     ],
     "the": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -914,6 +1066,9 @@
     "two": [
       "SND-SFX-000032"
     ],
+    "ultra": [
+      "IMG-CONCEPT-000034"
+    ],
     "unoxidised": [
       "IMG-CONCEPT-000031"
     ],
@@ -923,6 +1078,7 @@
     ],
     "use": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -955,7 +1111,8 @@
       "IMG-CONCEPT-000031"
     ],
     "when": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000034"
     ],
     "where": [
       "MDL-PROP-000033"
@@ -964,6 +1121,9 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
       "SND-SFX-000032"
+    ],
+    "wood": [
+      "IMG-CONCEPT-000034"
     ],
     "you": [
       "IMG-CONCEPT-000031",
@@ -976,6 +1136,13 @@
     ]
   },
   "concepts": [
+    {
+      "id": "a-medieval-platemail-armor-set-on-a-wood",
+      "label": "a-medieval-platemail-armor-set-on-a-wood",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
     {
       "id": "abstract",
       "label": "abstract",
@@ -5450,8 +5617,8 @@
     }
   ],
   "stats": {
-    "assets": 3,
+    "assets": 4,
     "families": 1,
-    "concepts": 448
+    "concepts": 449
   }
 }
