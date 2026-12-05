@@ -41,15 +41,17 @@ normal `MDL-` bundle and linked back to its source image.
 ## Prompt generation
 
 Invited collaborators can use the [generate page](generate/) to request an
-image, image edit, video, 3D splat, music track or sound effect from a prompt.
-Text-only modes need no reference; image edit and 3D need one library image;
-video needs two. The prompt is queued publicly and only runs after the admin
-approves it in the local console (`/generate` on the pack console). The console
-runs the matching ComfyUI workflow, ingests the result as a normal bundle, and
-auto-publishes contributor and local anonymous jobs. Admin drafts use the
-explicit Publish button. With `AUTO_PROCESS=1`, the console also polls
-`origin main` and processes trusted contributor jobs automatically, so no admin
-click is needed while the machine and ComfyUI are running.
+image, image edit, video, 3D splat, music track or sound effect. Text-only modes
+need no reference; image edit and 3D need one library image; video needs two.
+Most modes use a prompt; 3D splat feeds the selected image straight into
+TripoSplat, so its prompt is optional and only labels the result. The prompt is
+queued publicly and only runs after the admin approves it in the local console
+(`/generate` on the pack console). The console runs the matching ComfyUI
+workflow, ingests the result as a normal bundle, and auto-publishes contributor
+and local anonymous jobs. Admin drafts use the explicit Publish button. With
+`AUTO_PROCESS=1`, the console also polls `origin main` and processes trusted
+contributor jobs automatically, so no admin click is needed while the machine
+and ComfyUI are running.
 
 On the machine running the console, `http://127.0.0.1:4173/generate/` also
 offers a no-token local anonymous test mode. Those jobs appear in the admin
