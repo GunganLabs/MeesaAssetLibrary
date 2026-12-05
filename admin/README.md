@@ -140,6 +140,13 @@ LLM-expansion/template branches in those examples stay unselected. The video
 workflow is the heaviest and should be tested on the local GPU before relying
 on it for a deadline.
 
+## Windows launcher
+
+`StartMeesaAssetServices.bat` in the repository root closes anything listening
+on 8188 (ComfyUI) and 4310 (this console), then starts ComfyUI and the console
+in separate windows. It reads `admin/.env.local`, so set `ADMIN_TOKEN` there.
+The console opens at `http://127.0.0.1:4310/generate`.
+
 ## API
 
 All API routes are on `127.0.0.1` and require the bearer token when
