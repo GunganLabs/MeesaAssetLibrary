@@ -106,6 +106,9 @@ fieldset:disabled{opacity:.72}
 .help summary{cursor:pointer;font-weight:650}
 .help ol{margin:.55rem 0 0;padding-left:1.25rem}
 .help li{margin:.25rem 0}
+.help figure{margin:.75rem 0 0}
+.help img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.help figcaption{margin-top:.4rem;color:var(--muted);font-size:.8rem}
 .identity{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;padding:.7rem;border:1px solid var(--line);border-radius:11px;background:#101823;margin-top:.9rem}
 .avatar{
   width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
@@ -260,6 +263,10 @@ fieldset:disabled{opacity:.72}
         <li>Under <strong>Permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong>. No other permission is required.</li>
         <li>Give it an expiry you are comfortable with, generate it, and paste it above.</li>
       </ol>
+      <figure>
+        <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with MeesaJarJar/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
+        <figcaption>The token settings should look like this: only MeesaAssetLibrary, Contents Read and write.</figcaption>
+      </figure>
       <p class="hint">A token without Contents read access cannot read the community catalog, so publishing will stay blocked.</p>
     </details>
 

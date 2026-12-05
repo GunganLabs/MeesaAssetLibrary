@@ -62,7 +62,8 @@ The request queue at
 [meesajarjar.github.io/MeesaAssetLibrary/queue](https://meesajarjar.github.io/MeesaAssetLibrary/queue/)
 records demand for assets the library does not have. When a gallery search
 returns nothing, **Submit to queue** opens the queue with the query prefilled.
-Invited collaborators append one JSON line per request to
+Queries can be a word or a short phrase up to 255 characters. Invited
+collaborators append one JSON line per request to
 `catalog/asset-requests.jsonl`; the page aggregates totals, requesters and notes
 at read time. A request is not an asset: nothing is ingested into `assets/`, and
 maintainers decide what to add next.
@@ -78,14 +79,13 @@ Submitting needs a fine-grained personal access token:
    `sessionStorage`, is sent only to `api.github.com`, and is removed by
    **Sign out**.
 
-The queue checks each query against `catalog/words.txt`, a 10,000-word English
-frequency list from
+The queue lowercases and whitespace-collapses each query, rejects blocked terms
+and groups requests by their exact text. `catalog/words.txt` remains a reference
+10,000-word English frequency list from
 [first20hours/google-10000-english](https://github.com/first20hours/google-10000-english),
 derived from Google's Trillion Word Corpus and Peter Norvig's frequency list.
-A small embedded genre vocabulary (for example `treant`, `goblin`, `tileset`,
-`mushroom`) covers game terms missing from that list. The upstream data is
-distributed under the LDC license for educational and personal/research use;
-read the upstream `LICENSE.md` before commercial use.
+The upstream data is distributed under the LDC license for educational and
+personal/research use; read the upstream `LICENSE.md` before commercial use.
 
 ## Pack console
 

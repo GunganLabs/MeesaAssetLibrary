@@ -61,6 +61,13 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .job-source img{width:32px;height:32px;object-fit:cover;border-radius:4px}
 .job-assets{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.4rem}
 .job-assets a{border:1px solid var(--line);border-radius:6px;padding:.2rem .45rem;font-size:.76rem;background:var(--panel2);text-decoration:none}
+.help{margin-top:1rem;border:1px solid var(--line);border-radius:10px;background:#101823;padding:.75rem .9rem}
+.help summary{cursor:pointer;font-weight:650}
+.help ol{margin:.55rem 0 0;padding-left:1.25rem}
+.help li{margin:.25rem 0}
+.help figure{margin:.75rem 0 0}
+.help img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.help figcaption{margin-top:.4rem;color:var(--muted);font-size:.8rem}
 @media(max-width:700px){.form-grid{grid-template-columns:1fr}.source-slots{grid-template-columns:1fr}}
 </style>
 </head>
@@ -92,6 +99,20 @@ button:disabled{opacity:.5;cursor:not-allowed}
         <button id="signout" type="button" hidden>Sign out</button>
       </div>
       <p class="muted small">The token stays in this tab's sessionStorage and is sent only to api.github.com. It needs Contents: Read and write on MeesaAssetLibrary.</p>
+      <details class="help" id="token-help">
+        <summary>How to create the token</summary>
+        <ol>
+          <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">github.com/settings/personal-access-tokens/new</a>.</li>
+          <li>Set <strong>Repository access</strong> to <strong>Only select repositories</strong>, then choose <strong>MeesaAssetLibrary</strong> only.</li>
+          <li>Under <strong>Permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong>. No other permission is required.</li>
+          <li>Give it an expiry you are comfortable with, generate it, and paste it above.</li>
+        </ol>
+        <figure>
+          <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with MeesaJarJar/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
+          <figcaption>The token settings should look like this: only MeesaAssetLibrary, Contents Read and write.</figcaption>
+        </figure>
+        <p class="hint">A classic token with <code>public_repo</code> also works for this public repository.</p>
+      </details>
     </div>
     <div id="auth-status" class="notice" hidden></div>
     <div id="anon-local" class="notice info" hidden>

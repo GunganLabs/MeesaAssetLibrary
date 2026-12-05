@@ -149,7 +149,7 @@ publication surface, not a staging area for the curated library.
 
 ## Prompt generation
 
-Prompt jobs are a separate append-only log from one-word demand requests.
+Prompt jobs are a separate append-only log from demand requests.
 
 - `catalog/generation-requests.jsonl` holds the job: `id`, `mode`, `prompt`,
   `sources` (curated image IDs), `settings`, `note`, `requested_at`,

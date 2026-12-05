@@ -1,7 +1,7 @@
 // Prompt-driven generation jobs for the asset library.
 //
-// A generation job is not a one-word demand request. It carries a mode, a full
-// prompt, optional source image IDs, and settings. The admin approves it in the
+// A generation job is not a demand request. It carries a mode, a full prompt,
+// optional source image IDs, and settings. The admin approves it in the
 // console; this module patches the corresponding ComfyUI API graph, runs it,
 // ingests the result, and writes catalog/generation-status.json.
 

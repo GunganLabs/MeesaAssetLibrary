@@ -98,6 +98,9 @@ fieldset:disabled{opacity:.72}
 .help summary{cursor:pointer;font-weight:650}
 .help ol{margin:.55rem 0 0;padding-left:1.25rem}
 .help li{margin:.25rem 0}
+.help figure{margin:.75rem 0 0}
+.help img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.help figcaption{margin-top:.4rem;color:var(--muted);font-size:.8rem}
 .identity{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;padding:.7rem;border:1px solid var(--line);border-radius:11px;background:#101823;margin-top:.9rem}
 .avatar{
   width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
@@ -308,7 +311,7 @@ pre.line{
 
     <div id="table-wrap" class="table-wrap" hidden>
       <table>
-        <caption>Requests are grouped by their lowercase query word.</caption>
+        <caption>Requests are grouped by their exact query text.</caption>
         <thead>
           <tr>
             <th scope="col">Query</th>
@@ -399,6 +402,10 @@ pre.line{
         <li>Under <strong>Permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong>. No other permission is required.</li>
         <li>Generate the token, paste it above, and connect. The page checks <code>GET /user</code> and <code>GET /repos/MeesaJarJar/MeesaAssetLibrary</code> and requires <code>permissions.push</code>.</li>
       </ol>
+      <figure>
+        <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with MeesaJarJar/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
+        <figcaption>The token settings should look like this: only MeesaAssetLibrary, Contents Read and write.</figcaption>
+      </figure>
       <p class="hint">A token limited to another repository, or one without Contents read access, cannot read or append the queue.</p>
     </details>
 
@@ -420,8 +427,8 @@ pre.line{
       <div class="form-grid">
         <div class="field full">
           <label for="query">Query <span class="req" aria-hidden="true">*</span></label>
-          <input id="query" name="query" type="text" maxlength="30" pattern="[a-z]{3,30}" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="treant" aria-describedby="query-hint">
-          <p id="query-hint" class="hint">One lowercase English word, 3-30 letters. The gallery prefills this from the failed search.</p>
+          <input id="query" name="query" type="text" maxlength="255" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="mossy stone tower" aria-describedby="query-hint">
+          <p id="query-hint" class="hint">Up to 255 characters. Use a word or a short phrase; the gallery prefills this from the failed search.</p>
         </div>
         <div class="field full">
           <label for="note">Note (optional)</label>
@@ -429,13 +436,6 @@ pre.line{
           <span id="note-count" class="counter">0 / 280</span>
           <p id="note-hint" class="hint">Public. Keep it short and factual; do not include personal or sensitive information.</p>
         </div>
-      </div>
-
-      <p id="dict-status" class="hint" role="status" aria-live="polite">Loading the common-word list...</p>
-      <div id="dict-error" class="notice warn" role="alert" hidden>
-        <strong>Word list unavailable</strong>
-        <p>The page could not load <code>../catalog/words.txt</code>, so submissions are blocked to avoid typos and unusable one-off words.</p>
-        <p><button id="dict-retry" class="link-button" type="button">Retry the word list</button></p>
       </div>
 
       <div id="submit-status" class="notice info" role="status" aria-live="polite" hidden></div>
@@ -473,11 +473,12 @@ pre.line{
   var QUEUE_PATH = 'catalog/asset-requests.jsonl';
   var SESSION_KEY = 'mesa.assetlibrary.queue.token';
   var MAX_NOTE = 280;
+  var MAX_QUERY = 255;
   var RETRY_LIMIT = 3;
   var DATE_LOCALE = 'en-US';
 
-  // Function words do not describe an asset, so they are rejected even though
-  // the frequency dictionary contains them.
+  // Function words do not describe an asset, so a query that is only a
+  // stopword is rejected. Stopwords inside a phrase are fine.
   var STOPWORDS = new Set([
     'the', 'and', 'for', 'with', 'from', 'this', 'that', 'these', 'those',
     'into', 'onto', 'over', 'under', 'about', 'after', 'before', 'again',
@@ -494,7 +495,7 @@ pre.line{
   ]);
 
   // Clinical, intentionally short. Requests are public, so sexual and hate
-  // terms are refused before the dictionary is consulted.
+  // terms are refused wherever they appear in the query.
   var BLOCKLIST = new Set([
     'sex', 'sexy', 'sexual', 'porn', 'porno', 'pornography', 'nude', 'nudes',
     'naked', 'erotic', 'erotica', 'hentai', 'nsfw', 'fetish', 'genital',
@@ -512,22 +513,6 @@ pre.line{
     'bastard', 'bastards'
   ]);
 
-  // A generic frequency list has no fantasy or pipeline vocabulary. These game
-  // terms are accepted in addition to catalog/words.txt, which stays upstream.
-  var GENRE_WORDS = new Set([
-    'treant', 'treants', 'ent', 'ents', 'dryad', 'dryads', 'golem', 'golems',
-    'mimic', 'mimics', 'grimoire', 'mana', 'loot', 'npc', 'npcs', 'respawn',
-    'roguelike', 'metroidvania', 'isometric', 'voxel', 'voxels', 'lowpoly',
-    'tileset', 'tilesets', 'spritesheet', 'spritesheets', 'pixelart', 'hitbox',
-    'mob', 'mobs', 'dungeon', 'dungeons', 'quest', 'quests', 'crafting',
-    'inventory', 'wyvern', 'wyverns', 'goblin', 'goblins', 'orc', 'orcs',
-    'elf', 'elves', 'dwarf', 'dwarves', 'steampunk', 'cyberpunk', 'scifi',
-    'eldritch', 'cthulhu', 'rune', 'runes', 'sigil', 'sigils', 'potion',
-    'potions', 'spellbook', 'spellbooks', 'boss', 'bosses', 'biome', 'biomes',
-    'tilemap', 'tilemaps', 'parallax', 'vfx', 'sfx', 'hdri', 'pbr', 'gltf',
-    'glb', 'mushroom', 'mushrooms'
-  ]);
-
   var dom = {};
   var state = {
     records: [],
@@ -542,10 +527,6 @@ pre.line{
     canPush: false,
     authBusy: false,
     submitting: false,
-    dictionary: new Set(),
-    dictionaryReady: false,
-    dictionaryLoading: false,
-    dictionaryError: '',
     sessionGeneration: 0,
     lastLine: '',
     job: null,
@@ -558,7 +539,6 @@ pre.line{
   applyPrefill();
   updateNoteCount();
   updateSubmitAvailability();
-  loadDictionary();
   loadQueue();
   restoreSession();
 
@@ -609,9 +589,6 @@ pre.line{
       query: 'query',
       note: 'note',
       noteCount: 'note-count',
-      dictStatus: 'dict-status',
-      dictError: 'dict-error',
-      dictRetry: 'dict-retry',
       submitStatus: 'submit-status',
       submitError: 'submit-error',
       submit: 'submit',
@@ -651,7 +628,6 @@ pre.line{
     dom.copyQueries.addEventListener('click', copyQueries);
     dom.downloadJson.addEventListener('click', downloadJson);
     dom.queueRetry.addEventListener('click', loadQueue);
-    dom.dictRetry.addEventListener('click', loadDictionary);
   }
 
   async function loadCatalog() {
@@ -681,18 +657,10 @@ pre.line{
   }
 
   function topicFromAsset(asset) {
-    var tags = Array.isArray(asset.tags) ? asset.tags : [];
-    for (var i = 0; i < tags.length; i += 1) {
-      var tag = String(tags[i]);
-      if (tag.indexOf('subject:') !== 0) continue;
-      var word = tag.split('/').pop().toLowerCase().replace(/[^a-z]/g, '');
-      if (/^[a-z]{3,30}$/.test(word)) return word;
-    }
+    var title = asset && asset.title ? String(asset.title).trim() : '';
+    if (title) return title.slice(0, MAX_QUERY);
     var keywords = Array.isArray(asset.keywords) ? asset.keywords : [];
-    for (var k = 0; k < keywords.length; k += 1) {
-      var candidate = String(keywords[k]).toLowerCase().replace(/[^a-z]/g, '');
-      if (/^[a-z]{3,30}$/.test(candidate)) return candidate;
-    }
+    if (keywords.length) return String(keywords[0]).trim().slice(0, MAX_QUERY);
     return 'concept';
   }
 
@@ -721,15 +689,15 @@ pre.line{
       dom.submitTitle.textContent = 'Request a 3D splat';
       dom.note.value = '3D splat from ' + id + ' (' + (asset.title || id) + ')';
       var raw = params.get('q') || state.job.topic;
-      dom.query.value = String(raw).trim().toLowerCase().slice(0, 30);
+      dom.query.value = normalizeQuery(raw).slice(0, MAX_QUERY);
       updateNoteCount();
       updateSubmitAvailability();
       return;
     }
     var rawQuery = params.get('q');
     if (!rawQuery) return;
-    var value = rawQuery.trim().toLowerCase();
-    if (value.length > 30) value = value.slice(0, 30);
+    var value = normalizeQuery(rawQuery);
+    if (value.length > MAX_QUERY) value = value.slice(0, MAX_QUERY);
     dom.query.value = value;
   }
 
@@ -984,7 +952,7 @@ pre.line{
   }
 
   function updateSubmitAvailability() {
-    var ready = state.canPush && state.dictionaryReady && !state.submitting && !state.authBusy;
+    var ready = state.canPush && !state.submitting && !state.authBusy;
     dom.submit.disabled = !ready;
     if (state.submitting) {
       dom.submit.textContent = 'Submitting...';
@@ -995,54 +963,10 @@ pre.line{
       dom.submitHint.textContent = 'Appending one line to the queue file.';
     } else if (!state.canPush) {
       dom.submitHint.textContent = 'Connect a collaborator token to submit.';
-    } else if (!state.dictionaryReady) {
-      dom.submitHint.textContent = 'Waiting for the common-word list.';
     } else if (state.job && state.job.type === '3d') {
       dom.submitHint.textContent = 'One commit, one 3D job line.';
     } else {
-      dom.submitHint.textContent = 'One commit, one queue line.';
-    }
-  }
-
-  async function loadDictionary() {
-    if (state.dictionaryLoading) return;
-    state.dictionaryLoading = true;
-    state.dictionaryReady = false;
-    state.dictionaryError = '';
-    dom.dictError.hidden = true;
-    dom.dictStatus.hidden = false;
-    dom.dictStatus.className = 'hint';
-    dom.dictStatus.textContent = 'Loading the common-word list...';
-    updateSubmitAvailability();
-
-    try {
-      var response = await fetch('../catalog/words.txt', { cache: 'no-store' });
-      if (!response.ok) throw new Error('HTTP ' + response.status);
-      var text = await response.text();
-      var words = new Set();
-      text.split(/\r?\n/).forEach(function (line) {
-        var word = line.trim().toLowerCase();
-        if (/^[a-z]{3,30}$/.test(word)) words.add(word);
-      });
-      if (words.size === 0) {
-        throw new Error('The word list was empty.');
-      }
-      state.dictionary = words;
-      state.dictionaryReady = true;
-      dom.dictStatus.className = 'hint';
-      dom.dictStatus.textContent = 'Word list loaded: ' + words.size.toLocaleString(DATE_LOCALE) + ' common words. Submissions are checked against it.';
-      dom.dictError.hidden = true;
-    } catch (error) {
-      state.dictionary = new Set();
-      state.dictionaryReady = false;
-      state.dictionaryError = safeMessage(error);
-      dom.dictStatus.hidden = true;
-      dom.dictError.hidden = false;
-      dom.dictError.querySelector('p').textContent =
-        'The page could not load ../catalog/words.txt (' + state.dictionaryError + '), so submissions are blocked. Retry the word list before submitting.';
-    } finally {
-      state.dictionaryLoading = false;
-      updateSubmitAvailability();
+      dom.submitHint.textContent = 'One commit, one queue line. Up to 255 characters.';
     }
   }
 
@@ -1107,7 +1031,7 @@ pre.line{
       try {
         var record = JSON.parse(trimmed);
         if (!record || typeof record !== 'object') throw new Error('not an object');
-        var query = typeof record.query === 'string' ? record.query.trim().toLowerCase() : '';
+        var query = typeof record.query === 'string' ? normalizeQuery(record.query) : '';
         var login = typeof record.requested_by === 'string' ? record.requested_by.trim() : '';
         if (!query || !login) throw new Error('missing query or requester');
         var type = record.type === '3d' ? '3d' : '';
@@ -1708,30 +1632,31 @@ pre.line{
   }
 
   function normalizeQuery(raw) {
-    return String(raw || '').trim().toLowerCase();
+    return String(raw || '')
+      .replace(/[\u0000-\u001F\u007F]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
   }
 
   function validateQuery(query, note) {
     if (!query) {
-      throw new Error('Enter one word to request.');
+      throw new Error('Enter a query to request.');
     }
-    if (!/^[a-z]{3,30}$/.test(query)) {
-      if (/\s/.test(query)) throw new Error('Use a single word with no spaces (3-30 letters).');
-      if (query.length < 3) throw new Error('Use at least 3 letters.');
-      if (query.length > 30) throw new Error('Use at most 30 letters.');
-      throw new Error('Use lowercase letters only, 3-30 characters.');
+    if (query.length > MAX_QUERY) {
+      throw new Error('Use at most 255 characters.');
+    }
+    if (!/[a-z0-9]/.test(query)) {
+      throw new Error('Use at least one letter or number.');
     }
     if (STOPWORDS.has(query)) {
-      throw new Error('"' + query + '" is a stopword. Request a subject word instead.');
+      throw new Error('"' + query + '" is a stopword. Describe the asset you want instead.');
     }
-    if (BLOCKLIST.has(query)) {
-      throw new Error('That word is not accepted in the public queue. Choose a neutral asset term.');
-    }
-    if (!state.dictionaryReady) {
-      throw new Error('The common-word list is not loaded yet. Retry it before submitting.');
-    }
-    if (!state.dictionary.has(query) && !GENRE_WORDS.has(query)) {
-      throw new Error('"' + query + '" is not in the queue vocabulary. Use a common English word or a known game term.');
+    var words = query.split(/[^a-z0-9]+/).filter(Boolean);
+    for (var i = 0; i < words.length; i += 1) {
+      if (BLOCKLIST.has(words[i])) {
+        throw new Error('That query contains a term that is not accepted in the public queue. Choose a neutral asset description.');
+      }
     }
     if (note.length > MAX_NOTE) {
       throw new Error('The note must be 280 characters or fewer.');
@@ -1869,7 +1794,7 @@ pre.line{
       try {
         var record = JSON.parse(line);
         if (!record) continue;
-        var recordQuery = typeof record.query === 'string' ? record.query.trim().toLowerCase() : '';
+        var recordQuery = typeof record.query === 'string' ? normalizeQuery(record.query) : '';
         var recordUser = typeof record.requested_by === 'string' ? record.requested_by.trim().toLowerCase() : '';
         if (recordUser !== wantedUser) continue;
         if (jobSource) {

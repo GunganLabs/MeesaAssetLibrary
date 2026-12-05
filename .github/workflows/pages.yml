@@ -46,7 +46,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html .nojekyll _site/
-          cp -r gallery assets community contribute catalog queue generate _site/
+          cp -r gallery assets community contribute catalog queue generate media _site/
 
       - uses: actions/configure-pages@v5
 

@@ -457,7 +457,7 @@ line, newline-terminated, with keys in this order:
 
 | Key | Type | Notes |
 | --- | --- | --- |
-| `query` | string | required; one lowercase English word, 3-30 letters, accepted by the queue vocabulary (`catalog/words.txt` plus a small embedded game-term list) |
+| `query` | string | required; free text up to 255 characters (a word or short phrase), lowercased and whitespace-collapsed by the queue page |
 | `note` | string | optional; max 280 characters; omitted when empty |
 | `requested_at` | string | required; ISO 8601 timestamp |
 | `requested_by` | string | required; GitHub login verified with `GET /user` |
@@ -470,8 +470,8 @@ line, newline-terminated, with keys in this order:
 {"query":"sword","note":"3D splat from IMG-CONCEPT-000031 (Ornate Bronze Sword)","requested_at":"2026-12-01T18:00:00.000Z","requested_by":"octocat","source":"gallery-3d","type":"3d","source_asset":"IMG-CONCEPT-000031"}
 ```
 
-A `3d` line is a generation job, not a demand topic: `query` stays the
-one-word topic for the queue vocabulary, while `source_asset` names the image.
+A `3d` line is a generation job, not a demand topic: `query` is a readable
+label for the job, while `source_asset` names the image.
 The console reads the line, plans exactly one model from that image, runs
 TripoSplat, and writes its status under the job key
 `3d-<lowercased source_asset>` (for example `3d-img-concept-000031`). Demand
