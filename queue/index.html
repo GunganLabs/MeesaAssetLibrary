@@ -1367,7 +1367,7 @@ pre.line{
       dot.setAttribute('aria-hidden', 'true');
       badge.insertBefore(dot, badge.firstChild);
     }
-    if (entry && typeof entry.reason === 'string' && entry.reason) badge.title = entry.reason;
+    if (!job.reRequested && entry && typeof entry.reason === 'string' && entry.reason) badge.title = entry.reason;
     wrap.appendChild(badge);
     return wrap;
   }
@@ -1428,8 +1428,11 @@ pre.line{
   function statusBadge(topic) {
     var entry = topic.status && typeof topic.status === 'object' ? topic.status : null;
     var key = entry && typeof entry.status === 'string' ? entry.status.trim().toLowerCase() : '';
-    if (topic.reRequested) key = 'open';
     var reason = entry && typeof entry.reason === 'string' ? entry.reason.trim() : '';
+    if (topic.reRequested) {
+      key = 'open';
+      reason = '';
+    }
 
     if (key === 'fulfilled') {
       var assets = entry && Array.isArray(entry.assets) ? entry.assets : [];
