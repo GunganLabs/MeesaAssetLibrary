@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T21:17:25.413Z",
+  "updated": "2026-12-05T21:31:06.103Z",
   "requests": {
     "ADM-MXATEG1K-FA3C": {
       "status": "fulfilled",
@@ -42,6 +42,19 @@
       "at": "2026-12-05T21:17:25.413Z",
       "assets": [
         "IMG-CONCEPT-000037"
+      ]
+    },
+    "GEN-000003": {
+      "status": "fulfilled",
+      "mode": "video",
+      "workflow": "video-reference",
+      "sources": [
+        "IMG-CONCEPT-000037",
+        "IMG-CONCEPT-000031"
+      ],
+      "at": "2026-12-05T21:31:06.103Z",
+      "assets": [
+        "VID-CAPTURE-000038"
       ]
     }
   }

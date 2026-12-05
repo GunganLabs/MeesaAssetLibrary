@@ -3404,6 +3404,13 @@
     "modality": "both"
   },
   {
+    "id": "show-an-expanded-exploded-view-of-the-pi",
+    "label": "show-an-expanded-exploded-view-of-the-pi",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "show-this-same-armor-but-made-of-wood",
     "label": "show-this-same-armor-but-made-of-wood",
     "synonyms": [],

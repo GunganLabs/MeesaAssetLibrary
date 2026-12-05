@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T21:17:25.295Z",
+  "generated": "2026-12-05T21:31:05.967Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -716,6 +716,98 @@
         "clapAudio": 0,
         "clapText": 1
       }
+    },
+    {
+      "id": "VID-CAPTURE-000038",
+      "kind": "video",
+      "role": "capture",
+      "title": "Show an expanded exploded view of the pieces of...",
+      "summary": "Generated from the prompt: \"Show an expanded exploded view of the pieces of armor with their labels.\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio.",
+      "tags": [
+        "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+        "subject:item/sword",
+        "use:reference",
+        "format:mp4",
+        "engine:any"
+      ],
+      "keywords": [
+        "show",
+        "expanded",
+        "exploded",
+        "view",
+        "pieces",
+        "armor",
+        "their",
+        "labels"
+      ],
+      "prompt": "Show an expanded exploded view of the pieces of armor with their labels.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/video/capture/000038-show-an-expanded-exploded-view-of-the-pi/src/gen-000003.mp4",
+      "mime": "video/mp4",
+      "bytes": 1749316,
+      "sha256": null,
+      "dir": "assets/video/capture/000038-show-an-expanded-exploded-view-of-the-pi",
+      "added": "2026-12-05",
+      "text": "Show an expanded exploded view of the pieces of. Generated from the prompt: \"Show an expanded exploded view of the pieces of armor with their labels.\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio. subject:request/a-medieval-platemail-armor-set-on-a-wood, subject:item/sword, use:reference, format:mp4, engine:any. show, expanded, exploded, view, pieces, armor, their, labels. Show an expanded exploded view of the pieces of armor with their labels",
+      "tokens": [
+        "show",
+        "an",
+        "expanded",
+        "exploded",
+        "view",
+        "of",
+        "the",
+        "piece",
+        "generated",
+        "from",
+        "prompt",
+        "armor",
+        "with",
+        "their",
+        "label",
+        "use",
+        "as",
+        "motion",
+        "reference",
+        "camera",
+        "plate",
+        "or",
+        "trailer",
+        "shot",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "loop",
+        "precise",
+        "timing",
+        "clean",
+        "without",
+        "audio",
+        "subject",
+        "request",
+        "medieval",
+        "platemail",
+        "set",
+        "on",
+        "wood",
+        "item",
+        "sword",
+        "format",
+        "mp4",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 13,
+        "clipText": 14,
+        "clapAudio": null,
+        "clapText": null
+      }
     }
   ],
   "tokens": {
@@ -756,7 +848,8 @@
     ],
     "an": [
       "IMG-CONCEPT-000031",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "and": [
       "IMG-CONCEPT-000031",
@@ -773,11 +866,13 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "armor": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "art": [
       "IMG-CONCEPT-000031",
@@ -793,10 +888,14 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "VID-CAPTURE-000038"
     ],
     "at": [
       "IMG-CONCEPT-000031"
+    ],
+    "audio": [
+      "VID-CAPTURE-000038"
     ],
     "avoid": [
       "IMG-CONCEPT-000031",
@@ -805,7 +904,8 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "backgrou": [
       "IMG-CONCEPT-000036"
@@ -842,6 +942,9 @@
     "but": [
       "IMG-CONCEPT-000037"
     ],
+    "camera": [
+      "VID-CAPTURE-000038"
+    ],
     "centered": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
@@ -860,7 +963,8 @@
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "VID-CAPTURE-000038"
     ],
     "cleanly": [
       "IMG-CONCEPT-000031"
@@ -943,7 +1047,8 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "engraved": [
       "IMG-CONCEPT-000031",
@@ -957,6 +1062,12 @@
     ],
     "exchange": [
       "SND-SFX-000032"
+    ],
+    "expanded": [
+      "VID-CAPTURE-000038"
+    ],
+    "exploded": [
+      "VID-CAPTURE-000038"
     ],
     "fantasy": [
       "IMG-CONCEPT-000031"
@@ -1001,14 +1112,16 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "from": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "VID-CAPTURE-000038"
     ],
     "gallery": [
       "MDL-PROP-000033"
@@ -1025,7 +1138,8 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "VID-CAPTURE-000038"
     ],
     "geometry": [
       "MDL-PROP-000033"
@@ -1099,13 +1213,17 @@
     "item": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "key": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036"
+    ],
+    "label": [
+      "VID-CAPTURE-000038"
     ],
     "leather": [
       "SND-SFX-000032"
@@ -1120,12 +1238,16 @@
     "linked": [
       "IMG-CONCEPT-000037"
     ],
+    "loop": [
+      "VID-CAPTURE-000038"
+    ],
     "made": [
       "IMG-CONCEPT-000037"
     ],
     "medieval": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "melee": [
       "SND-SFX-000032"
@@ -1149,8 +1271,14 @@
     "moment": [
       "SND-SFX-000032"
     ],
+    "motion": [
+      "VID-CAPTURE-000038"
+    ],
     "mp3": [
       "SND-SFX-000032"
+    ],
+    "mp4": [
+      "VID-CAPTURE-000038"
     ],
     "music": [
       "SND-SFX-000032"
@@ -1166,7 +1294,8 @@
     ],
     "need": [
       "IMG-CONCEPT-000031",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "VID-CAPTURE-000038"
     ],
     "no": [
       "SND-SFX-000032"
@@ -1177,14 +1306,16 @@
     "of": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "on": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000037",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "onto": [
       "IMG-CONCEPT-000031"
@@ -1195,7 +1326,8 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "ornate": [
       "IMG-CONCEPT-000031",
@@ -1235,15 +1367,20 @@
     "perspective": [
       "SND-SFX-000032"
     ],
+    "piece": [
+      "VID-CAPTURE-000038"
+    ],
     "pixel": [
       "IMG-CONCEPT-000037"
     ],
     "plate": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "VID-CAPTURE-000038"
     ],
     "platemail": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "ply": [
       "MDL-PROP-000033"
@@ -1263,6 +1400,9 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "precise": [
+      "VID-CAPTURE-000038"
+    ],
     "preserve": [
       "IMG-CONCEPT-000037"
     ],
@@ -1270,7 +1410,8 @@
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "prop": [
       "MDL-PROP-000033"
@@ -1298,13 +1439,15 @@
       "MDL-PROP-000033"
     ],
     "reference": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "VID-CAPTURE-000038"
     ],
     "request": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "requested": [
       "IMG-CONCEPT-000037"
@@ -1335,7 +1478,8 @@
     ],
     "set": [
       "IMG-CONCEPT-000034",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "sfx": [
       "SND-SFX-000032"
@@ -1351,8 +1495,12 @@
     "short": [
       "SND-SFX-000032"
     ],
+    "shot": [
+      "VID-CAPTURE-000038"
+    ],
     "show": [
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "side": [
       "IMG-CONCEPT-000031"
@@ -1410,7 +1558,8 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "subtle": [
       "IMG-CONCEPT-000031",
@@ -1422,7 +1571,8 @@
     "sword": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "textured": [
       "MDL-PROP-000033"
@@ -1434,17 +1584,25 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
+    ],
+    "their": [
+      "VID-CAPTURE-000038"
     ],
     "this": [
       "IMG-CONCEPT-000037"
+    ],
+    "timing": [
+      "VID-CAPTURE-000038"
     ],
     "topology": [
       "MDL-PROP-000033"
     ],
     "trailer": [
       "IMG-CONCEPT-000031",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "transparent": [
       "IMG-CONCEPT-000031"
@@ -1478,7 +1636,8 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
     ],
     "uvs": [
       "MDL-PROP-000033"
@@ -1491,7 +1650,8 @@
       "MDL-PROP-000033"
     ],
     "view": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "VID-CAPTURE-000038"
     ],
     "viewer": [
       "MDL-PROP-000033"
@@ -1516,7 +1676,8 @@
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "where": [
       "MDL-PROP-000033"
@@ -1524,16 +1685,22 @@
     "with": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "VID-CAPTURE-000038"
+    ],
+    "without": [
+      "VID-CAPTURE-000038"
     ],
     "wood": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
-      "IMG-CONCEPT-000037"
+      "IMG-CONCEPT-000037",
+      "VID-CAPTURE-000038"
     ],
     "you": [
       "IMG-CONCEPT-000031",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "VID-CAPTURE-000038"
     ]
   },
   "families": {
@@ -4947,6 +5114,13 @@
       "modality": "both"
     },
     {
+      "id": "show-an-expanded-exploded-view-of-the-pi",
+      "label": "show-an-expanded-exploded-view-of-the-pi",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "show-this-same-armor-but-made-of-wood",
       "label": "show-this-same-armor-but-made-of-wood",
       "synonyms": [],
@@ -6044,8 +6218,8 @@
     }
   ],
   "stats": {
-    "assets": 7,
+    "assets": 8,
     "families": 1,
-    "concepts": 452
+    "concepts": 453
   }
 }

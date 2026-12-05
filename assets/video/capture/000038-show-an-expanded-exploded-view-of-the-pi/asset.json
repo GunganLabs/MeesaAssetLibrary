@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "VID-CAPTURE-000038",
+  "kind": "video",
+  "role": "capture",
+  "title": "Show an expanded exploded view of the pieces of...",
+  "summary": "Generated from the prompt: \"Show an expanded exploded view of the pieces of armor with their labels.\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio.",
+  "tags": [
+    "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+    "subject:item/sword",
+    "use:reference",
+    "format:mp4",
+    "engine:any"
+  ],
+  "keywords": [
+    "show",
+    "expanded",
+    "exploded",
+    "view",
+    "pieces",
+    "armor",
+    "their",
+    "labels"
+  ],
+  "prompt": "Show an expanded exploded view of the pieces of armor with their labels.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000003.mp4",
+      "bytes": 1749316,
+      "mime": "video/mp4",
+      "sha256": "1b72824213f3ffe8db5cb42c99b1a5bd38972def5dbdb8e09daa1fdfba23bb2a"
+    }
+  ],
+  "technical": {
+    "duration_s": 5.167,
+    "resolution": "864x480",
+    "fps": 24,
+    "codec": "h264"
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI MiniMax H3 reference-to-video",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000003; mode video; workflow video-reference; sources IMG-CONCEPT-000037, IMG-CONCEPT-000031."
+}
