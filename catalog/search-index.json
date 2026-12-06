@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:49:17.896Z",
+  "generated": "2026-12-06T03:49:47.976Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -1747,6 +1747,113 @@
       }
     },
     {
+      "id": "SND-MUSIC-000056",
+      "kind": "audio",
+      "role": "music",
+      "title": "Adventure theme background music, medieval style, heroic folk melody...",
+      "summary": "Generated from the prompt: \"Adventure theme background music, medieval style, heroic folk melody carried by lute, harp and recorder over a steady hand drum, uplifting quest atmosphere, gentle build and resolve, 30 seconds, loopable\". Use as a music bed, menu theme or reference track. Check the full cue, loop points and licence before shipping; it is an unreviewed generation.",
+      "tags": [
+        "subject:request/adventure-theme-background-music-medieva",
+        "use:music",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "adventure",
+        "theme",
+        "background",
+        "music",
+        "medieval",
+        "style",
+        "heroic",
+        "folk",
+        "melody",
+        "carried",
+        "lute",
+        "harp"
+      ],
+      "prompt": "Adventure theme background music, medieval style, heroic folk melody carried by lute, harp and recorder over a steady hand drum, uplifting quest atmosphere, gentle build and resolve, 30 seconds, loopable",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/music/000056-adventure-theme-background-music-medieva/src/gen-000015.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 993694,
+      "sha256": null,
+      "dir": "assets/audio/music/000056-adventure-theme-background-music-medieva",
+      "added": "2026-12-05",
+      "text": "Adventure theme background music, medieval style, heroic folk melody. Generated from the prompt: \"Adventure theme background music, medieval style, heroic folk melody carried by lute, harp and recorder over a steady hand drum, uplifting quest atmosphere, gentle build and resolve, 30 seconds, loopable\". Use as a music bed, menu theme or reference track. Check the full cue, loop points and licence before shipping; it is an unreviewed generation. subject:request/adventure-theme-background-music-medieva, use:music, format:mp3, engine:any. adventure, theme, background, music, medieval, style, heroic, folk, melody, carried, lute, harp. Adventure theme background music, medieval style, heroic folk melody carried by lute, harp and recorder over a steady hand drum, uplifting quest atmosphere, gentle build and resolve, 30 seconds, loopable",
+      "tokens": [
+        "adventure",
+        "theme",
+        "background",
+        "music",
+        "medieval",
+        "style",
+        "heroic",
+        "folk",
+        "melody",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "carried",
+        "by",
+        "lute",
+        "harp",
+        "and",
+        "recorder",
+        "over",
+        "steady",
+        "hand",
+        "drum",
+        "uplifting",
+        "quest",
+        "atmosphere",
+        "gentle",
+        "build",
+        "resolve",
+        "30",
+        "second",
+        "loopable",
+        "use",
+        "as",
+        "bed",
+        "menu",
+        "or",
+        "reference",
+        "track",
+        "check",
+        "full",
+        "cue",
+        "loop",
+        "point",
+        "licence",
+        "before",
+        "shipping",
+        "it",
+        "is",
+        "an",
+        "unreviewed",
+        "generation",
+        "subject",
+        "request",
+        "medieva",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 36,
+        "clapAudio": 0,
+        "clapText": 1
+      }
+    },
+    {
       "id": "SND-SFX-000032",
       "kind": "audio",
       "role": "sfx",
@@ -1858,9 +1965,9 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 36,
-        "clapAudio": 0,
-        "clapText": 1
+        "clipText": 37,
+        "clapAudio": 2,
+        "clapText": 3
       }
     },
     {
@@ -1957,9 +2064,9 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 37,
-        "clapAudio": 2,
-        "clapText": 3
+        "clipText": 38,
+        "clapAudio": 4,
+        "clapText": 5
       }
     },
     {
@@ -2054,9 +2161,9 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 38,
-        "clapAudio": 4,
-        "clapText": 5
+        "clipText": 39,
+        "clapAudio": 6,
+        "clapText": 7
       }
     },
     {
@@ -2152,9 +2259,9 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 39,
-        "clapAudio": 6,
-        "clapText": 7
+        "clipText": 40,
+        "clapAudio": 8,
+        "clapText": 9
       }
     },
     {
@@ -2249,9 +2356,9 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 40,
-        "clapAudio": 8,
-        "clapText": 9
+        "clipText": 41,
+        "clapAudio": 10,
+        "clapText": 11
       }
     },
     {
@@ -2347,9 +2454,9 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 41,
-        "clapAudio": 10,
-        "clapText": 11
+        "clipText": 42,
+        "clapAudio": 12,
+        "clapText": 13
       }
     },
     {
@@ -2438,14 +2545,17 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 42,
-        "clipText": 43,
+        "clipImage": 43,
+        "clipText": 44,
         "clapAudio": null,
         "clapText": null
       }
     }
   ],
   "tokens": {
+    "30": [
+      "SND-MUSIC-000056"
+    ],
     "65": [
       "MDL-PROP-000033"
     ],
@@ -2496,6 +2606,9 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "adventure": [
+      "SND-MUSIC-000056"
+    ],
     "after": [
       "SND-SFX-000032"
     ],
@@ -2520,6 +2633,7 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
+      "SND-MUSIC-000056",
       "VID-CAPTURE-000038"
     ],
     "and": [
@@ -2529,6 +2643,7 @@
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -2564,6 +2679,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -2615,6 +2731,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -2624,6 +2741,9 @@
     ],
     "at": [
       "IMG-CONCEPT-000031"
+    ],
+    "atmosphere": [
+      "SND-MUSIC-000056"
     ],
     "audio": [
       "VID-CAPTURE-000038"
@@ -2674,7 +2794,14 @@
       "IMG-CONCEPT-000047",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "SND-MUSIC-000056"
+    ],
+    "bed": [
+      "SND-MUSIC-000056"
+    ],
+    "before": [
+      "SND-MUSIC-000056"
     ],
     "bipedal": [
       "IMG-CONCEPT-000043"
@@ -2723,12 +2850,21 @@
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
+    "build": [
+      "SND-MUSIC-000056"
+    ],
     "but": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041"
     ],
+    "by": [
+      "SND-MUSIC-000056"
+    ],
     "camera": [
       "VID-CAPTURE-000038"
+    ],
+    "carried": [
+      "SND-MUSIC-000056"
     ],
     "centered": [
       "IMG-CONCEPT-000031",
@@ -2744,6 +2880,9 @@
     ],
     "character": [
       "IMG-CONCEPT-000047"
+    ],
+    "check": [
+      "SND-MUSIC-000056"
     ],
     "cinematic": [
       "SND-SFX-000032"
@@ -2828,6 +2967,7 @@
       "MDL-PROP-000033"
     ],
     "cue": [
+      "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -2898,6 +3038,9 @@
     "droplet": [
       "SND-SFX-000052"
     ],
+    "drum": [
+      "SND-MUSIC-000056"
+    ],
     "drumming": [
       "SND-SFX-000053"
     ],
@@ -2941,6 +3084,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -3047,6 +3191,9 @@
     "foley": [
       "SND-SFX-000032"
     ],
+    "folk": [
+      "SND-MUSIC-000056"
+    ],
     "for": [
       "IMG-CONCEPT-000031",
       "SND-SFX-000032",
@@ -3081,6 +3228,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -3113,6 +3261,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -3124,7 +3273,8 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
-      "MDL-PROP-000039"
+      "MDL-PROP-000039",
+      "SND-MUSIC-000056"
     ],
     "gallery": [
       "MDL-PROP-000033",
@@ -3170,6 +3320,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -3177,7 +3328,11 @@
       "SND-SFX-000055",
       "VID-CAPTURE-000038"
     ],
+    "generation": [
+      "SND-MUSIC-000056"
+    ],
     "gentle": [
+      "SND-MUSIC-000056",
       "SND-SFX-000051"
     ],
     "geometry": [
@@ -3199,6 +3354,12 @@
     "guard": [
       "IMG-CONCEPT-000031"
     ],
+    "hand": [
+      "SND-MUSIC-000056"
+    ],
+    "harp": [
+      "SND-MUSIC-000056"
+    ],
     "hat": [
       "IMG-CONCEPT-000050"
     ],
@@ -3209,6 +3370,9 @@
     ],
     "herbivore": [
       "IMG-CONCEPT-000045"
+    ],
+    "heroic": [
+      "SND-MUSIC-000056"
     ],
     "high": [
       "IMG-CONCEPT-000043",
@@ -3315,7 +3479,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "SND-MUSIC-000056"
     ],
     "isolated": [
       "IMG-CONCEPT-000031",
@@ -3333,6 +3498,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -3388,6 +3554,9 @@
     "library": [
       "MDL-PROP-000033"
     ],
+    "licence": [
+      "SND-MUSIC-000056"
+    ],
     "light": [
       "SND-SFX-000051"
     ],
@@ -3407,10 +3576,17 @@
       "SND-SFX-000055"
     ],
     "loop": [
+      "SND-MUSIC-000056",
       "VID-CAPTURE-000038"
+    ],
+    "loopable": [
+      "SND-MUSIC-000056"
     ],
     "low": [
       "SND-SFX-000052"
+    ],
+    "lute": [
+      "SND-MUSIC-000056"
     ],
     "made": [
       "IMG-CONCEPT-000037",
@@ -3430,15 +3606,25 @@
       "SND-SFX-000054",
       "SND-SFX-000055"
     ],
+    "medieva": [
+      "SND-MUSIC-000056"
+    ],
     "medieval": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
+      "SND-MUSIC-000056",
       "VID-CAPTURE-000038"
     ],
     "melee": [
       "SND-SFX-000032"
+    ],
+    "melody": [
+      "SND-MUSIC-000056"
+    ],
+    "menu": [
+      "SND-MUSIC-000056"
     ],
     "menus": [
       "IMG-CONCEPT-000031"
@@ -3488,6 +3674,7 @@
       "VID-CAPTURE-000038"
     ],
     "mp3": [
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -3499,6 +3686,7 @@
       "VID-CAPTURE-000038"
     ],
     "music": [
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -3617,6 +3805,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -3634,6 +3823,9 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050"
+    ],
+    "over": [
+      "SND-MUSIC-000056"
     ],
     "palette": [
       "IMG-CONCEPT-000031"
@@ -3732,6 +3924,9 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000050"
     ],
+    "point": [
+      "SND-MUSIC-000056"
+    ],
     "polished": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
@@ -3772,6 +3967,7 @@
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000050",
+      "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -3791,6 +3987,9 @@
     ],
     "quadruped": [
       "IMG-CONCEPT-000044"
+    ],
+    "quest": [
+      "SND-MUSIC-000056"
     ],
     "quick": [
       "SND-SFX-000032"
@@ -3830,6 +4029,9 @@
     "reconstruction": [
       "MDL-PROP-000033"
     ],
+    "recorder": [
+      "SND-MUSIC-000056"
+    ],
     "recording": [
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -3847,6 +4049,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "VID-CAPTURE-000038"
     ],
     "request": [
@@ -3866,6 +4069,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -3891,6 +4095,9 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045"
+    ],
+    "resolve": [
+      "SND-MUSIC-000056"
     ],
     "resonant": [
       "SND-SFX-000032"
@@ -3941,6 +4148,7 @@
       "MDL-PROP-000041"
     ],
     "second": [
+      "SND-MUSIC-000056",
       "SND-SFX-000032"
     ],
     "set": [
@@ -3968,6 +4176,9 @@
     ],
     "shield": [
       "SND-SFX-000032"
+    ],
+    "shipping": [
+      "SND-MUSIC-000056"
     ],
     "short": [
       "IMG-CONCEPT-000043",
@@ -4066,6 +4277,7 @@
       "SND-SFX-000053"
     ],
     "steady": [
+      "SND-MUSIC-000056",
       "SND-SFX-000051"
     ],
     "steel": [
@@ -4096,6 +4308,7 @@
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
       "MDL-PROP-000033",
+      "SND-MUSIC-000056",
       "SND-SFX-000032"
     ],
     "stylized": [
@@ -4120,6 +4333,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -4175,6 +4389,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -4185,6 +4400,9 @@
     ],
     "their": [
       "VID-CAPTURE-000038"
+    ],
+    "theme": [
+      "SND-MUSIC-000056"
     ],
     "thick": [
       "SND-SFX-000052"
@@ -4221,6 +4439,9 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049"
+    ],
+    "track": [
+      "SND-MUSIC-000056"
     ],
     "trailer": [
       "IMG-CONCEPT-000031",
@@ -4268,6 +4489,12 @@
     "unoxidised": [
       "IMG-CONCEPT-000031"
     ],
+    "unreviewed": [
+      "SND-MUSIC-000056"
+    ],
+    "uplifting": [
+      "SND-MUSIC-000056"
+    ],
     "upright": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
@@ -4291,6 +4518,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -4486,6 +4714,13 @@
       ],
       "kind": "style",
       "modality": "visual"
+    },
+    {
+      "id": "adventure-theme-background-music-medieva",
+      "label": "adventure-theme-background-music-medieva",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
     },
     {
       "id": "aggressive",
@@ -9021,8 +9256,8 @@
     }
   ],
   "stats": {
-    "assets": 25,
+    "assets": 26,
     "families": 1,
-    "concepts": 463
+    "concepts": 464
   }
 }

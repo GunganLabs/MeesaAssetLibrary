@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "SND-MUSIC-000056",
+  "kind": "audio",
+  "role": "music",
+  "title": "Adventure theme background music, medieval style, heroic folk melody...",
+  "summary": "Generated from the prompt: \"Adventure theme background music, medieval style, heroic folk melody carried by lute, harp and recorder over a steady hand drum, uplifting quest atmosphere, gentle build and resolve, 30 seconds, loopable\". Use as a music bed, menu theme or reference track. Check the full cue, loop points and licence before shipping; it is an unreviewed generation.",
+  "tags": [
+    "subject:request/adventure-theme-background-music-medieva",
+    "use:music",
+    "format:mp3",
+    "engine:any"
+  ],
+  "keywords": [
+    "adventure",
+    "theme",
+    "background",
+    "music",
+    "medieval",
+    "style",
+    "heroic",
+    "folk",
+    "melody",
+    "carried",
+    "lute",
+    "harp"
+  ],
+  "prompt": "Adventure theme background music, medieval style, heroic folk melody carried by lute, harp and recorder over a steady hand drum, uplifting quest atmosphere, gentle build and resolve, 30 seconds, loopable",
+  "family": null,
+  "preview": "preview.png",
+  "files": [
+    {
+      "path": "src/gen-000015.mp3",
+      "bytes": 993694,
+      "mime": "audio/mpeg",
+      "sha256": "d0998ba5217f864a10d76a5b14da7e17ed2316a7c9d660505f050da5d95cb0ce"
+    }
+  ],
+  "technical": {
+    "duration_s": 30.041,
+    "sample_rate": 44100,
+    "channels": 2,
+    "loopable": false
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Stable Audio 3",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000015; mode music; workflow music; sources none."
+}
