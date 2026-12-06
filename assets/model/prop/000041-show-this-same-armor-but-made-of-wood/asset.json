@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000041",
+  "kind": "model",
+  "role": "prop",
+  "title": "Show this same armor but made of wood -...",
+  "summary": "Generated from IMG-CONCEPT-000037 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "show",
+    "same",
+    "armor",
+    "but",
+    "made",
+    "wood",
+    "splat"
+  ],
+  "prompt": "Show this same armor but made of wood - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000037-mxb45ytk.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "acdb071f58e398cd16c96dacc87c39a912a6d38274b9e11476d11a960654dbd3"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000037",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000037-MXB45YTK; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000037."
+}

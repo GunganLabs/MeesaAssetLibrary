@@ -44,7 +44,9 @@
   },
   "relations": {
     "parent": "IMG-CONCEPT-000034",
-    "variants": [],
+    "variants": [
+      "MDL-PROP-000041"
+    ],
     "collections": []
   },
   "notes": "Generation job GEN-000002; mode image-edit; workflow image-edit; sources IMG-CONCEPT-000034."
