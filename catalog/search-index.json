@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:40:56.004Z",
+  "generated": "2026-12-06T03:47:20.555Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -1864,6 +1864,105 @@
       }
     },
     {
+      "id": "SND-SFX-000051",
+      "kind": "audio",
+      "role": "sfx",
+      "title": "Gentle light rain falling steadily on a window pane,...",
+      "summary": "Generated from the prompt: \"Gentle light rain falling steadily on a window pane, soft steady patter, close perspective, clean field recording, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue.",
+      "tags": [
+        "subject:request/gentle-light-rain-falling-steadily-on-a",
+        "use:sfx",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "gentle",
+        "light",
+        "rain",
+        "falling",
+        "steadily",
+        "window",
+        "pane",
+        "soft",
+        "steady",
+        "patter",
+        "close",
+        "perspective"
+      ],
+      "prompt": "Gentle light rain falling steadily on a window pane, soft steady patter, close perspective, clean field recording, no music, no voices",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/sfx/000051-gentle-light-rain-falling-steadily-on-a/src/gen-000010.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 249225,
+      "sha256": null,
+      "dir": "assets/audio/sfx/000051-gentle-light-rain-falling-steadily-on-a",
+      "added": "2026-12-05",
+      "text": "Gentle light rain falling steadily on a window pane,. Generated from the prompt: \"Gentle light rain falling steadily on a window pane, soft steady patter, close perspective, clean field recording, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue. subject:request/gentle-light-rain-falling-steadily-on-a, use:sfx, format:mp3, engine:any. gentle, light, rain, falling, steadily, window, pane, soft, steady, patter, close, perspective. Gentle light rain falling steadily on a window pane, soft steady patter, close perspective, clean field recording, no music, no voices",
+      "tokens": [
+        "gentle",
+        "light",
+        "rain",
+        "falling",
+        "steadily",
+        "on",
+        "window",
+        "pane",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "soft",
+        "steady",
+        "patter",
+        "close",
+        "perspective",
+        "clean",
+        "field",
+        "recording",
+        "no",
+        "music",
+        "voice",
+        "use",
+        "as",
+        "one",
+        "shot",
+        "sound",
+        "effect",
+        "trim",
+        "layer",
+        "and",
+        "normalise",
+        "it",
+        "for",
+        "final",
+        "mix",
+        "avoid",
+        "using",
+        "raw",
+        "file",
+        "finished",
+        "mastered",
+        "cue",
+        "subject",
+        "request",
+        "sfx",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 37,
+        "clapAudio": 2,
+        "clapText": 3
+      }
+    },
+    {
       "id": "VID-CAPTURE-000038",
       "kind": "video",
       "role": "capture",
@@ -1949,8 +2048,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 37,
-        "clipText": 38,
+        "clipImage": 38,
+        "clipText": 39,
         "clapAudio": null,
         "clapText": null
       }
@@ -2037,7 +2136,8 @@
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "animation": [
       "MDL-PROP-000033",
@@ -2068,6 +2168,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "arm": [
@@ -2113,6 +2214,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "at": [
@@ -2141,6 +2243,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "back": [
@@ -2255,13 +2358,15 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "cleanly": [
       "IMG-CONCEPT-000031"
     ],
     "close": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "cloth": [
       "SND-SFX-000032"
@@ -2304,6 +2409,9 @@
     "crossguard": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "cue": [
+      "SND-SFX-000051"
     ],
     "cutout": [
       "IMG-CONCEPT-000031",
@@ -2367,7 +2475,8 @@
       "IMG-CONCEPT-000050"
     ],
     "effect": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "engine": [
       "IMG-CONCEPT-000031",
@@ -2389,6 +2498,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "engraved": [
@@ -2419,17 +2529,32 @@
     "facial": [
       "IMG-CONCEPT-000044"
     ],
+    "falling": [
+      "SND-SFX-000051"
+    ],
     "fantasy": [
       "IMG-CONCEPT-000031"
     ],
     "feedback": [
       "SND-SFX-000032"
     ],
+    "field": [
+      "SND-SFX-000051"
+    ],
     "fight": [
       "SND-SFX-000032"
     ],
+    "file": [
+      "SND-SFX-000051"
+    ],
+    "final": [
+      "SND-SFX-000051"
+    ],
     "fingered": [
       "IMG-CONCEPT-000043"
+    ],
+    "finished": [
+      "SND-SFX-000051"
     ],
     "first": [
       "IMG-CONCEPT-000034",
@@ -2460,7 +2585,8 @@
     ],
     "for": [
       "IMG-CONCEPT-000031",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "forge": [
       "SND-SFX-000032"
@@ -2485,6 +2611,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "four": [
@@ -2511,6 +2638,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "full": [
@@ -2563,7 +2691,11 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
+    ],
+    "gentle": [
+      "SND-SFX-000051"
     ],
     "geometry": [
       "MDL-PROP-000033",
@@ -2712,7 +2844,8 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "item": [
       "IMG-CONCEPT-000031",
@@ -2740,6 +2873,9 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045"
     ],
+    "layer": [
+      "SND-SFX-000051"
+    ],
     "leather": [
       "SND-SFX-000032"
     ],
@@ -2748,6 +2884,9 @@
     ],
     "library": [
       "MDL-PROP-000033"
+    ],
+    "light": [
+      "SND-SFX-000051"
     ],
     "lighting": [
       "IMG-CONCEPT-000031",
@@ -2774,6 +2913,9 @@
     ],
     "massive": [
       "IMG-CONCEPT-000043"
+    ],
+    "mastered": [
+      "SND-SFX-000051"
     ],
     "medieval": [
       "IMG-CONCEPT-000034",
@@ -2807,6 +2949,9 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "mix": [
+      "SND-SFX-000051"
+    ],
     "model": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
@@ -2822,13 +2967,15 @@
       "VID-CAPTURE-000038"
     ],
     "mp3": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "mp4": [
       "VID-CAPTURE-000038"
     ],
     "music": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "must": [
       "IMG-CONCEPT-000037",
@@ -2859,7 +3006,11 @@
       "VID-CAPTURE-000038"
     ],
     "no": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
+    ],
+    "normalise": [
+      "SND-SFX-000051"
     ],
     "not": [
       "MDL-PROP-000033",
@@ -2898,7 +3049,11 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "SND-SFX-000032",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
+    ],
+    "one": [
+      "SND-SFX-000051"
     ],
     "onto": [
       "IMG-CONCEPT-000031"
@@ -2937,6 +3092,9 @@
     "palette": [
       "IMG-CONCEPT-000031"
     ],
+    "pane": [
+      "SND-SFX-000051"
+    ],
     "parent": [
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
@@ -2961,6 +3119,9 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "patter": [
+      "SND-SFX-000051"
+    ],
     "peanut": [
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000040",
@@ -2970,7 +3131,8 @@
       "IMG-CONCEPT-000035"
     ],
     "perspective": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "picture": [
       "IMG-CONCEPT-000047",
@@ -3063,6 +3225,7 @@
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000050",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "prop": [
@@ -3081,6 +3244,12 @@
     "quiet": [
       "SND-SFX-000032"
     ],
+    "rain": [
+      "SND-SFX-000051"
+    ],
+    "raw": [
+      "SND-SFX-000051"
+    ],
     "ready": [
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -3098,6 +3267,9 @@
     ],
     "reconstruction": [
       "MDL-PROP-000033"
+    ],
+    "recording": [
+      "SND-SFX-000051"
     ],
     "red": [
       "IMG-CONCEPT-000050"
@@ -3129,6 +3301,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "requested": [
@@ -3193,7 +3366,8 @@
       "VID-CAPTURE-000038"
     ],
     "sfx": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "sharp": [
       "IMG-CONCEPT-000031",
@@ -3211,6 +3385,7 @@
       "SND-SFX-000032"
     ],
     "shot": [
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "show": [
@@ -3239,13 +3414,17 @@
     "so": [
       "MDL-PROP-000033"
     ],
+    "soft": [
+      "SND-SFX-000051"
+    ],
     "solid": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045"
     ],
     "sound": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "source": [
       "IMG-CONCEPT-000037",
@@ -3281,6 +3460,12 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045"
+    ],
+    "steadily": [
+      "SND-SFX-000051"
+    ],
+    "steady": [
+      "SND-SFX-000051"
     ],
     "steel": [
       "IMG-CONCEPT-000031",
@@ -3332,6 +3517,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "subtle": [
@@ -3379,6 +3565,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
     ],
     "their": [
@@ -3423,7 +3610,8 @@
       "MDL-PROP-000049"
     ],
     "trim": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "triposplat": [
       "MDL-PROP-000033",
@@ -3475,7 +3663,11 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
+      "SND-SFX-000051",
       "VID-CAPTURE-000038"
+    ],
+    "using": [
+      "SND-SFX-000051"
     ],
     "uvs": [
       "MDL-PROP-000033",
@@ -3509,7 +3701,8 @@
       "MDL-PROP-000049"
     ],
     "voice": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000051"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
@@ -3548,6 +3741,9 @@
     ],
     "where": [
       "MDL-PROP-000033"
+    ],
+    "window": [
+      "SND-SFX-000051"
     ],
     "wisp": [
       "IMG-CONCEPT-000047",
@@ -5202,6 +5398,13 @@
     {
       "id": "generate-a-picture-of-a-blue-wisp-of",
       "label": "generate-a-picture-of-a-blue-wisp-of",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
+      "id": "gentle-light-rain-falling-steadily-on-a",
+      "label": "gentle-light-rain-falling-steadily-on-a",
       "synonyms": [],
       "kind": "request",
       "modality": "both"
@@ -8144,8 +8347,8 @@
     }
   ],
   "stats": {
-    "assets": 20,
+    "assets": 21,
     "families": 1,
-    "concepts": 458
+    "concepts": 459
   }
 }
