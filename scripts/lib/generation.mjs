@@ -862,8 +862,12 @@ export async function generateJob(rawJob, opts = {}) {
       // A concept is a search aid, not a generation requirement.
     }
 
-    stage = "embed";
-    await runStage("embed", python, [path.join(repo, "scripts", "embed.py"), "--root", repo]);
+    if (!opts.deferEmbed) {
+      stage = "embed";
+      await runStage("embed", python, [path.join(repo, "scripts", "embed.py"), "--root", repo]);
+    } else {
+      emit("embed", "deferred until the auto queue is idle");
+    }
     stage = "index";
     await runStage("index", process.execPath, [path.join(repo, "scripts", "build-search-index.mjs"), "--root", repo]);
     stage = "gallery";

@@ -595,6 +595,10 @@ function createRuntime(config) {
     lastSync: null,
     lastJob: null,
     lastError: '',
+    lastJobFinishedAt: null,
+    embedding: false,
+    lastEmbedAt: null,
+    embedError: '',
   };
   let gitCache = { at: 0, value: { dirty: false, commit: null } };
 
@@ -1014,6 +1018,7 @@ function createRuntime(config) {
     try {
       const result = await generation.generateJob(job, {
         ...engineOptions(),
+        deferEmbed: Boolean(runtimeJob.auto),
         onProgress(...args) {
           let stage = 'progress';
           let message = '';
@@ -1068,6 +1073,7 @@ function createRuntime(config) {
       // ComfyUI idle while fast jobs finish. Chain the next queued job as soon
       // as this one has finished generating and publishing.
       if (runtimeJob.auto && config.autoProcess && !config.mock) {
+        autoState.lastJobFinishedAt = new Date().toISOString();
         setTimeout(() => {
           autoWorkerTick();
         }, 250);
@@ -1318,6 +1324,92 @@ function createRuntime(config) {
     invalidateGitCache();
   }
 
+  async function embeddingsStale() {
+    let manifest;
+    try {
+      manifest = JSON.parse(await readFile(path.join(config.root, 'catalog', 'embeddings.json'), 'utf8'));
+    } catch (error) {
+      return true;
+    }
+    const known = new Set(Object.keys((manifest && manifest.assets) || {}));
+    for (const name of ['index.jsonl', 'community.jsonl']) {
+      let text = '';
+      try {
+        text = await readFile(path.join(config.root, 'catalog', name), 'utf8');
+      } catch (error) {
+        continue;
+      }
+      for (const line of text.split(/\r?\n/)) {
+        if (!line.trim()) continue;
+        try {
+          const entry = JSON.parse(line);
+          if (entry && entry.id && !known.has(String(entry.id))) return true;
+        } catch (error) {
+          // A malformed catalog line is check-library's problem.
+        }
+      }
+    }
+    return false;
+  }
+
+  async function finalizeEmbeddings() {
+    autoState.embedding = true;
+    autoState.embedError = '';
+    const python = process.env.PYTHON || 'D:\\ComfyUIPortable\\python_embeded\\python.exe';
+    const runOptions = {
+      cwd: config.root,
+      windowsHide: true,
+      maxBuffer: 16 * 1024 * 1024,
+      env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
+    };
+    const paths = [
+      'catalog/embeddings-clip.bin',
+      'catalog/embeddings-clap.bin',
+      'catalog/embeddings.json',
+      'catalog/concepts.json',
+      'catalog/search-index.json',
+      'gallery/index.html',
+      'scripts/concepts.json',
+    ];
+    try {
+      await execFileAsync(python, [path.join(config.root, 'scripts', 'embed.py'), '--root', config.root], {
+        ...runOptions,
+        timeout: 600000,
+      });
+      await execFileAsync(process.execPath, [path.join(config.root, 'scripts', 'build-search-index.mjs'), '--root', config.root], {
+        ...runOptions,
+        timeout: 180000,
+      });
+      await execFileAsync(process.execPath, [path.join(config.root, 'scripts', 'build-gallery.mjs'), '--root', config.root], {
+        ...runOptions,
+        timeout: 180000,
+      });
+      await execFileAsync(process.execPath, [path.join(config.root, 'scripts', 'check-library.mjs')], {
+        ...runOptions,
+        timeout: 180000,
+      });
+      await execFileAsync('git', ['add', ...paths], { ...runOptions, timeout: 120000 });
+      const staged = await execFileAsync('git', ['diff', '--cached', '--name-only'], { ...runOptions, timeout: 120000 });
+      if (String(staged.stdout || '').trim()) {
+        await execFileAsync('git', ['commit', '-m', 'Refresh search embeddings'], { ...runOptions, timeout: 120000 });
+        await execFileAsync('git', ['push', 'origin', 'main'], { ...runOptions, timeout: 300000 });
+        invalidateGitCache();
+      }
+      autoState.lastEmbedAt = new Date().toISOString();
+      console.log('[auto] search embeddings refreshed');
+    } catch (error) {
+      autoState.embedError = safeMessage(error);
+      console.error('[auto] embedding refresh failed: ' + autoState.embedError);
+      try {
+        await execFileAsync('git', ['checkout', '--', ...paths], { ...runOptions, timeout: 120000 });
+      } catch (restoreError) {
+        // Keep the original failure; the next tick will report a dirty tree.
+      }
+    } finally {
+      autoState.embedding = false;
+    }
+  }
+
   async function autoWorkerTick() {
     if (!config.autoProcess || config.mock || autoWorkerBusy) return;
     if ([...jobs.values()].some(isRunning)) return;
@@ -1343,6 +1435,24 @@ function createRuntime(config) {
             autoState.lastError = '';
             return;
           }
+        }
+        // Assets published by auto jobs defer embed.py. Refresh once the queue
+        // has been idle briefly, so a burst of generations is not interrupted.
+        const idleSince = autoState.lastJobFinishedAt ? Date.parse(autoState.lastJobFinishedAt) : 0;
+        if (idleSince && Date.now() - idleSince < 4000) {
+          setTimeout(() => {
+            autoWorkerTick();
+          }, 1000);
+          autoState.lastError = '';
+          return;
+        }
+        if (!autoState.embedding && (await embeddingsStale())) {
+          await finalizeEmbeddings();
+          setTimeout(() => {
+            autoWorkerTick();
+          }, 250);
+          autoState.lastError = autoState.embedError;
+          return;
         }
         autoState.lastError = '';
         return;
