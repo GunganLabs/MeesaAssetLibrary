@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000138",
+  "kind": "model",
+  "role": "prop",
+  "title": "A full medieval halberd polearm standing upright in a......",
+  "summary": "Generated from IMG-CONCEPT-000115 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/a-full-medieval-halberd-polearm-standing",
+    "subject:item/polearm",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "medieval",
+    "halberd",
+    "polearm",
+    "standing",
+    "upright",
+    "splat"
+  ],
+  "prompt": "A full medieval halberd polearm standing upright in a... - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000115-mxceue2h.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "a740a504cd9fc683d23c380d8bd6a0898ff0ec98ee98041b71f2203801dc48ec"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000115",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000115-MXCEUE2H; variation 1/1; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000115."
+}
