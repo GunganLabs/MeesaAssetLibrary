@@ -222,9 +222,10 @@ void main() {
     }
 
     var state = {
-      yaw: 0.45,
+      yaw: 0.3,
       pitch: 0.35,
       zoom: 1,
+      yawDir: 1,
       autoRotate: options.autoRotate !== false,
       repeat: Math.max(1, Math.min(8, Number(options.repeat) || 2)),
       heightScale: Number.isFinite(Number(options.heightScale)) ? Number(options.heightScale) : 0.18,
@@ -275,7 +276,13 @@ void main() {
       if (destroyed) return;
       var dt = lastTime ? Math.min(0.1, (now - lastTime) / 1000) : 0;
       lastTime = now;
-      if (state.autoRotate && !dragging) state.yaw += dt * 0.16;
+      if (state.autoRotate && !dragging) {
+        state.yaw += dt * 0.2 * state.yawDir;
+        // Oscillate around the front instead of orbiting through the edge-on
+        // pose, which hides the texture several times per rotation.
+        if (state.yaw > 0.6) state.yawDir = -1;
+        else if (state.yaw < -0.6) state.yawDir = 1;
+      }
       resizeIfNeeded();
       var width = canvas.width;
       var height = canvas.height;
@@ -403,6 +410,8 @@ void main() {
     });
     function endDrag() {
       dragging = false;
+      if (state.yaw > 0.6) state.yawDir = -1;
+      else if (state.yaw < -0.6) state.yawDir = 1;
       requestFrame();
     }
     canvas.addEventListener("pointerup", endDrag);
@@ -435,9 +444,10 @@ void main() {
         requestFrame();
       },
       reset: function () {
-        state.yaw = 0.45;
+        state.yaw = 0.3;
         state.pitch = 0.35;
         state.zoom = 1;
+        state.yawDir = 1;
         requestFrame();
       },
       destroy: function () {

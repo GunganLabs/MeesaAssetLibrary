@@ -3553,6 +3553,9 @@ const ASSETS = ${data};
     syncOutputs();
     apply();
     tileApply = apply;
+    // Tileable PBR bundles open on the depth view; the tiling inspector stays
+    // one click away when the user wants to check seams.
+    if (heightUrl) setViewMode('3d');
   }
 
   // ---- navigation ---------------------------------------------------------
