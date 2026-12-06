@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000111",
+  "kind": "image",
+  "role": "concept",
+  "title": "A full medieval longsword standing upright in a vertical...",
+  "summary": "Generated from the prompt: \"A full medieval longsword standing upright in a vertical position, perfect side profile view, whole weapon visible from blade tip to pommel, black background, high quality, fine detail, game asset concept art, no hands, no person, no text\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:item/sword",
+    "subject:request/a-full-medieval-longsword-standing-uprig",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "medieval",
+    "longsword",
+    "standing",
+    "upright",
+    "vertical",
+    "position",
+    "perfect",
+    "side",
+    "profile",
+    "view",
+    "whole"
+  ],
+  "prompt": "A full medieval longsword standing upright in a vertical position, perfect side profile view, whole weapon visible from blade tip to pommel, black background, high quality, fine detail, game asset concept art, no hands, no person, no text",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc7f268-2c95.png",
+      "bytes": 428276,
+      "mime": "image/png",
+      "sha256": "dab88305a1e8822d66b65abbb6884996af7ffac8028388938793a9f15dd6769e"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC7F268-2C95; variation 1/1; mode image; workflow sdxl; sources none."
+}
