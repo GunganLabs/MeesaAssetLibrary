@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000133",
+  "kind": "image",
+  "role": "texture",
+  "title": "Shallow clear blue water with gentle ripples and a...",
+  "summary": "Seamless PBR texture generated from: \"Shallow clear blue water with gentle ripples and a sandy bottom, classic isometric fantasy RPG water texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/shallow-clear-blue-water-with-gentle-rip",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "shallow",
+    "clear",
+    "blue",
+    "water",
+    "gentle",
+    "ripples",
+    "sandy",
+    "bottom",
+    "classic",
+    "isometric",
+    "fantasy",
+    "rpg"
+  ],
+  "prompt": "Shallow clear blue water with gentle ripples and a sandy bottom, classic isometric fantasy RPG water texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8v9tb-b44f.png",
+      "bytes": 1055351,
+      "mime": "image/png",
+      "sha256": "3190f59946392063bacc2e5b34a86a3ae6f080eca193ede75457e9b8665902e0"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 902713,
+      "mime": "image/png",
+      "sha256": "aa1f1a458b263c1f0df9fa0620f9e2e972d6d3d70b8808df53e83c5b9ca09c9e"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 418449,
+      "mime": "image/png",
+      "sha256": "e40cb0ad5c6b6fa98b89f6915e05ed3c69ba560c778926dc34a57055c77f842d"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 207754,
+      "mime": "image/png",
+      "sha256": "abd6111e924d319c17c9e4b6fd6548918a642d3d9a37a839ff145ea8d2c4ae49"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8V9TB-B44F; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
