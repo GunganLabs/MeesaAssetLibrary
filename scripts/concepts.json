@@ -3107,6 +3107,13 @@
     "modality": "audio"
   },
   {
+    "id": "picture-of-jar-jar-as-a-1997-ultima",
+    "label": "picture-of-jar-jar-as-a-1997-ultima",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "pillar",
     "label": "pillar",
     "synonyms": [
