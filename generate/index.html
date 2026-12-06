@@ -193,8 +193,23 @@ button:disabled{opacity:.5;cursor:not-allowed}
       promptLabel: 'Texture prompt',
       promptHint: 'Describe the material, surface and scale. The workflow tiles it and derives normal, curvature and height maps.'
     },
+    pbr: {
+      label: 'PBR maps from image',
+      sources: 1,
+      sourceLabel: 'Source image',
+      promptOptional: true,
+      promptLabel: 'Label (optional)',
+      optionalPromptPlaceholder: 'Optional: labels the new PBR bundle.',
+      optionalPromptHint: 'Optional. If blank, the source image title is used.'
+    },
     video: { label: 'Video (two reference images)', sources: 2, seconds: 5 },
-    '3d': { label: '3D splat (reference image)', sources: 1, promptOptional: true },
+    '3d': {
+      label: '3D splat (reference image)',
+      sources: 1,
+      promptOptional: true,
+      optionalPromptPlaceholder: 'Optional: the source image goes straight to TripoSplat.',
+      optionalPromptHint: 'Optional for 3D splat. If left blank, the source image title is used.'
+    },
     music: { label: 'Music', sources: 0, seconds: 30 },
     sfx: { label: 'Sound effect', sources: 0, seconds: 3 },
     'voice-design': {
@@ -391,8 +406,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
     }
     dom.promptLabel.textContent = config.promptLabel || 'Prompt';
     if (config.promptOptional) {
-      dom.prompt.placeholder = 'Optional: the source image goes straight to TripoSplat.';
-      dom.promptHint.textContent = 'Optional for 3D splat. If left blank, the source image title is used.';
+      dom.prompt.placeholder = config.optionalPromptPlaceholder || 'Optional.';
+      dom.promptHint.textContent = config.optionalPromptHint || 'Optional. If left blank, the source image title is used.';
     } else if (config.promptHint) {
       dom.prompt.placeholder = config.promptHint;
       dom.promptHint.textContent = config.promptHint;
@@ -728,9 +743,10 @@ button:disabled{opacity:.5;cursor:not-allowed}
       var sourceAsset = sources.length
         ? state.catalog.find(function (asset) { return asset.id === sources[0]; })
         : null;
+      var suffix = mode === 'pbr' ? 'PBR maps' : '3D splat';
       prompt = sourceAsset && sourceAsset.title
-        ? sourceAsset.title + ' - 3D splat'
-        : (sources[0] ? '3D splat from ' + sources[0] : '3D splat');
+        ? sourceAsset.title + ' - ' + suffix
+        : (sources[0] ? suffix + ' from ' + sources[0] : suffix);
     }
     if (!prompt) {
       setFormStatus('Write a prompt first.', 'error');

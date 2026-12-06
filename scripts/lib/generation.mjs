@@ -82,6 +82,29 @@ export const GENERATION_MODES = Object.freeze({
     tool: "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
     summary: "Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
   },
+  pbr: {
+    label: "PBR maps from image",
+    sources: 1,
+    sourceLabel: "Source image",
+    kind: "image",
+    role: "texture",
+    use: "texture",
+    format: "png",
+    template: "image-pbr",
+    outputNode: "5",
+    outputNodes: {
+      normal: "5",
+      curvature: "6",
+      height: "7",
+    },
+    promptOptional: true,
+    promptLabel: "Label (optional)",
+    promptHint: "Optional. The selected image stays the albedo.",
+    optionalPromptPlaceholder: "Optional: labels the new PBR bundle.",
+    optionalPromptHint: "Optional. If blank, the source image title is used.",
+    tool: "ComfyUI Deep Bump image to PBR",
+    summary: "Use as a PBR material for the selected image: the albedo is the original image, with normal, curvature and height maps derived from it. Avoid when you need a seamless tiling version or a different albedo.",
+  },
   video: {
     label: "Video (two reference images)",
     sources: 2,
@@ -308,6 +331,16 @@ function keywordsFromPrompt(prompt, extra = []) {
   return unique([...extra.map((value) => oneLine(value).toLowerCase()).filter(Boolean), ...words]).slice(0, 12);
 }
 
+function subjectTagFromPrompt(prompt) {
+  const text = oneLine(prompt).toLowerCase();
+  if (/\b(longsword|sword|katana|sabre|saber)\b/.test(text)) return "subject:item/sword";
+  if (/\b(battle axe|axe|hatchet)\b/.test(text)) return "subject:item/axe";
+  if (/\b(war hammer|hammer|maul)\b/.test(text)) return "subject:item/hammer";
+  if (/\b(halberd|polearm|spear|pike)\b/.test(text)) return "subject:item/polearm";
+  if (/\b(mace|flail)\b/.test(text)) return "subject:item/mace";
+  return "";
+}
+
 function loadTemplate(slug) {
   const file = path.join(TEMPLATE_DIR, `${slug}.api.json`);
   return JSON.parse(fs.readFileSync(file, "utf8"));
@@ -484,6 +517,7 @@ async function ingestGenerated(repo, kind, role, fields, onProgress) {
     "--notes", fields.notes,
   ];
   if (fields.family) args.push("--family", fields.family);
+  if (fields.allowDuplicate) args.push("--allow-duplicate");
   if (fields.technical) args.push("--technical", JSON.stringify(fields.technical));
   const result = await run(process.execPath, args, {
     cwd: repo,
@@ -551,6 +585,13 @@ function patchTemplate(api, job, config, sourceNames, seed, prefix) {
     setInput(api, "96", "value", false);
     setInput(api, "97", "value", seconds);
     setInput(api, "57", "filename_prefix", prefix);
+    return;
+  }
+  if (job.mode === "pbr") {
+    setInput(api, "1", "image", sourceNames[0]);
+    setInput(api, "5", "filename_prefix", `${prefix}-normal`);
+    setInput(api, "6", "filename_prefix", `${prefix}-curvature`);
+    setInput(api, "7", "filename_prefix", `${prefix}-height`);
     return;
   }
   if (job.mode === "texture") {
@@ -665,11 +706,23 @@ export async function generateJob(rawJob, opts = {}) {
     const label = entry && entry.title ? oneLine(entry.title) : job.sources[0];
     job.prompt = `${label} - 3D splat`;
   }
+  if (job.mode === "pbr" && !job.prompt) {
+    const entry = readCatalogEntry(repo, job.sources[0]);
+    const label = entry && entry.title ? oneLine(entry.title) : job.sources[0];
+    job.prompt = `${label} - PBR maps`;
+  }
   const comfyUrl = opts.comfyUrl || process.env.COMFYUI_URL || "http://127.0.0.1:8188";
   const comfyRoot = path.resolve(opts.comfyRoot || process.env.COMFYUI_ROOT || "D:\\ComfyUIPortable\\ComfyUI");
   const python = opts.python || process.env.PYTHON || "D:\\ComfyUIPortable\\python_embeded\\python.exe";
   const workDir = path.resolve(opts.workDir || path.join(os.tmpdir(), "opencode", `mesa-generation-${job.id}-${Date.now()}`));
   const seed = Number.isFinite(Number(opts.seed)) ? Math.trunc(Number(opts.seed)) : 100000 + Math.floor(Math.random() * 900000);
+  let pbrSourcePath = "";
+  if (job.mode === "pbr") {
+    const sourceEntry = readCatalogEntry(repo, job.sources[0]);
+    if (!sourceEntry || !sourceEntry.file) throw new Error(`PBR source image is missing: ${job.sources[0]}`);
+    pbrSourcePath = path.resolve(repo, sourceEntry.file);
+    if (!fs.existsSync(pbrSourcePath)) throw new Error(`PBR source file is missing: ${pbrSourcePath}`);
+  }
   const emit = (stage, message) => {
     if (typeof opts.onProgress === "function") {
       try {
@@ -709,25 +762,36 @@ export async function generateJob(rawJob, opts = {}) {
     const sourceNames = await uploadSources(job, config, { repo, comfyUrl, comfyRoot });
     if (sourceNames.length) emit("source", `staged ${sourceNames.length} source image(s) in ComfyUI`);
 
-    const variations = Math.max(
-      1,
-      Math.min(10, Number.isFinite(Number(job.settings.variations)) ? Math.round(Number(job.settings.variations)) : 1),
-    );
+    const variations = job.mode === "pbr"
+      ? 1
+      : Math.max(
+        1,
+        Math.min(10, Number.isFinite(Number(job.settings.variations)) ? Math.round(Number(job.settings.variations)) : 1),
+      );
     const textureSize = Number(job.settings.size) > 0 ? Math.round(Number(job.settings.size)) : 768;
-    const baseTitle = titleFromPrompt(job.prompt, job.mode);
+    const sourceTitle = job.sources.length
+      ? oneLine((readCatalogEntry(repo, job.sources[0]) || {}).title || job.sources[0]).replace(/(\.{3}|…)$/, "").trim()
+      : "";
+    const baseTitle = job.mode === "pbr"
+      ? `${sourceTitle.slice(0, 64)} - PBR maps`
+      : titleFromPrompt(job.prompt, job.mode);
     const summary = job.mode === "3d"
       ? `Generated from ${job.sources[0]} with TripoSplat. ${config.summary}`
-      : job.mode === "texture"
-        ? `Seamless PBR texture generated from: "${job.prompt.slice(0, 500)}". ${config.summary}`
-        : job.mode === "voice-design"
-          ? `Designed voice sample from: "${job.prompt.slice(0, 500)}". ${config.summary}`
-          : job.mode === "tts"
-            ? `Speech generated from ${job.sources[0]} reading: "${job.prompt.slice(0, 500)}". ${config.summary}`
-            : `Generated from the prompt: "${job.prompt.slice(0, 500)}". ${config.summary}`;
+      : job.mode === "pbr"
+        ? `PBR maps derived from ${job.sources[0]}. ${config.summary}`
+        : job.mode === "texture"
+          ? `Seamless PBR texture generated from: "${job.prompt.slice(0, 500)}". ${config.summary}`
+          : job.mode === "voice-design"
+            ? `Designed voice sample from: "${job.prompt.slice(0, 500)}". ${config.summary}`
+            : job.mode === "tts"
+              ? `Speech generated from ${job.sources[0]} reading: "${job.prompt.slice(0, 500)}". ${config.summary}`
+              : `Generated from the prompt: "${job.prompt.slice(0, 500)}". ${config.summary}`;
+    const inferredSubject = subjectTagFromPrompt(job.prompt);
     const tags = unique([
       ...(job.sources.length
         ? sourceTags(repo, job.sources)
         : [`subject:${job.mode === "voice-design" ? "voice" : "request"}/${promptSlug}`]),
+      ...(inferredSubject ? [inferredSubject] : []),
       ...(job.mode === "tts" ? [`subject:voice/${promptSlug}`] : []),
       `use:${config.use}`,
       `format:${config.format}`,
@@ -781,14 +845,18 @@ export async function generateJob(rawJob, opts = {}) {
         const outputs = await waitForComfy(comfyUrl, promptId, config.label, {
           timeoutMs: job.mode === "video" ? 1800000 : 900000,
         });
-        if (job.mode === "texture") {
+        if (job.mode === "texture" || job.mode === "pbr") {
           textureOutputs = {
-            albedo: collectNodeOutput(comfyRoot, outputs, config.outputNodes.albedo).file,
             normal: collectNodeOutput(comfyRoot, outputs, config.outputNodes.normal).file,
             curvature: collectNodeOutput(comfyRoot, outputs, config.outputNodes.curvature).file,
             height: collectNodeOutput(comfyRoot, outputs, config.outputNodes.height).file,
           };
-          sourceFile = textureOutputs.albedo;
+          if (job.mode === "texture") {
+            textureOutputs.albedo = collectNodeOutput(comfyRoot, outputs, config.outputNodes.albedo).file;
+            sourceFile = textureOutputs.albedo;
+          } else {
+            sourceFile = pbrSourcePath;
+          }
         } else {
           sourceFile = collectNodeOutput(comfyRoot, outputs, config.outputNode).file;
         }
@@ -840,20 +908,24 @@ export async function generateJob(rawJob, opts = {}) {
         prompt: job.prompt,
         sourceTool: config.tool,
         technical,
+        allowDuplicate: job.mode === "pbr",
         family,
         notes: `Generation job ${job.id}; variation ${variationNumber}/${variations}; mode ${job.mode}; workflow ${config.template || "sdxl"}; sources ${job.sources.join(", ") || "none"}.${voiceNote}`,
       }, (event) => emit(event.stage, event.message));
       assets.push(asset);
-      if (job.mode === "texture" && textureOutputs) {
+      if ((job.mode === "texture" || job.mode === "pbr") && textureOutputs) {
         await addTextureMaps(repo, asset.path, [
           { role: "normal", name: "normal.png", source: textureOutputs.normal },
           { role: "curvature", name: "curvature.png", source: textureOutputs.curvature },
           { role: "height", name: "height.png", source: textureOutputs.height },
-        ], { format: "png", tileable: true, resolution: `${textureSize}x${textureSize}` });
+        ], job.mode === "texture"
+          ? { format: "png", tileable: true, resolution: `${textureSize}x${textureSize}` }
+          : { tileable: false });
         emit("texture", "added normal, curvature and height maps to the bundle");
       }
-      if (job.sources.length && (job.mode === "image-edit" || job.mode === "3d" || job.mode === "tts")) {
-        linkDerivedToSource(repo, job.sources[0], asset.path, asset.id, job.mode === "3d" ? "3D splat" : job.mode === "tts" ? "Voice clone" : "Edited image");
+      if (job.sources.length && (job.mode === "image-edit" || job.mode === "3d" || job.mode === "tts" || job.mode === "pbr")) {
+        linkDerivedToSource(repo, job.sources[0], asset.path, asset.id,
+          job.mode === "3d" ? "3D splat" : job.mode === "tts" ? "Voice clone" : job.mode === "pbr" ? "PBR maps" : "Edited image");
       }
     }
     try {

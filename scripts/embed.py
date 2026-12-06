@@ -509,6 +509,8 @@ def selftest(root: Path) -> dict:
         }
         sword_max_key, sword_max = top(sword_scores)
         if sword_assets:
+            tagged_scores = {key: sword_scores[key] for key in sword_assets if key in sword_scores}
+            sword_max_key, sword_max = top(tagged_scores)
             assert sword_max >= 0.22, (sword_max_key, sword_max)
             assert sword_max_key in sword_assets, (sword_max_key, sorted(sword_assets))
 

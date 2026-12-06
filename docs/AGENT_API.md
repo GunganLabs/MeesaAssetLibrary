@@ -124,6 +124,7 @@ Mode rules:
 | `image` | empty | required |
 | `image-edit` | exactly 1 curated image id | required |
 | `texture` | empty | required; seamless PBR texture |
+| `pbr` | exactly 1 curated image id | optional; keeps that image as albedo and derives normal, curvature and height |
 | `video` | exactly 2 curated image ids | required |
 | `3d` | exactly 1 curated image id | optional; blank uses the source title |
 | `music` | empty | required |
@@ -325,10 +326,10 @@ To submit a prompt:
 - Read catalog/generation-requests.jsonl and its SHA from the GitHub Contents API.
 - Append one GEN-00000N JSON line with mode, prompt, curated sources, settings,
   note, requested_at, requested_by and source "create-page".
-- Modes: image; image-edit (1 image); texture; video (2 images); 3d (1 image,
-  prompt optional); music; sfx; voice-design (prompt describes the voice,
-  settings.text is the sample line); tts (1 curated audio/voice source, prompt
-  is the text to speak).
+- Modes: image; image-edit (1 image); texture; pbr (1 image, prompt optional,
+  keeps the image as albedo); video (2 images); 3d (1 image, prompt optional);
+  music; sfx; voice-design (prompt describes the voice, settings.text is the
+  sample line); tts (1 curated audio/voice source, prompt is the text to speak).
 - settings.variations is optional and ranges from 1 to 10. One job then
   produces that many assets with different seeds.
 - PUT the complete file back to the same path with the SHA and branch main.

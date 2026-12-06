@@ -1,0 +1,101 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "source.png"
+    },
+    "_meta": {
+      "title": "Source Image"
+    }
+  },
+  "2": {
+    "class_type": "Deep Bump (mtb)",
+    "inputs": {
+      "mode": "Color to Normals",
+      "color_to_normals_overlap": "SMALL",
+      "normals_to_curvature_blur_radius": "SMALLEST",
+      "normals_to_height_seamless": false,
+      "auto_download": true,
+      "image": [
+        "1",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "Normal"
+    }
+  },
+  "3": {
+    "class_type": "Deep Bump (mtb)",
+    "inputs": {
+      "mode": "Normals to Curvature",
+      "color_to_normals_overlap": "SMALL",
+      "normals_to_curvature_blur_radius": "SMALLEST",
+      "normals_to_height_seamless": false,
+      "auto_download": true,
+      "image": [
+        "2",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "Curvature"
+    }
+  },
+  "4": {
+    "class_type": "Deep Bump (mtb)",
+    "inputs": {
+      "mode": "Normals to Height",
+      "color_to_normals_overlap": "SMALL",
+      "normals_to_curvature_blur_radius": "SMALLEST",
+      "normals_to_height_seamless": false,
+      "auto_download": true,
+      "image": [
+        "2",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "Height"
+    }
+  },
+  "5": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "Normal",
+      "images": [
+        "2",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "Normal Map"
+    }
+  },
+  "6": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "Curvature",
+      "images": [
+        "3",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "Curvature Map"
+    }
+  },
+  "7": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "Height",
+      "images": [
+        "4",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "Height Map"
+    }
+  }
+}

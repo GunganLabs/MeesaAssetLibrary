@@ -41,21 +41,23 @@ normal `MDL-` bundle and linked back to its source image.
 ## Prompt generation
 
 Invited collaborators can use the [generate page](generate/) to request an
-image, image edit, seamless PBR texture, video, 3D splat, music track, sound
-effect, designed voice sample or cloned TTS line. Text-only modes need no
-reference; image edit and 3D need one library image; video needs two; TTS needs
-one library voice sample. Most modes use a prompt; 3D splat feeds the selected
-image straight into TripoSplat, so its prompt is optional. Each request can
-produce up to 10 variations with different seeds. The prompt is queued
-publicly and runs automatically when the local worker is online. The console
-runs the matching ComfyUI workflow, ingests the result as a normal bundle, and
-auto-publishes contributor and local anonymous jobs. Admin drafts use the
-explicit Publish button. With `AUTO_PROCESS=1`, the console polls `origin main`
-and processes every contributor job automatically; `AUTO_PROCESS_3D` (on by
-default) also handles queued 3D splat requests. No admin approval click is
-needed while the machine and ComfyUI are running. On any curated image in the
-gallery, **Use Image 2 Image** opens the generator in image-edit mode and
-**Generate Video** opens it in video mode, both with that image selected.
+image, image edit, PBR maps from an image, seamless PBR texture, video, 3D
+splat, music track, sound effect, designed voice sample or cloned TTS line.
+Text-only modes need no reference; image edit, PBR maps and 3D need one library
+image; video needs two; TTS needs one library voice sample. Most modes use a
+prompt; 3D splat feeds the selected image straight into TripoSplat and PBR maps
+keep the selected image as the albedo, so both have optional prompts. Each
+request can produce up to 10 variations with different seeds. The prompt is
+queued publicly and runs automatically when the local worker is online. The
+console runs the matching ComfyUI workflow, ingests the result as a normal
+bundle, and auto-publishes contributor and local anonymous jobs. Admin drafts
+use the explicit Publish button. With `AUTO_PROCESS=1`, the console polls
+`origin main` and processes every contributor job automatically;
+`AUTO_PROCESS_3D` (on by default) also handles queued 3D splat requests. No
+admin approval click is needed while the machine and ComfyUI are running. On
+any curated image in the gallery, **Use Image 2 Image** opens the generator in
+image-edit mode, **Generate Video** opens it in video mode, and **Generate PBR
+maps** derives normal, curvature and height maps from that image.
 
 On the machine running the console, `http://127.0.0.1:4173/generate/` also
 offers a no-token local anonymous test mode. Those jobs appear in the admin

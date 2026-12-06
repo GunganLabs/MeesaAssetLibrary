@@ -17,6 +17,7 @@ converter:
 | `music.api.json` | `MeesaJarJar_ComfyUI_Examples_Music_Composer_Automated.json` |
 | `sfx.api.json` | `MeesaJarJar_ComfyUI_Examples_Audio_Sound_FX_Foley_Artist.json` |
 | `texture-pbr.api.json` | `MeesaJarJar_ComfyUI_Examples_2D_Tileable_Texture_With_PBR.json` |
+| `image-pbr.api.json` | derived from `texture-pbr.api.json`; text-to-image branch replaced by one LoadImage and Deep Bump |
 | `voice-design.api.json` | `MeesaJarJar_ComfyUI_Examples_Voice_Design_Speech.json` |
 | `voice-clone.api.json` | `MeesaJarJar_ComfyUI_Examples_Voice_Clone_From_Sample.json` |
 
@@ -48,6 +49,7 @@ templates. Do not rebuild those ids by hand.
 | `music` | `52:31.value` | none | seconds `97.value`, save `57`, LLM branch unselected |
 | `sfx` | `91.value` | none | seconds `97.value`, save `57`, LLM branch unselected |
 | `texture` | `6.text` | none | seed `3`, size `74`, seamless `91`, save prefixes `46`/`63`/`67`/`69`; PBR maps are bundled after ingest |
+| `pbr` | none (used for the title) | `1.image` | save prefixes `5`/`6`/`7`; the source image is copied as the albedo and PBR maps are bundled after ingest |
 | `voice-design` | `9.instruct` | none | sample text `9.text`, language `9.language`, seed `9.seed`, `SaveAudioAdvanced` as `57` |
 | `tts` | `9.text` | `4.audio` | language `9.language`, seed `9.seed`, `max_new_tokens` 2048, `ref_audio_max_seconds` 30, `SaveAudioAdvanced` as `57` |
 
@@ -69,6 +71,10 @@ Unreferenced preview nodes are pruned at runtime. Keep required savers (notably
   VAE decode, then Deep Bump derives normal, curvature and height maps. The
   generated bundle keeps albedo as the primary file and adds the three maps to
   `src/`; the asset is marked `tileable` and `use:tileset`.
+- The image PBR graph is the Deep Bump tail of the texture graph, fed by one
+  loaded source image. It keeps the source image as the albedo, adds normal,
+  curvature and height maps, and marks the bundle `tileable: false` with
+  `use:texture`.
 - Voice design uses Qwen3-TTS VoiceDesign: the prompt is the voice description,
   and `settings.text` is the sample line. Voice clone/TTS uses a curated
   `audio/voice` sample as `ref_audio`, transcribes it with Qwen3-ASR for

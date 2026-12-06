@@ -1267,6 +1267,7 @@ audio{width:100%}
         <button type="button" class="button subtle" id="v-splat" hidden>Queue 3D splat</button>
         <button type="button" class="button subtle" id="v-img2img" hidden>Use Image 2 Image</button>
         <button type="button" class="button subtle" id="v-video" hidden>Generate Video</button>
+        <button type="button" class="button subtle" id="v-pbrgen" hidden>Generate PBR maps</button>
       </div>
       <p class="muted" id="v-splat-hint" style="font-size:.78rem;margin:.45rem 0 0" hidden>Records a 3D splat request; the local worker generates it automatically when the console is online.</p>
       <h3 id="v-similar-heading" hidden>More like this</h3>
@@ -1455,6 +1456,7 @@ const ASSETS = ${data};
   var vSplatHint = document.getElementById('v-splat-hint');
   var vImg2Img = document.getElementById('v-img2img');
   var vVideo = document.getElementById('v-video');
+  var vPbrGen = document.getElementById('v-pbrgen');
   var vSimilarHeading = document.getElementById('v-similar-heading');
   var vSimilar = document.getElementById('v-similar');
   var cartPanel = document.getElementById('cart-panel');
@@ -2505,6 +2507,10 @@ const ASSETS = ${data};
     vVideo.title = 'Open the generator in video mode with this image as the first reference';
     vVideo.onclick = canSplat ? function () { generateVideo(asset); } : null;
 
+    vPbrGen.hidden = !canSplat;
+    vPbrGen.title = 'Open the generator to derive normal, curvature and height maps from this image';
+    vPbrGen.onclick = canSplat ? function () { generatePbr(asset); } : null;
+
     vPos.textContent = (viewerIndex + 1) + ' / ' + viewerList.length;
     vPrev.disabled = viewerList.length < 2;
     vNext.disabled = viewerList.length < 2;
@@ -2540,6 +2546,10 @@ const ASSETS = ${data};
 
   function generateVideo(asset) {
     window.location.href = '../generate/?mode=video&source=' + encodeURIComponent(asset.id);
+  }
+
+  function generatePbr(asset) {
+    window.location.href = '../generate/?mode=pbr&source=' + encodeURIComponent(asset.id);
   }
 
   function fillVariants(asset) {    clear(vVariantStrip);
@@ -2811,7 +2821,7 @@ const ASSETS = ${data};
 
     if (asset.splat) {
       renderSplat(asset);
-    } else if (asset.tileable) {
+    } else if (asset.tileable || (asset.technical && asset.technical.pbr && asset.technical.pbr.height)) {
       renderTileInspector(asset);
     } else if (asset.kind === 'audio') {
       renderAudio(asset);
@@ -3217,6 +3227,7 @@ const ASSETS = ${data};
 
   function renderTileInspector(asset) {
     var wrap = el('div', 'tile-wrap');
+    var tileable = asset.tileable === true || Boolean(asset.technical && asset.technical.tileable);
     wrap.innerHTML = [
       '<div class="tile-view-toggle" role="group" aria-label="Texture preview mode">',
       '<button type="button" data-view="2d" aria-pressed="true">2D tiling</button>',
@@ -3635,9 +3646,20 @@ const ASSETS = ${data};
       if (depthViewer) depthViewer.reset();
     });
 
-    syncOutputs();
-    apply();
-    tileApply = apply;
+    if (tileable) {
+      syncOutputs();
+      apply();
+      tileApply = apply;
+    } else {
+      var viewToggle = wrap.querySelector('.tile-view-toggle');
+      if (viewToggle) viewToggle.hidden = true;
+      view2d.hidden = true;
+      view3d.hidden = false;
+      depthRepeat.value = '1';
+      depthRepeatOut.textContent = '1';
+      var repeatCtrl = depthRepeat.closest('.ctrl');
+      if (repeatCtrl) repeatCtrl.hidden = true;
+    }
     // Tileable PBR bundles open on the depth view; the tiling inspector stays
     // one click away when the user wants to check seams.
     if (heightUrl) setViewMode('3d');

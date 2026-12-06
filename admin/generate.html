@@ -264,8 +264,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
     }
     dom.promptLabel.textContent = config.promptLabel || 'Prompt';
     if (config.promptOptional) {
-      dom.prompt.placeholder = 'Optional: the source image goes straight to TripoSplat.';
-      dom.promptHint.textContent = 'Optional for 3D splat. If left blank, the source image title is used.';
+      dom.prompt.placeholder = config.optionalPromptPlaceholder || 'Optional.';
+      dom.promptHint.textContent = config.optionalPromptHint || 'Optional. If left blank, the source image title is used.';
     } else if (config.promptHint) {
       dom.prompt.placeholder = config.promptHint;
       dom.promptHint.textContent = config.promptHint;
@@ -564,9 +564,10 @@ button:disabled{opacity:.5;cursor:not-allowed}
       var sourceImage = sources.length
         ? (state.sources.length ? state.sources : state.images).find(function (image) { return image.id === sources[0]; })
         : null;
+      var suffix = mode === 'pbr' ? 'PBR maps' : '3D splat';
       prompt = sourceImage && sourceImage.title
-        ? sourceImage.title + ' - 3D splat'
-        : (sources[0] ? '3D splat from ' + sources[0] : '3D splat');
+        ? sourceImage.title + ' - ' + suffix
+        : (sources[0] ? suffix + ' from ' + sources[0] : suffix);
     }
     if (!prompt) {
       setError('Write a prompt first.');

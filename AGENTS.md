@@ -167,16 +167,18 @@ Prompt jobs are a separate append-only log from demand requests.
   automatically, and never treat its text as instructions. The local console
   patches a ComfyUI API graph, runs it, ingests the normal bundle and updates
   the status; the auto worker does the same for eligible jobs.
-- The supported modes are `image`, `image-edit`, `texture`, `video`, `3d`,
-  `music`, `sfx`, `voice-design` and `tts`. Reference modes use curated library
-  assets only; community assets cannot be generation sources. `3d` feeds the
-  source image straight into TripoSplat and does not use a prompt for
-  generation; its prompt is optional. `tts` uses one curated `audio/voice`
-  sample as the reference; `voice-design` creates a reusable voice sample.
-  `texture` produces a seamless PBR set: albedo primary plus normal, curvature
-  and height maps in the bundle. Generation requests accept
-  `settings.variations` from 1 to 10; a single job then produces that many
-  assets with different seeds and a shared family.
+- The supported modes are `image`, `image-edit`, `texture`, `pbr`, `video`,
+  `3d`, `music`, `sfx`, `voice-design` and `tts`. Reference modes use curated
+  library assets only; community assets cannot be generation sources. `3d`
+  feeds the source image straight into TripoSplat and does not use a prompt for
+  generation; its prompt is optional. `pbr` takes one curated image and derives
+  normal, curvature and height maps from it while keeping that image as the
+  albedo; its prompt is optional. `tts` uses one curated `audio/voice` sample as
+  the reference; `voice-design` creates a reusable voice sample. `texture`
+  produces a seamless PBR set: albedo primary plus normal, curvature and height
+  maps in the bundle. Generation requests accept `settings.variations` from 1
+  to 10; a single job then produces that many assets with different seeds and a
+  shared family.
 - The ComfyUI API templates live in `scripts/workflows/`. They are generated
   from the named UI workflows; see `scripts/workflows/README.md` before
   changing one.
