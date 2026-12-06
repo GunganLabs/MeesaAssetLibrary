@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000099",
+  "kind": "image",
+  "role": "texture",
+  "title": "Slate walkway",
+  "summary": "Seamless PBR texture generated from: \"slate walkway\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/slate-walkway",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "slate",
+    "walkway"
+  ],
+  "prompt": "slate walkway",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000047.png",
+      "bytes": 1066703,
+      "mime": "image/png",
+      "sha256": "a8b63b20c9953b62c323f8e472e1efc71acc83f62a5e8fe42e0ecd36d465e310"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 952531,
+      "mime": "image/png",
+      "sha256": "ba7236d0b6c22948f4dc071733364d09c92cdfbbcb9a8567af3097545bdd9ef6"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 454984,
+      "mime": "image/png",
+      "sha256": "c4257ea4259a10767eb8f68b428eb16a2202e87436e4a1fd3b52bfad438c7a36"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 227794,
+      "mime": "image/png",
+      "sha256": "57d5d3e63b4486f6ca7b0c94b248c6f5cd406878ec688b302da240fe5898a96e"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000047; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

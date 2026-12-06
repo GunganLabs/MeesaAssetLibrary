@@ -3721,6 +3721,13 @@
     "modality": "both"
   },
   {
+    "id": "slate-walkway",
+    "label": "slate-walkway",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "sleep",
     "label": "sleep",
     "synonyms": [
