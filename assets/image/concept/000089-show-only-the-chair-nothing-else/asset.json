@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000089",
+  "kind": "image",
+  "role": "concept",
+  "title": "Show only the chair, nothing else.",
+  "summary": "Generated from the prompt: \"Show only the chair, nothing else.\". Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change.",
+  "tags": [
+    "subject:request/a-fancy-medieval-throne-black-background",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "show",
+    "only",
+    "chair",
+    "nothing",
+    "else"
+  ],
+  "prompt": "Show only the chair, nothing else.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000041.png",
+      "bytes": 1344858,
+      "mime": "image/png",
+      "sha256": "c26e2cb9d53c2f71f3ce040cb98be343047080586dccde4870e49c01690699f7"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Flux.2 Klein image edit",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000077",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000041; variation 1/1; mode image-edit; workflow image-edit; sources IMG-CONCEPT-000077."
+}

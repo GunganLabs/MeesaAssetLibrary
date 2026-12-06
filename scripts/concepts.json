@@ -3586,6 +3586,13 @@
     "modality": "both"
   },
   {
+    "id": "show-only-the-chair-nothing-else",
+    "label": "show-only-the-chair-nothing-else",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "show-this-armor-being-magically-changed",
     "label": "show-this-armor-being-magically-changed",
     "synonyms": [],
