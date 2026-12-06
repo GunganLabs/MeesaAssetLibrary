@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000110",
+  "kind": "image",
+  "role": "texture",
+  "title": "Seamless tileable fractured basalt rock surface, dark charcoal...",
+  "summary": "Seamless PBR texture generated from: \"Seamless tileable fractured basalt rock surface, dark charcoal volcanic stone with hairline cracks and deep crevices, top-down orthographic view, even diffuse lighting, no shadows, game-ready PBR texture\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/seamless-tileable-fractured-basalt-rock",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "seamless",
+    "tileable",
+    "fractured",
+    "basalt",
+    "rock",
+    "surface",
+    "dark",
+    "charcoal",
+    "volcanic",
+    "stone",
+    "hairline",
+    "cracks"
+  ],
+  "prompt": "Seamless tileable fractured basalt rock surface, dark charcoal volcanic stone with hairline cracks and deep crevices, top-down orthographic view, even diffuse lighting, no shadows, game-ready PBR texture",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc61u6w-392c.png",
+      "bytes": 928739,
+      "mime": "image/png",
+      "sha256": "a60568fe064a5036af1b7ca69290c97e5382a1e9e83d17bf140985ab34a81ecf"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 746071,
+      "mime": "image/png",
+      "sha256": "fcb75c419a8706abf913eec0763a1c87c2ef33375bd58311b5704d23d699416b"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 394343,
+      "mime": "image/png",
+      "sha256": "f717c6ad7db3cdea4f96fad62ed16bcc3b5679b97ced4a29464a42edfc739931"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 181733,
+      "mime": "image/png",
+      "sha256": "cba6290f4cf602739a082fc2a8e6becbdecbe34eb9a595c027c6c68d0b2e0c38"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC61U6W-392C; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

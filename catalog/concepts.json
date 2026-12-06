@@ -3561,6 +3561,13 @@
       "modality": "both"
     },
     {
+      "id": "seamless-tileable-fractured-basalt-rock",
+      "label": "seamless-tileable-fractured-basalt-rock",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "seamless-tileable-weathered-limestone-ro",
       "label": "seamless-tileable-weathered-limestone-ro",
       "synonyms": [],
