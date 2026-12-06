@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000062",
+  "kind": "image",
+  "role": "concept",
+  "title": "Full view of the earth seen from space, black...",
+  "summary": "Generated from the prompt: \"full view of the earth seen from space, black background, ultra realistic 4k hd\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/full-view-of-the-earth-seen-from-space",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "view",
+    "earth",
+    "seen",
+    "space",
+    "black",
+    "background",
+    "ultra",
+    "realistic"
+  ],
+  "prompt": "full view of the earth seen from space, black background, ultra realistic 4k hd",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000021.png",
+      "bytes": 1788124,
+      "mime": "image/png",
+      "sha256": "9bdcdee4c30f40c6985bd83d6166d5d52b6ea32e8022d3b14b68bca965328059"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000021; mode image; workflow sdxl; sources none."
+}
