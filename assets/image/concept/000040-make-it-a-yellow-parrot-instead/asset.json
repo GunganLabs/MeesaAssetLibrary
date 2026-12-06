@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000040",
+  "kind": "image",
+  "role": "concept",
+  "title": "Make it a yellow parrot instead",
+  "summary": "Generated from the prompt: \"make it a yellow parrot instead\". Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change.",
+  "tags": [
+    "subject:request/a-parrot-holding-a-peanut-black-backgrou",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "make",
+    "yellow",
+    "parrot",
+    "instead"
+  ],
+  "prompt": "make it a yellow parrot instead",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000004.png",
+      "bytes": 1400771,
+      "mime": "image/png",
+      "sha256": "11c47b826b7d31a15f43937be1e674c03e660ba08d5ba336b9a97dff312a0d05"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Flux.2 Klein image edit",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000036",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000004; mode image-edit; workflow image-edit; sources IMG-CONCEPT-000036."
+}

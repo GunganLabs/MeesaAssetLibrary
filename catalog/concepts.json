@@ -2327,6 +2327,13 @@
       "modality": "both"
     },
     {
+      "id": "make-it-a-yellow-parrot-instead",
+      "label": "make-it-a-yellow-parrot-instead",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "map",
       "label": "map",
       "synonyms": [
