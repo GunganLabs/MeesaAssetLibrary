@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T19:30:06.173Z",
+  "generated": "2026-12-06T19:31:39.052Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3731,6 +3731,97 @@
         "quality",
         "fine",
         "detail"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000123",
+      "kind": "image",
+      "role": "concept",
+      "title": "Show this same character wearing a christmas santa hat...",
+      "summary": "Generated from the prompt: \"show this same character wearing a christmas santa hat and clothing\". Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change.",
+      "tags": [
+        "subject:request/picture-of-jar-jar-as-a-1997-ultima",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "show",
+        "same",
+        "character",
+        "wearing",
+        "christmas",
+        "santa",
+        "hat",
+        "clothing"
+      ],
+      "prompt": "show this same character wearing a christmas santa hat and clothing",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000123-show-this-same-character-wearing-a-chris/src/gen-000052.png",
+      "mime": "image/png",
+      "bytes": 1020042,
+      "sha256": null,
+      "dir": "assets/image/concept/000123-show-this-same-character-wearing-a-chris",
+      "added": "2026-12-06",
+      "text": "Show this same character wearing a christmas santa hat. Generated from the prompt: \"show this same character wearing a christmas santa hat and clothing\". Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change. subject:request/picture-of-jar-jar-as-a-1997-ultima, use:concept-art, format:png, engine:any. show, same, character, wearing, christmas, santa, hat, clothing. show this same character wearing a christmas santa hat and clothing",
+      "tokens": [
+        "show",
+        "this",
+        "same",
+        "character",
+        "wearing",
+        "christmas",
+        "santa",
+        "hat",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "and",
+        "clothing",
+        "use",
+        "as",
+        "an",
+        "edited",
+        "variant",
+        "of",
+        "source",
+        "image",
+        "is",
+        "linked",
+        "parent",
+        "avoid",
+        "when",
+        "edit",
+        "must",
+        "preserve",
+        "exact",
+        "pixel",
+        "outside",
+        "requested",
+        "change",
+        "subject",
+        "request",
+        "picture",
+        "jar",
+        "1997",
+        "ultima",
+        "concept",
+        "art",
+        "format",
+        "png",
+        "engine",
+        "any"
       ],
       "embeddings": {
         "clipImage": null,
@@ -8610,7 +8701,8 @@
       "MDL-PROP-000033"
     ],
     "1997": [
-      "IMG-CONCEPT-000117"
+      "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123"
     ],
     "000031": [
       "MDL-PROP-000033"
@@ -8784,6 +8876,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123",
       "SND-MUSIC-000056",
       "VID-CAPTURE-000038"
     ],
@@ -8793,6 +8886,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000050",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8884,6 +8978,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8989,6 +9084,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -9033,6 +9129,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9145,6 +9242,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9463,13 +9561,15 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "changed": [
       "VID-CAPTURE-000057"
     ],
     "character": [
-      "IMG-CONCEPT-000047"
+      "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000123"
     ],
     "charcoal": [
       "IMG-TEXTURE-000095",
@@ -9487,6 +9587,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097"
+    ],
+    "christmas": [
+      "IMG-CONCEPT-000123"
     ],
     "cinematic": [
       "SND-SFX-000032"
@@ -9575,6 +9678,9 @@
     ],
     "cloth": [
       "SND-SFX-000032"
+    ],
+    "clothing": [
+      "IMG-CONCEPT-000123"
     ],
     "clover": [
       "IMG-TEXTURE-000106",
@@ -9671,6 +9777,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -9975,13 +10082,15 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "edited": [
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "effect": [
       "SND-SFX-000032",
@@ -10045,6 +10154,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10154,6 +10264,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -10403,6 +10514,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10511,6 +10623,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10671,6 +10784,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10805,7 +10919,8 @@
       "SND-MUSIC-000056"
     ],
     "hat": [
-      "IMG-CONCEPT-000050"
+      "IMG-CONCEPT-000050",
+      "IMG-CONCEPT-000123"
     ],
     "hd": [
       "IMG-CONCEPT-000058",
@@ -10987,6 +11102,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033"
     ],
@@ -11111,6 +11227,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -11184,7 +11301,8 @@
       "IMG-CONCEPT-000045"
     ],
     "jar": [
-      "IMG-CONCEPT-000117"
+      "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123"
     ],
     "joint": [
       "IMG-TEXTURE-000095",
@@ -11312,7 +11430,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "long": [
       "SND-SFX-000055"
@@ -11585,6 +11704,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11802,6 +11922,7 @@
       "IMG-CONCEPT-000066",
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
@@ -12027,7 +12148,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "over": [
       "SND-MUSIC-000056"
@@ -12054,7 +12176,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "parrot": [
       "IMG-CONCEPT-000035",
@@ -12189,6 +12312,7 @@
     "picture": [
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123",
       "MDL-PROP-000048"
     ],
     "piece": [
@@ -12201,7 +12325,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "plain": [
       "IMG-CONCEPT-000043",
@@ -12277,6 +12402,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12352,7 +12478,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "product": [
       "IMG-CONCEPT-000043",
@@ -12407,6 +12534,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -12631,6 +12759,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12682,7 +12811,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "required": [
       "IMG-CONCEPT-000034",
@@ -12815,6 +12945,7 @@
     ],
     "same": [
       "IMG-CONCEPT-000037",
+      "IMG-CONCEPT-000123",
       "MDL-PROP-000041"
     ],
     "sample": [
@@ -12828,6 +12959,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000098"
+    ],
+    "santa": [
+      "IMG-CONCEPT-000123"
     ],
     "scan": [
       "IMG-TEXTURE-000095",
@@ -12984,6 +13118,7 @@
     "show": [
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123",
       "MDL-PROP-000041",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
@@ -13086,7 +13221,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "space": [
       "IMG-CONCEPT-000058",
@@ -13309,6 +13445,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13524,6 +13661,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000106",
@@ -13568,6 +13706,7 @@
     "this": [
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000050",
+      "IMG-CONCEPT-000123",
       "MDL-PROP-000041",
       "SND-VOICE-000068",
       "VID-CAPTURE-000057"
@@ -13787,7 +13926,8 @@
       "MDL-PROP-000046"
     ],
     "ultima": [
-      "IMG-CONCEPT-000117"
+      "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000123"
     ],
     "ultra": [
       "IMG-CONCEPT-000034",
@@ -13889,6 +14029,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13985,7 +14126,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
-      "IMG-CONCEPT-000089"
+      "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000123"
     ],
     "verdigris": [
       "IMG-CONCEPT-000031",
@@ -14104,7 +14246,8 @@
       "SND-SFX-000032"
     ],
     "wearing": [
-      "IMG-CONCEPT-000050"
+      "IMG-CONCEPT-000050",
+      "IMG-CONCEPT-000123"
     ],
     "weathered": [
       "IMG-CONCEPT-000091",
@@ -14162,6 +14305,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -19271,7 +19415,7 @@
     }
   ],
   "stats": {
-    "assets": 92,
+    "assets": 93,
     "families": 13,
     "concepts": 500
   }

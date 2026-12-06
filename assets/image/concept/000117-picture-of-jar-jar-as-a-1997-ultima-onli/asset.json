@@ -46,7 +46,9 @@
   },
   "relations": {
     "parent": null,
-    "variants": [],
+    "variants": [
+      "IMG-CONCEPT-000123"
+    ],
     "collections": []
   },
   "notes": "Generation job GEN-000051; variation 1/1; mode image; workflow sdxl; sources none."
