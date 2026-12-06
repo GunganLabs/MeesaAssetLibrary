@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:16:27.423Z",
+  "generated": "2026-12-06T03:19:47.819Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -1309,6 +1309,94 @@
       }
     },
     {
+      "id": "MDL-PROP-000046",
+      "kind": "model",
+      "role": "prop",
+      "title": "A highly detailed 3D dinosaur model of a Tyrannosaurus......",
+      "summary": "Generated from IMG-CONCEPT-000043 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+      "tags": [
+        "subject:request/a-highly-detailed-3d-dinosaur-model-of-a",
+        "use:reference",
+        "format:ply",
+        "engine:any"
+      ],
+      "keywords": [
+        "highly",
+        "detailed",
+        "dinosaur",
+        "model",
+        "tyrannosaurus",
+        "splat"
+      ],
+      "prompt": "A highly detailed 3D dinosaur model of a Tyrannosaurus... - 3D splat",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/model/prop/000046-a-highly-detailed-3d-dinosaur-model-of-a/src/3d-img-concept-000043-mxb9vn5z.ply",
+      "mime": "application/octet-stream",
+      "bytes": 4456863,
+      "sha256": null,
+      "dir": "assets/model/prop/000046-a-highly-detailed-3d-dinosaur-model-of-a",
+      "added": "2026-12-05",
+      "text": "A highly detailed 3D dinosaur model of a Tyrannosaurus. Generated from IMG-CONCEPT-000043 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry. subject:request/a-highly-detailed-3d-dinosaur-model-of-a, use:reference, format:ply, engine:any. highly, detailed, dinosaur, model, tyrannosaurus, splat. A highly detailed 3D dinosaur model of a Tyrannosaurus... - 3D splat",
+      "tokens": [
+        "highly",
+        "detailed",
+        "3d",
+        "dinosaur",
+        "model",
+        "of",
+        "tyrannosaurus",
+        "generated",
+        "from",
+        "img",
+        "concept",
+        "000043",
+        "with",
+        "triposplat",
+        "use",
+        "in",
+        "the",
+        "gallery",
+        "splat",
+        "viewer",
+        "or",
+        "as",
+        "reference",
+        "it",
+        "is",
+        "gaussian",
+        "not",
+        "textured",
+        "rigged",
+        "mesh",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "clean",
+        "topology",
+        "uvs",
+        "animation",
+        "ready",
+        "geometry",
+        "subject",
+        "request",
+        "format",
+        "ply",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 26,
+        "clipText": 27,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "SND-SFX-000032",
       "kind": "audio",
       "role": "sfx",
@@ -1420,7 +1508,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 26,
+        "clipText": 28,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -1511,8 +1599,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 27,
-        "clipText": 28,
+        "clipImage": 29,
+        "clipText": 30,
         "clapAudio": null,
         "clapText": null
       }
@@ -1537,6 +1625,9 @@
     "000037": [
       "MDL-PROP-000041"
     ],
+    "000043": [
+      "MDL-PROP-000046"
+    ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
     ],
@@ -1547,7 +1638,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "4k": [
       "IMG-CONCEPT-000034"
@@ -1590,7 +1682,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "any": [
       "IMG-CONCEPT-000031",
@@ -1606,6 +1699,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1645,6 +1739,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ],
     "at": [
@@ -1667,6 +1762,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1765,6 +1861,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ],
     "cleanly": [
@@ -1800,7 +1897,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "crafting": [
       "SND-SFX-000032"
@@ -1833,12 +1931,14 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000046"
     ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
-      "IMG-CONCEPT-000045"
+      "IMG-CONCEPT-000045",
+      "MDL-PROP-000046"
     ],
     "downscale": [
       "IMG-CONCEPT-000031"
@@ -1878,6 +1978,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1966,6 +2067,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1988,6 +2090,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ],
     "full": [
@@ -2000,7 +2103,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "game": [
       "IMG-CONCEPT-000031",
@@ -2010,7 +2114,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "generated": [
       "IMG-CONCEPT-000034",
@@ -2025,13 +2130,15 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ],
     "geometry": [
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "green": [
       "IMG-CONCEPT-000035"
@@ -2059,7 +2166,8 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "MDL-PROP-000046"
     ],
     "hit": [
       "SND-SFX-000032"
@@ -2096,7 +2204,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "impact": [
       "SND-SFX-000032"
@@ -2109,6 +2218,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032"
     ],
     "instead": [
@@ -2134,7 +2244,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "isolated": [
       "IMG-CONCEPT-000031",
@@ -2149,6 +2260,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032"
     ],
     "item": [
@@ -2226,7 +2338,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "metal": [
       "SND-SFX-000032"
@@ -2241,7 +2354,8 @@
     "model": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
-      "IMG-CONCEPT-000045"
+      "IMG-CONCEPT-000045",
+      "MDL-PROP-000046"
     ],
     "moment": [
       "SND-SFX-000032"
@@ -2280,6 +2394,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ],
     "no": [
@@ -2289,7 +2404,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "of": [
       "IMG-CONCEPT-000037",
@@ -2300,6 +2416,7 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2331,6 +2448,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2409,7 +2527,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "png": [
       "IMG-CONCEPT-000031",
@@ -2481,7 +2600,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "realistic": [
       "IMG-CONCEPT-000031",
@@ -2497,6 +2617,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ],
     "request": [
@@ -2511,6 +2632,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ],
     "requested": [
@@ -2539,7 +2661,8 @@
     "rigged": [
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "rim": [
       "IMG-CONCEPT-000031",
@@ -2638,7 +2761,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "stand": [
       "IMG-CONCEPT-000034",
@@ -2692,6 +2816,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2715,7 +2840,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -2731,6 +2857,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2751,7 +2878,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "trailer": [
       "IMG-CONCEPT-000031",
@@ -2771,7 +2899,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "twice": [
       "SND-SFX-000032"
@@ -2781,7 +2910,8 @@
       "SND-SFX-000032"
     ],
     "tyrannosaurus": [
-      "IMG-CONCEPT-000043"
+      "IMG-CONCEPT-000043",
+      "MDL-PROP-000046"
     ],
     "ultra": [
       "IMG-CONCEPT-000034"
@@ -2807,6 +2937,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2814,7 +2945,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "variant": [
       "IMG-CONCEPT-000037",
@@ -2832,7 +2964,8 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000046"
     ],
     "voice": [
       "SND-SFX-000032"
@@ -2862,6 +2995,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ],
     "where": [
@@ -2876,6 +3010,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2899,6 +3034,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
+      "MDL-PROP-000046",
       "VID-CAPTURE-000038"
     ]
   },
@@ -7438,7 +7574,7 @@
     }
   ],
   "stats": {
-    "assets": 15,
+    "assets": 16,
     "families": 1,
     "concepts": 456
   }

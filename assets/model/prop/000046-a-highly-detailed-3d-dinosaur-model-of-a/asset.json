@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000046",
+  "kind": "model",
+  "role": "prop",
+  "title": "A highly detailed 3D dinosaur model of a Tyrannosaurus......",
+  "summary": "Generated from IMG-CONCEPT-000043 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/a-highly-detailed-3d-dinosaur-model-of-a",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "highly",
+    "detailed",
+    "dinosaur",
+    "model",
+    "tyrannosaurus",
+    "splat"
+  ],
+  "prompt": "A highly detailed 3D dinosaur model of a Tyrannosaurus... - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000043-mxb9vn5z.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "bb65f14ff93648a4c8cb091db1fddbc8999e77b1e717240f709400d9483fc1bf"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000043",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000043-MXB9VN5Z; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000043."
+}

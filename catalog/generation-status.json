@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T03:16:27.564Z",
+  "updated": "2026-12-06T03:19:47.980Z",
   "requests": {
     "ADM-MXATEG1K-FA3C": {
       "status": "fulfilled",
@@ -133,6 +133,18 @@
       "at": "2026-12-06T03:16:27.564Z",
       "assets": [
         "IMG-CONCEPT-000045"
+      ]
+    },
+    "3D-IMG-CONCEPT-000043-MXB9VN5Z": {
+      "status": "fulfilled",
+      "mode": "3d",
+      "workflow": "image-to-3d-direct",
+      "sources": [
+        "IMG-CONCEPT-000043"
+      ],
+      "at": "2026-12-06T03:19:47.980Z",
+      "assets": [
+        "MDL-PROP-000046"
       ]
     }
   }
