@@ -1564,6 +1564,13 @@
       "modality": "both"
     },
     {
+      "id": "full-view-of-the-earth-seen-from-space",
+      "label": "full-view-of-the-earth-seen-from-space",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "funny",
       "label": "funny",
       "synonyms": [

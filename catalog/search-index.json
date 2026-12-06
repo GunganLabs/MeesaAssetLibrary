@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T04:18:56.044Z",
+  "generated": "2026-12-06T04:24:56.253Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -1312,6 +1312,92 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000061",
+      "kind": "image",
+      "role": "concept",
+      "title": "Full view of the earth seen from space, black...",
+      "summary": "Generated from the prompt: \"full view of the earth seen from space, black background, ultra realistic 4k hd\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/full-view-of-the-earth-seen-from-space",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "view",
+        "earth",
+        "seen",
+        "space",
+        "black",
+        "background",
+        "ultra",
+        "realistic"
+      ],
+      "prompt": "full view of the earth seen from space, black background, ultra realistic 4k hd",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000061-full-view-of-the-earth-seen-from-space-b/src/gen-000020.png",
+      "mime": "image/png",
+      "bytes": 1787635,
+      "sha256": null,
+      "dir": "assets/image/concept/000061-full-view-of-the-earth-seen-from-space-b",
+      "added": "2026-12-05",
+      "text": "Full view of the earth seen from space, black. Generated from the prompt: \"full view of the earth seen from space, black background, ultra realistic 4k hd\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/full-view-of-the-earth-seen-from-space, use:concept-art, format:png, engine:any. full, view, earth, seen, space, black, background, ultra, realistic. full view of the earth seen from space, black background, ultra realistic 4k hd",
+      "tokens": [
+        "full",
+        "view",
+        "of",
+        "the",
+        "earth",
+        "seen",
+        "from",
+        "space",
+        "black",
+        "generated",
+        "prompt",
+        "background",
+        "ultra",
+        "realistic",
+        "4k",
+        "hd",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 28,
+        "clipText": 29,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -1441,8 +1527,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 28,
-        "clipText": 29,
+        "clipImage": 30,
+        "clipText": 31,
         "clapAudio": null,
         "clapText": null
       }
@@ -1536,8 +1622,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 30,
-        "clipText": 31,
+        "clipImage": 32,
+        "clipText": 33,
         "clapAudio": null,
         "clapText": null
       }
@@ -1631,8 +1717,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 32,
-        "clipText": 33,
+        "clipImage": 34,
+        "clipText": 35,
         "clapAudio": null,
         "clapText": null
       }
@@ -1719,8 +1805,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 34,
-        "clipText": 35,
+        "clipImage": 36,
+        "clipText": 37,
         "clapAudio": null,
         "clapText": null
       }
@@ -1807,8 +1893,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 36,
-        "clipText": 37,
+        "clipImage": 38,
+        "clipText": 39,
         "clapAudio": null,
         "clapText": null
       }
@@ -1895,8 +1981,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 38,
-        "clipText": 39,
+        "clipImage": 40,
+        "clipText": 41,
         "clapAudio": null,
         "clapText": null
       }
@@ -1983,8 +2069,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 40,
-        "clipText": 41,
+        "clipImage": 42,
+        "clipText": 43,
         "clapAudio": null,
         "clapText": null
       }
@@ -2091,7 +2177,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 42,
+        "clipText": 44,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -2208,7 +2294,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 43,
+        "clipText": 45,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -2307,7 +2393,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 44,
+        "clipText": 46,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -2404,7 +2490,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 45,
+        "clipText": 47,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -2502,7 +2588,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 46,
+        "clipText": 48,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -2599,7 +2685,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 47,
+        "clipText": 49,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -2697,7 +2783,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 48,
+        "clipText": 50,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -2788,8 +2874,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 49,
-        "clipText": 50,
+        "clipImage": 51,
+        "clipText": 52,
         "clapAudio": null,
         "clapText": null
       }
@@ -2871,8 +2957,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 51,
-        "clipText": 52,
+        "clipImage": 53,
+        "clipText": 54,
         "clapAudio": null,
         "clapText": null
       }
@@ -2929,7 +3015,8 @@
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "8k": [
       "IMG-CONCEPT-000031",
@@ -3004,6 +3091,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3047,6 +3135,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -3064,6 +3153,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3105,6 +3195,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3141,6 +3232,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -3171,6 +3263,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042"
@@ -3261,6 +3354,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3300,7 +3394,8 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "concept": [
       "IMG-CONCEPT-000031",
@@ -3317,6 +3412,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3354,7 +3450,8 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "dark": [
       "IMG-CONCEPT-000031"
@@ -3422,7 +3519,8 @@
     "earth": [
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "edit": [
       "IMG-CONCEPT-000037",
@@ -3457,6 +3555,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3491,7 +3590,8 @@
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -3559,6 +3659,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "SND-SFX-000032"
     ],
     "five": [
@@ -3611,6 +3712,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3648,6 +3750,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3668,6 +3771,7 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000039",
       "SND-MUSIC-000056"
     ],
@@ -3711,6 +3815,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3765,7 +3870,8 @@
     "hd": [
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "heavy": [
       "IMG-CONCEPT-000044",
@@ -3821,7 +3927,8 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -3884,6 +3991,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3937,7 +4045,8 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "label": [
       "VID-CAPTURE-000038"
@@ -4177,6 +4286,7 @@
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000050",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4224,6 +4334,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4281,7 +4392,8 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "patina": [
       "IMG-CONCEPT-000031",
@@ -4357,7 +4469,8 @@
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "point": [
       "SND-MUSIC-000056"
@@ -4406,6 +4519,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -4466,6 +4580,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -4510,6 +4625,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -4540,7 +4656,8 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "resolution": [
       "IMG-CONCEPT-000043",
@@ -4605,7 +4722,8 @@
     "seen": [
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "set": [
       "IMG-CONCEPT-000034",
@@ -4704,7 +4822,8 @@
     "space": [
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "specific": [
       "IMG-CONCEPT-000034",
@@ -4716,7 +4835,8 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "spiked": [
       "IMG-CONCEPT-000045"
@@ -4777,6 +4897,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032"
@@ -4799,6 +4920,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4859,6 +4981,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4968,7 +5091,8 @@
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
-      "IMG-CONCEPT-000060"
+      "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061"
     ],
     "unoxidised": [
       "IMG-CONCEPT-000031"
@@ -4998,6 +5122,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -5042,6 +5167,7 @@
     ],
     "view": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000061",
       "VID-CAPTURE-000038"
     ],
     "viewer": [
@@ -5094,6 +5220,7 @@
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
       "IMG-CONCEPT-000060",
+      "IMG-CONCEPT-000061",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -6730,6 +6857,13 @@
         "amphibian"
       ],
       "kind": "creature",
+      "modality": "both"
+    },
+    {
+      "id": "full-view-of-the-earth-seen-from-space",
+      "label": "full-view-of-the-earth-seen-from-space",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
@@ -9770,8 +9904,8 @@
     }
   ],
   "stats": {
-    "assets": 30,
+    "assets": 31,
     "families": 2,
-    "concepts": 466
+    "concepts": 467
   }
 }
