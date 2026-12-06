@@ -3728,6 +3728,13 @@
       "modality": "both"
     },
     {
+      "id": "show-this-same-character-wearing-a-chris",
+      "label": "show-this-same-character-wearing-a-chris",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "side-view",
       "label": "side view",
       "synonyms": [
