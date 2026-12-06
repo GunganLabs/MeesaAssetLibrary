@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000157",
+  "kind": "image",
+  "role": "concept",
+  "title": "Change the pose of this empty suit of armor...",
+  "summary": "Generated from the prompt: \"Change the pose of this empty suit of armor to a clear A-pose: arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips. Keep the same armor design, colors and materials, front view, full body from helmet to feet, centered, plain medium gray background, no weapon, no person, no character sheet.\". Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change.",
+  "tags": [
+    "subject:request/full-body-traditional-medieval-plate-arm",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "change",
+    "pose",
+    "empty",
+    "suit",
+    "armor",
+    "clear",
+    "arms",
+    "angled",
+    "down",
+    "outward",
+    "shoulders",
+    "about"
+  ],
+  "prompt": "Change the pose of this empty suit of armor to a clear A-pose: arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips. Keep the same armor design, colors and materials, front view, full body from helmet to feet, centered, plain medium gray background, no weapon, no person, no character sheet.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxcfrjf8-3231.png",
+      "bytes": 1441709,
+      "mime": "image/png",
+      "sha256": "e0017910158a7b07206683576e924882d847b5354aaf2df004c3a7fc7c9bcb2d"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Flux.2 Klein image edit",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000142",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXCFRJF8-3231; variation 1/1; mode image-edit; workflow image-edit; sources IMG-CONCEPT-000142."
+}

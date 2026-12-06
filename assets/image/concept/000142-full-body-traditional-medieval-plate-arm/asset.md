@@ -4,3 +4,4 @@ Generated from the prompt: "Full body traditional medieval plate armour suit, fr
 - Use for: concept-art
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Generation job ADM-MXCFGLGN-5F26; variation 1/5; mode image; workflow sdxl; sources none.
+Edited image: `IMG-CONCEPT-000157`.

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000159",
+  "kind": "image",
+  "role": "concept",
+  "title": "Front view of one single empty suit of traditional... (v2)",
+  "summary": "Generated from the prompt: \"Front view of one single empty suit of traditional medieval plate armour, standing with its arms held slightly away from the body in an A shape, hands clear of the hips, legs slightly apart, full body from helmet to feet, centered, plain medium gray background, even lighting, high detail, one figure only, no person inside, no weapon\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/front-view-of-one-single-empty-suit-of",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "front",
+    "view",
+    "one",
+    "single",
+    "empty",
+    "suit",
+    "traditional",
+    "medieval",
+    "plate",
+    "armour",
+    "standing",
+    "arms"
+  ],
+  "prompt": "Front view of one single empty suit of traditional medieval plate armour, standing with its arms held slightly away from the body in an A shape, hands clear of the hips, legs slightly apart, full body from helmet to feet, centered, plain medium gray background, even lighting, high detail, one figure only, no person inside, no weapon",
+  "family": "front-view-of-one-single-empty-suit-of",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxcfsrl1-7d7a-v2.png",
+      "bytes": 1362961,
+      "mime": "image/png",
+      "sha256": "f56f2c7abe1d5e2ed9af169636d9e01daa176a587553179142abf7e1ebb8c713"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXCFSRL1-7D7A; variation 2/5; mode image; workflow sdxl; sources none."
+}

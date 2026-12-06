@@ -848,6 +848,13 @@
       "modality": "both"
     },
     {
+      "id": "change-the-pose-of-this-empty-suit-of",
+      "label": "change-the-pose-of-this-empty-suit-of",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "character",
       "label": "character",
       "synonyms": [
@@ -1680,6 +1687,13 @@
         "amphibian"
       ],
       "kind": "creature",
+      "modality": "both"
+    },
+    {
+      "id": "front-view-of-one-single-empty-suit-of",
+      "label": "front-view-of-one-single-empty-suit-of",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
