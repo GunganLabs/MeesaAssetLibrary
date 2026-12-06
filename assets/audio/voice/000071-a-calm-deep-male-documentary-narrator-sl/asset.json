@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "SND-VOICE-000071",
+  "kind": "audio",
+  "role": "voice",
+  "title": "A calm, deep male documentary narrator, slow pace. (v1)",
+  "summary": "Designed voice sample from: \"A calm, deep male documentary narrator, slow pace.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation.",
+  "tags": [
+    "subject:voice/a-calm-deep-male-documentary-narrator-sl",
+    "use:voice",
+    "format:mp3",
+    "engine:any"
+  ],
+  "keywords": [
+    "calm",
+    "deep",
+    "male",
+    "documentary",
+    "narrator",
+    "slow",
+    "pace"
+  ],
+  "prompt": "A calm, deep male documentary narrator, slow pace.",
+  "family": "a-calm-deep-male-documentary-narrator-sl",
+  "preview": "preview.png",
+  "files": [
+    {
+      "path": "src/test-var-2-v1.mp3",
+      "bytes": 24112,
+      "mime": "audio/mpeg",
+      "sha256": "f217d7060de1b51070a4cda59a3172b5f6301d14d24c8417a5128aee36d83408"
+    }
+  ],
+  "technical": {
+    "duration_s": 1.968,
+    "sample_rate": 24000,
+    "channels": 1,
+    "loopable": false
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Qwen3-TTS VoiceDesign",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job TEST-VAR-2; variation 1/2; mode voice-design; workflow voice-design; sources none. Sample line: \"Variation test line.\"."
+}

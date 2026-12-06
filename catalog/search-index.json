@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T05:59:17.350Z",
+  "generated": "2026-12-06T06:05:01.208Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3567,6 +3567,166 @@
       }
     },
     {
+      "id": "SND-VOICE-000071",
+      "kind": "audio",
+      "role": "voice",
+      "title": "A calm, deep male documentary narrator, slow pace. (v1)",
+      "summary": "Designed voice sample from: \"A calm, deep male documentary narrator, slow pace.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation.",
+      "tags": [
+        "subject:voice/a-calm-deep-male-documentary-narrator-sl",
+        "use:voice",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "calm",
+        "deep",
+        "male",
+        "documentary",
+        "narrator",
+        "slow",
+        "pace"
+      ],
+      "prompt": "A calm, deep male documentary narrator, slow pace.",
+      "family": "a-calm-deep-male-documentary-narrator-sl",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/voice/000071-a-calm-deep-male-documentary-narrator-sl/src/test-var-2-v1.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 24112,
+      "sha256": null,
+      "dir": "assets/audio/voice/000071-a-calm-deep-male-documentary-narrator-sl",
+      "added": "2026-12-06",
+      "text": "A calm, deep male documentary narrator, slow pace. (v1). Designed voice sample from: \"A calm, deep male documentary narrator, slow pace.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation. subject:voice/a-calm-deep-male-documentary-narrator-sl, use:voice, format:mp3, engine:any. calm, deep, male, documentary, narrator, slow, pace. A calm, deep male documentary narrator, slow pace",
+      "tokens": [
+        "calm",
+        "deep",
+        "male",
+        "documentary",
+        "narrator",
+        "slow",
+        "pace",
+        "v1",
+        "designed",
+        "voice",
+        "sample",
+        "from",
+        "use",
+        "as",
+        "reusable",
+        "for",
+        "casting",
+        "or",
+        "tts",
+        "reference",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "specific",
+        "script",
+        "read",
+        "with",
+        "exact",
+        "timing",
+        "pronunciation",
+        "subject",
+        "sl",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 67,
+        "clapAudio": 18,
+        "clapText": 19
+      }
+    },
+    {
+      "id": "SND-VOICE-000072",
+      "kind": "audio",
+      "role": "voice",
+      "title": "A calm, deep male documentary narrator, slow pace. (v2)",
+      "summary": "Designed voice sample from: \"A calm, deep male documentary narrator, slow pace.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation.",
+      "tags": [
+        "subject:voice/a-calm-deep-male-documentary-narrator-sl",
+        "use:voice",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "calm",
+        "deep",
+        "male",
+        "documentary",
+        "narrator",
+        "slow",
+        "pace"
+      ],
+      "prompt": "A calm, deep male documentary narrator, slow pace.",
+      "family": "a-calm-deep-male-documentary-narrator-sl",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/voice/000072-a-calm-deep-male-documentary-narrator-sl/src/test-var-2-v2.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 22384,
+      "sha256": null,
+      "dir": "assets/audio/voice/000072-a-calm-deep-male-documentary-narrator-sl",
+      "added": "2026-12-06",
+      "text": "A calm, deep male documentary narrator, slow pace. (v2). Designed voice sample from: \"A calm, deep male documentary narrator, slow pace.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation. subject:voice/a-calm-deep-male-documentary-narrator-sl, use:voice, format:mp3, engine:any. calm, deep, male, documentary, narrator, slow, pace. A calm, deep male documentary narrator, slow pace",
+      "tokens": [
+        "calm",
+        "deep",
+        "male",
+        "documentary",
+        "narrator",
+        "slow",
+        "pace",
+        "v2",
+        "designed",
+        "voice",
+        "sample",
+        "from",
+        "use",
+        "as",
+        "reusable",
+        "for",
+        "casting",
+        "or",
+        "tts",
+        "reference",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "specific",
+        "script",
+        "read",
+        "with",
+        "exact",
+        "timing",
+        "pronunciation",
+        "subject",
+        "sl",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 68,
+        "clapAudio": 20,
+        "clapText": 21
+      }
+    },
+    {
       "id": "VID-CAPTURE-000038",
       "kind": "video",
       "role": "capture",
@@ -3652,8 +3812,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 67,
-        "clipText": 68,
+        "clipImage": 69,
+        "clipText": 70,
         "clapAudio": null,
         "clapText": null
       }
@@ -3735,8 +3895,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 69,
-        "clipText": 70,
+        "clipImage": 71,
+        "clipText": 72,
         "clapAudio": null,
         "clapText": null
       }
@@ -3909,6 +4069,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -3985,6 +4147,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4036,6 +4200,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4150,6 +4316,10 @@
     "by": [
       "SND-MUSIC-000056"
     ],
+    "calm": [
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
+    ],
     "camera": [
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
@@ -4158,7 +4328,9 @@
       "SND-MUSIC-000056"
     ],
     "casting": [
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "centered": [
       "IMG-CONCEPT-000031",
@@ -4341,8 +4513,14 @@
     "decay": [
       "SND-SFX-000032"
     ],
+    "deep": [
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
+    ],
     "designed": [
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "detail": [
       "IMG-CONCEPT-000031",
@@ -4371,6 +4549,10 @@
     ],
     "distant": [
       "SND-SFX-000052"
+    ],
+    "documentary": [
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "down": [
       "IMG-TEXTURE-000069"
@@ -4472,6 +4654,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4503,7 +4687,9 @@
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
       "IMG-CONCEPT-000070",
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -4616,7 +4802,9 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "forest": [
       "SND-SFX-000054"
@@ -4663,6 +4851,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4709,6 +4899,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5120,6 +5312,10 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050"
     ],
+    "male": [
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
+    ],
     "map": [
       "IMG-TEXTURE-000069"
     ],
@@ -5229,7 +5425,9 @@
       "SND-SFX-000054",
       "SND-SFX-000055",
       "SND-VOICE-000067",
-      "SND-VOICE-000068"
+      "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "mp4": [
       "VID-CAPTURE-000038",
@@ -5252,7 +5450,9 @@
     ],
     "narrator": [
       "SND-VOICE-000067",
-      "SND-VOICE-000068"
+      "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "natural": [
       "IMG-CONCEPT-000043",
@@ -5278,6 +5478,8 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5394,6 +5596,8 @@
       "SND-SFX-000032",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5416,7 +5620,9 @@
       "SND-MUSIC-000056"
     ],
     "pace": [
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "palette": [
       "IMG-CONCEPT-000031"
@@ -5605,7 +5811,9 @@
       "VID-CAPTURE-000057"
     ],
     "pronunciation": [
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "prop": [
       "MDL-PROP-000033"
@@ -5644,7 +5852,9 @@
       "SND-SFX-000055"
     ],
     "read": [
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "reading": [
       "SND-VOICE-000068"
@@ -5700,6 +5910,8 @@
       "SND-MUSIC-000056",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5781,7 +5993,9 @@
       "SND-SFX-000032"
     ],
     "reusable": [
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "review": [
       "SND-VOICE-000068"
@@ -5833,13 +6047,17 @@
     ],
     "sample": [
       "SND-VOICE-000067",
-      "SND-VOICE-000068"
+      "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "scratch": [
       "SND-VOICE-000068"
     ],
     "script": [
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "seamless": [
       "IMG-TEXTURE-000069"
@@ -5929,6 +6147,10 @@
     "skull": [
       "IMG-CONCEPT-000043"
     ],
+    "sl": [
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
+    ],
     "slig": [
       "SND-VOICE-000067",
       "SND-VOICE-000068"
@@ -5938,6 +6160,10 @@
     ],
     "slot": [
       "IMG-CONCEPT-000031"
+    ],
+    "slow": [
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "small": [
       "SND-SFX-000054"
@@ -6003,7 +6229,9 @@
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
       "IMG-CONCEPT-000070",
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "speech": [
       "SND-VOICE-000068"
@@ -6120,6 +6348,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -6243,6 +6473,8 @@
     ],
     "timing": [
       "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -6296,7 +6528,9 @@
       "MDL-PROP-000049"
     ],
     "tts": [
-      "SND-VOICE-000067"
+      "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "twice": [
       "SND-SFX-000032"
@@ -6374,6 +6608,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -6392,6 +6628,12 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049"
+    ],
+    "v1": [
+      "SND-VOICE-000071"
+    ],
+    "v2": [
+      "SND-VOICE-000072"
     ],
     "variant": [
       "IMG-CONCEPT-000037",
@@ -6429,7 +6671,9 @@
       "SND-SFX-000054",
       "SND-SFX-000055",
       "SND-VOICE-000067",
-      "SND-VOICE-000068"
+      "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
@@ -6481,6 +6725,8 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -6512,6 +6758,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038"
     ],
     "without": [
@@ -6545,11 +6793,17 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-VOICE-000067",
+      "SND-VOICE-000071",
+      "SND-VOICE-000072",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ]
   },
   "families": {
+    "a-calm-deep-male-documentary-narrator-sl": [
+      "SND-VOICE-000071",
+      "SND-VOICE-000072"
+    ],
     "bronze-sword": [
       "IMG-CONCEPT-000031"
     ],
@@ -6570,6 +6824,13 @@
     ]
   },
   "concepts": [
+    {
+      "id": "a-calm-deep-male-documentary-narrator-sl",
+      "label": "a-calm-deep-male-documentary-narrator-sl",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
     {
       "id": "a-fancy-medieval-throne-black-background",
       "label": "a-fancy-medieval-throne-black-background",
@@ -11212,8 +11473,8 @@
     }
   ],
   "stats": {
-    "assets": 40,
-    "families": 4,
-    "concepts": 472
+    "assets": 42,
+    "families": 5,
+    "concepts": 473
   }
 }
