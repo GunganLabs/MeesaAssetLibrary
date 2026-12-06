@@ -1683,6 +1683,13 @@
       "modality": "both"
     },
     {
+      "id": "full-body-traditional-medieval-plate-arm",
+      "label": "full-body-traditional-medieval-plate-arm",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "full-view-of-mars-seen-from-space-black",
       "label": "full-view-of-mars-seen-from-space-black",
       "synonyms": [],

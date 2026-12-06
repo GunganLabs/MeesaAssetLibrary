@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000145",
+  "kind": "image",
+  "role": "concept",
+  "title": "Full body traditional medieval plate armour suit, front view,... (v4)",
+  "summary": "Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing straight, arms slightly away from the body, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, or\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/full-body-traditional-medieval-plate-arm",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "body",
+    "traditional",
+    "medieval",
+    "plate",
+    "armour",
+    "suit",
+    "front",
+    "view",
+    "standing",
+    "straight",
+    "arms"
+  ],
+  "prompt": "Full body traditional medieval plate armour suit, front view, standing straight, arms slightly away from the body, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+  "family": "full-body-traditional-medieval-plate-arm",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxcfglgn-5f26-v4.png",
+      "bytes": 1279048,
+      "mime": "image/png",
+      "sha256": "c4cdc9e5641c5388bfb23cc1229fb98d4d769007b1a0690b6a98e469e821901c"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXCFGLGN-5F26; variation 4/5; mode image; workflow sdxl; sources none."
+}
