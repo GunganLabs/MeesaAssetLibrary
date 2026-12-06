@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T22:04:06.441Z",
+  "generated": "2026-12-06T22:04:27.500Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -8651,8 +8651,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 180,
+        "clipText": 181,
         "clapAudio": null,
         "clapText": null
       }
@@ -8759,7 +8759,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 180,
+        "clipText": 182,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -8876,7 +8876,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 181,
+        "clipText": 183,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -8975,7 +8975,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 182,
+        "clipText": 184,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -9072,7 +9072,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 183,
+        "clipText": 185,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -9170,7 +9170,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 184,
+        "clipText": 186,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -9267,7 +9267,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 185,
+        "clipText": 187,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -9365,7 +9365,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 186,
+        "clipText": 188,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -9450,7 +9450,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 187,
+        "clipText": 189,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -9545,7 +9545,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 188,
+        "clipText": 190,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -9625,7 +9625,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 189,
+        "clipText": 191,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -9705,7 +9705,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 190,
+        "clipText": 192,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -9781,7 +9781,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 191,
+        "clipText": 193,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -9872,8 +9872,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 192,
-        "clipText": 193,
+        "clipImage": 194,
+        "clipText": 195,
         "clapAudio": null,
         "clapText": null
       }
@@ -9955,8 +9955,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 194,
-        "clipText": 195,
+        "clipImage": 196,
+        "clipText": 197,
         "clapAudio": null,
         "clapText": null
       }
@@ -19246,6 +19246,13 @@
       "modality": "both"
     },
     {
+      "id": "medieval-battle-axe-black-background-3d",
+      "label": "medieval-battle-axe-black-background-3d",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "medieval-brick-wall",
       "label": "medieval-brick-wall",
       "synonyms": [],
@@ -21573,6 +21580,6 @@
   "stats": {
     "assets": 105,
     "families": 13,
-    "concepts": 511
+    "concepts": 512
   }
 }
