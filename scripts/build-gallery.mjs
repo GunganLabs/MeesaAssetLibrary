@@ -1532,6 +1532,7 @@ const ASSETS = ${data};
       asset.searchFieldsNormalized[key] = tokenize(asset.searchFields[key]).join(' ');
     });
     asset.timestamp = Date.parse(asset.added || '') || 0;
+    asset.sequence = Number((/(\\d{6})$/.exec(String(asset.id)) || [])[1]) || 0;
     byId[asset.id] = asset;
   }
 
@@ -2063,7 +2064,8 @@ const ASSETS = ${data};
           rep: entry.asset,
           score: entry.score,
           bytes: 0,
-          timestamp: 0
+          timestamp: 0,
+          sequence: 0
         };
         map[key] = group;
         groups.push(group);
@@ -2072,6 +2074,7 @@ const ASSETS = ${data};
       group.members.push(entry);
       group.bytes += Number(entry.asset.bytes) || 0;
       group.timestamp = Math.max(group.timestamp, entry.asset.timestamp || 0);
+      group.sequence = Math.max(group.sequence, entry.asset.sequence || 0);
     });
 
     groups.forEach(function (group) {
@@ -2100,7 +2103,9 @@ const ASSETS = ${data};
       if (state.sort === 'kind') {
         return a.rep.kind.localeCompare(b.rep.kind) || compareTitles(a.rep, b.rep);
       }
-      return (b.timestamp || 0) - (a.timestamp || 0) || compareTitles(a.rep, b.rep);
+      return (b.timestamp || 0) - (a.timestamp || 0) ||
+        (b.sequence || 0) - (a.sequence || 0) ||
+        compareTitles(a.rep, b.rep);
     });
   }
 
