@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T19:15:31.908Z",
+  "generated": "2026-12-06T19:15:55.803Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3088,6 +3088,118 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000116",
+      "kind": "image",
+      "role": "concept",
+      "title": "A full medieval flanged mace standing upright in a...",
+      "summary": "Generated from the prompt: \"A full medieval flanged mace standing upright in a vertical position, perfect side profile view, whole weapon visible from mace head to handle end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/a-full-medieval-flanged-mace-standing-up",
+        "subject:item/mace",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "medieval",
+        "flanged",
+        "mace",
+        "standing",
+        "upright",
+        "vertical",
+        "position",
+        "perfect",
+        "side",
+        "profile",
+        "view"
+      ],
+      "prompt": "A full medieval flanged mace standing upright in a vertical position, perfect side profile view, whole weapon visible from mace head to handle end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000116-a-full-medieval-flanged-mace-standing-up/src/adm-mxc81njx-6317.png",
+      "mime": "image/png",
+      "bytes": 559371,
+      "sha256": null,
+      "dir": "assets/image/concept/000116-a-full-medieval-flanged-mace-standing-up",
+      "added": "2026-12-06",
+      "text": "A full medieval flanged mace standing upright in a. Generated from the prompt: \"A full medieval flanged mace standing upright in a vertical position, perfect side profile view, whole weapon visible from mace head to handle end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/a-full-medieval-flanged-mace-standing-up, subject:item/mace, use:concept-art, format:png, engine:any. full, medieval, flanged, mace, standing, upright, vertical, position, perfect, side, profile, view. A full medieval flanged mace standing upright in a vertical position, perfect side profile view, whole weapon visible from mace head to handle end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text",
+      "tokens": [
+        "full",
+        "medieval",
+        "flanged",
+        "mace",
+        "standing",
+        "upright",
+        "in",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "vertical",
+        "position",
+        "perfect",
+        "side",
+        "profile",
+        "view",
+        "whole",
+        "weapon",
+        "visible",
+        "head",
+        "to",
+        "handle",
+        "end",
+        "black",
+        "background",
+        "high",
+        "quality",
+        "fine",
+        "detail",
+        "game",
+        "asset",
+        "concept",
+        "art",
+        "no",
+        "hand",
+        "person",
+        "text",
+        "use",
+        "as",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "up",
+        "item",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 68,
+        "clipText": 69,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "IMG-TEXTURE-000069",
       "kind": "image",
       "role": "texture",
@@ -3170,8 +3282,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 68,
-        "clipText": 69,
+        "clipImage": 70,
+        "clipText": 71,
         "clapAudio": null,
         "clapText": null
       }
@@ -3250,8 +3362,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 70,
-        "clipText": 71,
+        "clipImage": 72,
+        "clipText": 73,
         "clapAudio": null,
         "clapText": null
       }
@@ -3325,8 +3437,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 72,
-        "clipText": 73,
+        "clipImage": 74,
+        "clipText": 75,
         "clapAudio": null,
         "clapText": null
       }
@@ -3402,8 +3514,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 74,
-        "clipText": 75,
+        "clipImage": 76,
+        "clipText": 77,
         "clapAudio": null,
         "clapText": null
       }
@@ -3479,8 +3591,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 76,
-        "clipText": 77,
+        "clipImage": 78,
+        "clipText": 79,
         "clapAudio": null,
         "clapText": null
       }
@@ -3554,8 +3666,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 78,
-        "clipText": 79,
+        "clipImage": 80,
+        "clipText": 81,
         "clapAudio": null,
         "clapText": null
       }
@@ -3631,8 +3743,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 80,
-        "clipText": 81,
+        "clipImage": 82,
+        "clipText": 83,
         "clapAudio": null,
         "clapText": null
       }
@@ -3708,8 +3820,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 82,
-        "clipText": 83,
+        "clipImage": 84,
+        "clipText": 85,
         "clapAudio": null,
         "clapText": null
       }
@@ -3785,8 +3897,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 84,
-        "clipText": 85,
+        "clipImage": 86,
+        "clipText": 87,
         "clapAudio": null,
         "clapText": null
       }
@@ -3914,8 +4026,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 86,
-        "clipText": 87,
+        "clipImage": 88,
+        "clipText": 89,
         "clapAudio": null,
         "clapText": null
       }
@@ -4043,8 +4155,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 88,
-        "clipText": 89,
+        "clipImage": 90,
+        "clipText": 91,
         "clapAudio": null,
         "clapText": null
       }
@@ -4163,8 +4275,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 90,
-        "clipText": 91,
+        "clipImage": 92,
+        "clipText": 93,
         "clapAudio": null,
         "clapText": null
       }
@@ -4279,8 +4391,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 92,
-        "clipText": 93,
+        "clipImage": 94,
+        "clipText": 95,
         "clapAudio": null,
         "clapText": null
       }
@@ -4354,8 +4466,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 94,
-        "clipText": 95,
+        "clipImage": 96,
+        "clipText": 97,
         "clapAudio": null,
         "clapText": null
       }
@@ -4437,8 +4549,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 96,
-        "clipText": 97,
+        "clipImage": 98,
+        "clipText": 99,
         "clapAudio": null,
         "clapText": null
       }
@@ -4520,8 +4632,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 98,
-        "clipText": 99,
+        "clipImage": 100,
+        "clipText": 101,
         "clapAudio": null,
         "clapText": null
       }
@@ -4603,8 +4715,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 100,
-        "clipText": 101,
+        "clipImage": 102,
+        "clipText": 103,
         "clapAudio": null,
         "clapText": null
       }
@@ -4686,8 +4798,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 102,
-        "clipText": 103,
+        "clipImage": 104,
+        "clipText": 105,
         "clapAudio": null,
         "clapText": null
       }
@@ -4808,8 +4920,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 104,
-        "clipText": 105,
+        "clipImage": 106,
+        "clipText": 107,
         "clapAudio": null,
         "clapText": null
       }
@@ -4930,8 +5042,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 106,
-        "clipText": 107,
+        "clipImage": 108,
+        "clipText": 109,
         "clapAudio": null,
         "clapText": null
       }
@@ -5054,8 +5166,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 108,
-        "clipText": 109,
+        "clipImage": 110,
+        "clipText": 111,
         "clapAudio": null,
         "clapText": null
       }
@@ -5178,8 +5290,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 110,
-        "clipText": 111,
+        "clipImage": 112,
+        "clipText": 113,
         "clapAudio": null,
         "clapText": null
       }
@@ -5286,8 +5398,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 112,
-        "clipText": 113,
+        "clipImage": 114,
+        "clipText": 115,
         "clapAudio": null,
         "clapText": null
       }
@@ -5395,8 +5507,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 114,
-        "clipText": 115,
+        "clipImage": 116,
+        "clipText": 117,
         "clapAudio": null,
         "clapText": null
       }
@@ -5502,8 +5614,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 116,
-        "clipText": 117,
+        "clipImage": 118,
+        "clipText": 119,
         "clapAudio": null,
         "clapText": null
       }
@@ -5596,8 +5708,8 @@
         "in"
       ],
       "embeddings": {
-        "clipImage": 118,
-        "clipText": 119,
+        "clipImage": 120,
+        "clipText": 121,
         "clapAudio": null,
         "clapText": null
       }
@@ -5732,8 +5844,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 120,
-        "clipText": 121,
+        "clipImage": 122,
+        "clipText": 123,
         "clapAudio": null,
         "clapText": null
       }
@@ -5827,8 +5939,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 122,
-        "clipText": 123,
+        "clipImage": 124,
+        "clipText": 125,
         "clapAudio": null,
         "clapText": null
       }
@@ -5922,8 +6034,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 124,
-        "clipText": 125,
+        "clipImage": 126,
+        "clipText": 127,
         "clapAudio": null,
         "clapText": null
       }
@@ -6010,8 +6122,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 126,
-        "clipText": 127,
+        "clipImage": 128,
+        "clipText": 129,
         "clapAudio": null,
         "clapText": null
       }
@@ -6098,8 +6210,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 128,
-        "clipText": 129,
+        "clipImage": 130,
+        "clipText": 131,
         "clapAudio": null,
         "clapText": null
       }
@@ -6186,8 +6298,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 130,
-        "clipText": 131,
+        "clipImage": 132,
+        "clipText": 133,
         "clapAudio": null,
         "clapText": null
       }
@@ -6274,8 +6386,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 132,
-        "clipText": 133,
+        "clipImage": 134,
+        "clipText": 135,
         "clapAudio": null,
         "clapText": null
       }
@@ -6365,8 +6477,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 134,
-        "clipText": 135,
+        "clipImage": 136,
+        "clipText": 137,
         "clapAudio": null,
         "clapText": null
       }
@@ -6456,8 +6568,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 136,
-        "clipText": 137,
+        "clipImage": 138,
+        "clipText": 139,
         "clapAudio": null,
         "clapText": null
       }
@@ -6547,8 +6659,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 138,
-        "clipText": 139,
+        "clipImage": 140,
+        "clipText": 141,
         "clapAudio": null,
         "clapText": null
       }
@@ -6636,8 +6748,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 140,
-        "clipText": 141,
+        "clipImage": 142,
+        "clipText": 143,
         "clapAudio": null,
         "clapText": null
       }
@@ -6744,7 +6856,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 142,
+        "clipText": 144,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -6861,7 +6973,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 143,
+        "clipText": 145,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -6960,7 +7072,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 144,
+        "clipText": 146,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -7057,7 +7169,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 145,
+        "clipText": 147,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -7155,7 +7267,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 146,
+        "clipText": 148,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -7252,7 +7364,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 147,
+        "clipText": 149,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -7350,7 +7462,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 148,
+        "clipText": 150,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -7435,7 +7547,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 149,
+        "clipText": 151,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -7530,7 +7642,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 150,
+        "clipText": 152,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -7610,7 +7722,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 151,
+        "clipText": 153,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -7690,7 +7802,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 152,
+        "clipText": 154,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -7766,7 +7878,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 153,
+        "clipText": 155,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -7857,8 +7969,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 154,
-        "clipText": 155,
+        "clipImage": 156,
+        "clipText": 157,
         "clapAudio": null,
         "clapText": null
       }
@@ -7940,8 +8052,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 156,
-        "clipText": 157,
+        "clipImage": 158,
+        "clipText": 159,
         "clapAudio": null,
         "clapText": null
       }
@@ -8209,6 +8321,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8307,6 +8420,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -8344,6 +8458,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8399,7 +8514,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "at": [
       "IMG-CONCEPT-000031",
@@ -8448,6 +8564,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8545,6 +8662,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -8629,6 +8747,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -8807,6 +8926,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8896,7 +9016,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "concentric": [
       "IMG-TEXTURE-000104",
@@ -8937,6 +9058,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -9051,7 +9173,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "damp": [
       "IMG-TEXTURE-000097"
@@ -9098,6 +9221,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "MDL-PROP-000033"
     ],
     "detailed": [
@@ -9248,7 +9372,8 @@
     "end": [
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "engine": [
       "IMG-CONCEPT-000031",
@@ -9285,6 +9410,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9392,6 +9518,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -9471,6 +9598,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
@@ -9522,6 +9650,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "SND-SFX-000032"
     ],
     "fissure": [
@@ -9532,6 +9661,9 @@
     ],
     "flagstone": [
       "IMG-TEXTURE-000097"
+    ],
+    "flanged": [
+      "IMG-CONCEPT-000116"
     ],
     "flat": [
       "IMG-TEXTURE-000095",
@@ -9622,6 +9754,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9723,6 +9856,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9788,6 +9922,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000039",
       "SND-MUSIC-000056"
@@ -9814,6 +9949,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
@@ -9874,6 +10010,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9992,13 +10129,15 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "SND-MUSIC-000056"
     ],
     "handle": [
       "IMG-CONCEPT-000113",
-      "IMG-CONCEPT-000114"
+      "IMG-CONCEPT-000114",
+      "IMG-CONCEPT-000116"
     ],
     "harp": [
       "SND-MUSIC-000056"
@@ -10019,7 +10158,8 @@
     ],
     "head": [
       "IMG-CONCEPT-000113",
-      "IMG-CONCEPT-000114"
+      "IMG-CONCEPT-000114",
+      "IMG-CONCEPT-000116"
     ],
     "heavy": [
       "IMG-CONCEPT-000044",
@@ -10070,7 +10210,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "highly": [
       "IMG-CONCEPT-000031",
@@ -10136,6 +10277,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10195,6 +10337,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000112",
@@ -10272,6 +10415,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -10322,6 +10466,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "SND-SFX-000032",
@@ -10366,6 +10511,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "MDL-PROP-000094"
     ],
     "la": [
@@ -10482,6 +10628,9 @@
     "lute": [
       "SND-MUSIC-000056"
     ],
+    "mace": [
+      "IMG-CONCEPT-000116"
+    ],
     "made": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041"
@@ -10594,6 +10743,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
@@ -10813,6 +10963,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
@@ -11056,6 +11207,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11195,7 +11347,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "patch": [
       "IMG-TEXTURE-000098"
@@ -11257,13 +11410,15 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "person": [
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "perspective": [
       "SND-SFX-000032",
@@ -11368,6 +11523,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11428,7 +11584,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "precise": [
       "VID-CAPTURE-000038",
@@ -11452,7 +11609,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "prompt": [
       "IMG-CONCEPT-000034",
@@ -11488,6 +11646,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -11523,7 +11682,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "quest": [
       "SND-MUSIC-000056"
@@ -11699,6 +11859,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11781,7 +11942,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "resolution": [
       "IMG-CONCEPT-000043",
@@ -12059,7 +12221,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "simple": [
       "IMG-CONCEPT-000090",
@@ -12192,6 +12355,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -12228,6 +12392,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000112"
     ],
     "steadily": [
@@ -12302,6 +12467,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032"
@@ -12344,6 +12510,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12442,7 +12609,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "texture": [
       "IMG-TEXTURE-000069",
@@ -12550,6 +12718,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000106",
@@ -12704,7 +12873,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "tone": [
       "IMG-TEXTURE-000098",
@@ -12837,6 +13007,9 @@
     "unreviewed": [
       "SND-MUSIC-000056"
     ],
+    "up": [
+      "IMG-CONCEPT-000116"
+    ],
     "uplifting": [
       "SND-MUSIC-000056"
     ],
@@ -12854,6 +13027,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033"
     ],
@@ -12892,6 +13066,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13002,6 +13177,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000112"
     ],
     "view": [
@@ -13016,6 +13192,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
@@ -13038,7 +13215,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "vivid": [
       "IMG-TEXTURE-000104",
@@ -13092,6 +13270,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -13147,6 +13326,7 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13197,7 +13377,8 @@
       "IMG-CONCEPT-000111",
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000116"
     ],
     "wide": [
       "IMG-TEXTURE-000095",
@@ -13422,6 +13603,13 @@
     {
       "id": "a-full-medieval-battle-axe-standing-upri",
       "label": "a-full-medieval-battle-axe-standing-upri",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
+      "id": "a-full-medieval-flanged-mace-standing-up",
+      "label": "a-full-medieval-flanged-mace-standing-up",
       "synonyms": [],
       "kind": "request",
       "modality": "both"
@@ -18229,8 +18417,8 @@
     }
   ],
   "stats": {
-    "assets": 85,
+    "assets": 86,
     "families": 12,
-    "concepts": 498
+    "concepts": 499
   }
 }

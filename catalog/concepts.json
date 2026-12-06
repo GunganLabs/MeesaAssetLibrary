@@ -23,6 +23,13 @@
       "modality": "both"
     },
     {
+      "id": "a-full-medieval-flanged-mace-standing-up",
+      "label": "a-full-medieval-flanged-mace-standing-up",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "a-full-medieval-halberd-polearm-standing",
       "label": "a-full-medieval-halberd-polearm-standing",
       "synonyms": [],

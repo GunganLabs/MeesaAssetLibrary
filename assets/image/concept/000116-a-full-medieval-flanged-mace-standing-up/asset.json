@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000116",
+  "kind": "image",
+  "role": "concept",
+  "title": "A full medieval flanged mace standing upright in a...",
+  "summary": "Generated from the prompt: \"A full medieval flanged mace standing upright in a vertical position, perfect side profile view, whole weapon visible from mace head to handle end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-full-medieval-flanged-mace-standing-up",
+    "subject:item/mace",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "medieval",
+    "flanged",
+    "mace",
+    "standing",
+    "upright",
+    "vertical",
+    "position",
+    "perfect",
+    "side",
+    "profile",
+    "view"
+  ],
+  "prompt": "A full medieval flanged mace standing upright in a vertical position, perfect side profile view, whole weapon visible from mace head to handle end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc81njx-6317.png",
+      "bytes": 559371,
+      "mime": "image/png",
+      "sha256": "0d3473b9317bdfdbd451b461600566eb0643bf93cfe014a3b623baff9d304ea8"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC81NJX-6317; variation 1/1; mode image; workflow sdxl; sources none."
+}
