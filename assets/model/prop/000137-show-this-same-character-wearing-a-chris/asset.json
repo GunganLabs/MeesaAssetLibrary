@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000137",
+  "kind": "model",
+  "role": "prop",
+  "title": "Show this same character wearing a christmas santa hat......",
+  "summary": "Generated from IMG-CONCEPT-000123 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/picture-of-jar-jar-as-a-1997-ultima",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "show",
+    "same",
+    "character",
+    "wearing",
+    "christmas",
+    "santa",
+    "hat",
+    "splat"
+  ],
+  "prompt": "Show this same character wearing a christmas santa hat... - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000123-mxcem13m.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "6640a7e1e438d335fe0a6b10a9e0f829a2c1fc94cecd39dad06fb9292f401f52"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000123",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000123-MXCEM13M; variation 1/1; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000123."
+}

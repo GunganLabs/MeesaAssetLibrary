@@ -4,3 +4,4 @@ Generated from the prompt: "show this same character wearing a christmas santa h
 - Use for: concept-art
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Generation job GEN-000052; variation 1/1; mode image-edit; workflow image-edit; sources IMG-CONCEPT-000117.
+3D splat: `MDL-PROP-000137`.
