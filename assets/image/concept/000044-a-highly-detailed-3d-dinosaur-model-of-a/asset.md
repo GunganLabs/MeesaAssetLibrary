@@ -4,3 +4,4 @@ Generated from the prompt: "A highly detailed 3D dinosaur model of a Triceratops
 - Use for: concept-art
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Generation job GEN-000006; mode image; workflow sdxl; sources none.
+3D splat: `MDL-PROP-000049`.
