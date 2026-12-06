@@ -2589,6 +2589,13 @@
     "modality": "both"
   },
   {
+    "id": "medieval-battle-axe-black-background-3d",
+    "label": "medieval-battle-axe-black-background-3d",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "medieval-brick-wall",
     "label": "medieval-brick-wall",
     "synonyms": [],
