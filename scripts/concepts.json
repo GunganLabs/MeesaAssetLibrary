@@ -1,5 +1,12 @@
 [
   {
+    "id": "a-fancy-medieval-throne-black-background",
+    "label": "a-fancy-medieval-throne-black-background",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "a-full-set-of-platemail-armor-set-on",
     "label": "a-full-set-of-platemail-armor-set-on",
     "synonyms": [],
