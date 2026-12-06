@@ -3839,6 +3839,13 @@
     "modality": "both"
   },
   {
+    "id": "sudden-heavy-rain-with-a-close-thunder-c",
+    "label": "sudden-heavy-rain-with-a-close-thunder-c",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "sunlight",
     "label": "sunlight",
     "synonyms": [
