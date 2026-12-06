@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000106",
+  "kind": "image",
+  "role": "texture",
+  "title": "Lush dense lawn grass seen from directly above, individual... (v1)",
+  "summary": "Seamless PBR texture generated from: \"lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/lush-dense-lawn-grass-seen-from-directly",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "lush",
+    "dense",
+    "lawn",
+    "grass",
+    "seen",
+    "directly",
+    "above",
+    "individual",
+    "fine",
+    "blades",
+    "5cm",
+    "tall"
+  ],
+  "prompt": "lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal",
+  "family": "lush-dense-lawn-grass-seen-from-directly",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000050-v1.png",
+      "bytes": 2225684,
+      "mime": "image/png",
+      "sha256": "8122db027b7c860f53a3f962520c08bfb3b842b05683a8f27a85ecaab4466f5b"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 1992965,
+      "mime": "image/png",
+      "sha256": "b32bd93672aabc6c4d937db40ccb3fa91504afbb333113e5cd51a7c0f6fece10"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 952290,
+      "mime": "image/png",
+      "sha256": "6c6b202376fc27003599296e4a388eaa1c8f16c18702af3c531ae56311e45e51"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 415682,
+      "mime": "image/png",
+      "sha256": "008b68c92f964627f657c3c2d5d348d1285418fa9ce5d32c76e4f7710f80a89b"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "1024x1024",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000050; variation 1/2; mode texture; workflow texture-pbr; sources none."
+}

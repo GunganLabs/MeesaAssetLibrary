@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T16:43:50.623Z",
+  "generated": "2026-12-06T16:44:20.428Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -4489,6 +4489,254 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000106",
+      "kind": "image",
+      "role": "texture",
+      "title": "Lush dense lawn grass seen from directly above, individual... (v1)",
+      "summary": "Seamless PBR texture generated from: \"lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/lush-dense-lawn-grass-seen-from-directly",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "lush",
+        "dense",
+        "lawn",
+        "grass",
+        "seen",
+        "directly",
+        "above",
+        "individual",
+        "fine",
+        "blades",
+        "5cm",
+        "tall"
+      ],
+      "prompt": "lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal",
+      "family": "lush-dense-lawn-grass-seen-from-directly",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000106-lush-dense-lawn-grass-seen-from-directly/src/gen-000050-v1.png",
+      "mime": "image/png",
+      "bytes": 2225684,
+      "sha256": null,
+      "dir": "assets/image/texture/000106-lush-dense-lawn-grass-seen-from-directly",
+      "added": "2026-12-06",
+      "text": "Lush dense lawn grass seen from directly above, individual... (v1). Seamless PBR texture generated from: \"lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/lush-dense-lawn-grass-seen-from-directly, use:tileset, format:png, engine:any. lush, dense, lawn, grass, seen, directly, above, individual, fine, blades, 5cm, tall. lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal",
+      "tokens": [
+        "lush",
+        "dense",
+        "lawn",
+        "grass",
+        "seen",
+        "from",
+        "directly",
+        "above",
+        "individual",
+        "v1",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "fine",
+        "blade",
+        "5cm",
+        "tall",
+        "clearly",
+        "separated",
+        "deep",
+        "green",
+        "with",
+        "yellow",
+        "tip",
+        "scattered",
+        "clover",
+        "and",
+        "dandelion",
+        "leaf",
+        "thin",
+        "dry",
+        "dark",
+        "soil",
+        "at",
+        "the",
+        "base",
+        "flat",
+        "top",
+        "down",
+        "orthographic",
+        "even",
+        "diffuse",
+        "light",
+        "no",
+        "cast",
+        "shadow",
+        "photoreal",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "albedo",
+        "normal",
+        "curvature",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-TEXTURE-000107",
+      "kind": "image",
+      "role": "texture",
+      "title": "Lush dense lawn grass seen from directly above, individual... (v2)",
+      "summary": "Seamless PBR texture generated from: \"lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/lush-dense-lawn-grass-seen-from-directly",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "lush",
+        "dense",
+        "lawn",
+        "grass",
+        "seen",
+        "directly",
+        "above",
+        "individual",
+        "fine",
+        "blades",
+        "5cm",
+        "tall"
+      ],
+      "prompt": "lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal",
+      "family": "lush-dense-lawn-grass-seen-from-directly",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000107-lush-dense-lawn-grass-seen-from-directly/src/gen-000050-v2.png",
+      "mime": "image/png",
+      "bytes": 2248882,
+      "sha256": null,
+      "dir": "assets/image/texture/000107-lush-dense-lawn-grass-seen-from-directly",
+      "added": "2026-12-06",
+      "text": "Lush dense lawn grass seen from directly above, individual... (v2). Seamless PBR texture generated from: \"lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/lush-dense-lawn-grass-seen-from-directly, use:tileset, format:png, engine:any. lush, dense, lawn, grass, seen, directly, above, individual, fine, blades, 5cm, tall. lush dense lawn grass seen from directly above, individual fine blades 5cm tall clearly separated, deep green with yellow-green tips, scattered clover and dandelion leaves, thin dry blades, dark soil at the base, flat top-down orthographic texture, even diffuse light, no cast shadows, photoreal",
+      "tokens": [
+        "lush",
+        "dense",
+        "lawn",
+        "grass",
+        "seen",
+        "from",
+        "directly",
+        "above",
+        "individual",
+        "v2",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "fine",
+        "blade",
+        "5cm",
+        "tall",
+        "clearly",
+        "separated",
+        "deep",
+        "green",
+        "with",
+        "yellow",
+        "tip",
+        "scattered",
+        "clover",
+        "and",
+        "dandelion",
+        "leaf",
+        "thin",
+        "dry",
+        "dark",
+        "soil",
+        "at",
+        "the",
+        "base",
+        "flat",
+        "top",
+        "down",
+        "orthographic",
+        "even",
+        "diffuse",
+        "light",
+        "no",
+        "cast",
+        "shadow",
+        "photoreal",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "albedo",
+        "normal",
+        "curvature",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -6915,9 +7163,17 @@
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066"
     ],
+    "5cm": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
+    ],
     "8k": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "above": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "accent": [
       "SND-VOICE-000067"
@@ -6964,7 +7220,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -7014,6 +7272,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -7088,6 +7348,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7209,6 +7471,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7235,7 +7499,9 @@
       "VID-CAPTURE-000057"
     ],
     "at": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "atmosphere": [
       "SND-MUSIC-000056"
@@ -7295,6 +7561,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7381,6 +7649,10 @@
     "barrel": [
       "IMG-CONCEPT-000092"
     ],
+    "base": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
+    ],
     "bed": [
       "SND-MUSIC-000056"
     ],
@@ -7435,6 +7707,8 @@
     ],
     "blade": [
       "IMG-CONCEPT-000031",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033"
     ],
     "blue": [
@@ -7505,7 +7779,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "casting": [
       "SND-VOICE-000067",
@@ -7619,6 +7895,10 @@
       "SND-VOICE-000067",
       "SND-VOICE-000068"
     ],
+    "clearly": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
+    ],
     "cleft": [
       "IMG-TEXTURE-000097"
     ],
@@ -7633,6 +7913,10 @@
     ],
     "cloth": [
       "SND-SFX-000032"
+    ],
+    "clover": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "cobblestone": [
       "IMG-TEXTURE-000069",
@@ -7771,7 +8055,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "cut": [
       "IMG-TEXTURE-000097"
@@ -7807,16 +8093,28 @@
     "damp": [
       "IMG-TEXTURE-000097"
     ],
+    "dandelion": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
+    ],
     "dark": [
       "IMG-CONCEPT-000031",
-      "IMG-TEXTURE-000097"
+      "IMG-TEXTURE-000097",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "decay": [
       "SND-SFX-000032"
     ],
     "deep": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "SND-VOICE-000071",
       "SND-VOICE-000072"
+    ],
+    "dense": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "designed": [
       "SND-VOICE-000067",
@@ -7847,7 +8145,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
@@ -7856,6 +8156,10 @@
       "IMG-CONCEPT-000050",
       "MDL-PROP-000046",
       "MDL-PROP-000049"
+    ],
+    "directly": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "dirt": [
       "IMG-TEXTURE-000098"
@@ -7874,7 +8178,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "downpour": [
       "SND-SFX-000052"
@@ -7911,6 +8217,8 @@
     ],
     "dry": [
       "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "SND-SFX-000032"
     ],
     "dungeon": [
@@ -8005,6 +8313,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8042,7 +8352,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "exact": [
       "IMG-CONCEPT-000034",
@@ -8151,7 +8463,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "fingered": [
       "IMG-CONCEPT-000043"
@@ -8207,7 +8521,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "floating": [
       "IMG-CONCEPT-000031",
@@ -8303,6 +8619,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8388,6 +8706,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8517,6 +8837,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8570,13 +8892,17 @@
       "IMG-TEXTURE-000096"
     ],
     "grass": [
-      "IMG-TEXTURE-000085"
+      "IMG-TEXTURE-000085",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "gravel": [
       "IMG-TEXTURE-000098"
     ],
     "green": [
-      "IMG-CONCEPT-000035"
+      "IMG-CONCEPT-000035",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "grey": [
       "IMG-TEXTURE-000095",
@@ -8637,7 +8963,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "hello": [
       "SND-VOICE-000068"
@@ -8732,7 +9060,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -8776,6 +9106,10 @@
       "MDL-PROP-000094",
       "SND-SFX-000032",
       "SND-SFX-000054"
+    ],
+    "individual": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "instead": [
       "IMG-CONCEPT-000040"
@@ -8929,6 +9263,10 @@
       "IMG-TEXTURE-000083",
       "IMG-TEXTURE-000084"
     ],
+    "lawn": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
+    ],
     "layer": [
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
@@ -8940,6 +9278,8 @@
     ],
     "leaf": [
       "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "SND-SFX-000054"
     ],
     "leafy": [
@@ -8965,6 +9305,8 @@
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "SND-SFX-000051"
     ],
     "lighting": [
@@ -9001,6 +9343,10 @@
     "low": [
       "SND-SFX-000052",
       "SND-VOICE-000078"
+    ],
+    "lush": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "lute": [
       "SND-MUSIC-000056"
@@ -9046,7 +9392,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
@@ -9086,7 +9434,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "medieva": [
       "SND-MUSIC-000056"
@@ -9241,7 +9591,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "narrator": [
       "SND-VOICE-000067",
@@ -9284,6 +9636,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9310,6 +9664,8 @@
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -9337,7 +9693,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -9367,6 +9725,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9435,7 +9795,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "old": [
       "SND-VOICE-000078"
@@ -9477,6 +9839,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -9536,6 +9900,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9568,7 +9934,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "outdoor": [
       "SND-SFX-000052"
@@ -9674,7 +10042,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -9704,7 +10074,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "picture": [
       "IMG-CONCEPT-000047",
@@ -9801,7 +10173,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "pocket": [
       "IMG-TEXTURE-000104",
@@ -10034,7 +10408,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "request": [
       "IMG-CONCEPT-000034",
@@ -10086,6 +10462,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -10255,7 +10633,9 @@
       "IMG-TEXTURE-000105"
     ],
     "scattered": [
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "scratch": [
       "SND-VOICE-000068"
@@ -10286,7 +10666,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "second": [
       "SND-MUSIC-000056",
@@ -10307,10 +10689,16 @@
       "IMG-CONCEPT-000063",
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
-      "IMG-CONCEPT-000066"
+      "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "sentence": [
       "SND-VOICE-000068"
+    ],
+    "separated": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "set": [
       "IMG-CONCEPT-000034",
@@ -10337,7 +10725,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "sharp": [
       "IMG-CONCEPT-000031",
@@ -10444,6 +10834,10 @@
     ],
     "soft": [
       "SND-SFX-000051"
+    ],
+    "soil": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "solid": [
       "IMG-CONCEPT-000043",
@@ -10658,6 +11052,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10708,6 +11104,10 @@
     "tail": [
       "IMG-CONCEPT-000045"
     ],
+    "tall": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
+    ],
     "tan": [
       "IMG-TEXTURE-000098"
     ],
@@ -10738,7 +11138,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -10776,7 +11178,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -10811,6 +11215,8 @@
       "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10843,7 +11249,9 @@
       "SND-SFX-000052"
     ],
     "thin": [
-      "IMG-TEXTURE-000097"
+      "IMG-TEXTURE-000097",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "this": [
       "IMG-CONCEPT-000037",
@@ -10899,7 +11307,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "tiling": [
       "IMG-TEXTURE-000069",
@@ -10921,7 +11331,9 @@
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -10933,6 +11345,10 @@
     ],
     "tin": [
       "SND-SFX-000053"
+    ],
+    "tip": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "tone": [
       "IMG-TEXTURE-000098",
@@ -10946,7 +11362,9 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "topology": [
       "MDL-PROP-000033",
@@ -11118,6 +11536,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11168,12 +11588,14 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000106",
       "SND-VOICE-000071"
     ],
     "v2": [
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000107",
       "SND-VOICE-000072"
     ],
     "v3": [
@@ -11327,6 +11749,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -11386,6 +11810,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11435,7 +11861,9 @@
       "IMG-TEXTURE-000097"
     ],
     "yellow": [
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "you": [
       "IMG-CONCEPT-000031",
@@ -11459,6 +11887,8 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11491,6 +11921,10 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103"
+    ],
+    "lush-dense-lawn-grass-seen-from-directly": [
+      "IMG-TEXTURE-000106",
+      "IMG-TEXTURE-000107"
     ],
     "polished-river-agate-stone-surface-vivid": [
       "IMG-TEXTURE-000104",
@@ -16295,8 +16729,8 @@
     }
   ],
   "stats": {
-    "assets": 75,
-    "families": 11,
+    "assets": 77,
+    "families": 12,
     "concepts": 489
   }
 }
