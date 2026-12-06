@@ -4,3 +4,4 @@ Upright medieval war hammer isolated on a pure black background, derived from IM
 - Use for: concept-art
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Derived from IMG-CONCEPT-000114; background replaced with pure black and the weapon rotated upright.
+3D splat: `MDL-PROP-000140`.

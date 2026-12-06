@@ -46,7 +46,9 @@
   },
   "relations": {
     "parent": "IMG-CONCEPT-000114",
-    "variants": [],
+    "variants": [
+      "MDL-PROP-000140"
+    ],
     "collections": []
   },
   "notes": "Derived from IMG-CONCEPT-000114; background replaced with pure black and the weapon rotated upright."

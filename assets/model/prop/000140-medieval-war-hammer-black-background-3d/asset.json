@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000140",
+  "kind": "model",
+  "role": "prop",
+  "title": "Medieval war hammer - black background - 3D splat",
+  "summary": "Generated from IMG-CONCEPT-000120 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:item/hammer",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "medieval",
+    "war",
+    "hammer",
+    "black",
+    "background",
+    "splat"
+  ],
+  "prompt": "Medieval war hammer - black background - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000120-mxcf9yhs.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "01c08c18b2fe6823edc34c0733a2f046f353ab48e49582eba4f683d20322da83"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000120",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000120-MXCF9YHS; variation 1/1; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000120."
+}
