@@ -2456,6 +2456,13 @@
       "modality": "audio"
     },
     {
+      "id": "lush-dense-lawn-grass-seen-from-directly",
+      "label": "lush-dense-lawn-grass-seen-from-directly",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "magic",
       "label": "magic",
       "synonyms": [
@@ -3146,6 +3153,13 @@
         "toxic"
       ],
       "kind": "vfx",
+      "modality": "both"
+    },
+    {
+      "id": "polished-river-agate-stone-surface-vivid",
+      "label": "polished-river-agate-stone-surface-vivid",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
