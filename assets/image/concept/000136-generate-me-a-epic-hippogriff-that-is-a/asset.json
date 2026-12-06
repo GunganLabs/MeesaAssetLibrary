@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000136",
+  "kind": "image",
+  "role": "concept",
+  "title": "Generate me a Epic Hippogriff that is a mixt...",
+  "summary": "Generated from the prompt: \"Generate me a Epic Hippogriff that is a mixt between a royal eagle and a horse. Isometric Pur black background ! You are an expert of art, thx!\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/generate-me-a-epic-hippogriff-that-is-a",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "generate",
+    "epic",
+    "hippogriff",
+    "mixt",
+    "between",
+    "royal",
+    "eagle",
+    "horse",
+    "isometric",
+    "pur",
+    "black",
+    "background"
+  ],
+  "prompt": "Generate me a Epic Hippogriff that is a mixt between a royal eagle and a horse. Isometric Pur black background ! You are an expert of art, thx!",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000054.png",
+      "bytes": 1481460,
+      "mime": "image/png",
+      "sha256": "aaa0eccb56cee6810e218a223a7f1e6816dacfc95e221ab3f04e55c71896d67b"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000054; variation 1/1; mode image; workflow sdxl; sources none."
+}

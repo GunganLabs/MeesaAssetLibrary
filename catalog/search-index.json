@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T22:04:27.500Z",
+  "generated": "2026-12-06T22:14:44.742Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3826,6 +3826,104 @@
       "embeddings": {
         "clipImage": 82,
         "clipText": 83,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000136",
+      "kind": "image",
+      "role": "concept",
+      "title": "Generate me a Epic Hippogriff that is a mixt...",
+      "summary": "Generated from the prompt: \"Generate me a Epic Hippogriff that is a mixt between a royal eagle and a horse. Isometric Pur black background ! You are an expert of art, thx!\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/generate-me-a-epic-hippogriff-that-is-a",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "generate",
+        "epic",
+        "hippogriff",
+        "mixt",
+        "between",
+        "royal",
+        "eagle",
+        "horse",
+        "isometric",
+        "pur",
+        "black",
+        "background"
+      ],
+      "prompt": "Generate me a Epic Hippogriff that is a mixt between a royal eagle and a horse. Isometric Pur black background ! You are an expert of art, thx!",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000136-generate-me-a-epic-hippogriff-that-is-a/src/gen-000054.png",
+      "mime": "image/png",
+      "bytes": 1481460,
+      "sha256": null,
+      "dir": "assets/image/concept/000136-generate-me-a-epic-hippogriff-that-is-a",
+      "added": "2026-12-06",
+      "text": "Generate me a Epic Hippogriff that is a mixt. Generated from the prompt: \"Generate me a Epic Hippogriff that is a mixt between a royal eagle and a horse. Isometric Pur black background ! You are an expert of art, thx!\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/generate-me-a-epic-hippogriff-that-is-a, use:concept-art, format:png, engine:any. generate, epic, hippogriff, mixt, between, royal, eagle, horse, isometric, pur, black, background. Generate me a Epic Hippogriff that is a mixt between a royal eagle and a horse. Isometric Pur black background ! You are an expert of art, thx!",
+      "tokens": [
+        "generate",
+        "me",
+        "epic",
+        "hippogriff",
+        "that",
+        "is",
+        "mixt",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "between",
+        "royal",
+        "eagle",
+        "and",
+        "horse",
+        "isometric",
+        "pur",
+        "black",
+        "background",
+        "you",
+        "are",
+        "an",
+        "expert",
+        "of",
+        "art",
+        "thx",
+        "use",
+        "as",
+        "concept",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
         "clapAudio": null,
         "clapText": null
       }
@@ -10180,6 +10278,7 @@
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "SND-MUSIC-000056",
       "VID-CAPTURE-000038"
     ],
@@ -10193,6 +10292,7 @@
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10297,6 +10397,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10361,6 +10462,9 @@
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
+    "are": [
+      "IMG-CONCEPT-000136"
+    ],
     "arm": [
       "IMG-CONCEPT-000043"
     ],
@@ -10415,6 +10519,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -10460,6 +10565,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10585,6 +10691,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10709,6 +10816,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000136",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -10759,6 +10867,9 @@
     "being": [
       "VID-CAPTURE-000057"
     ],
+    "between": [
+      "IMG-CONCEPT-000136"
+    ],
     "bipedal": [
       "IMG-CONCEPT-000043"
     ],
@@ -10805,6 +10916,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000136",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -11015,6 +11127,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000136",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11115,7 +11228,8 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
-      "IMG-CONCEPT-000117"
+      "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000136"
     ],
     "concentric": [
       "IMG-TEXTURE-000104",
@@ -11164,6 +11278,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000112",
       "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
@@ -11302,7 +11417,8 @@
       "IMG-CONCEPT-000119",
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
-      "IMG-CONCEPT-000122"
+      "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000136"
     ],
     "damp": [
       "IMG-TEXTURE-000097",
@@ -11502,6 +11618,9 @@
       "IMG-TEXTURE-000132",
       "MDL-PROP-000094"
     ],
+    "eagle": [
+      "IMG-CONCEPT-000136"
+    ],
     "earth": [
       "IMG-CONCEPT-000058",
       "IMG-CONCEPT-000059",
@@ -11594,6 +11713,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11662,6 +11782,9 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "epic": [
+      "IMG-CONCEPT-000136"
+    ],
     "eroded": [
       "IMG-TEXTURE-000109"
     ],
@@ -11726,6 +11849,7 @@
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -11736,6 +11860,9 @@
     ],
     "expanded": [
       "VID-CAPTURE-000038"
+    ],
+    "expert": [
+      "IMG-CONCEPT-000136"
     ],
     "exploded": [
       "VID-CAPTURE-000038"
@@ -11889,6 +12016,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000136",
       "SND-SFX-000032"
     ],
     "fissure": [
@@ -12011,6 +12139,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12132,6 +12261,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12274,6 +12404,7 @@
     ],
     "generate": [
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000136",
       "MDL-PROP-000048"
     ],
     "generated": [
@@ -12313,6 +12444,7 @@
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12583,6 +12715,9 @@
       "MDL-PROP-000046",
       "MDL-PROP-000049"
     ],
+    "hippogriff": [
+      "IMG-CONCEPT-000136"
+    ],
     "hit": [
       "SND-SFX-000032"
     ],
@@ -12596,6 +12731,9 @@
     ],
     "horn": [
       "IMG-CONCEPT-000044"
+    ],
+    "horse": [
+      "IMG-CONCEPT-000136"
     ],
     "hot": [
       "IMG-TEXTURE-000083"
@@ -12644,6 +12782,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12820,6 +12959,7 @@
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000112",
       "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
@@ -12851,6 +12991,7 @@
       "IMG-CONCEPT-000122"
     ],
     "isometric": [
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000125",
       "IMG-TEXTURE-000126",
       "IMG-TEXTURE-000127",
@@ -12952,6 +13093,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000136",
       "MDL-PROP-000094"
     ],
     "la": [
@@ -13203,6 +13345,9 @@
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134"
     ],
+    "me": [
+      "IMG-CONCEPT-000136"
+    ],
     "meadow": [
       "IMG-TEXTURE-000125"
     ],
@@ -13293,6 +13438,9 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055"
+    ],
+    "mixt": [
+      "IMG-CONCEPT-000136"
     ],
     "model": [
       "IMG-CONCEPT-000043",
@@ -13631,6 +13779,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
@@ -13798,6 +13947,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13982,7 +14132,8 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
-      "IMG-CONCEPT-000117"
+      "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000136"
     ],
     "patch": [
       "IMG-TEXTURE-000098",
@@ -14204,6 +14355,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -14347,6 +14499,7 @@
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -14371,6 +14524,9 @@
     "puddle": [
       "IMG-TEXTURE-000130",
       "SND-SFX-000054"
+    ],
+    "pur": [
+      "IMG-CONCEPT-000136"
     ],
     "pure": [
       "IMG-CONCEPT-000031",
@@ -14585,6 +14741,7 @@
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -14681,7 +14838,8 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
-      "IMG-CONCEPT-000117"
+      "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000136"
     ],
     "resolution": [
       "IMG-CONCEPT-000043",
@@ -14782,6 +14940,9 @@
     ],
     "row": [
       "IMG-CONCEPT-000045"
+    ],
+    "royal": [
+      "IMG-CONCEPT-000136"
     ],
     "rpg": [
       "IMG-TEXTURE-000125",
@@ -15163,6 +15324,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000136",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -15299,6 +15461,7 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000125",
       "IMG-TEXTURE-000126",
       "IMG-TEXTURE-000127",
@@ -15359,6 +15522,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -15533,6 +15697,7 @@
       "SND-VOICE-000068"
     ],
     "that": [
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -15612,6 +15777,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000106",
@@ -15680,6 +15846,9 @@
     "thunder": [
       "SND-SFX-000052",
       "SND-SFX-000055"
+    ],
+    "thx": [
+      "IMG-CONCEPT-000136"
     ],
     "tie": [
       "IMG-CONCEPT-000050"
@@ -16036,6 +16205,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -16342,6 +16512,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -16532,6 +16703,7 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000136",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -21578,7 +21750,7 @@
     }
   ],
   "stats": {
-    "assets": 105,
+    "assets": 106,
     "families": 13,
     "concepts": 512
   }
