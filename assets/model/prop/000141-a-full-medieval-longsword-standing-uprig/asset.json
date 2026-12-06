@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000141",
+  "kind": "model",
+  "role": "prop",
+  "title": "A full medieval longsword standing upright in a vertical......",
+  "summary": "Generated from IMG-CONCEPT-000111 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:item/sword",
+    "subject:request/a-full-medieval-longsword-standing-uprig",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "medieval",
+    "longsword",
+    "standing",
+    "upright",
+    "vertical",
+    "splat"
+  ],
+  "prompt": "A full medieval longsword standing upright in a vertical... - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000111-mxcfeyw6.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "fe17db30305c2f98522a916e4cc4f8350694b58fd0a1c7b02f25df87ce7b3d73"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000111",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000111-MXCFEYW6; variation 1/1; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000111."
+}
