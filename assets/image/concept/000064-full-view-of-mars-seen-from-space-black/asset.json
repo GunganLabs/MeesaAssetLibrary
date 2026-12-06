@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000064",
+  "kind": "image",
+  "role": "concept",
+  "title": "Full view of mars seen from space, black background,...",
+  "summary": "Generated from the prompt: \"full view of mars seen from space, black background, ultra realistic 4k hd\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/full-view-of-mars-seen-from-space-black",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "view",
+    "mars",
+    "seen",
+    "space",
+    "black",
+    "background",
+    "ultra",
+    "realistic"
+  ],
+  "prompt": "full view of mars seen from space, black background, ultra realistic 4k hd",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000023.png",
+      "bytes": 1474904,
+      "mime": "image/png",
+      "sha256": "3a52c487117fd263bcfaa0aadb29d7b8af028f246e747bd526d1ad5a950cbc18"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000023; mode image; workflow sdxl; sources none."
+}

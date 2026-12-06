@@ -1562,6 +1562,13 @@
     "modality": "both"
   },
   {
+    "id": "full-view-of-mars-seen-from-space-black",
+    "label": "full-view-of-mars-seen-from-space-black",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "full-view-of-the-earth-seen-from-space",
     "label": "full-view-of-the-earth-seen-from-space",
     "synonyms": [],
