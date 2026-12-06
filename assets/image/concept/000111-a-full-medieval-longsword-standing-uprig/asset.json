@@ -52,7 +52,8 @@
   "relations": {
     "parent": null,
     "variants": [
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-CONCEPT-000118"
     ],
     "collections": []
   },

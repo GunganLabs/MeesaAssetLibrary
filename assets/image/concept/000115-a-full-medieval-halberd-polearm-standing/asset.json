@@ -51,7 +51,9 @@
   },
   "relations": {
     "parent": null,
-    "variants": [],
+    "variants": [
+      "IMG-CONCEPT-000121"
+    ],
     "collections": []
   },
   "notes": "Generation job ADM-MXC8158T-5EF6; variation 1/1; mode image; workflow sdxl; sources none."

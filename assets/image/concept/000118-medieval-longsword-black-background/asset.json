@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000118",
+  "kind": "image",
+  "role": "concept",
+  "title": "Medieval longsword - black background",
+  "summary": "Upright medieval longsword isolated on a pure black background, derived from IMG-CONCEPT-000111. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop.",
+  "tags": [
+    "subject:item/sword",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "medieval",
+    "weapon",
+    "longsword",
+    "sword",
+    "black background",
+    "upright",
+    "cutout",
+    "inventory"
+  ],
+  "prompt": "A full medieval longsword standing upright in a vertical... upright, side profile, pure black background, high quality, fine detail",
+  "family": "medieval-weapons-black",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/IMG-CONCEPT-000111-final.png",
+      "bytes": 119000,
+      "mime": "image/png",
+      "sha256": "22273b56d8e525f53f0a70275775766ca5011c60e4a961b85eef6a7287c77985"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI BiRefNet background removal + black composite",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000111",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Derived from IMG-CONCEPT-000111; background replaced with pure black and the weapon rotated upright."
+}

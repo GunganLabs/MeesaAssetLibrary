@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T19:23:05.981Z",
+  "generated": "2026-12-06T19:30:06.173Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3279,6 +3279,462 @@
       "embeddings": {
         "clipImage": 70,
         "clipText": 71,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000118",
+      "kind": "image",
+      "role": "concept",
+      "title": "Medieval longsword - black background",
+      "summary": "Upright medieval longsword isolated on a pure black background, derived from IMG-CONCEPT-000111. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop.",
+      "tags": [
+        "subject:item/sword",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "weapon",
+        "longsword",
+        "sword",
+        "black background",
+        "upright",
+        "cutout",
+        "inventory"
+      ],
+      "prompt": "A full medieval longsword standing upright in a vertical... upright, side profile, pure black background, high quality, fine detail",
+      "family": "medieval-weapons-black",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000118-medieval-longsword-black-background/src/IMG-CONCEPT-000111-final.png",
+      "mime": "image/png",
+      "bytes": 119000,
+      "sha256": null,
+      "dir": "assets/image/concept/000118-medieval-longsword-black-background",
+      "added": "2026-12-06",
+      "text": "Medieval longsword - black background. Upright medieval longsword isolated on a pure black background, derived from IMG-CONCEPT-000111. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop. subject:item/sword, use:concept-art, format:png, engine:any. medieval, weapon, longsword, sword, black background, upright, cutout, inventory. A full medieval longsword standing upright in a vertical... upright, side profile, pure black background, high quality, fine detail",
+      "tokens": [
+        "medieval",
+        "longsword",
+        "black",
+        "background",
+        "upright",
+        "isolated",
+        "on",
+        "pure",
+        "derived",
+        "from",
+        "img",
+        "concept",
+        "000111",
+        "use",
+        "as",
+        "clean",
+        "inventory",
+        "icon",
+        "or",
+        "image",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "the",
+        "original",
+        "studio",
+        "backdrop",
+        "subject",
+        "item",
+        "sword",
+        "art",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "weapon",
+        "cutout",
+        "full",
+        "standing",
+        "in",
+        "vertical",
+        "side",
+        "profile",
+        "high",
+        "quality",
+        "fine",
+        "detail"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000119",
+      "kind": "image",
+      "role": "concept",
+      "title": "Medieval battle axe - black background",
+      "summary": "Upright medieval battle axe isolated on a pure black background, derived from IMG-CONCEPT-000113. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop.",
+      "tags": [
+        "subject:item/axe",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "weapon",
+        "battle axe",
+        "axe",
+        "black background",
+        "upright",
+        "cutout",
+        "inventory"
+      ],
+      "prompt": "A full medieval battle axe standing upright in a... upright, side profile, pure black background, high quality, fine detail",
+      "family": "medieval-weapons-black",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000119-medieval-battle-axe-black-background/src/IMG-CONCEPT-000113-final.png",
+      "mime": "image/png",
+      "bytes": 241239,
+      "sha256": null,
+      "dir": "assets/image/concept/000119-medieval-battle-axe-black-background",
+      "added": "2026-12-06",
+      "text": "Medieval battle axe - black background. Upright medieval battle axe isolated on a pure black background, derived from IMG-CONCEPT-000113. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop. subject:item/axe, use:concept-art, format:png, engine:any. medieval, weapon, battle axe, axe, black background, upright, cutout, inventory. A full medieval battle axe standing upright in a... upright, side profile, pure black background, high quality, fine detail",
+      "tokens": [
+        "medieval",
+        "battle",
+        "axe",
+        "black",
+        "background",
+        "upright",
+        "isolated",
+        "on",
+        "pure",
+        "derived",
+        "from",
+        "img",
+        "concept",
+        "000113",
+        "use",
+        "as",
+        "clean",
+        "inventory",
+        "icon",
+        "or",
+        "image",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "the",
+        "original",
+        "studio",
+        "backdrop",
+        "subject",
+        "item",
+        "art",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "weapon",
+        "cutout",
+        "full",
+        "standing",
+        "in",
+        "side",
+        "profile",
+        "high",
+        "quality",
+        "fine",
+        "detail"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000120",
+      "kind": "image",
+      "role": "concept",
+      "title": "Medieval war hammer - black background",
+      "summary": "Upright medieval war hammer isolated on a pure black background, derived from IMG-CONCEPT-000114. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop.",
+      "tags": [
+        "subject:item/hammer",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "weapon",
+        "war hammer",
+        "hammer",
+        "black background",
+        "upright",
+        "cutout",
+        "inventory"
+      ],
+      "prompt": "A full medieval war hammer standing upright in a... upright, side profile, pure black background, high quality, fine detail",
+      "family": "medieval-weapons-black",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000120-medieval-war-hammer-black-background/src/IMG-CONCEPT-000114-final3.png",
+      "mime": "image/png",
+      "bytes": 248976,
+      "sha256": null,
+      "dir": "assets/image/concept/000120-medieval-war-hammer-black-background",
+      "added": "2026-12-06",
+      "text": "Medieval war hammer - black background. Upright medieval war hammer isolated on a pure black background, derived from IMG-CONCEPT-000114. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop. subject:item/hammer, use:concept-art, format:png, engine:any. medieval, weapon, war hammer, hammer, black background, upright, cutout, inventory. A full medieval war hammer standing upright in a... upright, side profile, pure black background, high quality, fine detail",
+      "tokens": [
+        "medieval",
+        "war",
+        "hammer",
+        "black",
+        "background",
+        "upright",
+        "isolated",
+        "on",
+        "pure",
+        "derived",
+        "from",
+        "img",
+        "concept",
+        "000114",
+        "use",
+        "as",
+        "clean",
+        "inventory",
+        "icon",
+        "or",
+        "image",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "the",
+        "original",
+        "studio",
+        "backdrop",
+        "subject",
+        "item",
+        "art",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "weapon",
+        "cutout",
+        "full",
+        "standing",
+        "in",
+        "side",
+        "profile",
+        "high",
+        "quality",
+        "fine",
+        "detail"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000121",
+      "kind": "image",
+      "role": "concept",
+      "title": "Medieval halberd - black background",
+      "summary": "Upright medieval halberd isolated on a pure black background, derived from IMG-CONCEPT-000115. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop.",
+      "tags": [
+        "subject:item/polearm",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "weapon",
+        "halberd",
+        "polearm",
+        "black background",
+        "upright",
+        "cutout",
+        "inventory"
+      ],
+      "prompt": "A full medieval halberd polearm standing upright in a... upright, side profile, pure black background, high quality, fine detail",
+      "family": "medieval-weapons-black",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000121-medieval-halberd-black-background/src/IMG-CONCEPT-000115-final.png",
+      "mime": "image/png",
+      "bytes": 75566,
+      "sha256": null,
+      "dir": "assets/image/concept/000121-medieval-halberd-black-background",
+      "added": "2026-12-06",
+      "text": "Medieval halberd - black background. Upright medieval halberd isolated on a pure black background, derived from IMG-CONCEPT-000115. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop. subject:item/polearm, use:concept-art, format:png, engine:any. medieval, weapon, halberd, polearm, black background, upright, cutout, inventory. A full medieval halberd polearm standing upright in a... upright, side profile, pure black background, high quality, fine detail",
+      "tokens": [
+        "medieval",
+        "halberd",
+        "black",
+        "background",
+        "upright",
+        "isolated",
+        "on",
+        "pure",
+        "derived",
+        "from",
+        "img",
+        "concept",
+        "000115",
+        "use",
+        "as",
+        "clean",
+        "inventory",
+        "icon",
+        "or",
+        "image",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "the",
+        "original",
+        "studio",
+        "backdrop",
+        "subject",
+        "item",
+        "polearm",
+        "art",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "weapon",
+        "cutout",
+        "full",
+        "standing",
+        "in",
+        "side",
+        "profile",
+        "high",
+        "quality",
+        "fine",
+        "detail"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000122",
+      "kind": "image",
+      "role": "concept",
+      "title": "Medieval flanged mace - black background",
+      "summary": "Upright medieval flanged mace isolated on a pure black background, derived from IMG-CONCEPT-000116. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop.",
+      "tags": [
+        "subject:item/mace",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "medieval",
+        "weapon",
+        "flanged mace",
+        "mace",
+        "black background",
+        "upright",
+        "cutout",
+        "inventory"
+      ],
+      "prompt": "A full medieval flanged mace standing upright in a... upright, side profile, pure black background, high quality, fine detail",
+      "family": "medieval-weapons-black",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000122-medieval-flanged-mace-black-background/src/IMG-CONCEPT-000116-final.png",
+      "mime": "image/png",
+      "bytes": 233793,
+      "sha256": null,
+      "dir": "assets/image/concept/000122-medieval-flanged-mace-black-background",
+      "added": "2026-12-06",
+      "text": "Medieval flanged mace - black background. Upright medieval flanged mace isolated on a pure black background, derived from IMG-CONCEPT-000116. Use as a clean inventory icon or concept image; avoid when you need the original studio backdrop. subject:item/mace, use:concept-art, format:png, engine:any. medieval, weapon, flanged mace, mace, black background, upright, cutout, inventory. A full medieval flanged mace standing upright in a... upright, side profile, pure black background, high quality, fine detail",
+      "tokens": [
+        "medieval",
+        "flanged",
+        "mace",
+        "black",
+        "background",
+        "upright",
+        "isolated",
+        "on",
+        "pure",
+        "derived",
+        "from",
+        "img",
+        "concept",
+        "000116",
+        "use",
+        "as",
+        "clean",
+        "inventory",
+        "icon",
+        "or",
+        "image",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "the",
+        "original",
+        "studio",
+        "backdrop",
+        "subject",
+        "item",
+        "art",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "weapon",
+        "cutout",
+        "full",
+        "standing",
+        "in",
+        "side",
+        "profile",
+        "high",
+        "quality",
+        "fine",
+        "detail"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
         "clapAudio": null,
         "clapText": null
       }
@@ -8193,7 +8649,20 @@
       "MDL-PROP-000093"
     ],
     "000111": [
+      "IMG-CONCEPT-000118",
       "IMG-TEXTURE-000112"
+    ],
+    "000113": [
+      "IMG-CONCEPT-000119"
+    ],
+    "000114": [
+      "IMG-CONCEPT-000120"
+    ],
+    "000115": [
+      "IMG-CONCEPT-000121"
+    ],
+    "000116": [
+      "IMG-CONCEPT-000122"
     ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
@@ -8410,6 +8879,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8510,6 +8984,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -8549,6 +9028,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8656,6 +9140,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8708,13 +9197,21 @@
       "VID-CAPTURE-000057"
     ],
     "axe": [
-      "IMG-CONCEPT-000113"
+      "IMG-CONCEPT-000113",
+      "IMG-CONCEPT-000119"
     ],
     "ba": [
       "IMG-CONCEPT-000092"
     ],
     "back": [
       "IMG-CONCEPT-000045"
+    ],
+    "backdrop": [
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "backgrou": [
       "IMG-CONCEPT-000036",
@@ -8754,6 +9251,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -8784,7 +9286,8 @@
       "IMG-TEXTURE-000107"
     ],
     "battle": [
-      "IMG-CONCEPT-000113"
+      "IMG-CONCEPT-000113",
+      "IMG-CONCEPT-000119"
     ],
     "bed": [
       "SND-MUSIC-000056"
@@ -8839,6 +9342,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -9019,6 +9527,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9153,6 +9666,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -9269,7 +9787,12 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
-      "IMG-CONCEPT-000117"
+      "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "damp": [
       "IMG-TEXTURE-000097"
@@ -9302,6 +9825,11 @@
       "IMG-TEXTURE-000107"
     ],
     "derived": [
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112"
     ],
     "designed": [
@@ -9317,6 +9845,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033"
     ],
     "detailed": [
@@ -9507,6 +10040,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9696,6 +10234,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
@@ -9761,7 +10304,8 @@
       "IMG-TEXTURE-000097"
     ],
     "flanged": [
-      "IMG-CONCEPT-000116"
+      "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000122"
     ],
     "flat": [
       "IMG-TEXTURE-000095",
@@ -9854,6 +10398,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9957,6 +10506,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10023,6 +10577,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000039",
       "SND-MUSIC-000056"
@@ -10220,10 +10779,12 @@
       "IMG-TEXTURE-000110"
     ],
     "halberd": [
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000121"
     ],
     "hammer": [
-      "IMG-CONCEPT-000114"
+      "IMG-CONCEPT-000114",
+      "IMG-CONCEPT-000120"
     ],
     "hand": [
       "IMG-CONCEPT-000111",
@@ -10312,7 +10873,12 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
-      "IMG-CONCEPT-000116"
+      "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "highly": [
       "IMG-CONCEPT-000031",
@@ -10346,6 +10912,11 @@
     ],
     "icon": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033"
     ],
     "illustration": [
@@ -10411,10 +10982,20 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033"
     ],
     "img": [
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -10441,6 +11022,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000112",
@@ -10475,6 +11061,11 @@
     ],
     "inventory": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033"
     ],
     "iron": [
@@ -10541,7 +11132,12 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
-      "IMG-CONCEPT-000045"
+      "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "it": [
       "IMG-CONCEPT-000031",
@@ -10574,6 +11170,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "SND-SFX-000032",
@@ -10718,6 +11319,7 @@
     ],
     "longsword": [
       "IMG-CONCEPT-000111",
+      "IMG-CONCEPT-000118",
       "IMG-TEXTURE-000112"
     ],
     "loop": [
@@ -10740,7 +11342,8 @@
       "SND-MUSIC-000056"
     ],
     "mace": [
-      "IMG-CONCEPT-000116"
+      "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000122"
     ],
     "made": [
       "IMG-CONCEPT-000037",
@@ -10855,6 +11458,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
@@ -11025,6 +11633,11 @@
     ],
     "need": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11242,6 +11855,11 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "SND-SFX-000032",
@@ -11324,6 +11942,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11372,6 +11995,11 @@
       "VID-CAPTURE-000057"
     ],
     "original": [
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112"
     ],
     "ornate": [
@@ -11644,6 +12272,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11682,7 +12315,8 @@
       "IMG-CONCEPT-000115"
     ],
     "polearm": [
-      "IMG-CONCEPT-000115"
+      "IMG-CONCEPT-000115",
+      "IMG-CONCEPT-000121"
     ],
     "polished": [
       "IMG-CONCEPT-000031",
@@ -11730,7 +12364,12 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
-      "IMG-CONCEPT-000116"
+      "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "prompt": [
       "IMG-CONCEPT-000034",
@@ -11794,6 +12433,11 @@
     ],
     "pure": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033"
     ],
     "quadruped": [
@@ -11804,7 +12448,12 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
-      "IMG-CONCEPT-000116"
+      "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "quest": [
       "SND-MUSIC-000056"
@@ -12345,7 +12994,12 @@
       "IMG-CONCEPT-000113",
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
-      "IMG-CONCEPT-000116"
+      "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "simple": [
       "IMG-CONCEPT-000090",
@@ -12520,6 +13174,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112"
     ],
     "steadily": [
@@ -12561,7 +13220,12 @@
     "studio": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
-      "IMG-CONCEPT-000045"
+      "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "style": [
       "IMG-CONCEPT-000031",
@@ -12640,6 +13304,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12712,6 +13381,7 @@
     "sword": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000111",
+      "IMG-CONCEPT-000118",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "SND-SFX-000032",
@@ -12849,6 +13519,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000106",
@@ -13164,6 +13839,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000033"
     ],
@@ -13204,6 +13884,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13315,6 +14000,7 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
       "IMG-TEXTURE-000112"
     ],
     "view": [
@@ -13388,7 +14074,8 @@
       "IMG-TEXTURE-000103"
     ],
     "war": [
-      "IMG-CONCEPT-000114"
+      "IMG-CONCEPT-000114",
+      "IMG-CONCEPT-000120"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
@@ -13408,6 +14095,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -13465,6 +14157,11 @@
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
       "IMG-CONCEPT-000117",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13619,6 +14316,11 @@
     ],
     "you": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13681,6 +14383,13 @@
     "lush-dense-lawn-grass-seen-from-directly": [
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107"
+    ],
+    "medieval-weapons-black": [
+      "IMG-CONCEPT-000118",
+      "IMG-CONCEPT-000119",
+      "IMG-CONCEPT-000120",
+      "IMG-CONCEPT-000121",
+      "IMG-CONCEPT-000122"
     ],
     "polished-river-agate-stone-surface-vivid": [
       "IMG-TEXTURE-000104",
@@ -18562,8 +19271,8 @@
     }
   ],
   "stats": {
-    "assets": 87,
-    "families": 12,
+    "assets": 92,
+    "families": 13,
     "concepts": 500
   }
 }
