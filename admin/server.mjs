@@ -1463,6 +1463,11 @@ function createRuntime(config) {
         if (config.autoProcess3d) {
           const splat = await nextAssetRequestCandidate();
           if (splat) {
+            const health = await checkHealth();
+            if (!health.comfy.ok) {
+              autoState.lastError = 'ComfyUI is offline; leaving the 3D queue open.';
+              return;
+            }
             await startAssetRequestGeneration(splat, generation);
             autoState.lastError = '';
             return;
@@ -1487,6 +1492,11 @@ function createRuntime(config) {
           return;
         }
         autoState.lastError = '';
+        return;
+      }
+      const health = await checkHealth();
+      if (!health.comfy.ok) {
+        autoState.lastError = 'ComfyUI is offline; leaving jobs queued.';
         return;
       }
       autoState.lastJob = {
