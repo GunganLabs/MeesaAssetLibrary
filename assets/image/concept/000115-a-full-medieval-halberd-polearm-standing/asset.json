@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000115",
+  "kind": "image",
+  "role": "concept",
+  "title": "A full medieval halberd polearm standing upright in a...",
+  "summary": "Generated from the prompt: \"A full medieval halberd polearm standing upright in a vertical position, perfect side profile view, whole weapon visible from spear tip to pole end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-full-medieval-halberd-polearm-standing",
+    "subject:item/polearm",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "medieval",
+    "halberd",
+    "polearm",
+    "standing",
+    "upright",
+    "vertical",
+    "position",
+    "perfect",
+    "side",
+    "profile",
+    "view"
+  ],
+  "prompt": "A full medieval halberd polearm standing upright in a vertical position, perfect side profile view, whole weapon visible from spear tip to pole end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8158t-5ef6.png",
+      "bytes": 402574,
+      "mime": "image/png",
+      "sha256": "b9b4268953414f381be185d476cd9ed38418183adee5915a7a9f15c9bfe6b81a"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8158T-5EF6; variation 1/1; mode image; workflow sdxl; sources none."
+}

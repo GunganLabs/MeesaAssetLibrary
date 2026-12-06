@@ -23,6 +23,13 @@
       "modality": "both"
     },
     {
+      "id": "a-full-medieval-halberd-polearm-standing",
+      "label": "a-full-medieval-halberd-polearm-standing",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "a-full-medieval-longsword-standing-uprig",
       "label": "a-full-medieval-longsword-standing-uprig",
       "synonyms": [],
