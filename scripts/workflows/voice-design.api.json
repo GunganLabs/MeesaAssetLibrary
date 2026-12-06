@@ -1,0 +1,56 @@
+{
+  "1": {
+    "inputs": {
+      "repo_id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+      "source": "HuggingFace",
+      "precision": "bf16",
+      "attention": "auto",
+      "local_model_path": ""
+    },
+    "class_type": "Qwen3Loader",
+    "_meta": {
+      "title": "Qwen3-TTS Loader"
+    }
+  },
+  "9": {
+    "inputs": {
+      "text": "Well, I know some people don't like you to talk about those things, I know that. Some people don't like you to mention certain things. Some people don't want you to say this, some people don't want you to say that. Some people think if you mention some things, they might happen. Some people are really fucking stupid.",
+      "instruct": "A very old geriatric man with a hoarse and raspy slow, low tone voice.",
+      "language": "English",
+      "seed": 729754692978412,
+      "model": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "Qwen3VoiceDesign",
+    "_meta": {
+      "title": "Qwen3-TTS Voice Design"
+    }
+  },
+  "17": {
+    "inputs": {
+      "file_path": "C:/ComfyUIY/ComfyUI/output/audio/references",
+      "audio": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "JarJarAudioSaveAudio",
+    "_meta": {
+      "title": "JarJar Audio Save Audio"
+    }
+  },
+  "18": {
+    "inputs": {
+      "audio": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "PreviewAudio",
+    "_meta": {
+      "title": "Preview Audio"
+    }
+  }
+}

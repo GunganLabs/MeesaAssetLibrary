@@ -1,0 +1,106 @@
+{
+  "1": {
+    "inputs": {
+      "repo_id": "Qwen/Qwen3-ASR-1.7B",
+      "source": "HuggingFace",
+      "precision": "bf16",
+      "attention": "auto",
+      "forced_aligner": "None",
+      "local_model_path": ""
+    },
+    "class_type": "Qwen3ASRLoader",
+    "_meta": {
+      "title": "Qwen3-ASR Loader"
+    }
+  },
+  "2": {
+    "inputs": {
+      "language": "auto",
+      "context": "",
+      "return_timestamps": false,
+      "model": [
+        "1",
+        0
+      ],
+      "audio": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "Qwen3ASRTranscribe",
+    "_meta": {
+      "title": "Qwen3-ASR Transcribe"
+    }
+  },
+  "4": {
+    "inputs": {
+      "audio": "DIABLO.mp3"
+    },
+    "class_type": "LoadAudio",
+    "_meta": {
+      "title": "Load Audio"
+    }
+  },
+  "5": {
+    "inputs": {
+      "source": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "PreviewAny",
+    "_meta": {
+      "title": "Preview as Text"
+    }
+  },
+  "6": {
+    "inputs": {
+      "repo_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "source": "HuggingFace",
+      "precision": "bf16",
+      "attention": "auto",
+      "local_model_path": ""
+    },
+    "class_type": "Qwen3Loader",
+    "_meta": {
+      "title": "Qwen3-TTS Loader"
+    }
+  },
+  "7": {
+    "inputs": {
+      "audio": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "PreviewAudio",
+    "_meta": {
+      "title": "Preview Audio"
+    }
+  },
+  "9": {
+    "inputs": {
+      "text": "Well, I know some people don't like you to talk about those things, I know that. Some people don't like you to mention certain things. Some people don't want you to say this, some people don't want you to say that. Some people think if you mention some things, they might happen. Some people are really fucking stupid.",
+      "seed": 64297112145092,
+      "language": "Auto",
+      "ref_text": [
+        "2",
+        0
+      ],
+      "max_new_tokens": 2048,
+      "ref_audio_max_seconds": 30,
+      "model": [
+        "6",
+        0
+      ],
+      "ref_audio": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "Qwen3VoiceClone",
+    "_meta": {
+      "title": "Qwen3-TTS Voice Clone"
+    }
+  }
+}

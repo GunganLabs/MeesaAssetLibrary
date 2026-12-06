@@ -547,10 +547,10 @@ One JSON object per line, newline-terminated, with keys in this order:
 | Key | Type | Notes |
 | --- | --- | --- |
 | `id` | string | required; `GEN-000001` for contributor jobs, `ADM-...` for admin drafts or `ANON-...` for local anonymous jobs |
-| `mode` | string | required; `image`, `image-edit`, `video`, `3d`, `music` or `sfx` |
-| `prompt` | string | required except for `3d`; the full generation prompt, max 2000 characters |
-| `sources` | string[] | required; curated catalog image IDs. Empty for text-only modes; one for `image-edit` and `3d`; two for `video` |
-| `settings` | object | optional; mode-specific settings such as `{ "seconds": 30 }` |
+| `mode` | string | required; `image`, `image-edit`, `texture`, `video`, `3d`, `music`, `sfx`, `voice-design` or `tts` |
+| `prompt` | string | required except for `3d`; the full generation prompt, max 2000 characters. For `voice-design` this is the voice description; for `tts` it is the text to speak. |
+| `sources` | string[] | required; curated catalog assets. Empty for text-only, texture, voice-design, music and sfx; one curated image for `image-edit` and `3d`; two curated images for `video`; one curated `audio/voice` asset for `tts`. |
+| `settings` | object | optional; mode-specific settings such as `{ "seconds": 30 }`, `{ "text": "sample line" }` for voice-design, `{ "size": 768 }` for texture, or `{ "language": "English" }` |
 | `note` | string | optional; max 280 characters |
 | `requested_at` | string | required; ISO 8601 timestamp |
 | `requested_by` | string | required; GitHub login, `admin` for an admin draft, or `anonymous` for a local anonymous job |
@@ -583,7 +583,7 @@ ID. The queue pages only read it.
 | --- | --- | --- |
 | `status` | string | `open`, `generating`, `fulfilled`, `failed` or `rejected` |
 | `mode` | string | the generation mode |
-| `workflow` | string | the API template (`sdxl`, `image-edit`, `video-reference`, `image-to-3d-direct`, `music`, `sfx`) |
+| `workflow` | string | the API template (`sdxl`, `image-edit`, `texture-pbr`, `video-reference`, `image-to-3d-direct`, `music`, `sfx`, `voice-design`, `voice-clone`) |
 | `assets` | string[] | bundle IDs produced by a `fulfilled` job |
 | `error` / `stage` | string | failure detail and the failing stage |
 | `reason` | string | rejection reason |

@@ -7,6 +7,7 @@
 
 import fs from "node:fs";
 import fsp from "node:fs/promises";
+import crypto from "node:crypto";
 import path from "node:path";
 import os from "node:os";
 import { fileURLToPath } from "node:url";
@@ -61,6 +62,26 @@ export const GENERATION_MODES = Object.freeze({
     tool: "ComfyUI Flux.2 Klein image edit",
     summary: "Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change.",
   },
+  texture: {
+    label: "Seamless texture (PBR)",
+    sources: 0,
+    kind: "image",
+    role: "texture",
+    use: "tileset",
+    format: "png",
+    template: "texture-pbr",
+    outputNode: "46",
+    outputNodes: {
+      albedo: "46",
+      normal: "63",
+      curvature: "67",
+      height: "69",
+    },
+    promptLabel: "Texture prompt",
+    promptHint: "Describe the material, surface and scale. The workflow tiles it and derives normal, curvature and height maps.",
+    tool: "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    summary: "Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  },
   video: {
     label: "Video (two reference images)",
     sources: 2,
@@ -112,6 +133,39 @@ export const GENERATION_MODES = Object.freeze({
     tool: "ComfyUI Stable Audio 3",
     defaultSeconds: 3,
     summary: "Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue.",
+  },
+  "voice-design": {
+    label: "Voice design (sample)",
+    sources: 0,
+    kind: "audio",
+    role: "voice",
+    use: "voice",
+    format: "mp3",
+    template: "voice-design",
+    outputNode: "57",
+    promptLabel: "Voice description",
+    promptHint: "Describe the voice: age, gender, accent, timbre, pace and character.",
+    voiceText: true,
+    defaultVoiceText: "Hello! This is a sample of the voice you designed.",
+    tool: "ComfyUI Qwen3-TTS VoiceDesign",
+    summary: "Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation.",
+  },
+  tts: {
+    label: "Voice clone / TTS (sample)",
+    sources: 1,
+    sourceKind: "audio",
+    sourceRole: "voice",
+    sourceLabel: "Voice sample",
+    kind: "audio",
+    role: "voice",
+    use: "voice",
+    format: "mp3",
+    template: "voice-clone",
+    outputNode: "57",
+    promptLabel: "Text to speak",
+    promptHint: "The selected voice sample will speak this text.",
+    tool: "ComfyUI Qwen3-TTS VoiceClone",
+    summary: "Speech generated from a library voice sample. Use as a scratch line or voice test; avoid shipping it as final dialogue without review and mastering.",
   },
 });
 
@@ -287,22 +341,35 @@ function setInput(api, id, name, value) {
   node.inputs[name] = value;
 }
 
+async function uploadInputAudio(file, name, comfyRoot) {
+  const inputDir = path.join(comfyRoot, "input");
+  await fsp.mkdir(inputDir, { recursive: true });
+  const target = path.join(inputDir, path.basename(name));
+  await fsp.copyFile(file, target);
+  return path.basename(name);
+}
+
 async function uploadSources(job, config, opts) {
   const repo = path.resolve(opts.repo || DEFAULT_REPO);
+  const sourceKind = config.sourceKind || "image";
   const names = [];
   for (let index = 0; index < job.sources.length; index += 1) {
     const entry = readCatalogEntry(repo, job.sources[index]);
-    if (!entry || entry.kind !== "image") {
-      throw new Error(`source image not found or not an image: ${job.sources[index]}`);
+    if (!entry || entry.kind !== sourceKind) {
+      throw new Error(`${sourceKind} source not found or not a ${sourceKind}: ${job.sources[index]}`);
     }
     if (String(entry.id).startsWith("COM-")) {
-      throw new Error("generation sources must be curated library images");
+      throw new Error("generation sources must be curated library assets");
     }
     const file = path.resolve(repo, entry.file);
-    if (!fs.existsSync(file)) throw new Error(`source image file is missing: ${file}`);
-    const extension = path.extname(file) || ".png";
+    if (!fs.existsSync(file)) throw new Error(`source file is missing: ${file}`);
+    const extension = path.extname(file) || (sourceKind === "audio" ? ".mp3" : ".png");
     const name = `${job.id}-${index + 1}${extension}`;
-    names.push(await uploadInputImage(opts.comfyUrl, opts.comfyRoot, file, name));
+    if (sourceKind === "audio") {
+      names.push(await uploadInputAudio(file, name, opts.comfyRoot));
+    } else {
+      names.push(await uploadInputImage(opts.comfyUrl, opts.comfyRoot, file, name));
+    }
   }
   return names;
 }
@@ -481,7 +548,103 @@ function patchTemplate(api, job, config, sourceNames, seed, prefix) {
     setInput(api, "57", "filename_prefix", prefix);
     return;
   }
+  if (job.mode === "texture") {
+    const size = Number(job.settings.size) > 0 ? Math.round(Number(job.settings.size)) : 768;
+    setInput(api, "6", "text", job.prompt);
+    setInput(api, "3", "seed", seed);
+    setInput(api, "74", "width", size);
+    setInput(api, "74", "height", size);
+    setInput(api, "91", "startStep", true);
+    setInput(api, "91", "stopStep", 999);
+    setInput(api, "91", "tilingX", true);
+    setInput(api, "91", "tilingY", true);
+    setInput(api, "96", "seamless_model", true);
+    setInput(api, "96", "use_tiling_decoder", false);
+    setInput(api, "96", "tile_size", Math.min(512, size));
+    setInput(api, "46", "filename_prefix", `${prefix}-albedo`);
+    setInput(api, "63", "filename_prefix", `${prefix}-normal`);
+    setInput(api, "67", "filename_prefix", `${prefix}-curvature`);
+    setInput(api, "69", "filename_prefix", `${prefix}-height`);
+    return;
+  }
+  if (job.mode === "voice-design") {
+    delete api["17"];
+    delete api["18"];
+    setInput(api, "9", "text", job.settings.text || config.defaultVoiceText);
+    setInput(api, "9", "instruct", job.prompt);
+    setInput(api, "9", "language", job.settings.language || "English");
+    setInput(api, "9", "seed", seed);
+    api["57"] = {
+      class_type: "SaveAudioAdvanced",
+      inputs: {
+        filename_prefix: prefix,
+        format: "mp3",
+        "format.quality": "V0",
+        audio: ["9", 0],
+      },
+    };
+    return;
+  }
+  if (job.mode === "tts") {
+    delete api["5"];
+    delete api["7"];
+    setInput(api, "4", "audio", sourceNames[0]);
+    setInput(api, "9", "text", job.prompt);
+    setInput(api, "9", "language", job.settings.language || "Auto");
+    setInput(api, "9", "seed", seed);
+    setInput(api, "9", "max_new_tokens", 2048);
+    setInput(api, "9", "ref_audio_max_seconds", 30);
+    api["57"] = {
+      class_type: "SaveAudioAdvanced",
+      inputs: {
+        filename_prefix: prefix,
+        format: "mp3",
+        "format.quality": "V0",
+        audio: ["9", 0],
+      },
+    };
+    return;
+  }
   throw new Error(`no workflow patch for mode ${job.mode}`);
+}
+
+async function addTextureMaps(repo, bundlePath, extras, technical = {}) {
+  if (!bundlePath) throw new Error("texture bundle path is missing");
+  const bundleDir = path.resolve(repo, bundlePath);
+  const assetPath = path.join(bundleDir, "asset.json");
+  const asset = JSON.parse(await fsp.readFile(assetPath, "utf8"));
+  asset.files = Array.isArray(asset.files) ? asset.files : [];
+  const pbr = {};
+  for (const extra of extras) {
+    const relative = `src/${extra.name}`;
+    const target = path.join(bundleDir, relative);
+    await fsp.copyFile(extra.source, target);
+    const stat = await fsp.stat(target);
+    const buffer = await fsp.readFile(target);
+    const sha256 = crypto.createHash("sha256").update(buffer).digest("hex");
+    const existing = asset.files.findIndex((file) => file.path === relative);
+    const record = { path: relative, bytes: stat.size, mime: "image/png", sha256 };
+    if (existing >= 0) asset.files[existing] = record;
+    else asset.files.push(record);
+    pbr[extra.role] = relative;
+  }
+  asset.technical = {
+    ...(asset.technical && typeof asset.technical === "object" ? asset.technical : {}),
+    ...technical,
+    pbr,
+  };
+  await fsp.writeFile(assetPath, JSON.stringify(asset, null, 2) + "\n", "utf8");
+
+  const mdPath = path.join(bundleDir, "asset.md");
+  try {
+    let digest = (await fsp.readFile(mdPath, "utf8")).replace(/\s+$/, "");
+    const line = `- PBR maps: normal \`${pbr.normal}\`, curvature \`${pbr.curvature}\`, height \`${pbr.height}\`.`;
+    if (!digest.includes("PBR maps:")) digest += `\n${line}\n`;
+    await fsp.writeFile(mdPath, digest, "utf8");
+  } catch {
+    // asset.md is optional.
+  }
+  return asset;
 }
 
 /**
@@ -567,6 +730,7 @@ export async function generateJob(rawJob, opts = {}) {
 
     stage = "render";
     let sourceFile;
+    let textureOutputs = null;
     if (job.mode === "3d") {
       await waitForComfy(comfyUrl, promptId, config.label, { timeoutMs: 1800000 });
       emit("3d", "workflow finished; collecting the generated PLY");
@@ -575,7 +739,17 @@ export async function generateJob(rawJob, opts = {}) {
       const outputs = await waitForComfy(comfyUrl, promptId, config.label, {
         timeoutMs: job.mode === "video" ? 1800000 : 900000,
       });
-      sourceFile = collectNodeOutput(comfyRoot, outputs, config.outputNode).file;
+      if (job.mode === "texture") {
+        textureOutputs = {
+          albedo: collectNodeOutput(comfyRoot, outputs, config.outputNodes.albedo).file,
+          normal: collectNodeOutput(comfyRoot, outputs, config.outputNodes.normal).file,
+          curvature: collectNodeOutput(comfyRoot, outputs, config.outputNodes.curvature).file,
+          height: collectNodeOutput(comfyRoot, outputs, config.outputNodes.height).file,
+        };
+        sourceFile = textureOutputs.albedo;
+      } else {
+        sourceFile = collectNodeOutput(comfyRoot, outputs, config.outputNode).file;
+      }
     }
 
     stage = "copy";
@@ -602,17 +776,32 @@ export async function generateJob(rawJob, opts = {}) {
 
     stage = "metadata";
     let technical = null;
+    const textureSize = Number(job.settings.size) > 0 ? Math.round(Number(job.settings.size)) : 768;
     if (config.kind === "audio") technical = await audioTechnical(file);
     if (config.kind === "video") technical = await videoTechnical(file);
     if (job.mode === "3d") technical = { format: "ply", splats: 65536, flipY: true };
+    if (job.mode === "texture") {
+      technical = {
+        format: "png",
+        tileable: true,
+        resolution: `${textureSize}x${textureSize}`,
+      };
+    }
 
     const assets = [];
     const title = titleFromPrompt(job.prompt, job.mode);
     const summary = job.mode === "3d"
       ? `Generated from ${job.sources[0]} with TripoSplat. ${config.summary}`
-      : `Generated from the prompt: "${job.prompt.slice(0, 500)}". ${config.summary}`;
+      : job.mode === "texture"
+        ? `Seamless PBR texture generated from: "${job.prompt.slice(0, 500)}". ${config.summary}`
+        : job.mode === "voice-design"
+          ? `Designed voice sample from: "${job.prompt.slice(0, 500)}". ${config.summary}`
+          : job.mode === "tts"
+            ? `Speech generated from ${job.sources[0]} reading: "${job.prompt.slice(0, 500)}". ${config.summary}`
+            : `Generated from the prompt: "${job.prompt.slice(0, 500)}". ${config.summary}`;
     const tags = unique([
       ...(job.sources.length ? sourceTags(repo, job.sources) : [`subject:request/${promptSlug}`]),
+      ...(job.mode === "voice-design" || job.mode === "tts" ? [`subject:voice/${promptSlug}`] : []),
       `use:${config.use}`,
       `format:${config.format}`,
       "engine:any",
@@ -632,8 +821,16 @@ export async function generateJob(rawJob, opts = {}) {
       notes: `Generation job ${job.id}; mode ${job.mode}; workflow ${config.template || "sdxl"}; sources ${job.sources.join(", ") || "none"}.`,
     }, (event) => emit(event.stage, event.message));
     assets.push(asset);
-    if (job.sources.length && (job.mode === "image-edit" || job.mode === "3d")) {
-      linkDerivedToSource(repo, job.sources[0], asset.path, asset.id, job.mode === "3d" ? "3D splat" : "Edited image");
+    if (job.mode === "texture" && textureOutputs) {
+      await addTextureMaps(repo, asset.path, [
+        { role: "normal", name: "normal.png", source: textureOutputs.normal },
+        { role: "curvature", name: "curvature.png", source: textureOutputs.curvature },
+        { role: "height", name: "height.png", source: textureOutputs.height },
+      ], { format: "png", tileable: true, resolution: `${textureSize}x${textureSize}` });
+      emit("texture", "added normal, curvature and height maps to the bundle");
+    }
+    if (job.sources.length && (job.mode === "image-edit" || job.mode === "3d" || job.mode === "tts")) {
+      linkDerivedToSource(repo, job.sources[0], asset.path, asset.id, job.mode === "3d" ? "3D splat" : job.mode === "tts" ? "Voice clone" : "Edited image");
     }
     try {
       addQueryConcept(repo, promptSlug);

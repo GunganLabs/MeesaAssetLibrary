@@ -166,15 +166,20 @@ Modes and API templates:
 | --- | --- | --- |
 | `image` | SDXL builder | 1024×1024, 30 steps |
 | `image-edit` | `scripts/workflows/image-edit.api.json` | one source image |
+| `texture` | `scripts/workflows/texture-pbr.api.json` | seamless DreamShaper 8 + MTB patch; albedo primary plus normal, curvature and height maps |
 | `video` | `scripts/workflows/video-reference.api.json` | two source images; MiniMax H3 turbo branch |
 | `3d` | `scripts/workflows/image-to-3d-direct.api.json` | one source image; direct TripoSplat, no Flux prepass |
 | `music` | `scripts/workflows/music.api.json` | direct prompt; Stable Audio |
 | `sfx` | `scripts/workflows/sfx.api.json` | direct prompt; Stable Audio |
+| `voice-design` | `scripts/workflows/voice-design.api.json` | prompt describes the voice; `settings.text` is the sample line |
+| `tts` | `scripts/workflows/voice-clone.api.json` | one curated audio/voice sample; prompt is the text to speak |
 
 The music and SFX graphs are patched to use the user's prompt directly; the
 LLM-expansion/template branches in those examples stay unselected. The video
 workflow is the heaviest and should be tested on the local GPU before relying
-on it for a deadline.
+on it for a deadline. The texture bundle includes the three PBR maps in `src/`.
+Voice samples are ingested under `assets/audio/voice/` with `use:voice`, so they
+can be selected as the source for a later TTS job.
 
 ## Windows launcher
 

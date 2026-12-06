@@ -928,17 +928,24 @@ function createRuntime(config) {
     const document = generation.readGenerationStatus(config.root);
     const statuses = document && document.requests && typeof document.requests === 'object' ? document.requests : {};
     const entries = await catalogEntries();
-    const images = [...entries.values()]
-      .filter((entry) => entry.kind === 'image' && !String(entry.id).startsWith('COM-'))
+    const sources = [...entries.values()]
+      .filter((entry) => !String(entry.id).startsWith("COM-"))
       .map((entry) => ({
         id: entry.id,
         title: entry.title,
-        preview: '/asset-preview?id=' + encodeURIComponent(entry.id),
+        kind: entry.kind,
+        role: entry.role,
+        tags: Array.isArray(entry.tags) ? entry.tags : [],
+        preview: "/asset-preview?id=" + encodeURIComponent(entry.id),
       }))
-      .sort((a, b) => String(a.title || '').localeCompare(String(b.title || '')));
+      .sort((a, b) => String(a.title || "").localeCompare(String(b.title || "")));
+    const images = sources
+      .filter((entry) => entry.kind === "image")
+      .map((entry) => ({ id: entry.id, title: entry.title, preview: entry.preview }));
     return {
       modes: generation.GENERATION_MODES,
       images,
+      sources,
       updated: document.updated || null,
       auto: { ...autoState, trusted: [...config.trustedContributors] },
       requests: requests

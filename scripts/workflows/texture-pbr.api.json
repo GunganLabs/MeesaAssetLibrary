@@ -1,0 +1,280 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 1022,
+      "steps": 28,
+      "cfg": 8,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "normal",
+      "denoise": 1,
+      "model": [
+        "91",
+        1
+      ],
+      "positive": [
+        "6",
+        0
+      ],
+      "negative": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "74",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "4": {
+    "inputs": {
+      "ckpt_name": "DreamShaper_8_pruned.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "Load Checkpoint"
+    }
+  },
+  "6": {
+    "inputs": {
+      "text": "close up view of dirt and colorful stones.",
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "7": {
+    "inputs": {
+      "text": "((drawing, cartoon, painting, sketch, blur, depth of field, dof))",
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "43": {
+    "inputs": {
+      "vae_name": "vae-ft-mse-840000-ema-pruned.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "46": {
+    "inputs": {
+      "filename_prefix": "Albedo",
+      "images": [
+        "96",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Albedo"
+    }
+  },
+  "62": {
+    "inputs": {
+      "mode": "Color to Normals",
+      "color_to_normals_overlap": "SMALL",
+      "normals_to_curvature_blur_radius": "SMALLEST",
+      "normals_to_height_seamless": true,
+      "auto_download": true,
+      "image": [
+        "96",
+        0
+      ]
+    },
+    "class_type": "Deep Bump (mtb)",
+    "_meta": {
+      "title": "Deep Bump (mtb)"
+    }
+  },
+  "63": {
+    "inputs": {
+      "filename_prefix": "Normal",
+      "images": [
+        "62",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Normal"
+    }
+  },
+  "66": {
+    "inputs": {
+      "mode": "Normals to Curvature",
+      "color_to_normals_overlap": "SMALL",
+      "normals_to_curvature_blur_radius": "SMALLEST",
+      "normals_to_height_seamless": true,
+      "auto_download": true,
+      "image": [
+        "62",
+        0
+      ]
+    },
+    "class_type": "Deep Bump (mtb)",
+    "_meta": {
+      "title": "Deep Bump (mtb)"
+    }
+  },
+  "67": {
+    "inputs": {
+      "filename_prefix": "Curvature",
+      "images": [
+        "66",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Curvature"
+    }
+  },
+  "68": {
+    "inputs": {
+      "mode": "Normals to Height",
+      "color_to_normals_overlap": "SMALL",
+      "normals_to_curvature_blur_radius": "SMALLEST",
+      "normals_to_height_seamless": true,
+      "auto_download": true,
+      "image": [
+        "62",
+        0
+      ]
+    },
+    "class_type": "Deep Bump (mtb)",
+    "_meta": {
+      "title": "Deep Bump (mtb)"
+    }
+  },
+  "69": {
+    "inputs": {
+      "filename_prefix": "Height",
+      "images": [
+        "68",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Depth"
+    }
+  },
+  "74": {
+    "inputs": {
+      "width": 768,
+      "height": 768,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Empty Latent Image"
+    }
+  },
+  "91": {
+    "inputs": {
+      "startStep": true,
+      "stopStep": 999,
+      "tilingX": true,
+      "tilingY": true,
+      "model": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "Model Patch Seamless (mtb)",
+    "_meta": {
+      "title": "Model Patch Seamless (mtb)"
+    }
+  },
+  "93": {
+    "inputs": {
+      "images": [
+        "100",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "96": {
+    "inputs": {
+      "seamless_model": true,
+      "use_tiling_decoder": false,
+      "tile_size": 512,
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "43",
+        0
+      ]
+    },
+    "class_type": "Vae Decode (mtb)",
+    "_meta": {
+      "title": "Vae Decode (mtb)"
+    }
+  },
+  "97": {
+    "inputs": {
+      "tilesX": 2,
+      "tilesY": 2,
+      "image": [
+        "98",
+        0
+      ]
+    },
+    "class_type": "Image Tile Offset (mtb)",
+    "_meta": {
+      "title": "Image Tile Offset (mtb)"
+    }
+  },
+  "98": {
+    "inputs": {
+      "amount": 4,
+      "image": [
+        "96",
+        0
+      ]
+    },
+    "class_type": "RepeatImageBatch",
+    "_meta": {
+      "title": "Repeat Image Batch"
+    }
+  },
+  "100": {
+    "inputs": {
+      "columns": 2,
+      "cell_width": 256,
+      "cell_height": 256,
+      "padding": 0,
+      "images": [
+        "97",
+        0
+      ]
+    },
+    "class_type": "ImageGrid",
+    "_meta": {
+      "title": "Make Image Grid"
+    }
+  }
+}

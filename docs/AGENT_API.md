@@ -123,18 +123,24 @@ Mode rules:
 | --- | --- | --- |
 | `image` | empty | required |
 | `image-edit` | exactly 1 curated image id | required |
+| `texture` | empty | required; seamless PBR texture |
 | `video` | exactly 2 curated image ids | required |
 | `3d` | exactly 1 curated image id | optional; blank uses the source title |
 | `music` | empty | required |
 | `sfx` | empty | required |
+| `voice-design` | empty | required; describe the voice |
+| `tts` | exactly 1 curated `audio/voice` id | required; the text to speak |
 
 - `prompt`: up to 2000 characters.
 - `note`: up to 280 characters.
-- `settings`: optional; for example `{"seconds": 5}` for video, music or sfx.
+- `settings`: optional; for example `{"seconds": 5}` for video, music or sfx,
+  `{"text": "Hello, this is a sample."}` for voice-design, `{"size": 768}` for
+  texture, or `{"language": "English"}` for a voice mode.
 - `requested_by`: the login from `GET /user`.
 - `source`: always `create-page` for contributor submissions.
-- `sources`: curated images only. Community images cannot be generation sources.
-  IDs look like `IMG-CONCEPT-000031` and can be checked in
+- `sources`: curated assets only. Visual modes use curated images; `tts` uses a
+  curated `audio/voice` asset. Community assets cannot be generation sources.
+  IDs look like `IMG-CONCEPT-000031` or `SND-VOICE-000067` and can be checked in
   `catalog/index.jsonl` or the Pages catalog.
 
 ### Write the file
@@ -318,6 +324,10 @@ To submit a prompt:
 - Read catalog/generation-requests.jsonl and its SHA from the GitHub Contents API.
 - Append one GEN-00000N JSON line with mode, prompt, curated sources, settings,
   note, requested_at, requested_by and source "create-page".
+- Modes: image; image-edit (1 image); texture; video (2 images); 3d (1 image,
+  prompt optional); music; sfx; voice-design (prompt describes the voice,
+  settings.text is the sample line); tts (1 curated audio/voice source, prompt
+  is the text to speak).
 - PUT the complete file back to the same path with the SHA and branch main.
 - On 409, re-read and retry.
 

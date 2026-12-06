@@ -11,6 +11,7 @@
   --ok:#7ee2a8;--bad:#ff9b9b;--warn:#ffd166;--chip:#1d2735;--shadow:0 12px 32px rgba(0,0,0,.35);
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:radial-gradient(1100px 560px at 18% -12%,var(--panel2),transparent 70%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--accent)}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -124,9 +125,14 @@ button:disabled{opacity:.5;cursor:not-allowed}
             <input id="seconds" type="number" min="1" max="300" step="1">
           </div>
           <div class="field full">
-            <label for="prompt">Prompt</label>
+            <label for="prompt" id="prompt-label">Prompt</label>
             <textarea id="prompt" maxlength="2000" placeholder="Describe the asset, style, framing, mood and what to avoid" aria-describedby="prompt-hint"></textarea>
             <p id="prompt-hint" class="hint">Required for most modes.</p>
+          </div>
+          <div class="field full" id="voice-text-field" hidden>
+            <label for="voice-text">Sample line</label>
+            <textarea id="voice-text" maxlength="1000" placeholder="Hello! This is a sample of the voice you designed."></textarea>
+            <p class="hint">The designed voice will speak this line in the generated sample.</p>
           </div>
         </div>
         <div id="source-fields" class="source-grid"></div>
@@ -166,6 +172,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     token: '',
     modes: {},
     images: [],
+    sources: [],
     requests: [],
     auto: null,
     selectedId: '',
@@ -174,7 +181,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     tokenRequired: false
   };
   var dom = {};
-  var ids = ['token-form','token-input','refresh','job-count','auto-status','job-list','error','draft-form','mode','seconds-field','seconds','prompt','prompt-hint','source-fields','draft-submit','draft-hint','detail','detail-title','detail-status','detail-meta','detail-prompt','detail-sources','detail-progress','detail-assets','run-button','reject-button','publish-button','detail-notice'];
+  var ids = ['token-form','token-input','refresh','job-count','auto-status','job-list','error','draft-form','mode','seconds-field','seconds','prompt','prompt-label','prompt-hint','voice-text-field','voice-text','source-fields','draft-submit','draft-hint','detail','detail-title','detail-status','detail-meta','detail-prompt','detail-sources','detail-progress','detail-assets','run-button','reject-button','publish-button','detail-notice'];
   ids.forEach(function (id) {
     dom[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = document.getElementById(id);
   });
@@ -244,33 +251,62 @@ button:disabled{opacity:.5;cursor:not-allowed}
     var mode = dom.mode.value;
     var config = modeConfig(mode);
     var count = config.sources || 0;
+    var sourceKind = config.sourceKind || 'image';
     dom.sourceFields.replaceChildren();
     dom.secondsField.hidden = !config.defaultSeconds;
     if (config.defaultSeconds) {
       dom.seconds.max = mode === 'music' ? 300 : mode === 'video' ? 10 : 10;
       dom.seconds.value = String(config.defaultSeconds);
     }
+    dom.promptLabel.textContent = config.promptLabel || 'Prompt';
     if (config.promptOptional) {
       dom.prompt.placeholder = 'Optional: the source image goes straight to TripoSplat.';
       dom.promptHint.textContent = 'Optional for 3D splat. If left blank, the source image title is used.';
+    } else if (config.promptHint) {
+      dom.prompt.placeholder = config.promptHint;
+      dom.promptHint.textContent = config.promptHint;
     } else {
       dom.prompt.placeholder = 'Describe the asset, style, framing, mood and what to avoid';
       dom.promptHint.textContent = 'Required. Describe the asset, style, framing, mood and what to avoid.';
     }
-    if (!count) return;
+    dom.voiceTextField.hidden = !config.voiceText;
+    if (config.voiceText && !dom.voiceText.value.trim()) {
+      dom.voiceText.value = config.defaultVoiceText || '';
+    }
+    if (!count) {
+      updateDraftHint();
+      return;
+    }
+    var allSources = state.sources.length ? state.sources : state.images.map(function (image) {
+      return { id: image.id, title: image.title, kind: 'image', role: '', tags: [] };
+    });
+    var options = allSources.filter(function (asset) {
+      if (asset.kind !== sourceKind) return false;
+      if (!config.sourceRole) return true;
+      if (asset.role === config.sourceRole) return true;
+      return Array.isArray(asset.tags) && asset.tags.indexOf('use:' + config.sourceRole) !== -1;
+    });
     for (var index = 0; index < count; index += 1) {
       var card = document.createElement('div');
       card.className = 'source-card';
       var label = document.createElement('label');
-      label.textContent = count === 2 ? 'Reference frame ' + (index + 1) : 'Source image';
+      label.textContent = config.sourceLabel || (count === 2 ? 'Reference frame ' + (index + 1) : 'Source image');
       var select = document.createElement('select');
       select.dataset.index = String(index);
-      state.images.forEach(function (image) {
+      options.forEach(function (asset) {
         var option = document.createElement('option');
-        option.value = image.id;
-        option.textContent = image.title + ' (' + image.id + ')';
+        option.value = asset.id;
+        option.textContent = asset.title + ' (' + asset.id + ')';
         select.appendChild(option);
       });
+      if (!options.length) {
+        var empty = document.createElement('option');
+        empty.value = '';
+        empty.disabled = true;
+        empty.selected = true;
+        empty.textContent = sourceKind === 'audio' ? 'No voice samples available yet' : 'No library images available';
+        select.appendChild(empty);
+      }
       card.appendChild(label);
       card.appendChild(select);
       dom.sourceFields.appendChild(card);
@@ -284,8 +320,9 @@ button:disabled{opacity:.5;cursor:not-allowed}
 
   function updateDraftHint() {
     var config = modeConfig(dom.mode.value);
+    var sourceName = config.sourceLabel || 'library reference image';
     dom.draftHint.textContent = config.sources
-      ? 'This mode needs ' + config.sources + ' library reference image' + (config.sources === 1 ? '' : 's') +
+      ? 'This mode needs ' + config.sources + ' ' + sourceName + (config.sources === 1 ? '' : 's') +
         (config.promptOptional ? '; the prompt is optional.' : '.')
       : 'This mode runs from the prompt alone.';
   }
@@ -491,6 +528,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     return api('/api/generation/jobs').then(function (data) {
       state.modes = data.modes || {};
       state.images = data.images || [];
+      state.sources = data.sources || [];
       state.requests = data.requests || [];
       state.auto = data.auto || null;
       renderAuto();
@@ -520,7 +558,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     var prompt = dom.prompt.value.trim();
     if (!prompt && config.promptOptional) {
       var sourceImage = sources.length
-        ? state.images.find(function (image) { return image.id === sources[0]; })
+        ? (state.sources.length ? state.sources : state.images).find(function (image) { return image.id === sources[0]; })
         : null;
       prompt = sourceImage && sourceImage.title
         ? sourceImage.title + ' - 3D splat'
@@ -532,11 +570,16 @@ button:disabled{opacity:.5;cursor:not-allowed}
       return;
     }
     if (config.sources && sources.length !== config.sources) {
-      setError('Select ' + config.sources + ' source image' + (config.sources === 1 ? '' : 's') + '.');
+      var sourceName = config.sourceLabel || (config.sourceKind === 'audio' ? 'voice sample' : 'source image');
+      setError('Select ' + config.sources + ' ' + sourceName + (config.sources === 1 ? '' : 's') + '.');
       return;
     }
     dom.draftSubmit.disabled = true;
     setError('');
+    var settings = config.defaultSeconds ? { seconds: Number(dom.seconds.value) || config.defaultSeconds } : {};
+    if (config.voiceText) {
+      settings.text = dom.voiceText.value.trim() || config.defaultVoiceText || '';
+    }
     api('/api/generation/run', {
       method: 'POST',
       body: {
@@ -544,7 +587,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
           mode: mode,
           prompt: prompt,
           sources: sources,
-          settings: config.defaultSeconds ? { seconds: Number(dom.seconds.value) || config.defaultSeconds } : {}
+          settings: settings
         }
       }
     }).then(function (result) {
