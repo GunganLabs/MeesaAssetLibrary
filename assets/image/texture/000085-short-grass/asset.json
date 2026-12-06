@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000085",
+  "kind": "image",
+  "role": "texture",
+  "title": "Short grass",
+  "summary": "Seamless PBR texture generated from: \"short grass\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/short-grass",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "short",
+    "grass"
+  ],
+  "prompt": "short grass",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000037.png",
+      "bytes": 1220746,
+      "mime": "image/png",
+      "sha256": "6dcc6b596553481fb647d4679ebebdff38e4fd52ce8959711ac05048b3ce5dcb"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 852880,
+      "mime": "image/png",
+      "sha256": "394da691de88bb78f914650403a5789135104b0836ed5734228123bb49234893"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 470279,
+      "mime": "image/png",
+      "sha256": "9776059accf8b3ea8d2e69c3e64a78f0ed5c24a5cdd54c99d04bdbc6c14706a6"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 210456,
+      "mime": "image/png",
+      "sha256": "34adbad0d5d8d4a48f3a75a7e7daf470d9e578d8c8bf52631224245a7b5bb44c"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000037; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
