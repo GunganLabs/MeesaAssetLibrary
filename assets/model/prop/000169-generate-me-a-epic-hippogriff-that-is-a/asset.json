@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000169",
+  "kind": "model",
+  "role": "prop",
+  "title": "Generate me a Epic Hippogriff that is a mixt......",
+  "summary": "Generated from IMG-CONCEPT-000136 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/generate-me-a-epic-hippogriff-that-is-a",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "generate",
+    "epic",
+    "hippogriff",
+    "mixt",
+    "splat"
+  ],
+  "prompt": "Generate me a Epic Hippogriff that is a mixt... - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000136-mxcg84em.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "573646aff7a766e3e1601be58fe9bfb894ad891faf885e1692801223a486cdcc"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000136",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000136-MXCG84EM; variation 1/1; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000136."
+}
