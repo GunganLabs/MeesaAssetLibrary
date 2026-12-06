@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000087",
+  "kind": "image",
+  "role": "texture",
+  "title": "Medieval brick wall",
+  "summary": "Seamless PBR texture generated from: \"medieval brick wall\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/medieval-brick-wall",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "medieval",
+    "brick",
+    "wall"
+  ],
+  "prompt": "medieval brick wall",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000039.png",
+      "bytes": 1048945,
+      "mime": "image/png",
+      "sha256": "f68b52082fa637ba4572fe694e55c62e24cde2b765e47aaaf802d6770dc477ac"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 822474,
+      "mime": "image/png",
+      "sha256": "1711d2a282caca276fb05cd5b16cbbc05d3b16ba493e4a37c1708c8f973bc206"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 432464,
+      "mime": "image/png",
+      "sha256": "eb378f4e7a727d7b9921cbb97f2f9ffaa42de93aee19dbcd96fa35a1c21b6f50"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 194315,
+      "mime": "image/png",
+      "sha256": "549f4a18a2640cd5dceb18472f1df3de66ccf91537a5d8757bb154a714331994"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000039; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
