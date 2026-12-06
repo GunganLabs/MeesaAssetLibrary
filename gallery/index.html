@@ -207,8 +207,10 @@ dialog::backdrop{background:rgba(0,0,0,.74);backdrop-filter:blur(2px)}
 .file-list li:last-child{border-bottom:0}
 .file-list a{overflow-wrap:anywhere}
 .file-size{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
-.v-links{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1rem}
+.file-role{color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+.v-links{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
 .v-links a{font-size:.88rem}
+.v-links .button{font-size:.8rem;padding:.28rem .6rem}
 .v-foot{
   display:flex;justify-content:space-between;align-items:center;gap:1rem;
   padding:.7rem 1.25rem;border-top:1px solid var(--line);background:var(--panel);
@@ -657,6 +659,7 @@ audio{width:100%}
         <a id="v-download" download>Download original</a>
         <a id="v-md" target="_blank" rel="noopener">asset.md</a>
         <a id="v-json" target="_blank" rel="noopener">asset.json</a>
+        <button type="button" class="button subtle" id="v-bundle" hidden>Download all files (.zip)</button>
       </div>
       <div class="v-cart-row">
         <button type="button" class="button" id="v-cart">Add to cart</button>
@@ -1994,6 +1997,7 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
   var vFiles = document.getElementById('v-files');
   var vMedia = document.getElementById('v-media');
   var vDownload = document.getElementById('v-download');
+  var vBundle = document.getElementById('v-bundle');
   var vMd = document.getElementById('v-md');
   var vJson = document.getElementById('v-json');
   var vPos = document.getElementById('v-pos');
@@ -3027,6 +3031,13 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
     }
     vMd.href = asset.md;
     vJson.href = asset.json;
+    var pbr = asset.technical && asset.technical.pbr;
+    var downloadable = asset.files.length > 1;
+    vBundle.hidden = !downloadable;
+    vBundle.disabled = false;
+    vBundle.title = '';
+    vBundle.textContent = pbr ? 'Download PBR set (.zip)' : 'Download all files (.zip)';
+    vBundle.onclick = downloadable ? function () { downloadBundle(asset); } : null;
 
     var cartMembers = assetCartMembers(asset);
     var inCart = cartMembers.every(function (member) { return Boolean(cartMap[member.id]); });
@@ -3292,6 +3303,17 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
     });
   }
 
+  function fileRole(asset, file) {
+    var pbr = asset.technical && asset.technical.pbr ? asset.technical.pbr : null;
+    if (!pbr) return '';
+    if (file.path === pbr.normal) return 'Normal';
+    if (file.path === pbr.curvature) return 'Curvature';
+    if (file.path === pbr.height) return 'Height';
+    if (file.url === asset.file) return 'Albedo';
+    if (asset.file && String(asset.file).endsWith('/' + file.path)) return 'Albedo';
+    return '';
+  }
+
   function fillFiles(asset) {
     vFiles.textContent = '';
     if (!asset.files.length) {
@@ -3303,10 +3325,12 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
 
     asset.files.forEach(function (file) {
       var item = document.createElement('li');
-      var link = el('a', null, file.path);
+      var role = fileRole(asset, file);
+      var link = el('a', null, role ? role + ' — ' + file.path : file.path);
       link.href = file.url;
-      link.target = '_blank';
+      link.setAttribute('download', fileNameFromUrl(file.url));
       link.rel = 'noopener';
+      if (role) link.title = 'Download the ' + role.toLowerCase() + ' map';
       item.appendChild(link);
       item.appendChild(el('span', 'file-size', formatBytes(file.bytes)));
       vFiles.appendChild(item);
@@ -5321,6 +5345,100 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
   function setPackProgress(percent, text) {
     packBar.style.width = Math.max(0, Math.min(100, percent)) + '%';
     if (text !== undefined) packStatus.textContent = text;
+  }
+
+  function bundleFileName(asset, file) {
+    var extMatch = fileNameFromUrl(file.url).match(/.[a-z0-9]+$/i);
+    var ext = extMatch ? extMatch[0].toLowerCase() : '';
+    var role = fileRole(asset, file);
+    if (role === 'Albedo') return 'albedo' + ext;
+    if (role === 'Normal') return 'normal' + ext;
+    if (role === 'Curvature') return 'curvature' + ext;
+    if (role === 'Height') return 'height' + ext;
+    return fileNameFromUrl(file.url);
+  }
+
+  function downloadBundle(asset) {
+    if (!vBundle || vBundle.disabled) return;
+    var label = vBundle.textContent;
+    vBundle.disabled = true;
+    vBundle.textContent = 'Building ZIP...';
+    vBundle.title = '';
+    var pbr = asset.technical && asset.technical.pbr;
+    var folder = asset.id + '/';
+    var entries = [];
+    var jobs = asset.files.map(function (file) {
+      return fetchBytes(file.url).then(function (bytes) {
+        var expected = String(file.sha256 || '').toLowerCase();
+        if (!/^[0-9a-f]{64}$/.test(expected)) {
+          entries.push({ name: folder + bundleFileName(asset, file), data: bytes });
+          return;
+        }
+        return sha256Hex(bytes).then(function (actual) {
+          if (actual !== expected) throw new Error('SHA-256 mismatch for ' + file.path);
+          entries.push({ name: folder + bundleFileName(asset, file), data: bytes });
+        });
+      });
+    });
+    [[asset.json, 'asset.json'], [asset.md, 'asset.md']].forEach(function (pair) {
+      if (!pair[0]) return;
+      jobs.push(fetchBytes(pair[0]).then(function (bytes) {
+        entries.push({ name: folder + pair[1], data: bytes });
+      }).catch(function () {
+        // Metadata is optional in the archive.
+      }));
+    });
+    var lines = [
+      'Meesa Asset Library',
+      '',
+      'Asset: ' + asset.id,
+      'Title: ' + asset.title,
+      'Kind: ' + asset.kind + ' / ' + asset.role,
+      'License: ' + licenseLabel(asset),
+      ''
+    ];
+    if (pbr) {
+      lines.push('PBR maps:');
+      lines.push('- albedo: base color');
+      lines.push('- normal: tangent-space normal');
+      lines.push('- curvature: curvature/edge mask');
+      lines.push('- height: displacement height');
+      lines.push('');
+      lines.push('All maps share the same UV space and tile seamlessly.');
+    } else {
+      lines.push('Files:');
+      asset.files.forEach(function (file) {
+        lines.push('- ' + bundleFileName(asset, file));
+      });
+    }
+    entries.push({
+      name: folder + 'README.txt',
+      data: new TextEncoder().encode(lines.join('\n') + '\n')
+    });
+    Promise.all(jobs).then(function () {
+      var zip = makeZip(entries);
+      var blob = new Blob([zip], { type: 'application/zip' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = asset.id + (pbr ? '-pbr.zip' : '-files.zip');
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+      vBundle.textContent = 'ZIP downloaded';
+      setTimeout(function () {
+        vBundle.disabled = false;
+        vBundle.textContent = label;
+      }, 2500);
+    }).catch(function (error) {
+      vBundle.textContent = 'Download failed';
+      vBundle.title = error && error.message ? error.message : String(error);
+      setTimeout(function () {
+        vBundle.disabled = false;
+        vBundle.textContent = label;
+      }, 3500);
+    });
   }
 
   function downloadPack() {
