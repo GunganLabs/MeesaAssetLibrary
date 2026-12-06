@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000131",
+  "kind": "image",
+  "role": "texture",
+  "title": "Dark forest floor with pine needles, fallen leaves and...",
+  "summary": "Seamless PBR texture generated from: \"Dark forest floor with pine needles, fallen leaves and small roots, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/dark-forest-floor-with-pine-needles-fall",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "dark",
+    "forest",
+    "floor",
+    "pine",
+    "needles",
+    "fallen",
+    "leaves",
+    "small",
+    "roots",
+    "classic",
+    "isometric",
+    "fantasy"
+  ],
+  "prompt": "Dark forest floor with pine needles, fallen leaves and small roots, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8u7v2-ef7f.png",
+      "bytes": 1148387,
+      "mime": "image/png",
+      "sha256": "2d16e36f50ef209ab5b747683ca167ab3c09048878ec4fa24b099ed3848e594c"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 856618,
+      "mime": "image/png",
+      "sha256": "9ecf7ed2ba688364040357cac605263afadf6087e8e02725250c0edc97f8ac2d"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 422640,
+      "mime": "image/png",
+      "sha256": "83fccce6fbd802e8df0cc6040e58a34b09290f13d9b391c34c66e7ba85ff5986"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 228073,
+      "mime": "image/png",
+      "sha256": "46be19f1bc495dcd61b53a6849cdbbbdb51b2eac182a8b8fac0e7e907ac5fa21"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8U7V2-EF7F; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
