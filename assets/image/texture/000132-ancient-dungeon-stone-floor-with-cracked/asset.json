@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000132",
+  "kind": "image",
+  "role": "texture",
+  "title": "Ancient dungeon stone floor with cracked flagstones and damp...",
+  "summary": "Seamless PBR texture generated from: \"Ancient dungeon stone floor with cracked flagstones and damp stains, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/ancient-dungeon-stone-floor-with-cracked",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "ancient",
+    "dungeon",
+    "stone",
+    "floor",
+    "cracked",
+    "flagstones",
+    "damp",
+    "stains",
+    "classic",
+    "isometric",
+    "fantasy",
+    "rpg"
+  ],
+  "prompt": "Ancient dungeon stone floor with cracked flagstones and damp stains, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8uqm2-9da2.png",
+      "bytes": 1073187,
+      "mime": "image/png",
+      "sha256": "a2aa87a444636e5bc3a4cdb598112420dc346ff63d7b1d01a8d775a6a1d91a06"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 863965,
+      "mime": "image/png",
+      "sha256": "d27d5a369d07993aac285326d4392db6da233f25fd589aa8973eb86093a1238b"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 426160,
+      "mime": "image/png",
+      "sha256": "89c7835ac7ea32f9306172e442d9c2183d752d433a5f575b4f520c12f32c3a81"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 181878,
+      "mime": "image/png",
+      "sha256": "9767563861b2dae4dbcb6000a79e579af9a87027ac63e0f448da65b0f30504e5"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8UQM2-9DA2; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
