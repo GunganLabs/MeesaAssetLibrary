@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T07:17:34.872Z",
+  "generated": "2026-12-06T07:24:01.044Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3344,6 +3344,264 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000095",
+      "kind": "image",
+      "role": "texture",
+      "title": "Weathered granite cobblestone paving, rounded hand-set stones 15cm... (v1)",
+      "summary": "Seamless PBR texture generated from: \"weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/weathered-granite-cobblestone-paving-rou",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "weathered",
+        "granite",
+        "cobblestone",
+        "paving",
+        "rounded",
+        "hand",
+        "set",
+        "stones",
+        "15cm",
+        "across",
+        "wide",
+        "sandy"
+      ],
+      "prompt": "weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+      "family": "weathered-granite-cobblestone-paving-rou",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000095-weathered-granite-cobblestone-paving-rou/src/gen-000042-v1.png",
+      "mime": "image/png",
+      "bytes": 1940880,
+      "sha256": null,
+      "dir": "assets/image/texture/000095-weathered-granite-cobblestone-paving-rou",
+      "added": "2026-12-06",
+      "text": "Weathered granite cobblestone paving, rounded hand-set stones 15cm... (v1). Seamless PBR texture generated from: \"weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/weathered-granite-cobblestone-paving-rou, use:tileset, format:png, engine:any. weathered, granite, cobblestone, paving, rounded, hand, set, stones, 15cm, across, wide, sandy. weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+      "tokens": [
+        "weathered",
+        "granite",
+        "cobblestone",
+        "paving",
+        "rounded",
+        "hand",
+        "set",
+        "stone",
+        "15cm",
+        "v1",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "across",
+        "wide",
+        "sandy",
+        "mortar",
+        "joint",
+        "warm",
+        "grey",
+        "buff",
+        "and",
+        "charcoal",
+        "mix",
+        "cracked",
+        "chipped",
+        "face",
+        "moss",
+        "trace",
+        "in",
+        "the",
+        "gap",
+        "worn",
+        "smooth",
+        "by",
+        "foot",
+        "traffic",
+        "flat",
+        "top",
+        "down",
+        "orthographic",
+        "material",
+        "scan",
+        "even",
+        "diffuse",
+        "light",
+        "no",
+        "cast",
+        "shadow",
+        "photoreal",
+        "use",
+        "as",
+        "tiling",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "rou",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-TEXTURE-000096",
+      "kind": "image",
+      "role": "texture",
+      "title": "Weathered granite cobblestone paving, rounded hand-set stones 15cm... (v2)",
+      "summary": "Seamless PBR texture generated from: \"weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/weathered-granite-cobblestone-paving-rou",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "weathered",
+        "granite",
+        "cobblestone",
+        "paving",
+        "rounded",
+        "hand",
+        "set",
+        "stones",
+        "15cm",
+        "across",
+        "wide",
+        "sandy"
+      ],
+      "prompt": "weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+      "family": "weathered-granite-cobblestone-paving-rou",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000096-weathered-granite-cobblestone-paving-rou/src/gen-000042-v2.png",
+      "mime": "image/png",
+      "bytes": 1868775,
+      "sha256": null,
+      "dir": "assets/image/texture/000096-weathered-granite-cobblestone-paving-rou",
+      "added": "2026-12-06",
+      "text": "Weathered granite cobblestone paving, rounded hand-set stones 15cm... (v2). Seamless PBR texture generated from: \"weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/weathered-granite-cobblestone-paving-rou, use:tileset, format:png, engine:any. weathered, granite, cobblestone, paving, rounded, hand, set, stones, 15cm, across, wide, sandy. weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+      "tokens": [
+        "weathered",
+        "granite",
+        "cobblestone",
+        "paving",
+        "rounded",
+        "hand",
+        "set",
+        "stone",
+        "15cm",
+        "v2",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "across",
+        "wide",
+        "sandy",
+        "mortar",
+        "joint",
+        "warm",
+        "grey",
+        "buff",
+        "and",
+        "charcoal",
+        "mix",
+        "cracked",
+        "chipped",
+        "face",
+        "moss",
+        "trace",
+        "in",
+        "the",
+        "gap",
+        "worn",
+        "smooth",
+        "by",
+        "foot",
+        "traffic",
+        "flat",
+        "top",
+        "down",
+        "orthographic",
+        "material",
+        "scan",
+        "even",
+        "diffuse",
+        "light",
+        "no",
+        "cast",
+        "shadow",
+        "photoreal",
+        "use",
+        "as",
+        "tiling",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "rou",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -5737,6 +5995,10 @@
     "1024x1024": [
       "IMG-CONCEPT-000031"
     ],
+    "15cm": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "3d": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
@@ -5773,6 +6035,10 @@
     "accent": [
       "SND-VOICE-000067"
     ],
+    "across": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "adventure": [
       "SND-MUSIC-000056"
     ],
@@ -5795,7 +6061,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -5830,6 +6098,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -5893,6 +6163,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6003,6 +6275,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6078,6 +6352,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6246,6 +6522,10 @@
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
+    "buff": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "build": [
       "SND-MUSIC-000056"
     ],
@@ -6254,6 +6534,8 @@
       "MDL-PROP-000041"
     ],
     "by": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "SND-MUSIC-000056"
     ],
     "calm": [
@@ -6266,6 +6548,10 @@
     ],
     "carried": [
       "SND-MUSIC-000056"
+    ],
+    "cast": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "casting": [
       "SND-VOICE-000067",
@@ -6295,12 +6581,20 @@
     "character": [
       "IMG-CONCEPT-000047"
     ],
+    "charcoal": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "check": [
       "SND-MUSIC-000056"
     ],
     "chest": [
       "IMG-CONCEPT-000091",
       "MDL-PROP-000093"
+    ],
+    "chipped": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "cinematic": [
       "SND-SFX-000032"
@@ -6374,7 +6668,9 @@
     ],
     "cobblestone": [
       "IMG-TEXTURE-000069",
-      "IMG-TEXTURE-000081"
+      "IMG-TEXTURE-000081",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "colored": [
       "IMG-TEXTURE-000082"
@@ -6455,6 +6751,10 @@
     "crack": [
       "SND-SFX-000055"
     ],
+    "cracked": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "crafting": [
       "SND-SFX-000032"
     ],
@@ -6479,7 +6779,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "cutout": [
       "IMG-CONCEPT-000031",
@@ -6542,6 +6844,10 @@
     "dialogue": [
       "SND-VOICE-000068"
     ],
+    "diffuse": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
@@ -6558,7 +6864,9 @@
       "SND-VOICE-000072"
     ],
     "down": [
-      "IMG-TEXTURE-000069"
+      "IMG-TEXTURE-000069",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "downpour": [
       "SND-SFX-000052"
@@ -6667,6 +6975,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6698,7 +7008,9 @@
       "MDL-PROP-000033"
     ],
     "even": [
-      "IMG-TEXTURE-000069"
+      "IMG-TEXTURE-000069",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "exact": [
       "IMG-CONCEPT-000034",
@@ -6743,6 +7055,10 @@
     ],
     "exploded": [
       "VID-CAPTURE-000038"
+    ],
+    "face": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "facial": [
       "IMG-CONCEPT-000044"
@@ -6837,6 +7153,10 @@
     "five": [
       "SND-SFX-000032"
     ],
+    "flat": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "floating": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
@@ -6856,6 +7176,10 @@
     ],
     "folk": [
       "SND-MUSIC-000056"
+    ],
+    "foot": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "for": [
       "IMG-CONCEPT-000031",
@@ -6916,6 +7240,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6987,6 +7313,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7045,6 +7373,10 @@
       "IMG-CONCEPT-000092",
       "MDL-PROP-000033"
     ],
+    "gap": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "gaussian": [
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -7101,6 +7433,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7145,11 +7479,19 @@
     "grandpa": [
       "SND-VOICE-000078"
     ],
+    "granite": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "grass": [
       "IMG-TEXTURE-000085"
     ],
     "green": [
       "IMG-CONCEPT-000035"
+    ],
+    "grey": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "grip": [
       "IMG-CONCEPT-000031",
@@ -7159,6 +7501,8 @@
       "IMG-CONCEPT-000031"
     ],
     "hand": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "SND-MUSIC-000056"
     ],
     "harp": [
@@ -7192,7 +7536,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "hello": [
       "SND-VOICE-000068"
@@ -7276,7 +7622,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -7305,6 +7653,8 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7422,6 +7772,10 @@
     "its": [
       "IMG-CONCEPT-000045"
     ],
+    "joint": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "key": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
@@ -7489,6 +7843,8 @@
       "SND-MUSIC-000056"
     ],
     "light": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "SND-SFX-000051"
     ],
     "lighting": [
@@ -7559,7 +7915,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
@@ -7588,7 +7946,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "medieva": [
       "SND-MUSIC-000056"
@@ -7657,6 +8017,8 @@
       "SND-SFX-000053"
     ],
     "mix": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -7673,6 +8035,14 @@
     ],
     "moment": [
       "SND-SFX-000032"
+    ],
+    "mortar": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
+    "moss": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "mossy": [
       "IMG-TEXTURE-000069"
@@ -7721,7 +8091,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "narrator": [
       "SND-VOICE-000067",
@@ -7753,6 +8125,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7773,6 +8147,8 @@
     ],
     "no": [
       "IMG-TEXTURE-000069",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -7789,7 +8165,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -7808,6 +8186,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7856,7 +8236,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "old": [
       "SND-VOICE-000078"
@@ -7887,6 +8269,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -7935,6 +8319,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7961,7 +8347,9 @@
       "MDL-PROP-000033"
     ],
     "orthographic": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "outdoor": [
       "SND-SFX-000052"
@@ -8033,6 +8421,10 @@
       "SND-SFX-000051",
       "SND-SFX-000053"
     ],
+    "paving": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "pbr": [
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
@@ -8042,7 +8434,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -8058,6 +8452,10 @@
     "perspective": [
       "SND-SFX-000032",
       "SND-SFX-000051"
+    ],
+    "photoreal": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "picture": [
       "IMG-CONCEPT-000047",
@@ -8143,7 +8541,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "point": [
       "SND-MUSIC-000056"
@@ -8353,7 +8753,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "request": [
       "IMG-CONCEPT-000034",
@@ -8394,6 +8796,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -8509,6 +8913,14 @@
     "roof": [
       "SND-SFX-000053"
     ],
+    "rou": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
+    "rounded": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "row": [
       "IMG-CONCEPT-000045"
     ],
@@ -8526,6 +8938,14 @@
       "SND-VOICE-000071",
       "SND-VOICE-000072",
       "SND-VOICE-000078"
+    ],
+    "sandy": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
+    "scan": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "scratch": [
       "SND-VOICE-000068"
@@ -8545,7 +8965,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "second": [
       "SND-MUSIC-000056",
@@ -8568,6 +8990,8 @@
     "set": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000037",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "VID-CAPTURE-000038",
@@ -8582,7 +9006,9 @@
       "SND-SFX-000055"
     ],
     "shadow": [
-      "IMG-TEXTURE-000069"
+      "IMG-TEXTURE-000069",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "sharp": [
       "IMG-CONCEPT-000031",
@@ -8666,6 +9092,10 @@
     "smoke": [
       "IMG-CONCEPT-000047",
       "MDL-PROP-000048"
+    ],
+    "smooth": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "snd": [
       "SND-VOICE-000068"
@@ -8785,7 +9215,9 @@
       "SND-SFX-000032"
     ],
     "stone": [
-      "IMG-TEXTURE-000081"
+      "IMG-TEXTURE-000081",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "storm": [
       "SND-SFX-000055"
@@ -8869,6 +9301,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8926,7 +9360,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -8953,7 +9389,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -8986,6 +9424,8 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9060,7 +9500,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "tiling": [
       "IMG-TEXTURE-000069",
@@ -9071,7 +9513,9 @@
       "IMG-TEXTURE-000085",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -9089,7 +9533,9 @@
     ],
     "top": [
       "IMG-CONCEPT-000050",
-      "IMG-TEXTURE-000069"
+      "IMG-TEXTURE-000069",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "topology": [
       "MDL-PROP-000033",
@@ -9104,8 +9550,16 @@
       "MDL-PROP-000093",
       "MDL-PROP-000094"
     ],
+    "trace": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "track": [
       "SND-MUSIC-000056"
+    ],
+    "traffic": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "trailer": [
       "IMG-CONCEPT-000031",
@@ -9235,6 +9689,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9282,9 +9738,11 @@
       "MDL-PROP-000094"
     ],
     "v1": [
+      "IMG-TEXTURE-000095",
       "SND-VOICE-000071"
     ],
     "v2": [
+      "IMG-TEXTURE-000096",
       "SND-VOICE-000072"
     ],
     "variant": [
@@ -9340,6 +9798,8 @@
     ],
     "warm": [
       "IMG-CONCEPT-000031",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "SND-VOICE-000067",
       "SND-VOICE-000068"
@@ -9357,6 +9817,8 @@
     ],
     "weathered": [
       "IMG-CONCEPT-000091",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000093"
     ],
     "well": [
@@ -9402,6 +9864,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -9421,6 +9885,10 @@
     ],
     "where": [
       "MDL-PROP-000033"
+    ],
+    "wide": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ],
     "window": [
       "SND-SFX-000051"
@@ -9446,6 +9914,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9489,6 +9959,10 @@
     "workflow": [
       "SND-VOICE-000068"
     ],
+    "worn": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
+    ],
     "yellow": [
       "IMG-CONCEPT-000040"
     ],
@@ -9503,6 +9977,8 @@
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9561,6 +10037,10 @@
     "prompt-d9152cab": [
       "MDL-PROP-000079",
       "MDL-PROP-000080"
+    ],
+    "weathered-granite-cobblestone-paving-rou": [
+      "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000096"
     ]
   },
   "concepts": [
@@ -14290,8 +14770,8 @@
     }
   ],
   "stats": {
-    "assets": 64,
-    "families": 8,
+    "assets": 66,
+    "families": 9,
     "concepts": 484
   }
 }

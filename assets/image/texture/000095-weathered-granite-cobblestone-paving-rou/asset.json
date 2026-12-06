@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000095",
+  "kind": "image",
+  "role": "texture",
+  "title": "Weathered granite cobblestone paving, rounded hand-set stones 15cm... (v1)",
+  "summary": "Seamless PBR texture generated from: \"weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/weathered-granite-cobblestone-paving-rou",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "weathered",
+    "granite",
+    "cobblestone",
+    "paving",
+    "rounded",
+    "hand",
+    "set",
+    "stones",
+    "15cm",
+    "across",
+    "wide",
+    "sandy"
+  ],
+  "prompt": "weathered granite cobblestone paving, rounded hand-set stones 15cm across, wide sandy mortar joints, warm grey buff and charcoal mix, cracked and chipped faces, moss traces in the gaps, worn smooth by foot traffic, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+  "family": "weathered-granite-cobblestone-paving-rou",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000042-v1.png",
+      "bytes": 1940880,
+      "mime": "image/png",
+      "sha256": "401ead951cec8de3e12558b47c2bfca3bc5085dda28f6cc1949f45a2b8301b4e"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 1476250,
+      "mime": "image/png",
+      "sha256": "bfb1f4f9ff7504693680f8cec652784b7c8ebc00148dc2970f8284d6a74338eb"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 690159,
+      "mime": "image/png",
+      "sha256": "77a6c0f1fa6def0fafe7b10cb1898aa557c4a88504604c2edee0124a8a730d20"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 316766,
+      "mime": "image/png",
+      "sha256": "4494c3e73f4bc4b854833fe48766b7170e38057e38ec5aadd547964a055917c9"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "1024x1024",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000042; variation 1/2; mode texture; workflow texture-pbr; sources none."
+}
