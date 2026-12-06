@@ -322,6 +322,26 @@ audio{width:100%}
   position:absolute;inset:0;display:grid;place-items:center;margin:0;
   color:var(--muted);font-size:.85rem;pointer-events:none;
 }
+.pbr-strip{margin-top:1.1rem;padding-top:.85rem;border-top:1px solid var(--line)}
+.pbr-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.55rem}
+.pbr-head h3{margin:0;font-size:.9rem}
+.pbr-head span{font-size:.78rem;color:var(--muted)}
+.pbr-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem}
+.pbr-card{
+  display:flex;flex-direction:column;gap:.35rem;padding:.35rem;text-decoration:none;
+  border:1px solid var(--line);border-radius:9px;background:var(--panel2);
+}
+.pbr-card:hover{border-color:var(--accent)}
+.pbr-card img{
+  width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;
+  background:#05080d;display:block;
+}
+.pbr-card-label{
+  display:flex;justify-content:space-between;gap:.35rem;
+  font-size:.75rem;color:var(--muted);
+}
+.pbr-card-label span:first-child{color:var(--text)}
+@media (max-width:760px){.pbr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tile-view-toggle button:disabled{opacity:.45;cursor:not-allowed}
 .splat-badge{
   position:absolute;z-index:3;top:.4rem;left:.4rem;background:rgba(6,10,16,.84);
@@ -3825,6 +3845,10 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
       '</div>',
       '<div class="depth-stage" id="depth-stage" tabindex="0" aria-label="3D depth preview. Drag to orbit, scroll to zoom."></div>',
       '<p class="tile-note">Uses the bundle normal, height and curvature maps. Drag to orbit, scroll to zoom.</p>',
+      '</div>',
+      '<div class="pbr-strip" id="tile-pbr-strip" hidden>',
+      '<div class="pbr-head"><h3>PBR maps</h3><span>Click a map to download it.</span></div>',
+      '<div class="pbr-grid" id="tile-pbr-grid"></div>',
       '</div>'
     ].join('');
 
@@ -3865,12 +3889,16 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
     var depthReset = wrap.querySelector('#depth-reset');
     var depthViewer = null;
 
-    function pbrUrl(role) {
+    function pbrFile(role) {
       var relative = asset.technical && asset.technical.pbr ? asset.technical.pbr[role] : '';
-      if (!relative) return '';
-      var file = (asset.files || []).find(function (item) {
+      if (!relative) return null;
+      return (asset.files || []).find(function (item) {
         return item.path === relative || item.path.endsWith('/' + relative);
-      });
+      }) || null;
+    }
+
+    function pbrUrl(role) {
+      var file = pbrFile(role);
       return file && file.url ? file.url : '';
     }
 
@@ -3880,6 +3908,39 @@ const ASSETS = [{"scope":"curated","id":"IMG-CONCEPT-000031","kind":"image","rol
     if (!heightUrl) {
       depthButton.disabled = true;
       depthButton.title = 'This bundle has no height map, so 3D depth is unavailable.';
+    }
+
+    var pbrStrip = wrap.querySelector('#tile-pbr-strip');
+    var pbrGrid = wrap.querySelector('#tile-pbr-grid');
+    var mapFiles = [];
+    var albedoFile = (asset.files || []).find(function (item) {
+      return item.url === asset.file || (asset.file && String(asset.file).endsWith('/' + item.path));
+    });
+    if (albedoFile) mapFiles.push({ label: 'Albedo', file: albedoFile });
+    [['normal', 'Normal'], ['curvature', 'Curvature'], ['height', 'Height']].forEach(function (pair) {
+      var file = pbrFile(pair[0]);
+      if (file) mapFiles.push({ label: pair[1], file: file });
+    });
+    if (mapFiles.length > 1) {
+      pbrStrip.hidden = false;
+      mapFiles.forEach(function (entry) {
+        var card = document.createElement('a');
+        card.className = 'pbr-card';
+        card.href = entry.file.url;
+        card.setAttribute('download', fileNameFromUrl(entry.file.url));
+        card.title = 'Download the ' + entry.label.toLowerCase() + ' map';
+        var img = document.createElement('img');
+        img.src = entry.file.url;
+        img.alt = entry.label + ' map';
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        var caption = el('span', 'pbr-card-label');
+        caption.appendChild(el('span', null, entry.label));
+        caption.appendChild(el('span', null, formatBytes(entry.file.bytes)));
+        card.appendChild(img);
+        card.appendChild(caption);
+        pbrGrid.appendChild(card);
+      });
     }
 
     var view = {
