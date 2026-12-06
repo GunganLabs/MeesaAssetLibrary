@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000090",
+  "kind": "image",
+  "role": "concept",
+  "title": "A small iron dungeon key with a simple bit,...",
+  "summary": "Generated from the prompt: \"a small iron dungeon key with a simple bit, black background, game prop\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-small-iron-dungeon-key-with-a-simple",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "small",
+    "iron",
+    "dungeon",
+    "key",
+    "simple",
+    "bit",
+    "black",
+    "background",
+    "game",
+    "prop"
+  ],
+  "prompt": "a small iron dungeon key with a simple bit, black background, game prop",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/anon-mxbhdjzn-21c3.png",
+      "bytes": 658501,
+      "mime": "image/png",
+      "sha256": "e51e2ce3ee95d22b5689ef728488ec4a68d0dad8b22117ce192c34749a8fb4af"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ANON-MXBHDJZN-21C3; variation 1/1; mode image; workflow sdxl; sources none."
+}
