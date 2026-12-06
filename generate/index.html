@@ -378,6 +378,29 @@ button:disabled{opacity:.5;cursor:not-allowed}
       slot.appendChild(select);
       dom.sourceSlots.appendChild(slot);
     }
+    dedupeSourceSlots();
+  }
+
+  function sourceSelects() {
+    return Array.prototype.slice.call(dom.sourceSlots.querySelectorAll('select'));
+  }
+
+  function dedupeSourceSlots() {
+    var selects = sourceSelects();
+    if (selects.length < 2) return;
+    var used = new Set();
+    selects.forEach(function (select) {
+      if (!select.value || used.has(select.value)) {
+        for (var i = 0; i < select.options.length; i += 1) {
+          var candidate = select.options[i].value;
+          if (candidate && !used.has(candidate)) {
+            select.value = candidate;
+            break;
+          }
+        }
+      }
+      if (select.value) used.add(select.value);
+    });
   }
 
   async function loadCatalog() {
@@ -395,15 +418,16 @@ button:disabled{opacity:.5;cursor:not-allowed}
   }
 
   function applySourcePrefill(sourceId) {
-    if (!sourceId) return;
     var select = dom.sourceSlots.querySelector('select');
-    if (!select) return;
-    for (var i = 0; i < select.options.length; i += 1) {
-      if (select.options[i].value === sourceId) {
-        select.value = sourceId;
-        return;
+    if (select && sourceId) {
+      for (var i = 0; i < select.options.length; i += 1) {
+        if (select.options[i].value === sourceId) {
+          select.value = sourceId;
+          break;
+        }
       }
     }
+    dedupeSourceSlots();
   }
 
   function nextId(text) {

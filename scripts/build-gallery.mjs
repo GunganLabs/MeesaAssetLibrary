@@ -1203,6 +1203,7 @@ audio{width:100%}
         <button type="button" class="button" id="v-cart">Add to cart</button>
         <button type="button" class="button subtle" id="v-splat" hidden>Queue 3D splat</button>
         <button type="button" class="button subtle" id="v-img2img" hidden>Use Image 2 Image</button>
+        <button type="button" class="button subtle" id="v-video" hidden>Generate Video</button>
       </div>
       <p class="muted" id="v-splat-hint" style="font-size:.78rem;margin:.45rem 0 0" hidden>Records a 3D splat request; the local worker generates it automatically when the console is online.</p>
       <h3 id="v-similar-heading" hidden>More like this</h3>
@@ -1385,6 +1386,7 @@ const ASSETS = ${data};
   var vSplat = document.getElementById('v-splat');
   var vSplatHint = document.getElementById('v-splat-hint');
   var vImg2Img = document.getElementById('v-img2img');
+  var vVideo = document.getElementById('v-video');
   var vSimilarHeading = document.getElementById('v-similar-heading');
   var vSimilar = document.getElementById('v-similar');
   var cartPanel = document.getElementById('cart-panel');
@@ -2424,6 +2426,10 @@ const ASSETS = ${data};
     vImg2Img.title = 'Open the generator with this image as the image-edit reference';
     vImg2Img.onclick = canSplat ? function () { imageToImage(asset); } : null;
 
+    vVideo.hidden = !canSplat;
+    vVideo.title = 'Open the generator in video mode with this image as the first reference';
+    vVideo.onclick = canSplat ? function () { generateVideo(asset); } : null;
+
     vPos.textContent = (viewerIndex + 1) + ' / ' + viewerList.length;
     vPrev.disabled = viewerList.length < 2;
     vNext.disabled = viewerList.length < 2;
@@ -2455,6 +2461,10 @@ const ASSETS = ${data};
 
   function imageToImage(asset) {
     window.location.href = '../generate/?mode=image-edit&source=' + encodeURIComponent(asset.id);
+  }
+
+  function generateVideo(asset) {
+    window.location.href = '../generate/?mode=video&source=' + encodeURIComponent(asset.id);
   }
 
   function fillVariants(asset) {    clear(vVariantStrip);
