@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000108",
+  "kind": "image",
+  "role": "texture",
+  "title": "Seamless tileable cracked granite rock face, natural grey stone...",
+  "summary": "Seamless PBR texture generated from: \"Seamless tileable cracked granite rock face, natural grey stone with deep dark fissures and sharp fracture lines, top-down orthographic view, even diffuse lighting, no shadows, game-ready PBR texture\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/seamless-tileable-cracked-granite-rock-f",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "seamless",
+    "tileable",
+    "cracked",
+    "granite",
+    "rock",
+    "face",
+    "natural",
+    "grey",
+    "stone",
+    "deep",
+    "dark",
+    "fissures"
+  ],
+  "prompt": "Seamless tileable cracked granite rock face, natural grey stone with deep dark fissures and sharp fracture lines, top-down orthographic view, even diffuse lighting, no shadows, game-ready PBR texture",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc60mbp-f185.png",
+      "bytes": 1004303,
+      "mime": "image/png",
+      "sha256": "7699f7789b15e79c31728e5ad6cbdab98b2dad1096023ecd3a4221108ec81dcd"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 823957,
+      "mime": "image/png",
+      "sha256": "efad9132bb9475c73f02b939c7224748bc796bcf4970d6e32c4504401d820108"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 414420,
+      "mime": "image/png",
+      "sha256": "1448ff4c4c65a745066f16a7e8148fc670be0f25dfbc5e44ee8a4e95a1f24caf"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 199203,
+      "mime": "image/png",
+      "sha256": "074a4e760339e06894a665ae5d60871160cbdfd36114270f25ba5fea74f84d8d"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC60MBP-F185; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
