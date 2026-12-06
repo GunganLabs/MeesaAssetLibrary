@@ -43,12 +43,13 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.92em}
 .brand h1{margin:0;font-size:1.25rem;letter-spacing:.01em}
 .brand p{margin:.15rem 0 0;color:var(--muted);font-size:.85rem}
 .search{flex:1 1 300px;min-width:200px}
-.search label,.controls label,.field-label{
+.search > label,.controls label,.field-label{
   display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;
   color:var(--muted);margin-bottom:.3rem;
 }
-.search input{
-  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:8px;
+.search-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.search-row input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .75rem;border:1px solid var(--line);border-radius:8px;
   background:var(--panel);
 }
 .controls{display:flex;align-items:end;gap:.6rem;flex-wrap:wrap}
@@ -372,10 +373,9 @@ audio{width:100%}
 }
 #splat-total{color:var(--text);font-weight:650}
 .splat-hint{margin:0;font-size:.76rem;color:var(--muted)}
-.search-meta{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-top:.4rem}
-.toggle{display:inline-flex;align-items:center;gap:.35rem;font-size:.78rem;color:var(--muted);cursor:pointer}
+.toggle{display:inline-flex;align-items:center;gap:.35rem;font-size:.78rem;color:var(--muted);cursor:pointer;white-space:nowrap}
 .toggle input{accent-color:var(--accent);margin:0}
-.index-note{font-size:.76rem;color:var(--muted)}
+.index-note{display:block;margin-top:.25rem;font-size:.76rem;color:var(--muted)}
 .index-note.ready{color:var(--ok)}
 .search-hint{margin:.3rem 0 0;font-size:.72rem;color:var(--muted);max-width:52ch}
 .results-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
@@ -549,15 +549,15 @@ audio{width:100%}
   </div>
   <div class="search">
     <label for="search">Search</label>
-    <input id="search" type="search" placeholder="id, title, summary, tags, keywords, role" autocomplete="off">
-    <div class="search-meta">
+    <div class="search-row">
+      <input id="search" type="search" placeholder="id, title, summary, tags, keywords, role" autocomplete="off">
       <label class="toggle" for="semantic-toggle">
         <input id="semantic-toggle" type="checkbox" checked>
         <span>Semantic</span>
       </label>
-      <span class="index-note" id="index-note" hidden></span>
     </div>
     <p class="search-hint">Semantic ranks results by meaning once the catalog index loads. Keyword search always runs.</p>
+    <span class="index-note" id="index-note" hidden></span>
   </div>
   <div class="controls">
     <a class="button subtle add-asset" href="../generate/">Generate</a>
