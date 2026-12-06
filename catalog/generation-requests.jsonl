@@ -41,3 +41,4 @@
 {"id":"GEN-000038","mode":"texture","prompt":"medieval brick wall","sources":[],"settings":{"variations":1},"note":"","requested_at":"2026-12-06T06:25:22.423Z","requested_by":"MeesaJarJar","source":"create-page"}
 {"id":"GEN-000039","mode":"texture","prompt":"medieval brick wall","sources":[],"settings":{"variations":1},"note":"","requested_at":"2026-12-06T06:25:25.030Z","requested_by":"MeesaJarJar","source":"create-page"}
 {"id":"GEN-000040","mode":"texture","prompt":"medieval brick wall","sources":[],"settings":{"variations":1},"note":"","requested_at":"2026-12-06T06:25:27.650Z","requested_by":"MeesaJarJar","source":"create-page"}
+{"id":"GEN-000041","mode":"image-edit","prompt":"Show only the chair, nothing else.","sources":["IMG-CONCEPT-000077"],"settings":{"variations":1},"note":"","requested_at":"2026-12-06T06:35:32.178Z","requested_by":"MeesaJarJar","source":"create-page"}
