@@ -2352,6 +2352,63 @@ async function runRemoteChecks(fixture, staticServer, localResults) {
       }
     });
 
+    await check("remote-only server works without a local catalog", async () => {
+      const emptyRoot = path.join(fixture.workRoot, "remote-only-empty");
+      fs.mkdirSync(emptyRoot, { recursive: true });
+      const remoteOnly = new Session(
+        {
+          ...process.env,
+          MEESA_LIBRARY_ROOT: emptyRoot,
+          MEESA_LIBRARY_URL: staticServer.url,
+          MEESA_GITHUB_TOKEN: "",
+          MEESA_DISABLE_GH_AUTH: "1",
+        },
+        "remote-empty",
+      );
+
+      try {
+        const search = await remoteOnly.callTool("search_assets", {
+          query: "sword",
+        });
+        assert(
+          search.res.result.isError !== true,
+          `remote-only search failed: ${search.text}`,
+        );
+        assert(
+          search.json.some((row) => row.id === fixture.assets.sword.id),
+          "remote-only search did not find the fixture sword",
+        );
+
+        const file = await remoteOnly.callTool("get_asset_file", {
+          id: fixture.assets.sword.id,
+        });
+        assert(
+          file.res.result.isError !== true,
+          `remote-only file lookup failed: ${file.text}`,
+        );
+        assert(
+          file.json.encoding === "url" && file.json.url.startsWith(staticServer.url),
+          "remote-only file lookup did not return the published URL",
+        );
+
+        const requests = await remoteOnly.callTool("list_requests", {});
+        assert(
+          requests.res.result.isError !== true,
+          `remote-only request listing failed: ${requests.text}`,
+        );
+        assert(
+          requests.json.count === 2,
+          `remote-only request listing returned ${requests.json.count}`,
+        );
+        assert(
+          requests.json.requests.every((row) => row.status === "fulfilled"),
+          "remote-only request listing did not merge statuses",
+        );
+      } finally {
+        await remoteOnly.forceClose();
+      }
+    });
+
     await check("remote clean shutdown on stdin EOF", async () => {
       if (session.spawnError) throw session.spawnError;
 

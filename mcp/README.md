@@ -270,6 +270,63 @@ CLI works without extra configuration. They use the GitHub Contents API, so the
 commit is attributed to the token owner. Configure the token in the MCP client's
 `env` block or `mcp/.env.local`, not in a command-line argument.
 
+### Online users without a checkout
+
+The server does not need the repository. Copy `mcp/server.mjs` anywhere with
+Node.js 18 or newer, leave `MEESA_LIBRARY_ROOT` unset, and keep the default
+`MEESA_LIBRARY_URL`. It then reads the published GitHub Pages catalog for
+`search_assets`, `get_asset`, `get_asset_file`, `list_requests` and
+`checkout_pack`. A local checkout is only an optional fast path.
+
+Submissions still need a GitHub token for the contributor account. The token
+owner must be a collaborator with Contents write; the owner's local worker
+generates and publishes the request. GitHub Pages itself is static, so the MCP
+process has to run in the agent's environment or on a separate hosted MCP
+endpoint. Pages cannot execute MCP or accept POST requests.
+
+Remote-only OpenCode config:
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "meesa-asset-library": {
+        "type": "local",
+        "command": ["node", "C:/path/to/server.mjs"],
+        "environment": {
+          "MEESA_LIBRARY_URL": "https://meesajarjar.github.io/MeesaAssetLibrary/",
+          "MEESA_GITHUB_TOKEN": "github_pat_..."
+        }
+      }
+    }
+  }
+}
+```
+
+Omit `MEESA_GITHUB_TOKEN` and use `gh auth login` if the client machine has an
+authenticated GitHub CLI.
+
+## Agent prompt
+
+A new agent can be told:
+
+```text
+Use the Meesa Asset Library MCP server named `meesa-asset-library`.
+It reads the published catalog at
+https://meesajarjar.github.io/MeesaAssetLibrary/, so no local checkout is
+required.
+
+Search with `search_assets`, confirm with `get_asset`, and retrieve files with
+`get_asset_file` (path for a local file, url for the published file, base64 only
+for small files). Use `list_requests` to check queue status.
+
+Submit with `submit_generation_request` or `submit_3d_splat_request`. The local
+worker auto-generates and publishes accepted jobs. Do not call ComfyUI
+directly. If a submit tool reports no GitHub token, stop and ask the user to
+configure one.
+```
+
 ## Run
 
 ```powershell
@@ -317,13 +374,14 @@ concepts (sword, stone, ambience, dog, music), then runs:
    checkout and payload-only totals, restricted-licence refusal and
    acknowledgement, `../` rejection, previews, corrupted local payload
    verification, index reload, malformed JSON and clean EOF.
-2. 9 HTTP checks against a temporary static server: identical search results,
+2. 10 HTTP checks against a temporary static server: identical search results,
    cache verification by request count, local fallback on a remote failure, the
    clear error when neither source exists, remote pack checkout with SHA-256
    verification, corrupted remote payload verification, `get_asset`, remote-only
-   `get_asset` metadata fetching with caching and a 404 fallback, and clean EOF.
+   `get_asset` metadata fetching with caching and a 404 fallback, a remote-only
+   server with no local catalog, and clean EOF.
 
-The run prints `Summary: 38 passed, 0 failed, 0 skipped, 393 assertions`.
+The run prints `Summary: 39 passed, 0 failed, 0 skipped, 409 assertions`.
 
 Other modes:
 

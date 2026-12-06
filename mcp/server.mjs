@@ -3649,6 +3649,7 @@ async function getAssetFile(args) {
   }
 
   payload.encoding = "url";
+  payload.bytes = fileArg === "primary" && asset.bytes ? asset.bytes : null;
   payload.sha256 = fileArg === "primary" && asset.sha256 ? asset.sha256 : null;
   if (requestedEncoding === "base64") {
     const result = await fetchResource(url);
