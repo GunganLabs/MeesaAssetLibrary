@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000094",
+  "kind": "model",
+  "role": "prop",
+  "title": "A small iron dungeon key with a simple bit,......",
+  "summary": "Generated from IMG-CONCEPT-000090 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/a-small-iron-dungeon-key-with-a-simple",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "small",
+    "iron",
+    "dungeon",
+    "key",
+    "simple",
+    "bit",
+    "splat"
+  ],
+  "prompt": "A small iron dungeon key with a simple bit,... - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000090-mxbid8e8.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "6ea522373ff6e794605973967e3abdeafd477a9682fdeecbd3772ae4b4509a64"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000090",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000090-MXBID8E8; variation 1/1; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000090."
+}
