@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000168",
+  "kind": "model",
+  "role": "prop",
+  "title": "Full body traditional medieval plate armour suit, front view,......",
+  "summary": "Generated from IMG-CONCEPT-000143 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/full-body-traditional-medieval-plate-arm",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "body",
+    "traditional",
+    "medieval",
+    "plate",
+    "armour",
+    "suit",
+    "front",
+    "view",
+    "splat"
+  ],
+  "prompt": "Full body traditional medieval plate armour suit, front view,... (v2) - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000143-mxcg79qq.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "a549f4246f401578d0d004cc51159eded211a92c36dc5c1b7b2252022be71036"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000143",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000143-MXCG79QQ; variation 1/1; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000143."
+}
