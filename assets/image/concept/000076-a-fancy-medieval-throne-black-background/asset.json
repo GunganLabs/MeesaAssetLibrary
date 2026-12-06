@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000076",
+  "kind": "image",
+  "role": "concept",
+  "title": "A fancy medieval throne, black background, ultra realistic",
+  "summary": "Generated from the prompt: \"a fancy medieval throne, black background, ultra realistic\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-fancy-medieval-throne-black-background",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "fancy",
+    "medieval",
+    "throne",
+    "black",
+    "background",
+    "ultra",
+    "realistic"
+  ],
+  "prompt": "a fancy medieval throne, black background, ultra realistic",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000030.png",
+      "bytes": 1758194,
+      "mime": "image/png",
+      "sha256": "66009dd9f5bb7ac059a240ce61a4b8528f1cdd1d978ecfe1df9a0bf0c4c30278"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000030; variation 1/1; mode image; workflow sdxl; sources none."
+}
