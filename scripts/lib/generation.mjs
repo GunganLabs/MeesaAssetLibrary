@@ -800,13 +800,18 @@ export async function generateJob(rawJob, opts = {}) {
             ? `Speech generated from ${job.sources[0]} reading: "${job.prompt.slice(0, 500)}". ${config.summary}`
             : `Generated from the prompt: "${job.prompt.slice(0, 500)}". ${config.summary}`;
     const tags = unique([
-      ...(job.sources.length ? sourceTags(repo, job.sources) : [`subject:request/${promptSlug}`]),
-      ...(job.mode === "voice-design" || job.mode === "tts" ? [`subject:voice/${promptSlug}`] : []),
+      ...(job.sources.length
+        ? sourceTags(repo, job.sources)
+        : [`subject:${job.mode === "voice-design" ? "voice" : "request"}/${promptSlug}`]),
+      ...(job.mode === "tts" ? [`subject:voice/${promptSlug}`] : []),
       `use:${config.use}`,
       `format:${config.format}`,
       "engine:any",
     ]);
     const keywords = keywordsFromPrompt(job.prompt);
+    const voiceNote = job.mode === "voice-design"
+      ? ` Sample line: "${job.settings.text || config.defaultVoiceText}".`
+      : "";
     stage = "ingest";
     const asset = await ingestGenerated(repo, config.kind, config.role, {
       file,
@@ -818,7 +823,7 @@ export async function generateJob(rawJob, opts = {}) {
       prompt: job.prompt,
       sourceTool: config.tool,
       technical,
-      notes: `Generation job ${job.id}; mode ${job.mode}; workflow ${config.template || "sdxl"}; sources ${job.sources.join(", ") || "none"}.`,
+      notes: `Generation job ${job.id}; mode ${job.mode}; workflow ${config.template || "sdxl"}; sources ${job.sources.join(", ") || "none"}.${voiceNote}`,
     }, (event) => emit(event.stage, event.message));
     assets.push(asset);
     if (job.mode === "texture" && textureOutputs) {
