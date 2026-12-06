@@ -172,7 +172,9 @@ Prompt jobs are a separate append-only log from demand requests.
   generation; its prompt is optional. `tts` uses one curated `audio/voice`
   sample as the reference; `voice-design` creates a reusable voice sample.
   `texture` produces a seamless PBR set: albedo primary plus normal, curvature
-  and height maps in the bundle.
+  and height maps in the bundle. Generation requests accept
+  `settings.variations` from 1 to 10; a single job then produces that many
+  assets with different seeds and a shared family.
 - The ComfyUI API templates live in `scripts/workflows/`. They are generated
   from the named UI workflows; see `scripts/workflows/README.md` before
   changing one.

@@ -250,6 +250,10 @@ export function normalizeGenerationJob(raw) {
   const settings = raw.settings && typeof raw.settings === "object" && !Array.isArray(raw.settings)
     ? raw.settings
     : {};
+  const variations = Math.max(
+    1,
+    Math.min(10, Number.isFinite(Number(settings.variations)) ? Math.round(Number(settings.variations)) : 1),
+  );
   const seconds = clampSeconds(mode, settings.seconds, config.defaultSeconds);
   return {
     ...raw,
@@ -257,7 +261,7 @@ export function normalizeGenerationJob(raw) {
     mode,
     prompt,
     sources,
-    settings: { ...settings, ...(seconds ? { seconds } : {}) },
+    settings: { ...settings, ...(seconds ? { seconds } : {}), variations },
   };
 }
 
@@ -479,6 +483,7 @@ async function ingestGenerated(repo, kind, role, fields, onProgress) {
     "--source-tool", fields.sourceTool,
     "--notes", fields.notes,
   ];
+  if (fields.family) args.push("--family", fields.family);
   if (fields.technical) args.push("--technical", JSON.stringify(fields.technical));
   const result = await run(process.execPath, args, {
     cwd: repo,
@@ -531,7 +536,7 @@ function patchTemplate(api, job, config, sourceNames, seed, prefix) {
     setInput(api, "107", "num_gaussians", 65536);
     api["save-ply"] = {
       class_type: "SaveGLB",
-      inputs: { filename_prefix: `3d/${job.id.toLowerCase()}`, mesh: ["92", 0] },
+      inputs: { filename_prefix: `3d/${prefix.split("/").pop()}`, mesh: ["92", 0] },
     };
     return;
   }
@@ -683,7 +688,6 @@ export async function generateJob(rawJob, opts = {}) {
   };
   const slug = slugify(job.id.toLowerCase());
   const promptSlug = slugify(job.prompt.split(/\s+/).slice(0, 8).join(" "));
-  const prefix = `library/generated/${slug}`;
 
   writeGenerationStatus(repo, job.id, {
     status: "generating",
@@ -699,97 +703,18 @@ export async function generateJob(rawJob, opts = {}) {
   await fsp.mkdir(workDir, { recursive: true });
 
   let stage = "start";
+  const assets = [];
   try {
     stage = "source";
     const sourceNames = await uploadSources(job, config, { repo, comfyUrl, comfyRoot });
     if (sourceNames.length) emit("source", `staged ${sourceNames.length} source image(s) in ComfyUI`);
 
-    stage = "workflow";
-    let graph;
-    let promptId;
-    if (job.mode === "image") {
-      graph = buildImageGraph({
-        prompt: job.prompt,
-        width: Number(job.settings.width) || 1024,
-        height: Number(job.settings.height) || 1024,
-        steps: 30,
-        cfg: 7,
-        seed,
-        prefix: `${prefix}-image`,
-      });
-      emit("image", "queued SDXL text-to-image");
-    } else {
-      graph = pruneTemplate(loadTemplate(config.template), job.mode);
-      patchTemplate(graph, job, config, sourceNames, seed, prefix);
-      emit(config.template, `queued ${config.template} workflow`);
-    }
-    promptId = await enqueueComfy(comfyUrl, graph, `generation-${job.mode}`);
-    const before = job.mode === "3d" ? await listPlyFiles(comfyRoot) : [];
-    const startedAt = Date.now();
-    if (job.mode === "3d") emit("3d", "waiting for the TripoSplat PLY");
-
-    stage = "render";
-    let sourceFile;
-    let textureOutputs = null;
-    if (job.mode === "3d") {
-      await waitForComfy(comfyUrl, promptId, config.label, { timeoutMs: 1800000 });
-      emit("3d", "workflow finished; collecting the generated PLY");
-      sourceFile = await waitForNewPly(comfyRoot, before, startedAt, { timeoutMs: 180000 });
-    } else {
-      const outputs = await waitForComfy(comfyUrl, promptId, config.label, {
-        timeoutMs: job.mode === "video" ? 1800000 : 900000,
-      });
-      if (job.mode === "texture") {
-        textureOutputs = {
-          albedo: collectNodeOutput(comfyRoot, outputs, config.outputNodes.albedo).file,
-          normal: collectNodeOutput(comfyRoot, outputs, config.outputNodes.normal).file,
-          curvature: collectNodeOutput(comfyRoot, outputs, config.outputNodes.curvature).file,
-          height: collectNodeOutput(comfyRoot, outputs, config.outputNodes.height).file,
-        };
-        sourceFile = textureOutputs.albedo;
-      } else {
-        sourceFile = collectNodeOutput(comfyRoot, outputs, config.outputNode).file;
-      }
-    }
-
-    stage = "copy";
-    const extension = path.extname(sourceFile) || `.${config.format}`;
-    const file = path.join(workDir, `${slug}${extension}`);
-    await fsp.copyFile(sourceFile, file);
-    emit("copy", `copied output to ${path.basename(file)}`);
-
-    stage = "preview";
-    let preview;
-    if (job.mode === "3d") {
-      preview = sourcePreview(repo, job.sources);
-      if (!preview) throw new Error("no source preview is available for the splat");
-    } else if (config.kind === "image") {
-      preview = path.join(workDir, `${slug}-preview.webp`);
-      await makeImagePreview(file, preview);
-    } else if (config.kind === "video") {
-      preview = path.join(workDir, `${slug}-preview.webp`);
-      await makeVideoPreview(file, preview);
-    } else {
-      preview = path.join(workDir, `${slug}-wave.png`);
-      await makeAudioPreview(file, preview);
-    }
-
-    stage = "metadata";
-    let technical = null;
+    const variations = Math.max(
+      1,
+      Math.min(10, Number.isFinite(Number(job.settings.variations)) ? Math.round(Number(job.settings.variations)) : 1),
+    );
     const textureSize = Number(job.settings.size) > 0 ? Math.round(Number(job.settings.size)) : 768;
-    if (config.kind === "audio") technical = await audioTechnical(file);
-    if (config.kind === "video") technical = await videoTechnical(file);
-    if (job.mode === "3d") technical = { format: "ply", splats: 65536, flipY: true };
-    if (job.mode === "texture") {
-      technical = {
-        format: "png",
-        tileable: true,
-        resolution: `${textureSize}x${textureSize}`,
-      };
-    }
-
-    const assets = [];
-    const title = titleFromPrompt(job.prompt, job.mode);
+    const baseTitle = titleFromPrompt(job.prompt, job.mode);
     const summary = job.mode === "3d"
       ? `Generated from ${job.sources[0]} with TripoSplat. ${config.summary}`
       : job.mode === "texture"
@@ -812,30 +737,124 @@ export async function generateJob(rawJob, opts = {}) {
     const voiceNote = job.mode === "voice-design"
       ? ` Sample line: "${job.settings.text || config.defaultVoiceText}".`
       : "";
-    stage = "ingest";
-    const asset = await ingestGenerated(repo, config.kind, config.role, {
-      file,
-      preview,
-      title,
-      summary,
-      tags,
-      keywords,
-      prompt: job.prompt,
-      sourceTool: config.tool,
-      technical,
-      notes: `Generation job ${job.id}; mode ${job.mode}; workflow ${config.template || "sdxl"}; sources ${job.sources.join(", ") || "none"}.${voiceNote}`,
-    }, (event) => emit(event.stage, event.message));
-    assets.push(asset);
-    if (job.mode === "texture" && textureOutputs) {
-      await addTextureMaps(repo, asset.path, [
-        { role: "normal", name: "normal.png", source: textureOutputs.normal },
-        { role: "curvature", name: "curvature.png", source: textureOutputs.curvature },
-        { role: "height", name: "height.png", source: textureOutputs.height },
-      ], { format: "png", tileable: true, resolution: `${textureSize}x${textureSize}` });
-      emit("texture", "added normal, curvature and height maps to the bundle");
-    }
-    if (job.sources.length && (job.mode === "image-edit" || job.mode === "3d" || job.mode === "tts")) {
-      linkDerivedToSource(repo, job.sources[0], asset.path, asset.id, job.mode === "3d" ? "3D splat" : job.mode === "tts" ? "Voice clone" : "Edited image");
+
+    for (let variation = 0; variation < variations; variation += 1) {
+      const variationNumber = variation + 1;
+      const variationSlug = variations > 1 ? `${slug}-v${variationNumber}` : slug;
+      const variationPrefix = `library/generated/${variationSlug}`;
+      const variationSeed = seed + variation;
+      const title = variations > 1 ? `${baseTitle} (v${variationNumber})` : baseTitle;
+      const family = variations > 1 ? promptSlug : null;
+
+      stage = "workflow";
+      let graph;
+      let promptId;
+      if (job.mode === "image") {
+        graph = buildImageGraph({
+          prompt: job.prompt,
+          width: Number(job.settings.width) || 1024,
+          height: Number(job.settings.height) || 1024,
+          steps: 30,
+          cfg: 7,
+          seed: variationSeed,
+          prefix: `${variationPrefix}-image`,
+        });
+        emit("image", "queued SDXL text-to-image");
+      } else {
+        graph = pruneTemplate(loadTemplate(config.template), job.mode);
+        patchTemplate(graph, job, config, sourceNames, variationSeed, variationPrefix);
+        emit(config.template, `queued ${config.template} workflow`);
+      }
+      promptId = await enqueueComfy(comfyUrl, graph, `generation-${job.mode}-v${variationNumber}`);
+      const before = job.mode === "3d" ? await listPlyFiles(comfyRoot) : [];
+      const startedAt = Date.now();
+      if (job.mode === "3d") emit("3d", "waiting for the TripoSplat PLY");
+
+      stage = "render";
+      let sourceFile;
+      let textureOutputs = null;
+      if (job.mode === "3d") {
+        await waitForComfy(comfyUrl, promptId, config.label, { timeoutMs: 1800000 });
+        emit("3d", "workflow finished; collecting the generated PLY");
+        sourceFile = await waitForNewPly(comfyRoot, before, startedAt, { timeoutMs: 180000 });
+      } else {
+        const outputs = await waitForComfy(comfyUrl, promptId, config.label, {
+          timeoutMs: job.mode === "video" ? 1800000 : 900000,
+        });
+        if (job.mode === "texture") {
+          textureOutputs = {
+            albedo: collectNodeOutput(comfyRoot, outputs, config.outputNodes.albedo).file,
+            normal: collectNodeOutput(comfyRoot, outputs, config.outputNodes.normal).file,
+            curvature: collectNodeOutput(comfyRoot, outputs, config.outputNodes.curvature).file,
+            height: collectNodeOutput(comfyRoot, outputs, config.outputNodes.height).file,
+          };
+          sourceFile = textureOutputs.albedo;
+        } else {
+          sourceFile = collectNodeOutput(comfyRoot, outputs, config.outputNode).file;
+        }
+      }
+
+      stage = "copy";
+      const extension = path.extname(sourceFile) || `.${config.format}`;
+      const file = path.join(workDir, `${variationSlug}${extension}`);
+      await fsp.copyFile(sourceFile, file);
+      emit("copy", `copied output to ${path.basename(file)}`);
+
+      stage = "preview";
+      let preview;
+      if (job.mode === "3d") {
+        preview = sourcePreview(repo, job.sources);
+        if (!preview) throw new Error("no source preview is available for the splat");
+      } else if (config.kind === "image") {
+        preview = path.join(workDir, `${variationSlug}-preview.webp`);
+        await makeImagePreview(file, preview);
+      } else if (config.kind === "video") {
+        preview = path.join(workDir, `${variationSlug}-preview.webp`);
+        await makeVideoPreview(file, preview);
+      } else {
+        preview = path.join(workDir, `${variationSlug}-wave.png`);
+        await makeAudioPreview(file, preview);
+      }
+
+      stage = "metadata";
+      let technical = null;
+      if (config.kind === "audio") technical = await audioTechnical(file);
+      if (config.kind === "video") technical = await videoTechnical(file);
+      if (job.mode === "3d") technical = { format: "ply", splats: 65536, flipY: true };
+      if (job.mode === "texture") {
+        technical = {
+          format: "png",
+          tileable: true,
+          resolution: `${textureSize}x${textureSize}`,
+        };
+      }
+
+      stage = "ingest";
+      const asset = await ingestGenerated(repo, config.kind, config.role, {
+        file,
+        preview,
+        title,
+        summary,
+        tags,
+        keywords,
+        prompt: job.prompt,
+        sourceTool: config.tool,
+        technical,
+        family,
+        notes: `Generation job ${job.id}; variation ${variationNumber}/${variations}; mode ${job.mode}; workflow ${config.template || "sdxl"}; sources ${job.sources.join(", ") || "none"}.${voiceNote}`,
+      }, (event) => emit(event.stage, event.message));
+      assets.push(asset);
+      if (job.mode === "texture" && textureOutputs) {
+        await addTextureMaps(repo, asset.path, [
+          { role: "normal", name: "normal.png", source: textureOutputs.normal },
+          { role: "curvature", name: "curvature.png", source: textureOutputs.curvature },
+          { role: "height", name: "height.png", source: textureOutputs.height },
+        ], { format: "png", tileable: true, resolution: `${textureSize}x${textureSize}` });
+        emit("texture", "added normal, curvature and height maps to the bundle");
+      }
+      if (job.sources.length && (job.mode === "image-edit" || job.mode === "3d" || job.mode === "tts")) {
+        linkDerivedToSource(repo, job.sources[0], asset.path, asset.id, job.mode === "3d" ? "3D splat" : job.mode === "tts" ? "Voice clone" : "Edited image");
+      }
     }
     try {
       addQueryConcept(repo, promptSlug);
@@ -868,7 +887,7 @@ export async function generateJob(rawJob, opts = {}) {
     const message = error instanceof Error ? error.message : String(error);
     writeGenerationStatus(repo, job.id, {
       status: "failed",
-      assets: [],
+      assets: assets.map((item) => item.id),
       at: new Date().toISOString(),
       mode: job.mode,
       workflow: config.template || "sdxl",

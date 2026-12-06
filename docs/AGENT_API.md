@@ -135,7 +135,8 @@ Mode rules:
 - `note`: up to 280 characters.
 - `settings`: optional; for example `{"seconds": 5}` for video, music or sfx,
   `{"text": "Hello, this is a sample."}` for voice-design, `{"size": 768}` for
-  texture, or `{"language": "English"}` for a voice mode.
+  texture, `{"variations": 3}` for 1-10 outputs from the same prompt, or
+  `{"language": "English"}` for a voice mode.
 - `requested_by`: the login from `GET /user`.
 - `source`: always `create-page` for contributor submissions.
 - `sources`: curated assets only. Visual modes use curated images; `tts` uses a
@@ -328,6 +329,8 @@ To submit a prompt:
   prompt optional); music; sfx; voice-design (prompt describes the voice,
   settings.text is the sample line); tts (1 curated audio/voice source, prompt
   is the text to speak).
+- settings.variations is optional and ranges from 1 to 10. One job then
+  produces that many assets with different seeds.
 - PUT the complete file back to the same path with the SHA and branch main.
 - On 409, re-read and retry.
 

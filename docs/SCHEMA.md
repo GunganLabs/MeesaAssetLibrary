@@ -550,7 +550,7 @@ One JSON object per line, newline-terminated, with keys in this order:
 | `mode` | string | required; `image`, `image-edit`, `texture`, `video`, `3d`, `music`, `sfx`, `voice-design` or `tts` |
 | `prompt` | string | required except for `3d`; the full generation prompt, max 2000 characters. For `voice-design` this is the voice description; for `tts` it is the text to speak. |
 | `sources` | string[] | required; curated catalog assets. Empty for text-only, texture, voice-design, music and sfx; one curated image for `image-edit` and `3d`; two curated images for `video`; one curated `audio/voice` asset for `tts`. |
-| `settings` | object | optional; mode-specific settings such as `{ "seconds": 30 }`, `{ "text": "sample line" }` for voice-design, `{ "size": 768 }` for texture, or `{ "language": "English" }` |
+| `settings` | object | optional; mode-specific settings such as `{ "seconds": 30 }`, `{ "text": "sample line" }` for voice-design, `{ "size": 768 }` for texture, `{ "variations": 3 }` for up to 10 outputs, or `{ "language": "English" }` |
 | `note` | string | optional; max 280 characters |
 | `requested_at` | string | required; ISO 8601 timestamp |
 | `requested_by` | string | required; GitHub login, `admin` for an admin draft, or `anonymous` for a local anonymous job |

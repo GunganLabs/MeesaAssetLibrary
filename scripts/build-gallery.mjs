@@ -25,6 +25,7 @@ const KINDS = ['image', 'model', 'audio', 'video', 'font', 'material', 'doc', 'p
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_ROOT = path.resolve(SCRIPT_DIR, '..');
 const SPLAT_VIEWER_PATH = path.join(SCRIPT_DIR, 'splat-viewer.js');
+const TEXTURE_VIEWER_PATH = path.join(SCRIPT_DIR, 'texture-viewer.js');
 
 main().catch((error) => {
   console.error('Error: ' + (error && error.message ? error.message : String(error)));
@@ -55,7 +56,8 @@ async function main() {
   await mergeSearchIndex(root, assets);
 
   const splatSource = await loadSplatViewer();
-  const html = renderHtml(assets, splatSource);
+  const textureSource = await loadTextureViewer();
+  const html = renderHtml(assets, splatSource, textureSource);
   await mkdir(path.dirname(outPath), { recursive: true });
   await writeFile(outPath, html, 'utf8');
 
@@ -81,6 +83,26 @@ async function loadSplatViewer() {
 
   if (/<\/script/i.test(source)) {
     throw new Error(SPLAT_VIEWER_PATH + ' contains a closing script tag and cannot be inlined.');
+  }
+
+  return source.trim();
+}
+
+async function loadTextureViewer() {
+  let source;
+
+  try {
+    source = await readFile(TEXTURE_VIEWER_PATH, 'utf8');
+  } catch (error) {
+    throw new Error('Cannot read the texture renderer at ' + TEXTURE_VIEWER_PATH + ': ' + error.message);
+  }
+
+  if (!source.includes('window.MeesaTexture')) {
+    throw new Error(TEXTURE_VIEWER_PATH + ' does not expose window.MeesaTexture.');
+  }
+
+  if (/<\/script/i.test(source)) {
+    throw new Error(TEXTURE_VIEWER_PATH + ' contains a closing script tag and cannot be inlined.');
   }
 
   return source.trim();
@@ -554,7 +576,7 @@ function serializeAssets(assets) {
     .replace(/\u2029/g, '\\u2029');
 }
 
-function renderHtml(assets, splatSource) {
+function renderHtml(assets, splatSource, textureSource) {
   const data = serializeAssets(assets);
 
   return `<!doctype html>
@@ -563,7 +585,7 @@ function renderHtml(assets, splatSource) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
-<title>Asset Library</title>
+<title>Meesa Asset Library</title>
 <style>
 *,*::before,*::after{box-sizing:border-box}
 :root{
@@ -862,6 +884,24 @@ audio{width:100%}
     linear-gradient(to bottom,rgba(255,212,64,.85) 1px,transparent 1px);
 }
 .tile-note{margin:.5rem 0 0;font-size:.78rem;color:var(--muted)}
+.tile-view-toggle{display:flex;gap:.35rem;margin-bottom:.6rem}
+.tile-view-toggle button{
+  border:1px solid var(--line);background:transparent;color:var(--muted);
+  padding:.32rem .7rem;border-radius:999px;font-size:.8rem;cursor:pointer;
+}
+.tile-view-toggle button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--text)}
+.depth-bar{display:flex;align-items:end;gap:.7rem;flex-wrap:wrap;margin-bottom:.6rem}
+.depth-bar .ctrl{min-width:120px}
+.depth-stage{
+  position:relative;height:clamp(320px,52vh,620px);border:1px solid var(--line);
+  border-radius:10px;overflow:hidden;background:#05080d;touch-action:none;
+}
+.depth-stage canvas{display:block;width:100%;height:100%}
+.texture-depth-status{
+  position:absolute;inset:0;display:grid;place-items:center;margin:0;
+  color:var(--muted);font-size:.85rem;pointer-events:none;
+}
+.tile-view-toggle button:disabled{opacity:.45;cursor:not-allowed}
 .splat-badge{
   position:absolute;z-index:3;top:.4rem;left:.4rem;background:rgba(6,10,16,.84);
   border:1px solid rgba(124,196,255,.7);color:#dff1ff;border-radius:999px;
@@ -1103,7 +1143,7 @@ audio{width:100%}
 <body>
 <header class="site-header">
   <div class="brand">
-    <h1>Asset Library</h1>
+    <h1>Meesa Asset Library</h1>
     <p>Local media catalog</p>
   </div>
   <div class="search">
@@ -1287,6 +1327,9 @@ audio{width:100%}
   </div>
 </dialog>
 <script>
+${textureSource}
+</script>
+<script>
 ${splatSource}
 </script>
 <script>
@@ -1318,6 +1361,7 @@ const ASSETS = ${data};
   var opener = null;
   var tileApply = null;
   var splatHandle = null;
+  var textureHandle = null;
   var matchedConcepts = [];
   var cartOrder = [];
   var cartMap = Object.create(null);
@@ -2704,8 +2748,20 @@ const ASSETS = ${data};
     }
   }
 
+  function destroyTexture() {
+    var handle = textureHandle;
+    textureHandle = null;
+    if (!handle) return;
+    try {
+      handle.destroy();
+    } catch (error) {
+      /* the WebGL context may already be gone */
+    }
+  }
+
   function renderMedia(asset) {
     destroySplat();
+    destroyTexture();
     clear(vMedia);
     tileApply = null;
 
@@ -3118,6 +3174,11 @@ const ASSETS = ${data};
   function renderTileInspector(asset) {
     var wrap = el('div', 'tile-wrap');
     wrap.innerHTML = [
+      '<div class="tile-view-toggle" role="group" aria-label="Texture preview mode">',
+      '<button type="button" data-view="2d" aria-pressed="true">2D tiling</button>',
+      '<button type="button" data-view="3d" aria-pressed="false" id="tile-depth-btn">3D depth</button>',
+      '</div>',
+      '<div id="tile-2d">',
       '<div class="tile-toolbar">',
       '<div class="ctrl"><div class="ctrl-head"><label for="tile-rx">Repeat X</label><output id="tile-rx-out" for="tile-rx">3</output></div>',
       '<input id="tile-rx" type="range" min="1" max="16" step="1" value="3"></div>',
@@ -3151,7 +3212,20 @@ const ASSETS = ${data};
       '<div class="tile-surface" id="tile-surface"></div>',
       '<div class="tile-grid" id="tile-grid" hidden></div>',
       '</div></div></div>',
-      '<p class="tile-note" id="tile-note"></p>'
+      '<p class="tile-note" id="tile-note"></p>',
+      '</div>',
+      '<div id="tile-3d" hidden>',
+      '<div class="depth-bar">',
+      '<div class="ctrl"><div class="ctrl-head"><label for="depth-repeat">Repeat</label><output id="depth-repeat-out" for="depth-repeat">2</output></div>',
+      '<input id="depth-repeat" type="range" min="1" max="4" step="1" value="2"></div>',
+      '<div class="ctrl"><div class="ctrl-head"><label for="depth-height">Height</label><output id="depth-height-out" for="depth-height">18</output></div>',
+      '<input id="depth-height" type="range" min="0" max="30" step="1" value="18"></div>',
+      '<button type="button" class="splat-btn" id="depth-auto" aria-pressed="true">Auto-rotate: on</button>',
+      '<button type="button" class="button subtle" id="depth-reset">Reset view</button>',
+      '</div>',
+      '<div class="depth-stage" id="depth-stage" tabindex="0" aria-label="3D depth preview. Drag to orbit, scroll to zoom."></div>',
+      '<p class="tile-note">Uses the bundle normal, height and curvature maps. Drag to orbit, scroll to zoom.</p>',
+      '</div>'
     ].join('');
 
     vMedia.appendChild(wrap);
@@ -3179,6 +3253,34 @@ const ASSETS = ${data};
     var gridLayer = wrap.querySelector('#tile-grid');
     var label = wrap.querySelector('#tile-label');
     var note = wrap.querySelector('#tile-note');
+    var view2d = wrap.querySelector('#tile-2d');
+    var view3d = wrap.querySelector('#tile-3d');
+    var depthButton = wrap.querySelector('#tile-depth-btn');
+    var depthStage = wrap.querySelector('#depth-stage');
+    var depthRepeat = wrap.querySelector('#depth-repeat');
+    var depthRepeatOut = wrap.querySelector('#depth-repeat-out');
+    var depthHeight = wrap.querySelector('#depth-height');
+    var depthHeightOut = wrap.querySelector('#depth-height-out');
+    var depthAuto = wrap.querySelector('#depth-auto');
+    var depthReset = wrap.querySelector('#depth-reset');
+    var depthViewer = null;
+
+    function pbrUrl(role) {
+      var relative = asset.technical && asset.technical.pbr ? asset.technical.pbr[role] : '';
+      if (!relative) return '';
+      var file = (asset.files || []).find(function (item) {
+        return item.path === relative || item.path.endsWith('/' + relative);
+      });
+      return file && file.url ? file.url : '';
+    }
+
+    var heightUrl = pbrUrl('height');
+    var normalUrl = pbrUrl('normal');
+    var curvatureUrl = pbrUrl('curvature');
+    if (!heightUrl) {
+      depthButton.disabled = true;
+      depthButton.title = 'This bundle has no height map, so 3D depth is unavailable.';
+    }
 
     var view = {
       rx: 3, ry: 3, zoom: 100, ox: 0, oy: 0,
@@ -3385,6 +3487,68 @@ const ASSETS = ${data};
       new ResizeObserver(function () { apply(); }).observe(stage);
     }
     requestAnimationFrame(function () { apply(); });
+
+    function setViewMode(mode) {
+      var is3d = mode === '3d';
+      view2d.hidden = is3d;
+      view3d.hidden = !is3d;
+      Array.prototype.forEach.call(wrap.querySelectorAll('.tile-view-toggle button'), function (button) {
+        button.setAttribute('aria-pressed', String(button.dataset.view === mode));
+      });
+      if (is3d) mountDepth();
+    }
+
+    function mountDepth() {
+      if (!heightUrl || depthViewer) return;
+      if (!window.MeesaTexture || typeof window.MeesaTexture.mountTextureViewer !== 'function') {
+        depthStage.textContent = 'The 3D depth renderer did not load.';
+        return;
+      }
+      requestAnimationFrame(function () {
+        if (depthViewer || view3d.hidden) return;
+        try {
+          depthViewer = window.MeesaTexture.mountTextureViewer(depthStage, {
+            albedo: asset.file || asset.preview,
+            normal: normalUrl,
+            height: heightUrl,
+            curvature: curvatureUrl,
+            repeat: Number(depthRepeat.value) || 2,
+            heightScale: (Number(depthHeight.value) || 18) / 100,
+            autoRotate: true
+          });
+          textureHandle = depthViewer;
+        } catch (error) {
+          depthStage.textContent = '3D depth failed: ' + (error && error.message ? error.message : String(error));
+        }
+      });
+    }
+
+    Array.prototype.forEach.call(wrap.querySelectorAll('.tile-view-toggle button'), function (button) {
+      button.addEventListener('click', function () {
+        setViewMode(button.dataset.view);
+      });
+    });
+    if (heightUrl) {
+      depthButton.title = 'View the albedo, normal and height maps on a displaced plane.';
+    }
+
+    depthRepeat.addEventListener('input', function () {
+      depthRepeatOut.textContent = depthRepeat.value;
+      if (depthViewer) depthViewer.setRepeat(Number(depthRepeat.value));
+    });
+    depthHeight.addEventListener('input', function () {
+      depthHeightOut.textContent = depthHeight.value;
+      if (depthViewer) depthViewer.setHeight(Number(depthHeight.value) / 100);
+    });
+    depthAuto.addEventListener('click', function () {
+      var on = depthAuto.getAttribute('aria-pressed') !== 'true';
+      depthAuto.setAttribute('aria-pressed', String(on));
+      depthAuto.textContent = 'Auto-rotate: ' + (on ? 'on' : 'off');
+      if (depthViewer) depthViewer.setAutoRotate(on);
+    });
+    depthReset.addEventListener('click', function () {
+      if (depthViewer) depthViewer.reset();
+    });
 
     syncOutputs();
     apply();
@@ -4978,6 +5142,7 @@ const ASSETS = ${data};
     viewerAsset = null;
     tileApply = null;
     destroySplat();
+    destroyTexture();
     clear(vMedia);
 
     if (opener && opener.isConnected && opener.focus) {

@@ -133,6 +133,11 @@ button:disabled{opacity:.5;cursor:not-allowed}
           <label for="seconds">Duration (seconds)</label>
           <input id="seconds" type="number" min="1" max="300" step="1">
         </div>
+        <div class="field">
+          <label for="variations">Variations</label>
+          <input id="variations" type="number" min="1" max="10" step="1" value="1" aria-describedby="variations-hint">
+          <p id="variations-hint" class="hint">1-10 outputs with different seeds.</p>
+        </div>
         <div class="field full">
           <label for="prompt" id="prompt-label">Prompt</label>
           <textarea id="prompt" maxlength="2000" placeholder="Describe the asset, style, framing, mood and what to avoid" aria-describedby="prompt-hint"></textarea>
@@ -220,7 +225,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     busy: false
   };
   var dom = {};
-  var ids = ['auth-panel','token','connect','signout','auth-status','anon-local','form','mode','seconds-field','seconds','prompt','prompt-label','prompt-hint','voice-text-field','voice-text','note','source-slots','form-status','submit','submit-hint','refresh','jobs'];
+  var ids = ['auth-panel','token','connect','signout','auth-status','anon-local','form','mode','seconds-field','seconds','variations','variations-hint','prompt','prompt-label','prompt-hint','voice-text-field','voice-text','note','source-slots','form-status','submit','submit-hint','refresh','jobs'];
   ids.forEach(function (id) {
     dom[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = document.getElementById(id);
   });
@@ -735,16 +740,18 @@ button:disabled{opacity:.5;cursor:not-allowed}
     updateSubmit();
     setFormStatus(state.canPush ? 'Appending the job to the queue file...' : 'Sending the job to the local anonymous queue...', 'info');
     try {
+      var settings = config.seconds ? { seconds: Number(dom.seconds.value) || config.seconds } : {};
+      settings.variations = Math.max(1, Math.min(10, Number(dom.variations.value) || 1));
+      if (config.voiceText) {
+        settings.text = dom.voiceText.value.trim() || config.defaultVoiceText || '';
+      }
       var record = {
         mode: mode,
         prompt: prompt,
         sources: sources,
-        settings: config.seconds ? { seconds: Number(dom.seconds.value) || config.seconds } : {},
+        settings: settings,
         note: dom.note.value.trim()
       };
-      if (config.voiceText) {
-        record.settings.text = dom.voiceText.value.trim() || config.defaultVoiceText || '';
-      }
       var result = state.canPush ? await appendGeneration(record) : await appendAnonymous(record);
       state.jobs.push(result.job);
       state.status[result.job.id] = { status: 'open', assets: [] };
