@@ -246,7 +246,7 @@ fieldset:disabled{opacity:.72}
         <div class="field">
           <label for="token">Personal access token <span class="req" aria-hidden="true">*</span></label>
           <input id="token" name="token" type="password" autocomplete="new-password" spellcheck="false" placeholder="github_pat_..." aria-describedby="token-hint">
-          <p id="token-hint" class="hint">Kept in this tab's sessionStorage only. It is sent only to api.github.com and is never placed in the URL or logged. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Create a fine-grained token</a>.</p>
+          <p id="token-hint" class="hint">Saved in this browser until you sign out. It is sent only to api.github.com and is never placed in the URL or logged. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Create a fine-grained token</a>.</p>
         </div>
         <div class="actions">
           <button id="connect" class="button primary" type="submit">Connect token</button>
@@ -427,7 +427,8 @@ fieldset:disabled{opacity:.72}
   var GALLERY_BASE = 'https://meesajarjar.github.io/MeesaAssetLibrary/gallery/';
   var CATALOG_PATH = 'catalog/community.jsonl';
   var BUNDLE_ROOT = 'community';
-  var SESSION_KEY = 'mesa.assetlibrary.contribute.token';
+  var SESSION_KEY = 'mesa.assetlibrary.contributor.token';
+  var LEGACY_KEYS = ['mesa.assetlibrary.queue.token', 'mesa.assetlibrary.contribute.token'];
   var MAX_PREVIEW_EDGE = 512;
   var PREVIEW_QUALITY = 0.82;
   var HARD_FILE_CAP = 100 * 1024 * 1024;
@@ -682,16 +683,49 @@ fieldset:disabled{opacity:.72}
     });
   }
 
-  function restoreSession() {
-    var saved = null;
-    try {
-      saved = sessionStorage.getItem(SESSION_KEY);
-    } catch (error) {
-      saved = null;
+  function readStoredToken() {
+    var stores = [localStorage, sessionStorage];
+    for (var s = 0; s < stores.length; s += 1) {
+      var store = stores[s];
+      try {
+        var canonical = store.getItem(SESSION_KEY);
+        if (canonical) return canonical;
+        for (var i = 0; i < LEGACY_KEYS.length; i += 1) {
+          var legacy = store.getItem(LEGACY_KEYS[i]);
+          if (legacy) {
+            persistToken(legacy);
+            for (var j = 0; j < LEGACY_KEYS.length; j += 1) {
+              try { store.removeItem(LEGACY_KEYS[j]); } catch (error) { /* ignore */ }
+            }
+            return legacy;
+          }
+        }
+      } catch (error) { /* try the next store */ }
     }
+    return null;
+  }
+
+  function persistToken(token) {
+    var persistent = false;
+    try { localStorage.setItem(SESSION_KEY, token); persistent = true; } catch (error) { persistent = false; }
+    try { sessionStorage.setItem(SESSION_KEY, token); } catch (error) { /* fallback only */ }
+    return persistent;
+  }
+
+  function clearStoredToken() {
+    var stores = [localStorage, sessionStorage];
+    for (var s = 0; s < stores.length; s += 1) {
+      try {
+        stores[s].removeItem(SESSION_KEY);
+        for (var i = 0; i < LEGACY_KEYS.length; i += 1) stores[s].removeItem(LEGACY_KEYS[i]);
+      } catch (error) { /* ignore */ }
+    }
+  }
+
+  function restoreSession() {
+    var saved = readStoredToken();
     if (saved) {
-      dom.token.value = saved;
-      connect();
+      connect(saved);
     }
   }
 
@@ -750,9 +784,10 @@ fieldset:disabled{opacity:.72}
     return response.json();
   }
 
-  async function connect() {
+  async function connect(storedToken) {
     if (state.authBusy || state.publishing) return;
-    var token = dom.token.value.trim();
+    var token = typeof storedToken === 'string' ? storedToken.trim() : '';
+    if (!token) token = dom.token.value.trim();
     clearAuthStatus();
     hideBlocked();
     if (!token) {
@@ -820,11 +855,7 @@ fieldset:disabled{opacity:.72}
       state.catalog = null;
       dom.catalogBadge.hidden = true;
       dom.catalogStatus.className = 'hint';
-      try {
-        sessionStorage.setItem(SESSION_KEY, token);
-      } catch (error) {
-        setAuthNotice('warn', 'Connected, but this browser blocked sessionStorage. The token will not survive a reload.');
-      }
+      var persistent = persistToken(token);
       dom.token.value = '';
       dom.tokenArea.hidden = true;
       dom.formPanel.hidden = false;
@@ -832,7 +863,12 @@ fieldset:disabled{opacity:.72}
       hideBlocked();
       dom.signout.hidden = false;
       updateReviewAvailability();
-      setAuthNotice('ok', 'Connected as ' + user.login + '. Write access confirmed.');
+      setAuthNotice(
+        persistent ? 'ok' : 'warn',
+        persistent
+          ? 'Connected as ' + user.login + '. Write access confirmed. The token is saved in this browser until you sign out.'
+          : 'Connected as ' + user.login + '. Write access confirmed, but this browser blocked persistent storage; the token lasts for this tab only.',
+      );
       dom.formTitle.focus();
 
       dom.catalogStatus.textContent = 'Reading the community catalog...';
@@ -921,14 +957,6 @@ fieldset:disabled{opacity:.72}
     if (!available && state.canPush) dom.review.disabled = true;
   }
 
-  function clearStoredToken() {
-    try {
-      sessionStorage.removeItem(SESSION_KEY);
-    } catch (error) {
-      // Nothing else can be done if the browser blocks storage.
-    }
-  }
-
   function signOut() {
     if (state.publishing) return;
     clearStoredToken();
@@ -963,6 +991,7 @@ fieldset:disabled{opacity:.72}
     dom.catalogBadge.hidden = true;
     clearFormErrors();
     clearAuthStatus();
+    setAuthNotice('info', 'Signed out. The saved token was removed from this browser.');
     dom.fileList.replaceChildren();
     dom.fileSummary.textContent = 'No files selected.';
     dom.review.disabled = true;

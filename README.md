@@ -79,9 +79,10 @@ Submitting needs a fine-grained personal access token:
    **MeesaAssetLibrary**.
 3. Under **Permissions**, set **Contents** to **Read and write**. No other
    permission is required.
-4. Connect the token on the queue page. It stays in that tab's
-   `sessionStorage`, is sent only to `api.github.com`, and is removed by
-   **Sign out**.
+4. Connect the token on the queue page. It is saved in this browser's
+   `localStorage`, sent only to `api.github.com`, and removed by **Sign out**.
+   The same saved token is reused by the Generate, Requests and Contribute
+   pages on that origin.
 
 The queue lowercases and whitespace-collapses each query, rejects blocked terms
 and groups requests by their exact text. `catalog/words.txt` remains a reference

@@ -172,9 +172,11 @@ a few minutes.
 
 ## Security and privacy
 
-- The token lives in `sessionStorage` only. It is not placed in the URL, written to
-  `localStorage`, logged to the console, or included in error text. Signing out
-  removes it.
+- The token is stored in this origin's `localStorage` so it survives reloads and
+  browser restarts. It is not placed in the URL, logged to the console, or
+  included in error text. Signing out removes it. If the browser blocks
+  `localStorage`, the page falls back to `sessionStorage` for the current tab.
+  The Generate, Requests and Contribute pages share the same saved token.
 - The page never uses `innerHTML` for dynamic content. API metadata, titles, tags,
   filenames, errors and contributor data are inserted with `textContent`.
 - All API requests go to `https://api.github.com`.

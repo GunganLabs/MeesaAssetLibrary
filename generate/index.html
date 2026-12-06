@@ -98,7 +98,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
         <button id="connect" class="primary" type="button">Connect token</button>
         <button id="signout" type="button" hidden>Sign out</button>
       </div>
-      <p class="muted small">The token stays in this tab's sessionStorage and is sent only to api.github.com. It needs Contents: Read and write on MeesaAssetLibrary.</p>
+      <p class="muted small">The token is saved in this browser until you sign out and is sent only to api.github.com. It needs Contents: Read and write on MeesaAssetLibrary.</p>
       <details class="help" id="token-help">
         <summary>How to create the token</summary>
         <ol>
@@ -167,7 +167,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
   var REPO = 'MeesaAssetLibrary';
   var BRANCH = 'main';
   var API = 'https://api.github.com';
-  var SESSION_KEY = 'mesa.assetlibrary.queue.token';
+  var SESSION_KEY = 'mesa.assetlibrary.contributor.token';
+  var LEGACY_KEYS = ['mesa.assetlibrary.queue.token', 'mesa.assetlibrary.contribute.token'];
   var LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
   var GEN_PATH = 'catalog/generation-requests.jsonl';
   var STATUS_PATH = 'catalog/generation-status.json';
@@ -242,8 +243,48 @@ button:disabled{opacity:.5;cursor:not-allowed}
         : 'Connect a collaborator token to submit.';
   }
 
-  async function connect() {
-    var token = dom.token.value.trim();
+  function readStoredToken() {
+    var stores = [localStorage, sessionStorage];
+    for (var s = 0; s < stores.length; s += 1) {
+      var store = stores[s];
+      try {
+        var canonical = store.getItem(SESSION_KEY);
+        if (canonical) return canonical;
+        for (var i = 0; i < LEGACY_KEYS.length; i += 1) {
+          var legacy = store.getItem(LEGACY_KEYS[i]);
+          if (legacy) {
+            persistToken(legacy);
+            for (var j = 0; j < LEGACY_KEYS.length; j += 1) {
+              try { store.removeItem(LEGACY_KEYS[j]); } catch (error) { /* ignore */ }
+            }
+            return legacy;
+          }
+        }
+      } catch (error) { /* try the next store */ }
+    }
+    return null;
+  }
+
+  function persistToken(token) {
+    var persistent = false;
+    try { localStorage.setItem(SESSION_KEY, token); persistent = true; } catch (error) { persistent = false; }
+    try { sessionStorage.setItem(SESSION_KEY, token); } catch (error) { /* fallback only */ }
+    return persistent;
+  }
+
+  function forgetToken() {
+    var stores = [localStorage, sessionStorage];
+    for (var s = 0; s < stores.length; s += 1) {
+      try {
+        stores[s].removeItem(SESSION_KEY);
+        for (var i = 0; i < LEGACY_KEYS.length; i += 1) stores[s].removeItem(LEGACY_KEYS[i]);
+      } catch (error) { /* ignore */ }
+    }
+  }
+
+  async function connect(storedToken) {
+    var token = typeof storedToken === 'string' ? storedToken.trim() : '';
+    if (!token) token = dom.token.value.trim();
     if (!token) {
       setAuthNotice('Paste a personal access token first.', 'error');
       return;
@@ -259,14 +300,25 @@ button:disabled{opacity:.5;cursor:not-allowed}
       state.token = token;
       state.user = user;
       state.canPush = true;
-      sessionStorage.setItem(SESSION_KEY, token);
+      var persistent = persistToken(token);
       dom.token.value = '';
       dom.signout.hidden = false;
-      setAuthNotice('Connected as ' + user.login + '. Write access confirmed.', 'ok');
+      setAuthNotice(
+        persistent
+          ? 'Connected as ' + user.login + '. Write access confirmed. The token is saved in this browser until you sign out.'
+          : 'Connected as ' + user.login + '. Write access confirmed, but this browser blocked persistent storage; the token lasts for this tab only.',
+        persistent ? 'ok' : 'warn',
+      );
       updateSubmit();
     } catch (error) {
       state.canPush = false;
-      setAuthNotice(error.message, 'error');
+      if (error.status === 401) forgetToken();
+      setAuthNotice(
+        error.status === 401
+          ? 'GitHub rejected the saved token. It was removed; paste a new token.'
+          : error.message,
+        'error',
+      );
       updateSubmit();
     } finally {
       dom.connect.disabled = false;
@@ -274,12 +326,12 @@ button:disabled{opacity:.5;cursor:not-allowed}
   }
 
   function signOut() {
-    sessionStorage.removeItem(SESSION_KEY);
+    forgetToken();
     state.token = '';
     state.user = null;
     state.canPush = false;
     dom.signout.hidden = true;
-    setAuthNotice('Signed out of this tab.', 'info');
+    setAuthNotice('Signed out. The saved token was removed from this browser.', 'info');
     updateSubmit();
   }
 
@@ -645,13 +697,12 @@ button:disabled{opacity:.5;cursor:not-allowed}
       applySourcePrefill(params.get('source'));
       loadJobs();
     });
-    var saved = sessionStorage.getItem(SESSION_KEY);
+    var saved = readStoredToken();
     if (saved) {
-      dom.token.value = saved;
-      connect().then(function () { dom.token.value = ''; });
+      connect(saved);
     }
     dom.mode.addEventListener('change', renderSources);
-    dom.connect.addEventListener('click', connect);
+    dom.connect.addEventListener('click', function () { connect(); });
     dom.signout.addEventListener('click', signOut);
     dom.form.addEventListener('submit', onSubmit);
     dom.refresh.addEventListener('click', loadJobs);
