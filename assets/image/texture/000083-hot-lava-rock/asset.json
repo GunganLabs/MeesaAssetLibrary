@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000083",
+  "kind": "image",
+  "role": "texture",
+  "title": "Hot lava rock",
+  "summary": "Seamless PBR texture generated from: \"hot lava rock\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/hot-lava-rock",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "hot",
+    "lava",
+    "rock"
+  ],
+  "prompt": "hot lava rock",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000035.png",
+      "bytes": 1168661,
+      "mime": "image/png",
+      "sha256": "3ae8adcac1bbc68003c5b7b03244bbe1c370172bb999226c953cb6814b5f1c04"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 759837,
+      "mime": "image/png",
+      "sha256": "0f7ad3fd5eec84d46b0664460aba5bac717311aaa41fe1fe00c289227f7c4814"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 394651,
+      "mime": "image/png",
+      "sha256": "29e83de3094704ae5f86442879d9bc828cc738f37913dd0e08b4aff2ba0117fc"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 158019,
+      "mime": "image/png",
+      "sha256": "3a90fe5c3a294b170962b24514dd8a0e07180a856a160fcfad80b82f53f829b2"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000035; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

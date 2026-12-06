@@ -2009,6 +2009,13 @@
       "modality": "both"
     },
     {
+      "id": "hot-lava-rock",
+      "label": "hot-lava-rock",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "house",
       "label": "house",
       "synonyms": [
