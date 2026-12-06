@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000044",
+  "kind": "image",
+  "role": "concept",
+  "title": "A highly detailed 3D dinosaur model of a Triceratops,...",
+  "summary": "Generated from the prompt: \"A highly detailed 3D dinosaur model of a Triceratops, heavy quadruped with three facial horns and a large bony neck frill, full body in a natural standing pose, isolated on a plain solid black background, clean studio product lighting, sharp focus, centered composition, high resolution.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-highly-detailed-3d-dinosaur-model-of-a",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "highly",
+    "detailed",
+    "dinosaur",
+    "model",
+    "triceratops",
+    "heavy",
+    "quadruped",
+    "three",
+    "facial",
+    "horns",
+    "large",
+    "bony"
+  ],
+  "prompt": "A highly detailed 3D dinosaur model of a Triceratops, heavy quadruped with three facial horns and a large bony neck frill, full body in a natural standing pose, isolated on a plain solid black background, clean studio product lighting, sharp focus, centered composition, high resolution.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000006.png",
+      "bytes": 1467787,
+      "mime": "image/png",
+      "sha256": "f91d2411b7443a25a3ceb564c38c1ee5c134c05d94bf7f716e8728a678badb5b"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000006; mode image; workflow sdxl; sources none."
+}

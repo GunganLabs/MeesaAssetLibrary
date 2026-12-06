@@ -8,7 +8,7 @@ maintained by hand; rebuild the browsable gallery with
 
 | Kind | Directory | Bundles | Notes |
 | --- | --- | --- | --- |
-| image | `assets/image/` | 7 | ornate bronze sword render on black |
+| image | `assets/image/` | 8 | ornate bronze sword render on black |
 | audio | `assets/audio/` | 1 | two-sword clash effect |
 | doc | `assets/doc/` | 0 | reserved roles only |
 | model | `assets/model/` | 4 | bronze sword TripoSplat |
@@ -18,7 +18,7 @@ maintained by hand; rebuild the browsable gallery with
 | project | `assets/project/` | 0 | engine export bundles |
 | other | `assets/other/` | 0 | uncategorised, use sparingly |
 
-Total: 13 bundles.
+Total: 14 bundles.
 
 ## Entry points
 
