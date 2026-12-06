@@ -816,6 +816,7 @@ export async function generateJob(rawJob, opts = {}) {
       if (job.mode === "image") {
         graph = buildImageGraph({
           prompt: job.prompt,
+          negative: typeof job.settings.negative === "string" ? job.settings.negative : undefined,
           width: Number(job.settings.width) || 1024,
           height: Number(job.settings.height) || 1024,
           steps: 30,

@@ -136,7 +136,8 @@ Mode rules:
 - `note`: up to 280 characters.
 - `settings`: optional; for example `{"seconds": 5}` for video, music or sfx,
   `{"text": "Hello, this is a sample."}` for voice-design, `{"size": 768}` for
-  texture, `{"variations": 3}` for 1-10 outputs from the same prompt, or
+  texture, `{"negative": "text, watermark"}` for an image negative prompt,
+  `{"variations": 3}` for 1-10 outputs from the same prompt, or
   `{"language": "English"}` for a voice mode.
 - `requested_by`: the login from `GET /user`.
 - `source`: always `create-page` for contributor submissions.
