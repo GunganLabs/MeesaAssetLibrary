@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "SND-VOICE-000067",
+  "kind": "audio",
+  "role": "voice",
+  "title": "A warm, clear female narrator with a slight British...",
+  "summary": "Designed voice sample from: \"A warm, clear female narrator with a slight British accent, medium pace.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation.",
+  "tags": [
+    "subject:request/a-warm-clear-female-narrator-with-a-slig",
+    "subject:voice/a-warm-clear-female-narrator-with-a-slig",
+    "use:voice",
+    "format:mp3",
+    "engine:any"
+  ],
+  "keywords": [
+    "warm",
+    "clear",
+    "female",
+    "narrator",
+    "slight",
+    "british",
+    "accent",
+    "medium",
+    "pace"
+  ],
+  "prompt": "A warm, clear female narrator with a slight British accent, medium pace.",
+  "family": null,
+  "preview": "preview.png",
+  "files": [
+    {
+      "path": "src/test-voice-1.mp3",
+      "bytes": 40176,
+      "mime": "audio/mpeg",
+      "sha256": "e0f156724992119a648db58d154a714329f6e45a41829c16fd859b0a671d21cd"
+    }
+  ],
+  "technical": {
+    "duration_s": 3.336,
+    "sample_rate": 24000,
+    "channels": 1,
+    "loopable": false
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Qwen3-TTS VoiceDesign",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [
+      "SND-VOICE-000068"
+    ],
+    "collections": []
+  },
+  "notes": "Generation job TEST-VOICE-1; mode voice-design; workflow voice-design; sources none."
+}

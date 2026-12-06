@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T04:28:49.027Z",
+  "generated": "2026-12-06T04:50:47.933Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -1828,6 +1828,95 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000069",
+      "kind": "image",
+      "role": "texture",
+      "title": "Mossy cobblestone, top-down seamless tile, even lighting, no shadows",
+      "summary": "Seamless PBR texture generated from: \"mossy cobblestone, top-down seamless tile, even lighting, no shadows\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/mossy-cobblestone-top-down-seamless-tile",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "mossy",
+        "cobblestone",
+        "top",
+        "down",
+        "seamless",
+        "tile",
+        "even",
+        "lighting",
+        "shadows"
+      ],
+      "prompt": "mossy cobblestone, top-down seamless tile, even lighting, no shadows",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000069-mossy-cobblestone-top-down-seamless-tile/src/test-texture-1.png",
+      "mime": "image/png",
+      "bytes": 1118428,
+      "sha256": null,
+      "dir": "assets/image/texture/000069-mossy-cobblestone-top-down-seamless-tile",
+      "added": "2026-12-05",
+      "text": "Mossy cobblestone, top-down seamless tile, even lighting, no shadows. Seamless PBR texture generated from: \"mossy cobblestone, top-down seamless tile, even lighting, no shadows\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/mossy-cobblestone-top-down-seamless-tile, use:tileset, format:png, engine:any. mossy, cobblestone, top, down, seamless, tile, even, lighting, shadows. mossy cobblestone, top-down seamless tile, even lighting, no shadows",
+      "tokens": [
+        "mossy",
+        "cobblestone",
+        "top",
+        "down",
+        "seamless",
+        "tile",
+        "even",
+        "lighting",
+        "no",
+        "shadow",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 40,
+        "clipText": 41,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -1957,8 +2046,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 40,
-        "clipText": 41,
+        "clipImage": 42,
+        "clipText": 43,
         "clapAudio": null,
         "clapText": null
       }
@@ -2052,8 +2141,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 42,
-        "clipText": 43,
+        "clipImage": 44,
+        "clipText": 45,
         "clapAudio": null,
         "clapText": null
       }
@@ -2147,8 +2236,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 44,
-        "clipText": 45,
+        "clipImage": 46,
+        "clipText": 47,
         "clapAudio": null,
         "clapText": null
       }
@@ -2235,8 +2324,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 46,
-        "clipText": 47,
+        "clipImage": 48,
+        "clipText": 49,
         "clapAudio": null,
         "clapText": null
       }
@@ -2323,8 +2412,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 48,
-        "clipText": 49,
+        "clipImage": 50,
+        "clipText": 51,
         "clapAudio": null,
         "clapText": null
       }
@@ -2411,8 +2500,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 50,
-        "clipText": 51,
+        "clipImage": 52,
+        "clipText": 53,
         "clapAudio": null,
         "clapText": null
       }
@@ -2499,8 +2588,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 52,
-        "clipText": 53,
+        "clipImage": 54,
+        "clipText": 55,
         "clapAudio": null,
         "clapText": null
       }
@@ -2607,7 +2696,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 54,
+        "clipText": 56,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -2724,7 +2813,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 55,
+        "clipText": 57,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -2823,7 +2912,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 56,
+        "clipText": 58,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -2920,7 +3009,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 57,
+        "clipText": 59,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -3018,7 +3107,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 58,
+        "clipText": 60,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -3115,7 +3204,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 59,
+        "clipText": 61,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -3213,9 +3302,189 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 60,
+        "clipText": 62,
         "clapAudio": 12,
         "clapText": 13
+      }
+    },
+    {
+      "id": "SND-VOICE-000067",
+      "kind": "audio",
+      "role": "voice",
+      "title": "A warm, clear female narrator with a slight British...",
+      "summary": "Designed voice sample from: \"A warm, clear female narrator with a slight British accent, medium pace.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation.",
+      "tags": [
+        "subject:request/a-warm-clear-female-narrator-with-a-slig",
+        "subject:voice/a-warm-clear-female-narrator-with-a-slig",
+        "use:voice",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "warm",
+        "clear",
+        "female",
+        "narrator",
+        "slight",
+        "british",
+        "accent",
+        "medium",
+        "pace"
+      ],
+      "prompt": "A warm, clear female narrator with a slight British accent, medium pace.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/voice/000067-a-warm-clear-female-narrator-with-a-slig/src/test-voice-1.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 40176,
+      "sha256": null,
+      "dir": "assets/audio/voice/000067-a-warm-clear-female-narrator-with-a-slig",
+      "added": "2026-12-05",
+      "text": "A warm, clear female narrator with a slight British. Designed voice sample from: \"A warm, clear female narrator with a slight British accent, medium pace.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation. subject:request/a-warm-clear-female-narrator-with-a-slig, subject:voice/a-warm-clear-female-narrator-with-a-slig, use:voice, format:mp3, engine:any. warm, clear, female, narrator, slight, british, accent, medium, pace. A warm, clear female narrator with a slight British accent, medium pace",
+      "tokens": [
+        "warm",
+        "clear",
+        "female",
+        "narrator",
+        "with",
+        "slight",
+        "british",
+        "designed",
+        "voice",
+        "sample",
+        "from",
+        "accent",
+        "medium",
+        "pace",
+        "use",
+        "as",
+        "reusable",
+        "for",
+        "casting",
+        "or",
+        "tts",
+        "reference",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "specific",
+        "script",
+        "read",
+        "exact",
+        "timing",
+        "pronunciation",
+        "subject",
+        "request",
+        "slig",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 63,
+        "clapAudio": 14,
+        "clapText": 15
+      }
+    },
+    {
+      "id": "SND-VOICE-000068",
+      "kind": "audio",
+      "role": "voice",
+      "title": "Hello from the voice cloning workflow. This sentence should...",
+      "summary": "Speech generated from SND-VOICE-000067 reading: \"Hello from the voice cloning workflow. This sentence should sound like the reference sample.\". Speech generated from a library voice sample. Use as a scratch line or voice test; avoid shipping it as final dialogue without review and mastering.",
+      "tags": [
+        "subject:request/a-warm-clear-female-narrator-with-a-slig",
+        "subject:voice/a-warm-clear-female-narrator-with-a-slig",
+        "subject:voice/hello-from-the-voice-cloning-workflow-th",
+        "use:voice",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "hello",
+        "voice",
+        "cloning",
+        "workflow",
+        "sentence",
+        "should",
+        "sound",
+        "like",
+        "reference",
+        "sample"
+      ],
+      "prompt": "Hello from the voice cloning workflow. This sentence should sound like the reference sample.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/voice/000068-hello-from-the-voice-cloning-workflow-th/src/test-tts-1.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 61706,
+      "sha256": null,
+      "dir": "assets/audio/voice/000068-hello-from-the-voice-cloning-workflow-th",
+      "added": "2026-12-05",
+      "text": "Hello from the voice cloning workflow. This sentence should. Speech generated from SND-VOICE-000067 reading: \"Hello from the voice cloning workflow. This sentence should sound like the reference sample.\". Speech generated from a library voice sample. Use as a scratch line or voice test; avoid shipping it as final dialogue without review and mastering. subject:request/a-warm-clear-female-narrator-with-a-slig, subject:voice/a-warm-clear-female-narrator-with-a-slig, subject:voice/hello-from-the-voice-cloning-workflow-th, use:voice, format:mp3, engine:any. hello, voice, cloning, workflow, sentence, should, sound, like, reference, sample. Hello from the voice cloning workflow. This sentence should sound like the reference sample",
+      "tokens": [
+        "hello",
+        "from",
+        "the",
+        "voice",
+        "cloning",
+        "workflow",
+        "this",
+        "sentence",
+        "should",
+        "speech",
+        "generated",
+        "snd",
+        "000067",
+        "reading",
+        "sound",
+        "like",
+        "reference",
+        "sample",
+        "library",
+        "use",
+        "as",
+        "scratch",
+        "line",
+        "or",
+        "test",
+        "avoid",
+        "shipping",
+        "it",
+        "final",
+        "dialogue",
+        "without",
+        "review",
+        "and",
+        "mastering",
+        "subject",
+        "request",
+        "warm",
+        "clear",
+        "female",
+        "narrator",
+        "with",
+        "slig",
+        "th",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 64,
+        "clapAudio": 16,
+        "clapText": 17
       }
     },
     {
@@ -3304,8 +3573,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 61,
-        "clipText": 62,
+        "clipImage": 65,
+        "clipText": 66,
         "clapAudio": null,
         "clapText": null
       }
@@ -3387,8 +3656,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 63,
-        "clipText": 64,
+        "clipImage": 67,
+        "clipText": 68,
         "clapAudio": null,
         "clapText": null
       }
@@ -3425,6 +3694,9 @@
     "000047": [
       "MDL-PROP-000048"
     ],
+    "000067": [
+      "SND-VOICE-000068"
+    ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
     ],
@@ -3457,6 +3729,9 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "accent": [
+      "SND-VOICE-000067"
+    ],
     "adventure": [
       "SND-MUSIC-000056"
     ],
@@ -3469,6 +3744,9 @@
     ],
     "age": [
       "IMG-CONCEPT-000031"
+    ],
+    "albedo": [
+      "IMG-TEXTURE-000069"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -3493,6 +3771,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000050",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -3500,7 +3779,8 @@
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000054",
-      "SND-SFX-000055"
+      "SND-SFX-000055",
+      "SND-VOICE-000068"
     ],
     "animation": [
       "MDL-PROP-000033",
@@ -3532,6 +3812,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3546,6 +3827,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -3604,6 +3887,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3617,6 +3901,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -3651,6 +3937,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3664,6 +3951,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -3758,6 +4047,9 @@
     "bright": [
       "SND-SFX-000032"
     ],
+    "british": [
+      "SND-VOICE-000067"
+    ],
     "bronze": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033",
@@ -3779,6 +4071,9 @@
     ],
     "carried": [
       "SND-MUSIC-000056"
+    ],
+    "casting": [
+      "SND-VOICE-000067"
     ],
     "centered": [
       "IMG-CONCEPT-000031",
@@ -3842,6 +4137,13 @@
     "cleanly": [
       "IMG-CONCEPT-000031"
     ],
+    "clear": [
+      "SND-VOICE-000067",
+      "SND-VOICE-000068"
+    ],
+    "cloning": [
+      "SND-VOICE-000068"
+    ],
     "close": [
       "SND-SFX-000032",
       "SND-SFX-000051",
@@ -3850,6 +4152,9 @@
     ],
     "cloth": [
       "SND-SFX-000032"
+    ],
+    "cobblestone": [
+      "IMG-TEXTURE-000069"
     ],
     "combat": [
       "SND-SFX-000032"
@@ -3919,6 +4224,9 @@
       "SND-SFX-000054",
       "SND-SFX-000055"
     ],
+    "curvature": [
+      "IMG-TEXTURE-000069"
+    ],
     "cutout": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
@@ -3944,6 +4252,9 @@
     "decay": [
       "SND-SFX-000032"
     ],
+    "designed": [
+      "SND-VOICE-000067"
+    ],
     "detail": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
@@ -3958,6 +4269,9 @@
       "MDL-PROP-000046",
       "MDL-PROP-000049"
     ],
+    "dialogue": [
+      "SND-VOICE-000068"
+    ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
@@ -3968,6 +4282,9 @@
     ],
     "distant": [
       "SND-SFX-000052"
+    ],
+    "down": [
+      "IMG-TEXTURE-000069"
     ],
     "downpour": [
       "SND-SFX-000052"
@@ -4048,6 +4365,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4062,12 +4380,17 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
     "engraved": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "even": [
+      "IMG-TEXTURE-000069"
     ],
     "exact": [
       "IMG-CONCEPT-000034",
@@ -4088,7 +4411,8 @@
       "IMG-CONCEPT-000063",
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
-      "IMG-CONCEPT-000066"
+      "IMG-CONCEPT-000066",
+      "SND-VOICE-000067"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -4112,6 +4436,10 @@
     "feedback": [
       "SND-SFX-000032"
     ],
+    "female": [
+      "SND-VOICE-000067",
+      "SND-VOICE-000068"
+    ],
     "field": [
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -4133,7 +4461,8 @@
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000054",
-      "SND-SFX-000055"
+      "SND-SFX-000055",
+      "SND-VOICE-000068"
     ],
     "fingered": [
       "IMG-CONCEPT-000043"
@@ -4191,7 +4520,8 @@
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000054",
-      "SND-SFX-000055"
+      "SND-SFX-000055",
+      "SND-VOICE-000067"
     ],
     "forest": [
       "SND-SFX-000054"
@@ -4220,6 +4550,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4234,6 +4565,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4263,6 +4596,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4276,6 +4610,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4338,6 +4674,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4351,6 +4688,7 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4404,6 +4742,12 @@
       "IMG-CONCEPT-000044",
       "SND-SFX-000052",
       "SND-SFX-000055"
+    ],
+    "height": [
+      "IMG-TEXTURE-000069"
+    ],
+    "hello": [
+      "SND-VOICE-000068"
     ],
     "herbivore": [
       "IMG-CONCEPT-000045"
@@ -4460,7 +4804,8 @@
       "IMG-CONCEPT-000063",
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
-      "IMG-CONCEPT-000066"
+      "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -4560,7 +4905,8 @@
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000054",
-      "SND-SFX-000055"
+      "SND-SFX-000055",
+      "SND-VOICE-000068"
     ],
     "item": [
       "IMG-CONCEPT-000031",
@@ -4617,7 +4963,8 @@
       "IMG-CONCEPT-000045"
     ],
     "library": [
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "SND-VOICE-000068"
     ],
     "licence": [
       "SND-MUSIC-000056"
@@ -4630,7 +4977,14 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033"
+    ],
+    "like": [
+      "SND-VOICE-000068"
+    ],
+    "line": [
+      "SND-VOICE-000068"
     ],
     "linked": [
       "IMG-CONCEPT-000037",
@@ -4665,6 +5019,9 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050"
     ],
+    "map": [
+      "IMG-TEXTURE-000069"
+    ],
     "mar": [
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
@@ -4680,6 +5037,12 @@
       "SND-SFX-000054",
       "SND-SFX-000055"
     ],
+    "mastering": [
+      "SND-VOICE-000068"
+    ],
+    "material": [
+      "IMG-TEXTURE-000069"
+    ],
     "medieva": [
       "SND-MUSIC-000056"
     ],
@@ -4691,6 +5054,9 @@
       "SND-MUSIC-000056",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "medium": [
+      "SND-VOICE-000067"
     ],
     "melee": [
       "SND-SFX-000032"
@@ -4745,6 +5111,9 @@
     "moment": [
       "SND-SFX-000032"
     ],
+    "mossy": [
+      "IMG-TEXTURE-000069"
+    ],
     "motion": [
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
@@ -4756,7 +5125,9 @@
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000054",
-      "SND-SFX-000055"
+      "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068"
     ],
     "mp4": [
       "VID-CAPTURE-000038",
@@ -4774,7 +5145,12 @@
     "must": [
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
-      "IMG-CONCEPT-000050"
+      "IMG-CONCEPT-000050",
+      "IMG-TEXTURE-000069"
+    ],
+    "narrator": [
+      "SND-VOICE-000067",
+      "SND-VOICE-000068"
     ],
     "natural": [
       "IMG-CONCEPT-000043",
@@ -4791,6 +5167,7 @@
     ],
     "need": [
       "IMG-CONCEPT-000031",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4798,16 +5175,21 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-VOICE-000067",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
     "no": [
+      "IMG-TEXTURE-000069",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055"
+    ],
+    "normal": [
+      "IMG-TEXTURE-000069"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -4817,6 +5199,7 @@
       "SND-SFX-000055"
     ],
     "not": [
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4848,6 +5231,9 @@
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
+    "off": [
+      "IMG-TEXTURE-000069"
+    ],
     "on": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
@@ -4865,6 +5251,7 @@
       "VID-CAPTURE-000057"
     ],
     "one": [
+      "IMG-TEXTURE-000069",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -4892,6 +5279,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -4901,6 +5289,8 @@
       "MDL-PROP-000049",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4921,6 +5311,9 @@
     ],
     "over": [
       "SND-MUSIC-000056"
+    ],
+    "pace": [
+      "SND-VOICE-000067"
     ],
     "palette": [
       "IMG-CONCEPT-000031"
@@ -4964,6 +5357,9 @@
     "patter": [
       "SND-SFX-000051",
       "SND-SFX-000053"
+    ],
+    "pbr": [
+      "IMG-TEXTURE-000069"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -5037,7 +5433,8 @@
       "IMG-CONCEPT-000063",
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
-      "IMG-CONCEPT-000066"
+      "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069"
     ],
     "point": [
       "SND-MUSIC-000056"
@@ -5101,6 +5498,9 @@
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
+    "pronunciation": [
+      "SND-VOICE-000067"
+    ],
     "prop": [
       "MDL-PROP-000033"
     ],
@@ -5136,6 +5536,12 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055"
+    ],
+    "read": [
+      "SND-VOICE-000067"
+    ],
+    "reading": [
+      "SND-VOICE-000068"
     ],
     "ready": [
       "MDL-PROP-000033",
@@ -5185,8 +5591,13 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-MUSIC-000056",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "repeat": [
+      "IMG-TEXTURE-000069"
     ],
     "request": [
       "IMG-CONCEPT-000034",
@@ -5208,6 +5619,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -5220,6 +5632,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5256,6 +5670,12 @@
     ],
     "resonant": [
       "SND-SFX-000032"
+    ],
+    "reusable": [
+      "SND-VOICE-000067"
+    ],
+    "review": [
+      "SND-VOICE-000068"
     ],
     "rex": [
       "IMG-CONCEPT-000043",
@@ -5302,6 +5722,19 @@
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041"
     ],
+    "sample": [
+      "SND-VOICE-000067",
+      "SND-VOICE-000068"
+    ],
+    "scratch": [
+      "SND-VOICE-000068"
+    ],
+    "script": [
+      "SND-VOICE-000067"
+    ],
+    "seamless": [
+      "IMG-TEXTURE-000069"
+    ],
     "second": [
       "SND-MUSIC-000056",
       "SND-SFX-000032"
@@ -5316,6 +5749,9 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066"
+    ],
+    "sentence": [
+      "SND-VOICE-000068"
     ],
     "set": [
       "IMG-CONCEPT-000034",
@@ -5333,6 +5769,9 @@
       "SND-SFX-000054",
       "SND-SFX-000055"
     ],
+    "shadow": [
+      "IMG-TEXTURE-000069"
+    ],
     "sharp": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
@@ -5345,7 +5784,8 @@
       "SND-SFX-000032"
     ],
     "shipping": [
-      "SND-MUSIC-000056"
+      "SND-MUSIC-000056",
+      "SND-VOICE-000068"
     ],
     "short": [
       "IMG-CONCEPT-000043",
@@ -5359,6 +5799,9 @@
       "SND-SFX-000055",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "should": [
+      "SND-VOICE-000068"
     ],
     "show": [
       "IMG-CONCEPT-000037",
@@ -5377,6 +5820,13 @@
     "skull": [
       "IMG-CONCEPT-000043"
     ],
+    "slig": [
+      "SND-VOICE-000067",
+      "SND-VOICE-000068"
+    ],
+    "slight": [
+      "SND-VOICE-000067"
+    ],
     "slot": [
       "IMG-CONCEPT-000031"
     ],
@@ -5386,6 +5836,9 @@
     "smoke": [
       "IMG-CONCEPT-000047",
       "MDL-PROP-000048"
+    ],
+    "snd": [
+      "SND-VOICE-000068"
     ],
     "so": [
       "MDL-PROP-000033"
@@ -5404,7 +5857,8 @@
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000054",
-      "SND-SFX-000055"
+      "SND-SFX-000055",
+      "SND-VOICE-000068"
     ],
     "source": [
       "IMG-CONCEPT-000037",
@@ -5438,7 +5892,11 @@
       "IMG-CONCEPT-000063",
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
-      "IMG-CONCEPT-000066"
+      "IMG-CONCEPT-000066",
+      "SND-VOICE-000067"
+    ],
+    "speech": [
+      "SND-VOICE-000068"
     ],
     "spiked": [
       "IMG-CONCEPT-000045"
@@ -5533,6 +5991,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -5547,6 +6006,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5569,6 +6030,12 @@
     "tail": [
       "IMG-CONCEPT-000045"
     ],
+    "test": [
+      "SND-VOICE-000068"
+    ],
+    "texture": [
+      "IMG-TEXTURE-000069"
+    ],
     "textured": [
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -5577,6 +6044,12 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049"
+    ],
+    "th": [
+      "SND-VOICE-000068"
+    ],
+    "that": [
+      "IMG-TEXTURE-000069"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -5613,6 +6086,7 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5629,6 +6103,7 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000050",
       "MDL-PROP-000041",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000057"
     ],
     "three": [
@@ -5641,7 +6116,17 @@
     "tie": [
       "IMG-CONCEPT-000050"
     ],
+    "tile": [
+      "IMG-TEXTURE-000069"
+    ],
+    "tileset": [
+      "IMG-TEXTURE-000069"
+    ],
+    "tiling": [
+      "IMG-TEXTURE-000069"
+    ],
     "timing": [
+      "SND-VOICE-000067",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5649,7 +6134,8 @@
       "SND-SFX-000053"
     ],
     "top": [
-      "IMG-CONCEPT-000050"
+      "IMG-CONCEPT-000050",
+      "IMG-TEXTURE-000069"
     ],
     "topology": [
       "MDL-PROP-000033",
@@ -5692,6 +6178,9 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049"
+    ],
+    "tts": [
+      "SND-VOICE-000067"
     ],
     "twice": [
       "SND-SFX-000032"
@@ -5750,6 +6239,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -5764,6 +6254,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5817,11 +6309,15 @@
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000054",
-      "SND-SFX-000055"
+      "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068"
     ],
     "water": [
       "SND-SFX-000054"
@@ -5858,12 +6354,14 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-VOICE-000067",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5882,6 +6380,7 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -5892,9 +6391,12 @@
       "SND-SFX-000032",
       "SND-SFX-000052",
       "SND-SFX-000055",
+      "SND-VOICE-000067",
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038"
     ],
     "without": [
+      "SND-VOICE-000068",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5907,11 +6409,15 @@
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
+    "workflow": [
+      "SND-VOICE-000068"
+    ],
     "yellow": [
       "IMG-CONCEPT-000040"
     ],
     "you": [
       "IMG-CONCEPT-000031",
+      "IMG-TEXTURE-000069",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -5919,6 +6425,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "SND-VOICE-000067",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ]
@@ -5975,6 +6482,13 @@
     {
       "id": "a-parrot-holding-a-peanut-black-backgrou",
       "label": "a-parrot-holding-a-peanut-black-backgrou",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
+      "id": "a-warm-clear-female-narrator-with-a-slig",
+      "label": "a-warm-clear-female-narrator-with-a-slig",
       "synonyms": [],
       "kind": "request",
       "modality": "both"
@@ -7850,6 +8364,13 @@
       "modality": "both"
     },
     {
+      "id": "hello-from-the-voice-cloning-workflow-th",
+      "label": "hello-from-the-voice-cloning-workflow-th",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "helmet",
       "label": "helmet",
       "synonyms": [
@@ -8487,6 +9008,13 @@
         "mossy"
       ],
       "kind": "plant",
+      "modality": "both"
+    },
+    {
+      "id": "mossy-cobblestone-top-down-seamless-tile",
+      "label": "mossy-cobblestone-top-down-seamless-tile",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
@@ -10558,8 +11086,8 @@
     }
   ],
   "stats": {
-    "assets": 36,
+    "assets": 39,
     "families": 4,
-    "concepts": 468
+    "concepts": 471
   }
 }

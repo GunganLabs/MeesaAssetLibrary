@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "SND-VOICE-000068",
+  "kind": "audio",
+  "role": "voice",
+  "title": "Hello from the voice cloning workflow. This sentence should...",
+  "summary": "Speech generated from SND-VOICE-000067 reading: \"Hello from the voice cloning workflow. This sentence should sound like the reference sample.\". Speech generated from a library voice sample. Use as a scratch line or voice test; avoid shipping it as final dialogue without review and mastering.",
+  "tags": [
+    "subject:request/a-warm-clear-female-narrator-with-a-slig",
+    "subject:voice/a-warm-clear-female-narrator-with-a-slig",
+    "subject:voice/hello-from-the-voice-cloning-workflow-th",
+    "use:voice",
+    "format:mp3",
+    "engine:any"
+  ],
+  "keywords": [
+    "hello",
+    "voice",
+    "cloning",
+    "workflow",
+    "sentence",
+    "should",
+    "sound",
+    "like",
+    "reference",
+    "sample"
+  ],
+  "prompt": "Hello from the voice cloning workflow. This sentence should sound like the reference sample.",
+  "family": null,
+  "preview": "preview.png",
+  "files": [
+    {
+      "path": "src/test-tts-1.mp3",
+      "bytes": 61706,
+      "mime": "audio/mpeg",
+      "sha256": "8e631a8bd09fb63c255241054efbe34d5e716cef1791a470fcf2350d4df77e02"
+    }
+  ],
+  "technical": {
+    "duration_s": 5.256,
+    "sample_rate": 24000,
+    "channels": 1,
+    "loopable": false
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Qwen3-TTS VoiceClone",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": "SND-VOICE-000067",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job TEST-TTS-1; mode tts; workflow voice-clone; sources SND-VOICE-000067."
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000069",
+  "kind": "image",
+  "role": "texture",
+  "title": "Mossy cobblestone, top-down seamless tile, even lighting, no shadows",
+  "summary": "Seamless PBR texture generated from: \"mossy cobblestone, top-down seamless tile, even lighting, no shadows\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/mossy-cobblestone-top-down-seamless-tile",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "mossy",
+    "cobblestone",
+    "top",
+    "down",
+    "seamless",
+    "tile",
+    "even",
+    "lighting",
+    "shadows"
+  ],
+  "prompt": "mossy cobblestone, top-down seamless tile, even lighting, no shadows",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/test-texture-1.png",
+      "bytes": 1118428,
+      "mime": "image/png",
+      "sha256": "d933a775d15cc5d19ce74167f6aa9420f7505d3e461fce49b04a2c373c382d0f"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 791911,
+      "mime": "image/png",
+      "sha256": "acb39a74d7bcf1e29a2b625c8416399f2e7cb5ad61ccccbd2ad78149e8a91334"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 403825,
+      "mime": "image/png",
+      "sha256": "c8de6b45aa45d55bad8bf39fe833cb87c57313aa97aa1b5dc8b6a7a27bf3e1c9"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 165692,
+      "mime": "image/png",
+      "sha256": "8ef54523315429f19a896857b33277b034b47a1c24fe4f646b8903308b5e2267"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job TEST-TEXTURE-1; mode texture; workflow texture-pbr; sources none."
+}

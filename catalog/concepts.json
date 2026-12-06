@@ -37,6 +37,13 @@
       "modality": "both"
     },
     {
+      "id": "a-warm-clear-female-narrator-with-a-slig",
+      "label": "a-warm-clear-female-narrator-with-a-slig",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "abstract",
       "label": "abstract",
       "synonyms": [
@@ -1907,6 +1914,13 @@
       "modality": "both"
     },
     {
+      "id": "hello-from-the-voice-cloning-workflow-th",
+      "label": "hello-from-the-voice-cloning-workflow-th",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "helmet",
       "label": "helmet",
       "synonyms": [
@@ -2544,6 +2558,13 @@
         "mossy"
       ],
       "kind": "plant",
+      "modality": "both"
+    },
+    {
+      "id": "mossy-cobblestone-top-down-seamless-tile",
+      "label": "mossy-cobblestone-top-down-seamless-tile",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
