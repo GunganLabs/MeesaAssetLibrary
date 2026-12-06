@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000151",
+  "kind": "image",
+  "role": "concept",
+  "title": "Full body traditional medieval plate armour suit, front view,... (v5)",
+  "summary": "Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/full-body-traditional-medieval-plate-arm",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "body",
+    "traditional",
+    "medieval",
+    "plate",
+    "armour",
+    "suit",
+    "front",
+    "view",
+    "standing",
+    "clear",
+    "pose"
+  ],
+  "prompt": "Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+  "family": "full-body-traditional-medieval-plate-arm",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxcfmih7-42ac-v5.png",
+      "bytes": 1356888,
+      "mime": "image/png",
+      "sha256": "4a284323250eb2471c7561d8ced32ab9b9f2cf10fbb5310181ec51c3c1e47e53"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXCFMIH7-42AC; variation 5/5; mode image; workflow sdxl; sources none."
+}

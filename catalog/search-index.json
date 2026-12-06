@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T22:44:32.873Z",
+  "generated": "2026-12-06T22:48:59.196Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -4639,6 +4639,791 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000147",
+      "kind": "image",
+      "role": "concept",
+      "title": "Full body traditional medieval plate armour suit, front view,... (v1)",
+      "summary": "Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/full-body-traditional-medieval-plate-arm",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "standing",
+        "clear",
+        "pose"
+      ],
+      "prompt": "Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "family": "full-body-traditional-medieval-plate-arm",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000147-full-body-traditional-medieval-plate-arm/src/adm-mxcfmih7-42ac-v1.png",
+      "mime": "image/png",
+      "bytes": 1383561,
+      "sha256": null,
+      "dir": "assets/image/concept/000147-full-body-traditional-medieval-plate-arm",
+      "added": "2026-12-06",
+      "text": "Full body traditional medieval plate armour suit, front view,... (v1). Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/full-body-traditional-medieval-plate-arm, use:concept-art, format:png, engine:any. full, body, traditional, medieval, plate, armour, suit, front, view, standing, clear, pose. Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "tokens": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "v1",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "standing",
+        "in",
+        "clear",
+        "pose",
+        "arm",
+        "angled",
+        "down",
+        "and",
+        "outward",
+        "shoulder",
+        "at",
+        "about",
+        "35",
+        "degree",
+        "elbow",
+        "straight",
+        "hand",
+        "away",
+        "hip",
+        "leg",
+        "slightly",
+        "apart",
+        "symmetrical",
+        "complete",
+        "matching",
+        "set",
+        "with",
+        "helmet",
+        "gorget",
+        "pauldron",
+        "breastplate",
+        "fauld",
+        "tasset",
+        "gauntlet",
+        "cuiss",
+        "greave",
+        "sabaton",
+        "polished",
+        "steel",
+        "subtle",
+        "wear",
+        "empty",
+        "of",
+        "no",
+        "person",
+        "inside",
+        "centered",
+        "entire",
+        "visible",
+        "to",
+        "foot",
+        "plain",
+        "medi",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "medium",
+        "gray",
+        "background",
+        "even",
+        "diffuse",
+        "lighting",
+        "high",
+        "quality",
+        "fine",
+        "detail",
+        "single",
+        "figure",
+        "orthographic",
+        "weapon",
+        "shield",
+        "cloak",
+        "text"
+      ],
+      "embeddings": {
+        "clipImage": 96,
+        "clipText": 97,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000148",
+      "kind": "image",
+      "role": "concept",
+      "title": "Full body traditional medieval plate armour suit, front view,... (v2)",
+      "summary": "Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/full-body-traditional-medieval-plate-arm",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "standing",
+        "clear",
+        "pose"
+      ],
+      "prompt": "Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "family": "full-body-traditional-medieval-plate-arm",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000148-full-body-traditional-medieval-plate-arm/src/adm-mxcfmih7-42ac-v2.png",
+      "mime": "image/png",
+      "bytes": 1603883,
+      "sha256": null,
+      "dir": "assets/image/concept/000148-full-body-traditional-medieval-plate-arm",
+      "added": "2026-12-06",
+      "text": "Full body traditional medieval plate armour suit, front view,... (v2). Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/full-body-traditional-medieval-plate-arm, use:concept-art, format:png, engine:any. full, body, traditional, medieval, plate, armour, suit, front, view, standing, clear, pose. Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "tokens": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "v2",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "standing",
+        "in",
+        "clear",
+        "pose",
+        "arm",
+        "angled",
+        "down",
+        "and",
+        "outward",
+        "shoulder",
+        "at",
+        "about",
+        "35",
+        "degree",
+        "elbow",
+        "straight",
+        "hand",
+        "away",
+        "hip",
+        "leg",
+        "slightly",
+        "apart",
+        "symmetrical",
+        "complete",
+        "matching",
+        "set",
+        "with",
+        "helmet",
+        "gorget",
+        "pauldron",
+        "breastplate",
+        "fauld",
+        "tasset",
+        "gauntlet",
+        "cuiss",
+        "greave",
+        "sabaton",
+        "polished",
+        "steel",
+        "subtle",
+        "wear",
+        "empty",
+        "of",
+        "no",
+        "person",
+        "inside",
+        "centered",
+        "entire",
+        "visible",
+        "to",
+        "foot",
+        "plain",
+        "medi",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "medium",
+        "gray",
+        "background",
+        "even",
+        "diffuse",
+        "lighting",
+        "high",
+        "quality",
+        "fine",
+        "detail",
+        "single",
+        "figure",
+        "orthographic",
+        "weapon",
+        "shield",
+        "cloak",
+        "text"
+      ],
+      "embeddings": {
+        "clipImage": 98,
+        "clipText": 99,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000149",
+      "kind": "image",
+      "role": "concept",
+      "title": "Full body traditional medieval plate armour suit, front view,... (v3)",
+      "summary": "Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/full-body-traditional-medieval-plate-arm",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "standing",
+        "clear",
+        "pose"
+      ],
+      "prompt": "Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "family": "full-body-traditional-medieval-plate-arm",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000149-full-body-traditional-medieval-plate-arm/src/adm-mxcfmih7-42ac-v3.png",
+      "mime": "image/png",
+      "bytes": 1517246,
+      "sha256": null,
+      "dir": "assets/image/concept/000149-full-body-traditional-medieval-plate-arm",
+      "added": "2026-12-06",
+      "text": "Full body traditional medieval plate armour suit, front view,... (v3). Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/full-body-traditional-medieval-plate-arm, use:concept-art, format:png, engine:any. full, body, traditional, medieval, plate, armour, suit, front, view, standing, clear, pose. Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "tokens": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "v3",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "standing",
+        "in",
+        "clear",
+        "pose",
+        "arm",
+        "angled",
+        "down",
+        "and",
+        "outward",
+        "shoulder",
+        "at",
+        "about",
+        "35",
+        "degree",
+        "elbow",
+        "straight",
+        "hand",
+        "away",
+        "hip",
+        "leg",
+        "slightly",
+        "apart",
+        "symmetrical",
+        "complete",
+        "matching",
+        "set",
+        "with",
+        "helmet",
+        "gorget",
+        "pauldron",
+        "breastplate",
+        "fauld",
+        "tasset",
+        "gauntlet",
+        "cuiss",
+        "greave",
+        "sabaton",
+        "polished",
+        "steel",
+        "subtle",
+        "wear",
+        "empty",
+        "of",
+        "no",
+        "person",
+        "inside",
+        "centered",
+        "entire",
+        "visible",
+        "to",
+        "foot",
+        "plain",
+        "medi",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "medium",
+        "gray",
+        "background",
+        "even",
+        "diffuse",
+        "lighting",
+        "high",
+        "quality",
+        "fine",
+        "detail",
+        "single",
+        "figure",
+        "orthographic",
+        "weapon",
+        "shield",
+        "cloak",
+        "text"
+      ],
+      "embeddings": {
+        "clipImage": 100,
+        "clipText": 101,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000150",
+      "kind": "image",
+      "role": "concept",
+      "title": "Full body traditional medieval plate armour suit, front view,... (v4)",
+      "summary": "Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/full-body-traditional-medieval-plate-arm",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "standing",
+        "clear",
+        "pose"
+      ],
+      "prompt": "Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "family": "full-body-traditional-medieval-plate-arm",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000150-full-body-traditional-medieval-plate-arm/src/adm-mxcfmih7-42ac-v4.png",
+      "mime": "image/png",
+      "bytes": 1111168,
+      "sha256": null,
+      "dir": "assets/image/concept/000150-full-body-traditional-medieval-plate-arm",
+      "added": "2026-12-06",
+      "text": "Full body traditional medieval plate armour suit, front view,... (v4). Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/full-body-traditional-medieval-plate-arm, use:concept-art, format:png, engine:any. full, body, traditional, medieval, plate, armour, suit, front, view, standing, clear, pose. Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "tokens": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "v4",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "standing",
+        "in",
+        "clear",
+        "pose",
+        "arm",
+        "angled",
+        "down",
+        "and",
+        "outward",
+        "shoulder",
+        "at",
+        "about",
+        "35",
+        "degree",
+        "elbow",
+        "straight",
+        "hand",
+        "away",
+        "hip",
+        "leg",
+        "slightly",
+        "apart",
+        "symmetrical",
+        "complete",
+        "matching",
+        "set",
+        "with",
+        "helmet",
+        "gorget",
+        "pauldron",
+        "breastplate",
+        "fauld",
+        "tasset",
+        "gauntlet",
+        "cuiss",
+        "greave",
+        "sabaton",
+        "polished",
+        "steel",
+        "subtle",
+        "wear",
+        "empty",
+        "of",
+        "no",
+        "person",
+        "inside",
+        "centered",
+        "entire",
+        "visible",
+        "to",
+        "foot",
+        "plain",
+        "medi",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "medium",
+        "gray",
+        "background",
+        "even",
+        "diffuse",
+        "lighting",
+        "high",
+        "quality",
+        "fine",
+        "detail",
+        "single",
+        "figure",
+        "orthographic",
+        "weapon",
+        "shield",
+        "cloak",
+        "text"
+      ],
+      "embeddings": {
+        "clipImage": 102,
+        "clipText": 103,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000151",
+      "kind": "image",
+      "role": "concept",
+      "title": "Full body traditional medieval plate armour suit, front view,... (v5)",
+      "summary": "Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/full-body-traditional-medieval-plate-arm",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "standing",
+        "clear",
+        "pose"
+      ],
+      "prompt": "Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "family": "full-body-traditional-medieval-plate-arm",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000151-full-body-traditional-medieval-plate-arm/src/adm-mxcfmih7-42ac-v5.png",
+      "mime": "image/png",
+      "bytes": 1356888,
+      "sha256": null,
+      "dir": "assets/image/concept/000151-full-body-traditional-medieval-plate-arm",
+      "added": "2026-12-06",
+      "text": "Full body traditional medieval plate armour suit, front view,... (v5). Generated from the prompt: \"Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medi\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/full-body-traditional-medieval-plate-arm, use:concept-art, format:png, engine:any. full, body, traditional, medieval, plate, armour, suit, front, view, standing, clear, pose. Full body traditional medieval plate armour suit, front view, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, single figure, orthographic front view, no weapon, no shield, no cloak, no text",
+      "tokens": [
+        "full",
+        "body",
+        "traditional",
+        "medieval",
+        "plate",
+        "armour",
+        "suit",
+        "front",
+        "view",
+        "v5",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "standing",
+        "in",
+        "clear",
+        "pose",
+        "arm",
+        "angled",
+        "down",
+        "and",
+        "outward",
+        "shoulder",
+        "at",
+        "about",
+        "35",
+        "degree",
+        "elbow",
+        "straight",
+        "hand",
+        "away",
+        "hip",
+        "leg",
+        "slightly",
+        "apart",
+        "symmetrical",
+        "complete",
+        "matching",
+        "set",
+        "with",
+        "helmet",
+        "gorget",
+        "pauldron",
+        "breastplate",
+        "fauld",
+        "tasset",
+        "gauntlet",
+        "cuiss",
+        "greave",
+        "sabaton",
+        "polished",
+        "steel",
+        "subtle",
+        "wear",
+        "empty",
+        "of",
+        "no",
+        "person",
+        "inside",
+        "centered",
+        "entire",
+        "visible",
+        "to",
+        "foot",
+        "plain",
+        "medi",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "medium",
+        "gray",
+        "background",
+        "even",
+        "diffuse",
+        "lighting",
+        "high",
+        "quality",
+        "fine",
+        "detail",
+        "single",
+        "figure",
+        "orthographic",
+        "weapon",
+        "shield",
+        "cloak",
+        "text"
+      ],
+      "embeddings": {
+        "clipImage": 104,
+        "clipText": 105,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "IMG-TEXTURE-000069",
       "kind": "image",
       "role": "texture",
@@ -4721,8 +5506,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 96,
-        "clipText": 97,
+        "clipImage": 106,
+        "clipText": 107,
         "clapAudio": null,
         "clapText": null
       }
@@ -4801,8 +5586,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 98,
-        "clipText": 99,
+        "clipImage": 108,
+        "clipText": 109,
         "clapAudio": null,
         "clapText": null
       }
@@ -4876,8 +5661,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 100,
-        "clipText": 101,
+        "clipImage": 110,
+        "clipText": 111,
         "clapAudio": null,
         "clapText": null
       }
@@ -4953,8 +5738,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 102,
-        "clipText": 103,
+        "clipImage": 112,
+        "clipText": 113,
         "clapAudio": null,
         "clapText": null
       }
@@ -5030,8 +5815,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 104,
-        "clipText": 105,
+        "clipImage": 114,
+        "clipText": 115,
         "clapAudio": null,
         "clapText": null
       }
@@ -5105,8 +5890,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 106,
-        "clipText": 107,
+        "clipImage": 116,
+        "clipText": 117,
         "clapAudio": null,
         "clapText": null
       }
@@ -5182,8 +5967,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 108,
-        "clipText": 109,
+        "clipImage": 118,
+        "clipText": 119,
         "clapAudio": null,
         "clapText": null
       }
@@ -5259,8 +6044,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 110,
-        "clipText": 111,
+        "clipImage": 120,
+        "clipText": 121,
         "clapAudio": null,
         "clapText": null
       }
@@ -5336,8 +6121,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 112,
-        "clipText": 113,
+        "clipImage": 122,
+        "clipText": 123,
         "clapAudio": null,
         "clapText": null
       }
@@ -5465,8 +6250,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 114,
-        "clipText": 115,
+        "clipImage": 124,
+        "clipText": 125,
         "clapAudio": null,
         "clapText": null
       }
@@ -5594,8 +6379,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 116,
-        "clipText": 117,
+        "clipImage": 126,
+        "clipText": 127,
         "clapAudio": null,
         "clapText": null
       }
@@ -5714,8 +6499,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 118,
-        "clipText": 119,
+        "clipImage": 128,
+        "clipText": 129,
         "clapAudio": null,
         "clapText": null
       }
@@ -5830,8 +6615,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 120,
-        "clipText": 121,
+        "clipImage": 130,
+        "clipText": 131,
         "clapAudio": null,
         "clapText": null
       }
@@ -5905,8 +6690,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 122,
-        "clipText": 123,
+        "clipImage": 132,
+        "clipText": 133,
         "clapAudio": null,
         "clapText": null
       }
@@ -5988,8 +6773,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 124,
-        "clipText": 125,
+        "clipImage": 134,
+        "clipText": 135,
         "clapAudio": null,
         "clapText": null
       }
@@ -6071,8 +6856,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 126,
-        "clipText": 127,
+        "clipImage": 136,
+        "clipText": 137,
         "clapAudio": null,
         "clapText": null
       }
@@ -6154,8 +6939,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 128,
-        "clipText": 129,
+        "clipImage": 138,
+        "clipText": 139,
         "clapAudio": null,
         "clapText": null
       }
@@ -6237,8 +7022,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 130,
-        "clipText": 131,
+        "clipImage": 140,
+        "clipText": 141,
         "clapAudio": null,
         "clapText": null
       }
@@ -6359,8 +7144,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 132,
-        "clipText": 133,
+        "clipImage": 142,
+        "clipText": 143,
         "clapAudio": null,
         "clapText": null
       }
@@ -6481,8 +7266,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 134,
-        "clipText": 135,
+        "clipImage": 144,
+        "clipText": 145,
         "clapAudio": null,
         "clapText": null
       }
@@ -6605,8 +7390,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 136,
-        "clipText": 137,
+        "clipImage": 146,
+        "clipText": 147,
         "clapAudio": null,
         "clapText": null
       }
@@ -6729,8 +7514,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 138,
-        "clipText": 139,
+        "clipImage": 148,
+        "clipText": 149,
         "clapAudio": null,
         "clapText": null
       }
@@ -6837,8 +7622,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 140,
-        "clipText": 141,
+        "clipImage": 150,
+        "clipText": 151,
         "clapAudio": null,
         "clapText": null
       }
@@ -6946,8 +7731,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 142,
-        "clipText": 143,
+        "clipImage": 152,
+        "clipText": 153,
         "clapAudio": null,
         "clapText": null
       }
@@ -7053,8 +7838,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 144,
-        "clipText": 145,
+        "clipImage": 154,
+        "clipText": 155,
         "clapAudio": null,
         "clapText": null
       }
@@ -7147,8 +7932,8 @@
         "in"
       ],
       "embeddings": {
-        "clipImage": 146,
-        "clipText": 147,
+        "clipImage": 156,
+        "clipText": 157,
         "clapAudio": null,
         "clapText": null
       }
@@ -7235,8 +8020,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 148,
-        "clipText": 149,
+        "clipImage": 158,
+        "clipText": 159,
         "clapAudio": null,
         "clapText": null
       }
@@ -7343,8 +8128,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 150,
-        "clipText": 151,
+        "clipImage": 160,
+        "clipText": 161,
         "clapAudio": null,
         "clapText": null
       }
@@ -7454,8 +8239,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 152,
-        "clipText": 153,
+        "clipImage": 162,
+        "clipText": 163,
         "clapAudio": null,
         "clapText": null
       }
@@ -7563,8 +8348,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 154,
-        "clipText": 155,
+        "clipImage": 164,
+        "clipText": 165,
         "clapAudio": null,
         "clapText": null
       }
@@ -7672,8 +8457,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 156,
-        "clipText": 157,
+        "clipImage": 166,
+        "clipText": 167,
         "clapAudio": null,
         "clapText": null
       }
@@ -7784,8 +8569,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 158,
-        "clipText": 159,
+        "clipImage": 168,
+        "clipText": 169,
         "clapAudio": null,
         "clapText": null
       }
@@ -7894,8 +8679,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 160,
-        "clipText": 161,
+        "clipImage": 170,
+        "clipText": 171,
         "clapAudio": null,
         "clapText": null
       }
@@ -8005,8 +8790,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 162,
-        "clipText": 163,
+        "clipImage": 172,
+        "clipText": 173,
         "clapAudio": null,
         "clapText": null
       }
@@ -8114,8 +8899,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 164,
-        "clipText": 165,
+        "clipImage": 174,
+        "clipText": 175,
         "clapAudio": null,
         "clapText": null
       }
@@ -8223,8 +9008,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 166,
-        "clipText": 167,
+        "clipImage": 176,
+        "clipText": 177,
         "clapAudio": null,
         "clapText": null
       }
@@ -8332,8 +9117,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 168,
-        "clipText": 169,
+        "clipImage": 178,
+        "clipText": 179,
         "clapAudio": null,
         "clapText": null
       }
@@ -8468,8 +9253,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 170,
-        "clipText": 171,
+        "clipImage": 180,
+        "clipText": 181,
         "clapAudio": null,
         "clapText": null
       }
@@ -8563,8 +9348,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 172,
-        "clipText": 173,
+        "clipImage": 182,
+        "clipText": 183,
         "clapAudio": null,
         "clapText": null
       }
@@ -8658,8 +9443,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 174,
-        "clipText": 175,
+        "clipImage": 184,
+        "clipText": 185,
         "clapAudio": null,
         "clapText": null
       }
@@ -8746,8 +9531,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 176,
-        "clipText": 177,
+        "clipImage": 186,
+        "clipText": 187,
         "clapAudio": null,
         "clapText": null
       }
@@ -8834,8 +9619,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 178,
-        "clipText": 179,
+        "clipImage": 188,
+        "clipText": 189,
         "clapAudio": null,
         "clapText": null
       }
@@ -8922,8 +9707,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 180,
-        "clipText": 181,
+        "clipImage": 190,
+        "clipText": 191,
         "clapAudio": null,
         "clapText": null
       }
@@ -9010,8 +9795,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 182,
-        "clipText": 183,
+        "clipImage": 192,
+        "clipText": 193,
         "clapAudio": null,
         "clapText": null
       }
@@ -9101,8 +9886,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 184,
-        "clipText": 185,
+        "clipImage": 194,
+        "clipText": 195,
         "clapAudio": null,
         "clapText": null
       }
@@ -9192,8 +9977,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 186,
-        "clipText": 187,
+        "clipImage": 196,
+        "clipText": 197,
         "clapAudio": null,
         "clapText": null
       }
@@ -9283,8 +10068,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 188,
-        "clipText": 189,
+        "clipImage": 198,
+        "clipText": 199,
         "clapAudio": null,
         "clapText": null
       }
@@ -9372,8 +10157,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 190,
-        "clipText": 191,
+        "clipImage": 200,
+        "clipText": 201,
         "clapAudio": null,
         "clapText": null
       }
@@ -9459,8 +10244,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 192,
-        "clipText": 193,
+        "clipImage": 202,
+        "clipText": 203,
         "clapAudio": null,
         "clapText": null
       }
@@ -9556,8 +10341,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 194,
-        "clipText": 195,
+        "clipImage": 204,
+        "clipText": 205,
         "clapAudio": null,
         "clapText": null
       }
@@ -9647,8 +10432,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 196,
-        "clipText": 197,
+        "clipImage": 206,
+        "clipText": 207,
         "clapAudio": null,
         "clapText": null
       }
@@ -9734,8 +10519,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 198,
-        "clipText": 199,
+        "clipImage": 208,
+        "clipText": 209,
         "clapAudio": null,
         "clapText": null
       }
@@ -9821,8 +10606,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 200,
-        "clipText": 201,
+        "clipImage": 210,
+        "clipText": 211,
         "clapAudio": null,
         "clapText": null
       }
@@ -9914,8 +10699,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 202,
-        "clipText": 203,
+        "clipImage": 212,
+        "clipText": 213,
         "clapAudio": null,
         "clapText": null
       }
@@ -10022,7 +10807,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 204,
+        "clipText": 214,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -10139,7 +10924,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 205,
+        "clipText": 215,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -10238,7 +11023,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 206,
+        "clipText": 216,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -10335,7 +11120,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 207,
+        "clipText": 217,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -10433,7 +11218,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 208,
+        "clipText": 218,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -10530,7 +11315,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 209,
+        "clipText": 219,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -10628,7 +11413,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 210,
+        "clipText": 220,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -10713,7 +11498,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 211,
+        "clipText": 221,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -10808,7 +11593,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 212,
+        "clipText": 222,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -10888,7 +11673,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 213,
+        "clipText": 223,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -10968,7 +11753,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 214,
+        "clipText": 224,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -11044,7 +11829,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 215,
+        "clipText": 225,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -11135,8 +11920,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 216,
-        "clipText": 217,
+        "clipImage": 226,
+        "clipText": 227,
         "clapAudio": null,
         "clapText": null
       }
@@ -11218,8 +12003,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 218,
-        "clipText": 219,
+        "clipImage": 228,
+        "clipText": 229,
         "clapAudio": null,
         "clapText": null
       }
@@ -11228,6 +12013,13 @@
   "tokens": {
     "30": [
       "SND-MUSIC-000056"
+    ],
+    "35": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "65": [
       "MDL-PROP-000033"
@@ -11372,6 +12164,13 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "about": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
+    ],
     "above": [
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107"
@@ -11480,6 +12279,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11526,6 +12330,13 @@
       "SND-SFX-000054",
       "SND-SFX-000055",
       "SND-VOICE-000068"
+    ],
+    "angled": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "animation": [
       "MDL-PROP-000033",
@@ -11595,6 +12406,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11669,7 +12485,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "are": [
       "IMG-CONCEPT-000136"
@@ -11680,7 +12501,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "armor": [
       "IMG-CONCEPT-000034",
@@ -11695,7 +12521,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "art": [
       "IMG-CONCEPT-000031",
@@ -11746,6 +12577,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -11797,6 +12633,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11874,6 +12715,11 @@
     ],
     "at": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107"
     ],
@@ -11933,6 +12779,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12006,7 +12857,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "axe": [
       "IMG-CONCEPT-000113",
@@ -12075,6 +12931,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -12211,7 +13072,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "bony": [
       "IMG-CONCEPT-000044"
@@ -12227,7 +13093,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "brick": [
       "IMG-TEXTURE-000086",
@@ -12307,6 +13178,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "MDL-PROP-000033"
     ],
     "chair": [
@@ -12414,6 +13290,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -12442,6 +13323,11 @@
       "IMG-CONCEPT-000031"
     ],
     "clear": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000133",
       "SND-VOICE-000067",
       "SND-VOICE-000068"
@@ -12458,7 +13344,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "clod": [
       "IMG-TEXTURE-000134"
@@ -12500,7 +13391,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "composition": [
       "IMG-CONCEPT-000034",
@@ -12539,7 +13435,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "concentric": [
       "IMG-TEXTURE-000104",
@@ -12594,6 +13495,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000112",
       "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
@@ -12663,7 +13569,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "curvature": [
       "IMG-TEXTURE-000069",
@@ -12750,7 +13661,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "damp": [
       "IMG-TEXTURE-000097",
@@ -12780,6 +13696,13 @@
       "IMG-TEXTURE-000110",
       "SND-VOICE-000071",
       "SND-VOICE-000072"
+    ],
+    "degree": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "dense": [
       "IMG-TEXTURE-000106",
@@ -12817,6 +13740,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000125",
       "MDL-PROP-000033"
     ],
@@ -12843,6 +13771,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
@@ -12889,6 +13822,11 @@
       "SND-VOICE-000072"
     ],
     "down": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
@@ -12996,6 +13934,13 @@
       "SND-SFX-000054",
       "SND-SFX-000055"
     ],
+    "elbow": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
+    ],
     "else": [
       "IMG-CONCEPT-000089"
     ],
@@ -13011,7 +13956,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "end": [
       "IMG-CONCEPT-000113",
@@ -13068,6 +14018,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13146,7 +14101,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "epic": [
       "IMG-CONCEPT-000136"
@@ -13160,6 +14120,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
@@ -13226,6 +14191,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -13299,7 +14269,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "feedback": [
       "SND-SFX-000032"
@@ -13325,7 +14300,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "file": [
       "SND-SFX-000051",
@@ -13358,6 +14338,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
@@ -13417,6 +14402,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "SND-SFX-000032"
     ],
     "fissure": [
@@ -13474,6 +14464,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096"
     ],
@@ -13551,6 +14546,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13683,6 +14683,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -13756,7 +14761,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "full": [
       "IMG-CONCEPT-000043",
@@ -13783,6 +14793,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000039",
       "MDL-PROP-000138",
@@ -13838,7 +14853,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "gaussian": [
       "MDL-PROP-000033",
@@ -13907,6 +14927,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -14006,7 +15031,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "grandpa": [
       "SND-VOICE-000078"
@@ -14030,14 +15060,24 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "greave": [
       "IMG-CONCEPT-000142",
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "green": [
       "IMG-CONCEPT-000035",
@@ -14089,6 +15129,11 @@
       "IMG-CONCEPT-000114",
       "IMG-CONCEPT-000115",
       "IMG-CONCEPT-000116",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000125",
@@ -14184,7 +15229,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "herbivore": [
       "IMG-CONCEPT-000045"
@@ -14211,6 +15261,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000125"
     ],
     "highly": [
@@ -14222,6 +15277,13 @@
       "MDL-PROP-000033",
       "MDL-PROP-000046",
       "MDL-PROP-000049"
+    ],
+    "hip": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "hippogriff": [
       "IMG-CONCEPT-000136"
@@ -14296,6 +15358,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -14391,6 +15458,11 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000112",
@@ -14423,7 +15495,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "instead": [
       "IMG-CONCEPT-000040"
@@ -14495,6 +15572,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000112",
       "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
@@ -14649,6 +15731,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "MDL-PROP-000094"
     ],
     "la": [
@@ -14697,7 +15784,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "legged": [
       "IMG-CONCEPT-000045"
@@ -14730,6 +15822,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
@@ -14880,7 +15977,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "material": [
       "IMG-TEXTURE-000069",
@@ -14927,6 +16029,13 @@
     "meadow": [
       "IMG-TEXTURE-000125"
     ],
+    "medi": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
+    ],
     "medieva": [
       "SND-MUSIC-000056"
     ],
@@ -14955,6 +16064,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
@@ -14978,6 +16092,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "SND-VOICE-000067"
     ],
     "melee": [
@@ -15246,6 +16365,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
@@ -15395,6 +16519,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
@@ -15569,6 +16698,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -15653,6 +16787,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
@@ -15684,6 +16823,13 @@
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000123"
+    ],
+    "outward": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "over": [
       "SND-MUSIC-000056"
@@ -15769,7 +16915,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "patch": [
       "IMG-TEXTURE-000098",
@@ -15791,7 +16942,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "paving": [
       "IMG-TEXTURE-000095",
@@ -15878,7 +17034,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "perspective": [
       "IMG-CONCEPT-000117",
@@ -15933,7 +17094,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "plate": [
       "IMG-CONCEPT-000031",
@@ -15943,6 +17109,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -16025,6 +17196,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -16085,6 +17261,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
       "MDL-PROP-000033"
@@ -16097,7 +17278,12 @@
     "pose": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
-      "IMG-CONCEPT-000045"
+      "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "position": [
       "IMG-CONCEPT-000111",
@@ -16180,6 +17366,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -16235,7 +17426,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "quest": [
       "SND-MUSIC-000056"
@@ -16442,6 +17638,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -16547,7 +17748,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "resolution": [
       "IMG-CONCEPT-000043",
@@ -16685,7 +17891,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "same": [
       "IMG-CONCEPT-000037",
@@ -16814,6 +18025,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "MDL-PROP-000039",
@@ -16870,6 +18086,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "SND-SFX-000032"
     ],
     "shipping": [
@@ -16892,6 +18113,13 @@
     ],
     "should": [
       "SND-VOICE-000068"
+    ],
+    "shoulder": [
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "show": [
       "IMG-CONCEPT-000037",
@@ -16926,6 +18154,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -16955,7 +18188,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "slot": [
       "IMG-CONCEPT-000031"
@@ -17075,6 +18313,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -17134,6 +18377,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000112",
       "MDL-PROP-000138",
       "MDL-PROP-000141"
@@ -17153,6 +18401,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "SND-SFX-000032"
     ],
     "stegosaurus": [
@@ -17188,6 +18441,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000134"
     ],
     "studio": [
@@ -17239,6 +18497,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000125",
       "IMG-TEXTURE-000126",
       "IMG-TEXTURE-000127",
@@ -17305,6 +18568,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -17381,6 +18649,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "MDL-PROP-000033"
     ],
     "succession": [
@@ -17394,7 +18667,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "surface": [
       "IMG-TEXTURE-000097",
@@ -17421,7 +18699,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "tail": [
       "IMG-CONCEPT-000045"
@@ -17438,7 +18721,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "teal": [
       "IMG-TEXTURE-000104",
@@ -17457,7 +18745,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "texture": [
       "IMG-TEXTURE-000069",
@@ -17607,6 +18900,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000106",
@@ -17814,7 +19112,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "tone": [
       "IMG-TEXTURE-000098",
@@ -17879,7 +19182,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "traffic": [
       "IMG-TEXTURE-000095",
@@ -18072,6 +19380,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -18169,6 +19482,7 @@
     ],
     "v1": [
       "IMG-CONCEPT-000142",
+      "IMG-CONCEPT-000147",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000104",
@@ -18177,6 +19491,7 @@
     ],
     "v2": [
       "IMG-CONCEPT-000143",
+      "IMG-CONCEPT-000148",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000105",
@@ -18185,14 +19500,17 @@
     ],
     "v3": [
       "IMG-CONCEPT-000144",
+      "IMG-CONCEPT-000149",
       "IMG-TEXTURE-000102"
     ],
     "v4": [
       "IMG-CONCEPT-000145",
+      "IMG-CONCEPT-000150",
       "IMG-TEXTURE-000103"
     ],
     "v5": [
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000151"
     ],
     "variant": [
       "IMG-CONCEPT-000037",
@@ -18237,6 +19555,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
@@ -18281,7 +19604,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "vivid": [
       "IMG-TEXTURE-000104",
@@ -18350,6 +19678,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -18358,7 +19691,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "wearing": [
       "IMG-CONCEPT-000050",
@@ -18431,6 +19769,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -18532,6 +19875,11 @@
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
       "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -18718,7 +20066,12 @@
       "IMG-CONCEPT-000143",
       "IMG-CONCEPT-000144",
       "IMG-CONCEPT-000145",
-      "IMG-CONCEPT-000146"
+      "IMG-CONCEPT-000146",
+      "IMG-CONCEPT-000147",
+      "IMG-CONCEPT-000148",
+      "IMG-CONCEPT-000149",
+      "IMG-CONCEPT-000150",
+      "IMG-CONCEPT-000151"
     ],
     "lush-dense-lawn-grass-seen-from-directly": [
       "IMG-TEXTURE-000106",
@@ -23723,7 +25076,7 @@
     }
   ],
   "stats": {
-    "assets": 116,
+    "assets": 121,
     "families": 14,
     "concepts": 516
   }
