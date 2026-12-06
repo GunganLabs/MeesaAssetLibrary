@@ -4682,6 +4682,13 @@
       "modality": "both"
     },
     {
+      "id": "warm-sandy-beach-with-gentle-wind-ripple",
+      "label": "warm-sandy-beach-with-gentle-wind-ripple",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "water",
       "label": "water",
       "synonyms": [

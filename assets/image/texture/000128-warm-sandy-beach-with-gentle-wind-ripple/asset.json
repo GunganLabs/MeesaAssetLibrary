@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000128",
+  "kind": "image",
+  "role": "texture",
+  "title": "Warm sandy beach with gentle wind ripples and tiny...",
+  "summary": "Seamless PBR texture generated from: \"Warm sandy beach with gentle wind ripples and tiny shells, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/warm-sandy-beach-with-gentle-wind-ripple",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "warm",
+    "sandy",
+    "beach",
+    "gentle",
+    "wind",
+    "ripples",
+    "tiny",
+    "shells",
+    "classic",
+    "isometric",
+    "fantasy",
+    "rpg"
+  ],
+  "prompt": "Warm sandy beach with gentle wind ripples and tiny shells, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8skwi-abf5.png",
+      "bytes": 982335,
+      "mime": "image/png",
+      "sha256": "020b7a93c008216deb6ac19d30a30f2fad780f7be0abf4adaef3702dab65a7cd"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 780822,
+      "mime": "image/png",
+      "sha256": "7653129bcc3c6d59a6c07c5cf591c4b98d447ba2160630ad6646fba0cd586af1"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 403651,
+      "mime": "image/png",
+      "sha256": "3204353ed45fb73bacb214c0fb8d5615ecdefe49be684920521e32fff7a9a772"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 176219,
+      "mime": "image/png",
+      "sha256": "50a2e1c9cdd8320f9b5cbda3bfeec6f448704da1e7da6dfdd9e93b79a96c8b33"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8SKWI-ABF5; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
