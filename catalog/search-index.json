@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:48:17.948Z",
+  "generated": "2026-12-06T03:48:48.099Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -2158,6 +2158,103 @@
       }
     },
     {
+      "id": "SND-SFX-000054",
+      "kind": "audio",
+      "role": "sfx",
+      "title": "Rain falling in a leafy forest, water dripping from...",
+      "summary": "Generated from the prompt: \"Rain falling in a leafy forest, water dripping from leaves into small puddles, natural ambience, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue.",
+      "tags": [
+        "subject:request/rain-falling-in-a-leafy-forest-water-dri",
+        "use:sfx",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "rain",
+        "falling",
+        "leafy",
+        "forest",
+        "water",
+        "dripping",
+        "leaves",
+        "small",
+        "puddles",
+        "natural",
+        "ambience",
+        "music"
+      ],
+      "prompt": "Rain falling in a leafy forest, water dripping from leaves into small puddles, natural ambience, no music, no voices",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/sfx/000054-rain-falling-in-a-leafy-forest-water-dri/src/gen-000013.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 201493,
+      "sha256": null,
+      "dir": "assets/audio/sfx/000054-rain-falling-in-a-leafy-forest-water-dri",
+      "added": "2026-12-05",
+      "text": "Rain falling in a leafy forest, water dripping from. Generated from the prompt: \"Rain falling in a leafy forest, water dripping from leaves into small puddles, natural ambience, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue. subject:request/rain-falling-in-a-leafy-forest-water-dri, use:sfx, format:mp3, engine:any. rain, falling, leafy, forest, water, dripping, leaves, small, puddles, natural, ambience, music. Rain falling in a leafy forest, water dripping from leaves into small puddles, natural ambience, no music, no voices",
+      "tokens": [
+        "rain",
+        "falling",
+        "in",
+        "leafy",
+        "forest",
+        "water",
+        "dripping",
+        "from",
+        "generated",
+        "the",
+        "prompt",
+        "leaf",
+        "into",
+        "small",
+        "puddle",
+        "natural",
+        "ambience",
+        "no",
+        "music",
+        "voice",
+        "use",
+        "as",
+        "one",
+        "shot",
+        "sound",
+        "effect",
+        "trim",
+        "layer",
+        "and",
+        "normalise",
+        "it",
+        "for",
+        "final",
+        "mix",
+        "avoid",
+        "using",
+        "raw",
+        "file",
+        "finished",
+        "mastered",
+        "cue",
+        "subject",
+        "request",
+        "dri",
+        "sfx",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 40,
+        "clapAudio": 8,
+        "clapText": 9
+      }
+    },
+    {
       "id": "VID-CAPTURE-000038",
       "kind": "video",
       "role": "capture",
@@ -2243,8 +2340,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 40,
-        "clipText": 41,
+        "clipImage": 41,
+        "clipText": 42,
         "clapAudio": null,
         "clapText": null
       }
@@ -2317,6 +2414,9 @@
     "amazon": [
       "IMG-CONCEPT-000035"
     ],
+    "ambience": [
+      "SND-SFX-000054"
+    ],
     "an": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000037",
@@ -2334,7 +2434,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "animation": [
       "MDL-PROP-000033",
@@ -2368,6 +2469,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "arm": [
@@ -2416,6 +2518,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "at": [
@@ -2447,6 +2550,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "back": [
@@ -2619,7 +2723,8 @@
     "cue": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "cutout": [
       "IMG-CONCEPT-000031",
@@ -2672,6 +2777,12 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "dri": [
+      "SND-SFX-000054"
+    ],
+    "dripping": [
+      "SND-SFX-000054"
+    ],
     "drop": [
       "IMG-CONCEPT-000031"
     ],
@@ -2698,7 +2809,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "engine": [
       "IMG-CONCEPT-000031",
@@ -2723,6 +2835,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "engraved": [
@@ -2754,7 +2867,8 @@
       "IMG-CONCEPT-000044"
     ],
     "falling": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000054"
     ],
     "fantasy": [
       "IMG-CONCEPT-000031"
@@ -2773,12 +2887,14 @@
     "file": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "final": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "fingered": [
       "IMG-CONCEPT-000043"
@@ -2786,7 +2902,8 @@
     "finished": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "first": [
       "IMG-CONCEPT-000034",
@@ -2820,7 +2937,11 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
+    ],
+    "forest": [
+      "SND-SFX-000054"
     ],
     "forge": [
       "SND-SFX-000032"
@@ -2848,6 +2969,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "four": [
@@ -2877,6 +2999,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "full": [
@@ -2932,6 +3055,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "gentle": [
@@ -3037,10 +3161,14 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000054"
     ],
     "instead": [
       "IMG-CONCEPT-000040"
+    ],
+    "into": [
+      "SND-SFX-000054"
     ],
     "intricate": [
       "IMG-CONCEPT-000031",
@@ -3088,7 +3216,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "item": [
       "IMG-CONCEPT-000031",
@@ -3119,7 +3248,14 @@
     "layer": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
+    ],
+    "leaf": [
+      "SND-SFX-000054"
+    ],
+    "leafy": [
+      "SND-SFX-000054"
     ],
     "leather": [
       "SND-SFX-000032"
@@ -3165,7 +3301,8 @@
     "mastered": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "medieval": [
       "IMG-CONCEPT-000034",
@@ -3206,7 +3343,8 @@
     "mix": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "model": [
       "IMG-CONCEPT-000043",
@@ -3226,7 +3364,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "mp4": [
       "VID-CAPTURE-000038"
@@ -3235,7 +3374,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "must": [
       "IMG-CONCEPT-000037",
@@ -3246,7 +3386,8 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000054"
     ],
     "near": [
       "IMG-CONCEPT-000031"
@@ -3269,12 +3410,14 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "normalise": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "not": [
       "MDL-PROP-000033",
@@ -3320,7 +3463,8 @@
     "one": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "onto": [
       "IMG-CONCEPT-000031"
@@ -3499,10 +3643,14 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "prop": [
       "MDL-PROP-000033"
+    ],
+    "puddle": [
+      "SND-SFX-000054"
     ],
     "pure": [
       "IMG-CONCEPT-000031",
@@ -3520,12 +3668,14 @@
     "rain": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "raw": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "ready": [
       "MDL-PROP-000033",
@@ -3583,6 +3733,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "requested": [
@@ -3662,7 +3813,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "sharp": [
       "IMG-CONCEPT-000031",
@@ -3683,6 +3835,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "show": [
@@ -3704,6 +3857,9 @@
     "slot": [
       "IMG-CONCEPT-000031"
     ],
+    "small": [
+      "SND-SFX-000054"
+    ],
     "smoke": [
       "IMG-CONCEPT-000047",
       "MDL-PROP-000048"
@@ -3723,7 +3879,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "source": [
       "IMG-CONCEPT-000037",
@@ -3820,6 +3977,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "subtle": [
@@ -3870,6 +4028,7 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "their": [
@@ -3926,7 +4085,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "triposplat": [
       "MDL-PROP-000033",
@@ -3981,12 +4141,14 @@
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
+      "SND-SFX-000054",
       "VID-CAPTURE-000038"
     ],
     "using": [
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "uvs": [
       "MDL-PROP-000033",
@@ -4023,11 +4185,15 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
-      "SND-SFX-000053"
+      "SND-SFX-000053",
+      "SND-SFX-000054"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "water": [
+      "SND-SFX-000054"
     ],
     "weapon": [
       "IMG-CONCEPT-000031",
@@ -7234,6 +7400,13 @@
       "modality": "both"
     },
     {
+      "id": "rain-falling-in-a-leafy-forest-water-dri",
+      "label": "rain-falling-in-a-leafy-forest-water-dri",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "realistic",
       "label": "realistic",
       "synonyms": [
@@ -8683,8 +8856,8 @@
     }
   ],
   "stats": {
-    "assets": 23,
+    "assets": 24,
     "families": 1,
-    "concepts": 461
+    "concepts": 462
   }
 }

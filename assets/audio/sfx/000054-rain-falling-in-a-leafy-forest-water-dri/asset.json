@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "SND-SFX-000054",
+  "kind": "audio",
+  "role": "sfx",
+  "title": "Rain falling in a leafy forest, water dripping from...",
+  "summary": "Generated from the prompt: \"Rain falling in a leafy forest, water dripping from leaves into small puddles, natural ambience, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue.",
+  "tags": [
+    "subject:request/rain-falling-in-a-leafy-forest-water-dri",
+    "use:sfx",
+    "format:mp3",
+    "engine:any"
+  ],
+  "keywords": [
+    "rain",
+    "falling",
+    "leafy",
+    "forest",
+    "water",
+    "dripping",
+    "leaves",
+    "small",
+    "puddles",
+    "natural",
+    "ambience",
+    "music"
+  ],
+  "prompt": "Rain falling in a leafy forest, water dripping from leaves into small puddles, natural ambience, no music, no voices",
+  "family": null,
+  "preview": "preview.png",
+  "files": [
+    {
+      "path": "src/gen-000013.mp3",
+      "bytes": 201493,
+      "mime": "audio/mpeg",
+      "sha256": "324cdea831ece7fed4803a26d6b76d01cb8048941089620eae1c39ff67c3de01"
+    }
+  ],
+  "technical": {
+    "duration_s": 5.042,
+    "sample_rate": 44100,
+    "channels": 2,
+    "loopable": false
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Stable Audio 3",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000013; mode sfx; workflow sfx; sources none."
+}
