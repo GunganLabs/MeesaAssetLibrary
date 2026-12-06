@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:47:47.903Z",
+  "generated": "2026-12-06T03:48:17.948Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -2060,6 +2060,104 @@
       }
     },
     {
+      "id": "SND-SFX-000053",
+      "kind": "audio",
+      "role": "sfx",
+      "title": "Rain drumming steadily on a tin roof, rhythmic metallic...",
+      "summary": "Generated from the prompt: \"Rain drumming steadily on a tin roof, rhythmic metallic patter, close microphone, clean field recording, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue.",
+      "tags": [
+        "subject:request/rain-drumming-steadily-on-a-tin-roof-rhy",
+        "use:sfx",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "rain",
+        "drumming",
+        "steadily",
+        "tin",
+        "roof",
+        "rhythmic",
+        "metallic",
+        "patter",
+        "close",
+        "microphone",
+        "clean",
+        "field"
+      ],
+      "prompt": "Rain drumming steadily on a tin roof, rhythmic metallic patter, close microphone, clean field recording, no music, no voices",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/sfx/000053-rain-drumming-steadily-on-a-tin-roof-rhy/src/gen-000012.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 199152,
+      "sha256": null,
+      "dir": "assets/audio/sfx/000053-rain-drumming-steadily-on-a-tin-roof-rhy",
+      "added": "2026-12-05",
+      "text": "Rain drumming steadily on a tin roof, rhythmic metallic. Generated from the prompt: \"Rain drumming steadily on a tin roof, rhythmic metallic patter, close microphone, clean field recording, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue. subject:request/rain-drumming-steadily-on-a-tin-roof-rhy, use:sfx, format:mp3, engine:any. rain, drumming, steadily, tin, roof, rhythmic, metallic, patter, close, microphone, clean, field. Rain drumming steadily on a tin roof, rhythmic metallic patter, close microphone, clean field recording, no music, no voices",
+      "tokens": [
+        "rain",
+        "drumming",
+        "steadily",
+        "on",
+        "tin",
+        "roof",
+        "rhythmic",
+        "metallic",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "patter",
+        "close",
+        "microphone",
+        "clean",
+        "field",
+        "recording",
+        "no",
+        "music",
+        "voice",
+        "use",
+        "as",
+        "one",
+        "shot",
+        "sound",
+        "effect",
+        "trim",
+        "layer",
+        "and",
+        "normalise",
+        "it",
+        "for",
+        "final",
+        "mix",
+        "avoid",
+        "using",
+        "raw",
+        "file",
+        "finished",
+        "mastered",
+        "cue",
+        "subject",
+        "request",
+        "rhy",
+        "sfx",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 39,
+        "clapAudio": 6,
+        "clapText": 7
+      }
+    },
+    {
       "id": "VID-CAPTURE-000038",
       "kind": "video",
       "role": "capture",
@@ -2145,8 +2243,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 39,
-        "clipText": 40,
+        "clipImage": 40,
+        "clipText": 41,
         "clapAudio": null,
         "clapText": null
       }
@@ -2235,7 +2333,8 @@
       "MDL-PROP-000033",
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "animation": [
       "MDL-PROP-000033",
@@ -2268,6 +2367,7 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "arm": [
@@ -2315,6 +2415,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "at": [
@@ -2345,6 +2446,7 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "back": [
@@ -2461,6 +2563,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "cleanly": [
@@ -2468,7 +2571,8 @@
     ],
     "close": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000053"
     ],
     "cloth": [
       "SND-SFX-000032"
@@ -2514,7 +2618,8 @@
     ],
     "cue": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "cutout": [
       "IMG-CONCEPT-000031",
@@ -2573,6 +2678,9 @@
     "droplet": [
       "SND-SFX-000052"
     ],
+    "drumming": [
+      "SND-SFX-000053"
+    ],
     "dry": [
       "SND-SFX-000032"
     ],
@@ -2589,7 +2697,8 @@
     "effect": [
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "engine": [
       "IMG-CONCEPT-000031",
@@ -2613,6 +2722,7 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "engraved": [
@@ -2654,25 +2764,29 @@
     ],
     "field": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "fight": [
       "SND-SFX-000032"
     ],
     "file": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "final": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "fingered": [
       "IMG-CONCEPT-000043"
     ],
     "finished": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "first": [
       "IMG-CONCEPT-000034",
@@ -2705,7 +2819,8 @@
       "IMG-CONCEPT-000031",
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "forge": [
       "SND-SFX-000032"
@@ -2732,6 +2847,7 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "four": [
@@ -2760,6 +2876,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "full": [
@@ -2814,6 +2931,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "gentle": [
@@ -2969,7 +3087,8 @@
       "MDL-PROP-000049",
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "item": [
       "IMG-CONCEPT-000031",
@@ -2999,7 +3118,8 @@
     ],
     "layer": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "leather": [
       "SND-SFX-000032"
@@ -3044,7 +3164,8 @@
     ],
     "mastered": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "medieval": [
       "IMG-CONCEPT-000034",
@@ -3072,15 +3193,20 @@
       "SND-SFX-000032"
     ],
     "metallic": [
-      "SND-SFX-000032"
+      "SND-SFX-000032",
+      "SND-SFX-000053"
     ],
     "metalwork": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "microphone": [
+      "SND-SFX-000053"
+    ],
     "mix": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "model": [
       "IMG-CONCEPT-000043",
@@ -3099,7 +3225,8 @@
     "mp3": [
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "mp4": [
       "VID-CAPTURE-000038"
@@ -3107,7 +3234,8 @@
     "music": [
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "must": [
       "IMG-CONCEPT-000037",
@@ -3140,11 +3268,13 @@
     "no": [
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "normalise": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "not": [
       "MDL-PROP-000033",
@@ -3184,11 +3314,13 @@
       "MDL-PROP-000041",
       "SND-SFX-000032",
       "SND-SFX-000051",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "one": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "onto": [
       "IMG-CONCEPT-000031"
@@ -3258,7 +3390,8 @@
       "MDL-PROP-000033"
     ],
     "patter": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000053"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -3365,6 +3498,7 @@
       "IMG-CONCEPT-000050",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "prop": [
@@ -3385,11 +3519,13 @@
     ],
     "rain": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "raw": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "ready": [
       "MDL-PROP-000033",
@@ -3411,7 +3547,8 @@
     ],
     "recording": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "red": [
       "IMG-CONCEPT-000050"
@@ -3445,6 +3582,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "requested": [
@@ -3473,6 +3611,12 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000050"
     ],
+    "rhy": [
+      "SND-SFX-000053"
+    ],
+    "rhythmic": [
+      "SND-SFX-000053"
+    ],
     "rigged": [
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3490,6 +3634,9 @@
     ],
     "ringing": [
       "SND-SFX-000032"
+    ],
+    "roof": [
+      "SND-SFX-000053"
     ],
     "row": [
       "IMG-CONCEPT-000045"
@@ -3514,7 +3661,8 @@
     "sfx": [
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "sharp": [
       "IMG-CONCEPT-000031",
@@ -3534,6 +3682,7 @@
     "shot": [
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "show": [
@@ -3573,7 +3722,8 @@
     "sound": [
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "source": [
       "IMG-CONCEPT-000037",
@@ -3611,7 +3761,8 @@
       "IMG-CONCEPT-000045"
     ],
     "steadily": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000053"
     ],
     "steady": [
       "SND-SFX-000051"
@@ -3668,6 +3819,7 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "subtle": [
@@ -3717,6 +3869,7 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "their": [
@@ -3741,6 +3894,9 @@
     ],
     "timing": [
       "VID-CAPTURE-000038"
+    ],
+    "tin": [
+      "SND-SFX-000053"
     ],
     "top": [
       "IMG-CONCEPT-000050"
@@ -3769,7 +3925,8 @@
     "trim": [
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "triposplat": [
       "MDL-PROP-000033",
@@ -3823,11 +3980,13 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
+      "SND-SFX-000053",
       "VID-CAPTURE-000038"
     ],
     "using": [
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "uvs": [
       "MDL-PROP-000033",
@@ -3863,7 +4022,8 @@
     "voice": [
       "SND-SFX-000032",
       "SND-SFX-000051",
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-SFX-000053"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
@@ -7067,6 +7227,13 @@
       "modality": "both"
     },
     {
+      "id": "rain-drumming-steadily-on-a-tin-roof-rhy",
+      "label": "rain-drumming-steadily-on-a-tin-roof-rhy",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "realistic",
       "label": "realistic",
       "synonyms": [
@@ -8516,8 +8683,8 @@
     }
   ],
   "stats": {
-    "assets": 22,
+    "assets": 23,
     "families": 1,
-    "concepts": 460
+    "concepts": 461
   }
 }
