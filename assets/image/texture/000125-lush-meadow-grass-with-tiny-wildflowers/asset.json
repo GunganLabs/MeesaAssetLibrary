@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000125",
+  "kind": "image",
+  "role": "texture",
+  "title": "Lush meadow grass with tiny wildflowers, classic isometric fantasy...",
+  "summary": "Seamless PBR texture generated from: \"Lush meadow grass with tiny wildflowers, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting, high detail\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/lush-meadow-grass-with-tiny-wildflowers",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "lush",
+    "meadow",
+    "grass",
+    "tiny",
+    "wildflowers",
+    "classic",
+    "isometric",
+    "fantasy",
+    "rpg",
+    "ground",
+    "texture",
+    "hand"
+  ],
+  "prompt": "Lush meadow grass with tiny wildflowers, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting, high detail",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8qups-1b32.png",
+      "bytes": 1059136,
+      "mime": "image/png",
+      "sha256": "034294df61aeb229e6ea1e22dd31fbfbece3df42218ba7d8c89d477573bb9f3d"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 774110,
+      "mime": "image/png",
+      "sha256": "a48b63d63310a5a69306adf1696f7017e8e98bf8bbae8b206aec5c261ec216c7"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 411868,
+      "mime": "image/png",
+      "sha256": "645c74ce91c1f668492be1fd9e4491b9005debe23b5d5240b726c9b842329d39"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 178684,
+      "mime": "image/png",
+      "sha256": "75aa5b36ec9b73fa99cf42558a8c948a7f4e7f62c32f89bbc64a9ca128b7840a"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8QUPS-1B32; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
