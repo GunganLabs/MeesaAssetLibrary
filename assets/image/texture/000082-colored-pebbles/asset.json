@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000082",
+  "kind": "image",
+  "role": "texture",
+  "title": "Colored pebbles",
+  "summary": "Seamless PBR texture generated from: \"colored pebbles\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/colored-pebbles",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "colored",
+    "pebbles"
+  ],
+  "prompt": "colored pebbles",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000034.png",
+      "bytes": 987951,
+      "mime": "image/png",
+      "sha256": "ebdd30198593982e2ee2d614bc9265acfd09be8a0dab279e5b37085d161386be"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 849100,
+      "mime": "image/png",
+      "sha256": "357c450d9409835f8ef1c8cd0be676d454e7f6ebbeec9ca2daa6e11da9c5e854"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 415812,
+      "mime": "image/png",
+      "sha256": "20bfeefc5d66904ef85c764cfe32245ee4db13c4f3dff05c5755948fe992df5d"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 236252,
+      "mime": "image/png",
+      "sha256": "8b1a0a71a15d5f3479d603b515b6d84dea0f6bfe97b2fac990e9612b7fc7b7db"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000034; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

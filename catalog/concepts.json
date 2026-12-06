@@ -949,6 +949,13 @@
       "modality": "visual"
     },
     {
+      "id": "colored-pebbles",
+      "label": "colored-pebbles",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "compass",
       "label": "compass",
       "synonyms": [
