@@ -193,8 +193,10 @@ and license metadata attached.
 
 External agents submit and check jobs through the GitHub API, with no checkout
 and no local server. They need a fine-grained PAT with **Contents: Read and
-write** and collaborator access. The full read-modify-write protocol, mode
-rules, status overlays and polling guidance are in `docs/AGENT_API.md`.
+write** and collaborator access. If the token is missing or rejected, the agent
+should ask the user to provide one rather than fail silently or submit
+anonymously. The full read-modify-write protocol, mode rules, status overlays
+and polling guidance are in `docs/AGENT_API.md`.
 
 ## Layout
 

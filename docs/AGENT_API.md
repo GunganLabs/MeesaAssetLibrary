@@ -17,8 +17,14 @@ pushes the result back. Pages then redeploys.
     `MeesaAssetLibrary`
   - Permissions: **Contents: Read and write**
 - HTTP access to `https://api.github.com`.
-- The token in an environment variable such as `GH_TOKEN`. Never put it in a
-  URL, a query string, a commit, or a log.
+- The token in an environment variable such as `GH_TOKEN`. If it is missing or
+  invalid, the agent must stop before writing and ask the user to provide a
+  fine-grained PAT for their own account. Preferred: the user sets `GH_TOKEN` in
+  the agent environment. If the user pastes it, use it only in the
+  `Authorization` header, never repeat it, and never put it in a URL, query
+  string, commit, or log.
+- The token owner must be a collaborator on the repository. A token with
+  Contents write is not enough if the account itself has no collaborator access.
 
 Constants:
 
@@ -48,6 +54,20 @@ GET /repos/MeesaJarJar/MeesaAssetLibrary
 
 The repository response must contain `"permissions": { "push": true }`. The
 `GET /user` login is the value to put in `requested_by`.
+
+### If the token is missing or rejected
+
+Stop before writing anything and ask the user for a token. Suggested wording:
+
+> I need a fine-grained GitHub personal access token with **Contents: Read and
+> write** for `MeesaAssetLibrary` to submit this for you. The token must belong
+> to a GitHub account that has been added as a repository collaborator. Please
+> set it as `GH_TOKEN` in my environment, or provide it securely. Do not paste it
+> into a public channel.
+
+Do not continue until the token passes `GET /user` and the repository
+`permissions.push === true` check. Do not ask for a GitHub password, and do not
+create a token on the user's behalf. If the user declines, do not submit.
 
 ## 1. Submit a prompt generation job
 
@@ -279,9 +299,20 @@ https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/docs/AGENT_
 (also published at
 https://meesajarjar.github.io/MeesaAssetLibrary/docs/AGENT_API.md)
 
-Use a fine-grained GitHub PAT from the GH_TOKEN environment variable. Never put
-the token in a URL or commit it. Confirm GET /user and that
-GET /repos/MeesaJarJar/MeesaAssetLibrary reports permissions.push === true.
+AUTH
+- Look for a fine-grained GitHub PAT in the GH_TOKEN environment variable.
+- If GH_TOKEN is missing, invalid, or lacks write access, stop before writing
+  and ask the user to provide one:
+  "I need a fine-grained GitHub PAT with Contents: Read and write for
+  MeesaAssetLibrary, from an account added as a repository collaborator, to
+  submit this on your behalf. Please set it as GH_TOKEN in my environment or
+  provide it securely. Do not paste it into a public channel."
+- Do not continue until GET /user returns the login and GET
+  /repos/MeesaJarJar/MeesaAssetLibrary reports permissions.push === true.
+  If the user declines, do not submit.
+- Send the token only as Authorization: Bearer <token>. Never put it in a URL,
+  query string, commit, log, or repeated message. Never ask for a GitHub
+  password and never create a token for the user.
 
 To submit a prompt:
 - Read catalog/generation-requests.jsonl and its SHA from the GitHub Contents API.

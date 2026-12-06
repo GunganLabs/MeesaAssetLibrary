@@ -198,9 +198,10 @@ Prompt jobs are a separate append-only log from demand requests.
 
 External agents submit contributor jobs and poll their status through the GitHub
 REST API, not through a local checkout or a server. They need collaborator
-access and a fine-grained token with Contents read/write. The full
-read-modify-write protocol, mode rules, status overlays and polling guidance are
-in `docs/AGENT_API.md`.
+access and a fine-grained token with Contents read/write. If the token is absent
+or rejected, the agent must ask the user to provide one; it must not submit
+anonymously or invent credentials. The full read-modify-write protocol, mode
+rules, status overlays and polling guidance are in `docs/AGENT_API.md`.
 
 ## Asset requests
 
