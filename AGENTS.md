@@ -79,9 +79,11 @@ vocabulary term ("cold wet stone that tiles cleanly").
 
 `npm run embed` is a maintenance task, not part of normal search. It needs
 Python 3.12 with CPU Torch, Transformers, soundfile and Pillow, regenerates the
-embedding bins, and is run daily by `.github/workflows/embed-refresh.yml`; the
-pack console also runs it at publish time. Do not start it for a one-off query,
-and never commit its output by hand without reviewing the diff.
+embedding bins, and is run daily by `.github/workflows/embed-refresh.yml`.
+Manual admin publishes run it inline; the auto worker defers it and refreshes
+once when the generation queue is idle, so a burst of fast jobs is not stalled
+behind a full embed. Do not start it for a one-off query, and never commit its
+output by hand without reviewing the diff.
 
 Families are labels, not proof: two assets in the same `family` may differ in
 resolution or state, and `relations.parent`/`relations.variants` remains the

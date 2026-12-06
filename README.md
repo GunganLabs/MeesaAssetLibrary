@@ -138,9 +138,10 @@ embeddings** -> **Run workflow**. It runs `python scripts/embed.py` and
 site rebuilds with the new artifacts (a `GITHUB_TOKEN` push alone does not
 trigger other workflows).
 
-This makes new community uploads semantically searchable within a day. The pack
-console embeds immediately when it publishes, so the daily job is a safety net,
-not the primary path. `.github/workflows/embed.yml` is the older manual,
+This makes new community uploads semantically searchable within a day. Manual
+admin publishes embed immediately; the auto worker defers embedding until its
+generation queue is idle, then refreshes once per batch. The daily job remains a
+safety net, not the primary path. `.github/workflows/embed.yml` is the older manual,
 no-commit variant that fails when the generated diff is not empty.
 
 ## Quick start

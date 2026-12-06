@@ -137,8 +137,9 @@ Rules:
 - The console is single-operator. Do not point two consoles at one checkout;
   ingest and status writes assume one writer.
 - Publishing pushes to `main` and rebuilds Pages. The daily embedding refresh
-  makes community uploads semantic within a day; local generation runs the embed
-  step immediately, so no extra action is needed.
+  makes community uploads semantic within a day. Manual admin publishes run the
+  embed step immediately; the auto worker defers it and refreshes once after the
+  generation queue goes idle.
 
 ## Troubleshooting
 
