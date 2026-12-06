@@ -192,9 +192,11 @@ and not a copy of the library. Treat a pack as read-only when checking it out,
 resolve every listed ID against the catalogs, and keep community contributor
 and license metadata attached.
 
-The MCP server in `mcp/` exposes `search_assets`, `get_asset`, `list_taxonomy`
-and `checkout_pack` to any MCP client. See `mcp/README.md` for Claude Desktop
-and OpenCode configuration.
+The MCP server in `mcp/` exposes search, metadata, taxonomy, pack checkout,
+single-file retrieval, request listing and contributor submission tools to any
+MCP client. `submit_generation_request` and `submit_3d_splat_request` need a
+`MEESA_GITHUB_TOKEN` with Contents: Read and write. See `mcp/README.md` for
+Claude Desktop and OpenCode configuration.
 
 ## Layout
 

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "meesa-asset-library": {
+        "type": "local",
+        "command": ["node", "D:/repos/MeesaAssetLibrary/mcp/server.mjs"],
+        "environment": {
+          "MEESA_LIBRARY_ROOT": "D:/repos/MeesaAssetLibrary"
+        }
+      }
+    }
+  }
+}

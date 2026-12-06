@@ -57,6 +57,9 @@ partially generated catalogs keep working.
 | `MEESA_LIBRARY_ROOT` | parent of `mcp/` | Local library root, used for assets, taxonomy and fallback search data. |
 | `MEESA_LIBRARY_URL` | `https://meesajarjar.github.io/MeesaAssetLibrary/` | Published base URL. Empty string disables remote catalog loading. |
 | `MEESA_ISSUE_REPO` | `meesajarjar/MeesaAssetLibrary` | GitHub `owner/repo` used by `request_asset`. |
+| `MEESA_GITHUB_TOKEN` | empty | Fine-grained PAT with Contents: Read and write. Required by the two submit tools. |
+| `MEESA_GITHUB_REPO` | `MEESA_ISSUE_REPO` | Repository that receives submitted requests. |
+| `MEESA_GITHUB_BRANCH` | `main` | Branch that receives submitted requests. |
 
 ## Tools
 
@@ -67,6 +70,10 @@ partially generated catalogs keep working.
 | `list_taxonomy` | none | JSON object with `facets`, `collections`, `families`, `topConcepts`, `conceptCount` and `catalogSource` |
 | `checkout_pack` | `ids` (required), `outDir?`, `includePreview?`, `acknowledgeRestricted?` | JSON object with `outDir`, `fileCount`, `bytes`, per-file `verification`, `failures` and `allVerified` |
 | `request_asset` | `query` (required), `note?` | JSON object with a prefilled GitHub issue `url`; nothing is opened or posted |
+| `get_asset_file` | `id` (required), `file?`, `encoding?` | One bundle file as a local `path`, published `url` or `base64` data, with `bytes`, `sha256` and MIME type |
+| `list_requests` | `kind?`, `status?`, `limit?` | Generation and gallery queue requests merged with their status overlay |
+| `submit_generation_request` | `mode` (required), `prompt?`, `sources?`, `settings?`, `note?` | Appends a contributor prompt to `catalog/generation-requests.jsonl` through the GitHub API |
+| `submit_3d_splat_request` | `source` (required), `note?` | Appends a 3D splat request for a curated image through the GitHub API |
 
 ### search_assets
 
@@ -208,15 +215,75 @@ Builds `https://github.com/<MEESA_ISSUE_REPO>/issues/new` with a title and body
 containing the query and optional note. It is a link only; the server does not
 open a browser or call GitHub.
 
+### get_asset_file
+
+Resolves one file inside an asset bundle.
+
+- `file` is `primary` (default), `preview`, or a path relative to the asset
+  directory.
+- `encoding` is `path` (default for a local file), `url` (default for a
+  remote-only file), or `base64`.
+- A local response includes the absolute path, byte size and SHA-256.
+- A remote-only response includes the published URL. `base64` downloads the
+  file when it is at most 8 MiB.
+- Path traversal, absolute paths and Windows-reserved device names are refused.
+
+### list_requests
+
+Reads `catalog/generation-requests.jsonl` and `catalog/asset-requests.jsonl`,
+merges `catalog/generation-status.json` and
+`catalog/asset-requests-status.json`, and returns newest first.
+
+Use `kind: "generation"` for prompt jobs, `kind: "asset"` for gallery demand and
+3D splat jobs, or `kind: "all"` for both. `status` filters openings,
+fulfilments, failures and rejections. A rejected request that has a newer
+re-request is reported as `open`, matching the queue page.
+
+### submit_generation_request
+
+Submits a contributor prompt as a `create-page` generation request:
+
+- `mode` is `image`, `image-edit`, `video`, `3d`, `music` or `sfx`.
+- `sources` must be curated image IDs: none for image/music/sfx, one for
+  image-edit and 3d, two for video.
+- `prompt` is required except for 3d. A blank 3d prompt is replaced by the
+  source image title during generation.
+- `settings` is passed through, for example `{ "seconds": 5 }`.
+- `note` is capped at 280 characters.
+
+The tool appends one line with `source: "create-page"` and the token owner's
+GitHub login. The local worker picks it up, generates it and auto-publishes it.
+The token is read from `MEESA_GITHUB_TOKEN` and is never returned or logged.
+
+### submit_3d_splat_request
+
+Appends a `type: "3d"` line to `catalog/asset-requests.jsonl` for a curated
+image. The `gallery-3d` source and `source_asset` fields match the gallery's
+**Queue 3D splat** button. The local worker auto-generates and publishes it when
+`AUTO_PROCESS_3D` is on. Duplicate requests from the same login are refused
+unless the previous request was rejected or failed.
+
+Both submit tools need a fine-grained PAT with **Contents: Read and write** for
+the repository. Set `MEESA_GITHUB_TOKEN` (or put it in `mcp/.env.local`). If it
+is absent, the server falls back to `gh auth token`, so an authenticated GitHub
+CLI works without extra configuration. They use the GitHub Contents API, so the
+commit is attributed to the token owner. Configure the token in the MCP client's
+`env` block or `mcp/.env.local`, not in a command-line argument.
+
 ## Run
 
 ```powershell
 node D:\repos\MeesaAssetLibrary\mcp\server.mjs
 ```
 
-The process is normally started by an MCP client, not by hand. Set
-`MEESA_LIBRARY_ROOT` when the catalog lives somewhere other than the parent of
-`mcp/`:
+The process is normally started by an MCP client, not by hand. The server loads
+`mcp/.env.local` automatically when it exists. Copy `mcp/.env.local.example` to
+`mcp/.env.local` to set `MEESA_GITHUB_TOKEN`, the library root and other
+overrides without putting a secret in a client config. An existing process
+environment variable wins over the file.
+
+Set `MEESA_LIBRARY_ROOT` when the catalog lives somewhere other than the parent
+of `mcp/`:
 
 ```powershell
 $env:MEESA_LIBRARY_ROOT = "D:\repos\MeesaAssetLibrary"
@@ -243,20 +310,20 @@ builds a temporary fixture library with four assets (sword, stone texture,
 forest ambience, copper pot), 512-dimension crafted embedding vectors and five
 concepts (sword, stone, ambience, dog, music), then runs:
 
-1. 26 stdio checks: protocol, sword and stone ranking, media-only concept
+1. 29 stdio checks: protocol, sword and stone ranking, media-only concept
    synonyms, CLAP audio matching, audio-only modality gating, `dog` and `music`
    misses with request hints, blade/weapon keyword fallback, `request_asset`,
-   `get_asset`, taxonomy, filters, pack checkout and payload-only totals,
-   restricted-licence refusal and acknowledgement, `../` rejection, previews,
-   corrupted local payload verification, index reload, malformed JSON and clean
-   EOF.
+   `get_asset`, `get_asset_file`, `list_requests`, taxonomy, filters, pack
+   checkout and payload-only totals, restricted-licence refusal and
+   acknowledgement, `../` rejection, previews, corrupted local payload
+   verification, index reload, malformed JSON and clean EOF.
 2. 9 HTTP checks against a temporary static server: identical search results,
    cache verification by request count, local fallback on a remote failure, the
    clear error when neither source exists, remote pack checkout with SHA-256
    verification, corrupted remote payload verification, `get_asset`, remote-only
    `get_asset` metadata fetching with caching and a 404 fallback, and clean EOF.
 
-The run prints `Summary: 35 passed, 0 failed, 0 skipped, 365 assertions`.
+The run prints `Summary: 38 passed, 0 failed, 0 skipped, 393 assertions`.
 
 Other modes:
 
@@ -293,7 +360,8 @@ Desktop:
 
 The `env` entry is optional when the default root is correct. Remote loading is
 on by default; add `"MEESA_LIBRARY_URL": ""` to the `env` object to force local
-only.
+only. To enable `submit_generation_request` and `submit_3d_splat_request`, add a
+fine-grained PAT as `MEESA_GITHUB_TOKEN` in the same `env` object.
 
 ## OpenCode
 
@@ -319,10 +387,17 @@ Current OpenCode configuration (V2) nests MCP server definitions under
 
 The `environment` entry is optional. OpenCode exposes the tools as
 `meesa-asset-library_search_assets`, `meesa-asset-library_get_asset`,
-`meesa-asset-library_list_taxonomy`, `meesa-asset-library_checkout_pack` and
-`meesa-asset-library_request_asset` (normalized by the client). In older V1
-configs, server entries lived directly under `mcp`; V2 requires the
+`meesa-asset-library_list_taxonomy`, `meesa-asset-library_checkout_pack`,
+`meesa-asset-library_request_asset`, `meesa-asset-library_get_asset_file`,
+`meesa-asset-library_list_requests`,
+`meesa-asset-library_submit_generation_request` and
+`meesa-asset-library_submit_3d_splat_request` (normalized by the client).
+Add `MEESA_GITHUB_TOKEN` to `environment` to enable the submit tools. In older
+V1 configs, server entries lived directly under `mcp`; V2 requires the
 `mcp.servers` nesting shown above.
+
+This repository includes an `opencode.json` with that server entry. Restart
+OpenCode after creating `mcp/.env.local` so the server picks up the token.
 
 ## Windows paths in JSON
 

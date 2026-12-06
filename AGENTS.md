@@ -65,7 +65,9 @@ vocabulary term ("cold wet stone that tiles cleanly").
    (index plus gallery).
 2. Query the gallery search or the MCP `search_assets` tool with a short
    natural-language phrase. Both read `catalog/search-index.json`; when
-   embedding bins are present they add vector similarity.
+   embedding bins are present they add vector similarity. The same server
+   exposes `get_asset_file`, `list_requests` and the contributor submission
+   tools; see `mcp/README.md`.
 3. Use `catalog/concepts.json` to expand synonyms and related concepts. A
    concept that is absent simply means the builder did not emit it.
 4. Re-rank the candidates with the hard filters you actually need, then confirm

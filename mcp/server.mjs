@@ -14,16 +14,47 @@
  */
 
 import crypto from "node:crypto";
+import { execFile } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { promisify } from "node:util";
+
+const execFileAsync = promisify(execFile);
 
 const SERVER_NAME = "meesa-asset-library";
 const SERVER_VERSION = "0.1.0";
 const PROTOCOL_VERSION = "2024-11-05";
 
 const MCP_DIR = path.dirname(fileURLToPath(import.meta.url));
+
+function loadMcpEnvFile(filePath) {
+  let text;
+  try {
+    text = fs.readFileSync(filePath, "utf8");
+  } catch {
+    return;
+  }
+  for (const line of text.replace(/^\uFEFF/, "").split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    const match = /^([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)$/.exec(trimmed);
+    if (!match) continue;
+    const key = match[1];
+    let value = match[2].trim();
+    if (
+      (value.startsWith('"') && value.endsWith('"')) ||
+      (value.startsWith("'") && value.endsWith("'"))
+    ) {
+      value = value.slice(1, -1);
+    }
+    if (process.env[key] === undefined) process.env[key] = value;
+  }
+}
+
+loadMcpEnvFile(path.join(MCP_DIR, ".env.local"));
+
 const LIBRARY_ROOT = process.env.MEESA_LIBRARY_ROOT
   ? path.resolve(process.env.MEESA_LIBRARY_ROOT)
   : path.resolve(MCP_DIR, "..");
@@ -48,6 +79,19 @@ const LIBRARY_URL = REMOTE_ENABLED
 const ISSUE_REPO =
   (process.env.MEESA_ISSUE_REPO ?? "").trim() ||
   "meesajarjar/MeesaAssetLibrary";
+
+const GITHUB_TOKEN = (process.env.MEESA_GITHUB_TOKEN ?? "").trim();
+const GITHUB_REPO = (process.env.MEESA_GITHUB_REPO ?? "").trim() || ISSUE_REPO;
+const GITHUB_BRANCH = (process.env.MEESA_GITHUB_BRANCH ?? "").trim() || "main";
+
+const GENERATION_MODE_SPECS = {
+  image: { sources: 0, promptOptional: false },
+  "image-edit": { sources: 1, promptOptional: false },
+  video: { sources: 2, promptOptional: false },
+  "3d": { sources: 1, promptOptional: true },
+  music: { sources: 0, promptOptional: false },
+  sfx: { sources: 0, promptOptional: false },
+};
 
 const DEFAULT_LIMIT = 20;
 const MAX_LIMIT = 100;
@@ -163,6 +207,114 @@ const TOOLS = [
         },
       },
       required: ["query"],
+    },
+  },
+  {
+    name: "get_asset_file",
+    description:
+      "Resolve one file from an asset bundle. Returns a local absolute path, a published URL, or base64 data, with size, MIME type and SHA-256. Defaults to the primary file.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        id: {
+          type: "string",
+          description: "Asset id exactly as returned by search_assets.",
+        },
+        file: {
+          type: "string",
+          description:
+            "primary, preview, or a path relative to the asset directory. Defaults to primary.",
+        },
+        encoding: {
+          type: "string",
+          enum: ["path", "url", "base64"],
+          description:
+            "How to return the file. Defaults to path for a local file and url for a remote-only file. base64 is capped at 8 MiB.",
+        },
+      },
+      required: ["id"],
+    },
+  },
+  {
+    name: "list_requests",
+    description:
+      "List generation and gallery queue requests with their status overlay. Use this to see what contributors submitted and whether it was fulfilled.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        kind: {
+          type: "string",
+          enum: ["all", "generation", "asset"],
+          default: "all",
+          description: "generation reads catalog/generation-requests.jsonl; asset reads catalog/asset-requests.jsonl.",
+        },
+        status: {
+          type: "string",
+          description:
+            "Optional exact status filter: open, planned, generating, fulfilled, failed or rejected.",
+        },
+        limit: {
+          type: "integer",
+          minimum: 1,
+          maximum: 200,
+          default: 50,
+          description: "Maximum number of requests to return, newest first.",
+        },
+      },
+    },
+  },
+  {
+    name: "submit_generation_request",
+    description:
+      "Submit a contributor prompt to catalog/generation-requests.jsonl through the GitHub API. Requires MEESA_GITHUB_TOKEN with Contents write. The local worker generates and publishes it automatically.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        mode: {
+          type: "string",
+          enum: ["image", "image-edit", "video", "3d", "music", "sfx"],
+          description: "Generation mode.",
+        },
+        prompt: {
+          type: "string",
+          description:
+            "Full prompt. Required except for 3d; a blank 3d prompt is replaced by the source image title.",
+        },
+        sources: {
+          type: "array",
+          items: { type: "string" },
+          description:
+            "Curated image ids. One for image-edit and 3d, two for video, none for text-only modes.",
+        },
+        settings: {
+          type: "object",
+          description: "Mode settings such as {\"seconds\": 5}.",
+        },
+        note: {
+          type: "string",
+          description: "Optional note shown in the public queue. Max 280 characters.",
+        },
+      },
+      required: ["mode"],
+    },
+  },
+  {
+    name: "submit_3d_splat_request",
+    description:
+      "Queue a TripoSplat job for a curated library image by appending to catalog/asset-requests.jsonl. Requires MEESA_GITHUB_TOKEN with Contents write. The local worker generates and publishes it automatically.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        source: {
+          type: "string",
+          description: "Curated image id to reconstruct as a Gaussian splat.",
+        },
+        note: {
+          type: "string",
+          description: "Optional note. Defaults to '3D splat from <id> (<title>)'. Max 280 characters.",
+        },
+      },
+      required: ["source"],
     },
   },
 ];
@@ -2891,6 +3043,630 @@ function requestAsset(args) {
 }
 
 /* --------------------------------------------------------------------------
+ * GitHub-backed contributor tools
+ * ----------------------------------------------------------------------- */
+
+function appendJsonLine(text, record) {
+  const line = JSON.stringify(record);
+  if (!text) return `${line}\n`;
+  return `${text.endsWith("\n") ? text : `${text}\n`}${line}\n`;
+}
+
+function nextGenerationRequestId(text) {
+  let max = 0;
+  for (const line of String(text || "").replace(/^\uFEFF/, "").split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    try {
+      const row = JSON.parse(line);
+      const match = /^GEN-(\d{3,})$/.exec(String(row.id || ""));
+      if (match) max = Math.max(max, Number(match[1]));
+    } catch {
+      // A malformed line is not a usable sequence number.
+    }
+  }
+  return `GEN-${String(max + 1).padStart(6, "0")}`;
+}
+
+let cachedGithubToken = "";
+
+async function resolveGithubToken() {
+  if (GITHUB_TOKEN) return GITHUB_TOKEN;
+  if (cachedGithubToken) return cachedGithubToken;
+
+  if (process.env.MEESA_DISABLE_GH_AUTH !== "1") {
+    try {
+      const result = await execFileAsync("gh", ["auth", "token"], {
+        timeout: 5000,
+        windowsHide: true,
+        maxBuffer: 64 * 1024,
+      });
+      const token = String(result.stdout || "").trim();
+      if (token) {
+        cachedGithubToken = token;
+        return token;
+      }
+    } catch {
+      // Fall through to the configuration error.
+    }
+  }
+
+  throw new Error(
+    "No GitHub token is available. Set MEESA_GITHUB_TOKEN in mcp/.env.local " +
+      `(Contents: Read and write for ${GITHUB_REPO}) or run 'gh auth login'.`,
+  );
+}
+
+async function githubApi(pathname, { method = "GET", body, token } = {}) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+  try {
+    let response;
+    try {
+      response = await fetch(`https://api.github.com${pathname}`, {
+        method,
+        headers: {
+          Accept: "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+          Authorization: `Bearer ${token}`,
+          ...(body ? { "Content-Type": "application/json" } : {}),
+        },
+        body: body ? JSON.stringify(body) : undefined,
+        signal: controller.signal,
+      });
+    } catch (error) {
+      throw new Error(`GitHub request failed: ${describeFetchError(error)}`);
+    }
+
+    const text = await response.text();
+    let data = null;
+    try {
+      data = text ? JSON.parse(text) : null;
+    } catch {
+      data = null;
+    }
+
+    if (!response.ok) {
+      const message =
+        data && typeof data.message === "string"
+          ? data.message
+          : response.statusText || "request failed";
+      const error = new Error(`GitHub ${response.status}: ${message}`);
+      error.status = response.status;
+      throw error;
+    }
+
+    return data;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function githubUser(token) {
+  const data = await githubApi("/user", { token });
+  const login = data && typeof data.login === "string" ? data.login.trim() : "";
+  if (!login) throw new Error("GitHub returned no login for the token.");
+  return login;
+}
+
+async function githubReadFile(token, filePath) {
+  let data;
+  try {
+    data = await githubApi(
+      `/repos/${GITHUB_REPO}/contents/${filePath}?ref=${encodeURIComponent(GITHUB_BRANCH)}`,
+      { token },
+    );
+  } catch (error) {
+    if (error.status === 404) return { text: "", sha: null, exists: false };
+    throw error;
+  }
+
+  if (!data || Array.isArray(data) || typeof data.content !== "string") {
+    throw new Error(`GitHub returned no file content for ${filePath}.`);
+  }
+
+  return {
+    text: Buffer.from(data.content, "base64").toString("utf8"),
+    sha: typeof data.sha === "string" ? data.sha : null,
+    exists: true,
+  };
+}
+
+async function githubWriteFile(token, filePath, text, sha, message) {
+  const body = {
+    message,
+    content: Buffer.from(text, "utf8").toString("base64"),
+    branch: GITHUB_BRANCH,
+  };
+  if (sha) body.sha = sha;
+  return githubApi(`/repos/${GITHUB_REPO}/contents/${filePath}`, {
+    method: "PUT",
+    body,
+    token,
+  });
+}
+
+async function readPublishedCatalogText(relativePath) {
+  const localPath = path.join(LIBRARY_ROOT, relativePath);
+  try {
+    return fs.readFileSync(localPath, "utf8");
+  } catch (error) {
+    if (error.code !== "ENOENT") {
+      throw new Error(`Cannot read ${localPath}: ${error.message}`);
+    }
+  }
+
+  if (!REMOTE_ENABLED) return "";
+  const url = `${LIBRARY_URL}${relativePath.split("/").map(encodeURIComponent).join("/")}`;
+  try {
+    const result = await fetchResource(url);
+    return result.buf.toString("utf8");
+  } catch (error) {
+    if (error.status === 404) return "";
+    throw error;
+  }
+}
+
+function parseJsonLines(text) {
+  const rows = [];
+  for (const line of String(text || "").replace(/^\uFEFF/, "").split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    try {
+      const row = JSON.parse(line);
+      if (isPlainObject(row)) rows.push(row);
+    } catch {
+      // Ignore malformed queue history.
+    }
+  }
+  return rows;
+}
+
+function parseStatusDocument(text) {
+  try {
+    const document = JSON.parse(String(text || "").replace(/^\uFEFF/, ""));
+    return isPlainObject(document) && isPlainObject(document.requests)
+      ? document.requests
+      : {};
+  } catch {
+    return {};
+  }
+}
+
+function effectiveStatus(entry, latestAt) {
+  const status = entry && typeof entry.status === "string" ? entry.status.trim().toLowerCase() : "";
+  if (!status) return "open";
+  if (status !== "rejected" && status !== "failed") return status;
+  const statusAt = Date.parse(entry.at);
+  if (Number.isFinite(statusAt) && Number.isFinite(latestAt) && latestAt > statusAt) {
+    return "open";
+  }
+  return status;
+}
+
+function oneLine(value) {
+  return String(value ?? "").replace(/\s+/g, " ").trim();
+}
+
+async function validateGenerationSources(rawSources, spec) {
+  const values = Array.isArray(rawSources) ? rawSources : [];
+  const ids = [
+    ...new Set(
+      values
+        .map((value) => String(value ?? "").trim().toUpperCase())
+        .filter(Boolean),
+    ),
+  ];
+
+  if (ids.length !== spec.sources) {
+    throw new UserInputError(
+      spec.sources === 0
+        ? "This mode takes no source images."
+        : `This mode needs exactly ${spec.sources} curated image source${spec.sources === 1 ? "" : "s"}.`,
+    );
+  }
+
+  if (!ids.length) return [];
+  const snapshot = await loadCatalog();
+  for (const id of ids) {
+    const asset = snapshot.byId.get(id);
+    if (!asset) throw new UserInputError(`Unknown source image: ${id}`);
+    if (asset.kind !== "image") {
+      throw new UserInputError(`Generation source must be an image: ${id}`);
+    }
+    if (asset.scope === "community") {
+      throw new UserInputError(`Community images cannot be generation sources: ${id}`);
+    }
+  }
+  return ids;
+}
+
+async function submitGenerationRequest(args) {
+  if (!isPlainObject(args)) {
+    throw new UserInputError("submit_generation_request arguments must be an object.");
+  }
+
+  const token = await resolveGithubToken();
+  const mode = requiredString(args, "mode").toLowerCase();
+  const spec = GENERATION_MODE_SPECS[mode];
+  if (!spec) throw new UserInputError(`Unknown generation mode: ${mode}`);
+
+  const prompt = oneLine(args.prompt).slice(0, 2000);
+  if (!prompt && !spec.promptOptional) {
+    throw new UserInputError(`A prompt is required for ${mode}.`);
+  }
+
+  const sources = await validateGenerationSources(args.sources, spec);
+  const settings = isPlainObject(args.settings) ? { ...args.settings } : {};
+  const note = optionalString(args, "note").slice(0, 280);
+  const login = await githubUser(token);
+
+  const filePath = "catalog/generation-requests.jsonl";
+  const current = await githubReadFile(token, filePath);
+  const id = nextGenerationRequestId(current.text);
+  const record = {
+    id,
+    mode,
+    prompt,
+    sources,
+    settings,
+    note,
+    requested_at: new Date().toISOString(),
+    requested_by: login,
+    source: "create-page",
+  };
+  const result = await githubWriteFile(
+    token,
+    filePath,
+    appendJsonLine(current.text, record),
+    current.sha,
+    `generation: ${mode} by @${login}`,
+  );
+
+  return toolText(
+    JSON.stringify(
+      {
+        ok: true,
+        id,
+        mode,
+        prompt,
+        sources,
+        requested_by: login,
+        source: "create-page",
+        commit: result?.commit?.sha || null,
+        url: `https://github.com/${GITHUB_REPO}/blob/${GITHUB_BRANCH}/${filePath}`,
+        worker:
+          "The local worker will generate and publish this automatically when the console is online.",
+      },
+      null,
+      2,
+    ),
+  );
+}
+
+async function submit3dSplatRequest(args) {
+  if (!isPlainObject(args)) {
+    throw new UserInputError("submit_3d_splat_request arguments must be an object.");
+  }
+
+  const token = await resolveGithubToken();
+  const source = requiredString(args, "source").toUpperCase();
+  const snapshot = await loadCatalog();
+  const asset = snapshot.byId.get(source);
+  if (!asset) throw new UserInputError(`Unknown image: ${source}`);
+  if (asset.kind !== "image") {
+    throw new UserInputError(`A 3D splat source must be an image: ${source}`);
+  }
+  if (asset.scope === "community") {
+    throw new UserInputError(`Community images cannot be 3D splat sources: ${source}`);
+  }
+
+  const login = await githubUser(token);
+  const note =
+    optionalString(args, "note").slice(0, 280) ||
+    `3D splat from ${source} (${asset.title || source})`;
+  const query = (oneLine(asset.title || source) || source).slice(0, 255).toLowerCase();
+
+  const filePath = "catalog/asset-requests.jsonl";
+  const current = await githubReadFile(token, filePath);
+  const statusFile = await githubReadFile(token, "catalog/asset-requests-status.json");
+  const statuses = parseStatusDocument(statusFile.text);
+  const key = `3d-${source.toLowerCase()}`;
+
+  const existing = parseJsonLines(current.text).filter(
+    (row) =>
+      row.type === "3d" &&
+      String(row.source_asset || "").trim().toUpperCase() === source &&
+      String(row.requested_by || "").trim().toLowerCase() === login.toLowerCase(),
+  );
+  if (existing.length) {
+    const latestAt = Math.max(...existing.map((row) => Date.parse(row.requested_at) || 0));
+    const statusEntry = statuses[key];
+    const statusName =
+      statusEntry && typeof statusEntry.status === "string"
+        ? statusEntry.status.trim().toLowerCase()
+        : "";
+    const statusAt = statusEntry ? Date.parse(statusEntry.at) : Number.NaN;
+    const coveredByRejection =
+      (statusName === "rejected" || statusName === "failed") &&
+      Number.isFinite(statusAt) &&
+      latestAt <= statusAt;
+    if (!coveredByRejection) {
+      throw new UserInputError(
+        `You already queued ${source} for a 3D splat (status: ${statusName || "open"}).`,
+      );
+    }
+  }
+
+  const record = {
+    query,
+    note,
+    requested_at: new Date().toISOString(),
+    requested_by: login,
+    source: "gallery-3d",
+    type: "3d",
+    source_asset: source,
+  };
+  const result = await githubWriteFile(
+    token,
+    filePath,
+    appendJsonLine(current.text, record),
+    current.sha,
+    `queue: 3D splat from ${source} by @${login}`,
+  );
+
+  return toolText(
+    JSON.stringify(
+      {
+        ok: true,
+        key,
+        source_asset: source,
+        query,
+        requested_by: login,
+        commit: result?.commit?.sha || null,
+        url: `https://github.com/${GITHUB_REPO}/blob/${GITHUB_BRANCH}/${filePath}`,
+        worker:
+          "The local worker will generate and publish the splat automatically when the console is online.",
+      },
+      null,
+      2,
+    ),
+  );
+}
+
+async function listRequests(args) {
+  if (!isPlainObject(args)) {
+    throw new UserInputError("list_requests arguments must be an object.");
+  }
+
+  const kind = (optionalString(args, "kind") || "all").toLowerCase();
+  if (!["all", "generation", "asset"].includes(kind)) {
+    throw new UserInputError("'kind' must be all, generation or asset.");
+  }
+  const statusFilter = optionalString(args, "status").toLowerCase();
+  const rawLimit = Number(args.limit);
+  const limit = Math.min(
+    200,
+    Math.max(1, Number.isFinite(rawLimit) ? Math.trunc(rawLimit) : 50),
+  );
+
+  const rows = [];
+
+  if (kind === "all" || kind === "generation") {
+    const text = await readPublishedCatalogText("catalog/generation-requests.jsonl");
+    const statuses = parseStatusDocument(
+      await readPublishedCatalogText("catalog/generation-status.json"),
+    );
+    for (const row of parseJsonLines(text)) {
+      const entry = statuses[row.id] || null;
+      const status = entry && typeof entry.status === "string" ? entry.status.toLowerCase() : "open";
+      rows.push({
+        type: "generation",
+        id: row.id || null,
+        mode: row.mode || null,
+        prompt: row.prompt || "",
+        sources: Array.isArray(row.sources) ? row.sources : [],
+        requested_at: row.requested_at || null,
+        requested_by: row.requested_by || null,
+        source: row.source || null,
+        status,
+        assets: entry && Array.isArray(entry.assets) ? entry.assets : [],
+      });
+    }
+  }
+
+  if (kind === "all" || kind === "asset") {
+    const text = await readPublishedCatalogText("catalog/asset-requests.jsonl");
+    const statuses = parseStatusDocument(
+      await readPublishedCatalogText("catalog/asset-requests-status.json"),
+    );
+    const groups = new Map();
+    for (const row of parseJsonLines(text)) {
+      const is3d = row.type === "3d" && row.source_asset;
+      const key = is3d
+        ? `3d-${String(row.source_asset).trim().toLowerCase()}`
+        : String(row.query || "").trim().toLowerCase();
+      if (!key) continue;
+      const at = Date.parse(row.requested_at);
+      const group = groups.get(key) || {
+        key,
+        type: is3d ? "3d" : "demand",
+        query: row.query || null,
+        source_asset: is3d ? String(row.source_asset).trim().toUpperCase() : null,
+        note: "",
+        requested_at: null,
+        requested_by: null,
+        source: row.source || null,
+        requests: 0,
+        latestAt: 0,
+      };
+      group.requests += 1;
+      if (!group.requested_at || (at && at >= group.latestAt)) {
+        group.latestAt = at || 0;
+        group.requested_at = row.requested_at || null;
+        group.requested_by = row.requested_by || null;
+        group.note = row.note || "";
+      }
+      groups.set(key, group);
+    }
+    for (const group of groups.values()) {
+      const entry = statuses[group.key] || null;
+      rows.push({
+        type: group.type,
+        key: group.key,
+        query: group.query,
+        source_asset: group.source_asset,
+        note: group.note,
+        requested_at: group.requested_at,
+        requested_by: group.requested_by,
+        source: group.source,
+        requests: group.requests,
+        status: effectiveStatus(entry, group.latestAt),
+        assets: entry && Array.isArray(entry.assets) ? entry.assets : [],
+      });
+    }
+  }
+
+  const filtered = statusFilter
+    ? rows.filter((row) => String(row.status || "").toLowerCase() === statusFilter)
+    : rows;
+  filtered.sort((left, right) =>
+    String(right.requested_at || "").localeCompare(String(left.requested_at || "")),
+  );
+
+  return toolText(
+    JSON.stringify(
+      {
+        count: filtered.length,
+        requests: filtered.slice(0, limit),
+      },
+      null,
+      2,
+    ),
+  );
+}
+
+async function sha256File(filePath) {
+  return new Promise((resolve, reject) => {
+    const hash = crypto.createHash("sha256");
+    const stream = fs.createReadStream(filePath);
+    stream.on("error", reject);
+    stream.on("data", (chunk) => hash.update(chunk));
+    stream.on("end", () => resolve(hash.digest("hex")));
+  });
+}
+
+async function getAssetFile(args) {
+  if (!isPlainObject(args)) {
+    throw new UserInputError("get_asset_file arguments must be an object.");
+  }
+
+  const id = validateAssetId(args.id).toUpperCase();
+  const snapshot = await loadCatalog();
+  const asset = snapshot.byId.get(id);
+  if (!asset) throw new UserInputError(`Asset not found: ${id}`);
+
+  const rawFile = optionalString(args, "file") || "primary";
+  const fileKey = rawFile.toLowerCase();
+  const fileArg = fileKey === "primary" || fileKey === "preview" ? fileKey : rawFile;
+  let segments = null;
+  let label = fileArg;
+  if (fileArg === "primary") {
+    segments = assetRelativePath(asset, "file");
+  } else if (fileArg === "preview") {
+    segments = assetRelativePath(asset, "preview");
+  } else {
+    const parts = safeSegments(rawFile, "file");
+    const dirSegments = String(asset.dir || "")
+      .replace(/\\/g, "/")
+      .split("/")
+      .filter(Boolean);
+    segments = [...dirSegments, ...parts];
+    label = parts.join("/");
+  }
+  if (!segments || !segments.length) {
+    throw new UserInputError(`No ${fileArg} file is available for ${id}.`);
+  }
+
+  const localPath = localAssetPath(segments);
+  let localStat = null;
+  try {
+    localStat = fs.statSync(localPath);
+  } catch (error) {
+    if (error.code !== "ENOENT") {
+      throw new Error(`Cannot stat ${localPath}: ${error.message}`);
+    }
+  }
+
+  const url = REMOTE_ENABLED ? remoteAssetUrl(segments) : null;
+  const requestedEncoding = optionalString(args, "encoding").toLowerCase();
+  if (
+    requestedEncoding &&
+    !["path", "url", "base64"].includes(requestedEncoding)
+  ) {
+    throw new UserInputError("'encoding' must be path, url or base64.");
+  }
+
+  const payload = {
+    id,
+    file: label,
+    path: null,
+    url,
+    encoding: null,
+    bytes: null,
+    sha256: null,
+    mime: fileArg === "primary" ? asset.mime || null : null,
+    data: undefined,
+  };
+
+  if (localStat && localStat.isFile()) {
+    payload.bytes = localStat.size;
+    payload.sha256 = await sha256File(localPath);
+    if (fileArg === "primary" && asset.sha256) {
+      payload.expectedSha256 = asset.sha256;
+    }
+    const encoding = requestedEncoding || "path";
+    if (encoding === "base64") {
+      if (localStat.size > 8 * 1024 * 1024) {
+        throw new UserInputError("File is larger than 8 MiB; use path or url instead of base64.");
+      }
+      const buffer = fs.readFileSync(localPath);
+      payload.encoding = "base64";
+      payload.sha256 = crypto.createHash("sha256").update(buffer).digest("hex");
+      payload.data = buffer.toString("base64");
+    } else if (encoding === "url") {
+      payload.encoding = "url";
+      if (!url) {
+        throw new UserInputError("Remote loading is disabled; use path or base64.");
+      }
+    } else {
+      payload.encoding = "path";
+      payload.path = localPath;
+    }
+    return toolText(JSON.stringify(payload, null, 2));
+  }
+
+  if (!url) {
+    throw new UserInputError(`File not found: ${segments.join("/")}`);
+  }
+
+  payload.encoding = "url";
+  payload.sha256 = fileArg === "primary" && asset.sha256 ? asset.sha256 : null;
+  if (requestedEncoding === "base64") {
+    const result = await fetchResource(url);
+    if (result.buf.length > 8 * 1024 * 1024) {
+      throw new UserInputError("Remote file is larger than 8 MiB; use url instead of base64.");
+    }
+    payload.encoding = "base64";
+    payload.bytes = result.buf.length;
+    payload.sha256 = crypto.createHash("sha256").update(result.buf).digest("hex");
+    payload.data = result.buf.toString("base64");
+  } else if (requestedEncoding === "path") {
+    payload.note = "The file is remote-only; use the returned url or request base64.";
+  }
+
+  return toolText(JSON.stringify(payload, null, 2));
+}
+
+/* --------------------------------------------------------------------------
  * Dispatch
  * ----------------------------------------------------------------------- */
 
@@ -2906,6 +3682,14 @@ async function callTool(name, args) {
       return checkoutPack(args);
     case "request_asset":
       return requestAsset(args);
+    case "get_asset_file":
+      return getAssetFile(args);
+    case "list_requests":
+      return listRequests(args);
+    case "submit_generation_request":
+      return submitGenerationRequest(args);
+    case "submit_3d_splat_request":
+      return submit3dSplatRequest(args);
     default:
       throw new Error(`Unhandled tool: ${name}`);
   }

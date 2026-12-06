@@ -668,6 +668,76 @@ function buildFixture(root) {
 
   writeFixture(root, "catalog/index.jsonl", `${indexLines.join("\n")}\n`, "utf8");
 
+  const fixtureTime = "2026-01-02T00:00:00.000Z";
+  writeFixture(
+    root,
+    "catalog/generation-requests.jsonl",
+    `${JSON.stringify({
+      id: "GEN-000001",
+      mode: "image",
+      prompt: "fixture sword concept",
+      sources: [],
+      settings: {},
+      note: "fixture generation",
+      requested_at: fixtureTime,
+      requested_by: "octocat",
+      source: "create-page",
+    })}\n`,
+    "utf8",
+  );
+  writeFixture(
+    root,
+    "catalog/generation-status.json",
+    `${JSON.stringify(
+      {
+        version: 1,
+        updated: fixtureTime,
+        requests: {
+          "GEN-000001": {
+            status: "fulfilled",
+            assets: [assets.sword.id],
+            at: fixtureTime,
+          },
+        },
+      },
+      null,
+      2,
+    )}\n`,
+    "utf8",
+  );
+  writeFixture(
+    root,
+    "catalog/asset-requests.jsonl",
+    `${JSON.stringify({
+      query: "sword",
+      note: "fixture request",
+      requested_at: fixtureTime,
+      requested_by: "octocat",
+      source: "gallery-search",
+    })}\n`,
+    "utf8",
+  );
+  writeFixture(
+    root,
+    "catalog/asset-requests-status.json",
+    `${JSON.stringify(
+      {
+        version: 1,
+        updated: fixtureTime,
+        requests: {
+          sword: {
+            status: "fulfilled",
+            assets: [assets.sword.id],
+            at: fixtureTime,
+          },
+        },
+      },
+      null,
+      2,
+    )}\n`,
+    "utf8",
+  );
+
   const fileContents = {
     sword: contents.sword,
     stone: contents.stone,
@@ -858,6 +928,8 @@ async function runLocalChecks(fixture) {
       ...process.env,
       MEESA_LIBRARY_ROOT: fixture.root,
       MEESA_LIBRARY_URL: "",
+      MEESA_GITHUB_TOKEN: "",
+      MEESA_DISABLE_GH_AUTH: "1",
     },
     "local",
   );
@@ -900,13 +972,13 @@ async function runLocalChecks(fixture) {
       session.notify("notifications/initialized");
     });
 
-    await check("tools/list returns the five tools", async () => {
+    await check("tools/list returns the nine tools", async () => {
       const res = await session.request("tools/list");
       assert(res && !res.error, `tools/list failed: ${res?.error?.message}`);
 
       const tools = res.result?.tools;
       assert(Array.isArray(tools), "tools/list did not return an array");
-      assert(tools.length === 5, `expected 5 tools, received ${tools.length}`);
+      assert(tools.length === 9, `expected 9 tools, received ${tools.length}`);
 
       const expected = [
         "search_assets",
@@ -914,6 +986,10 @@ async function runLocalChecks(fixture) {
         "list_taxonomy",
         "checkout_pack",
         "request_asset",
+        "get_asset_file",
+        "list_requests",
+        "submit_generation_request",
+        "submit_3d_splat_request",
       ];
       const names = tools.map((tool) => tool.name);
       for (const name of expected) {
@@ -957,6 +1033,31 @@ async function runLocalChecks(fixture) {
         Array.isArray(requestTool?.inputSchema?.required) &&
           requestTool.inputSchema.required.includes("query"),
         "request_asset does not require query",
+      );
+
+      const fileTool = tools.find((tool) => tool.name === "get_asset_file");
+      assert(
+        Array.isArray(fileTool?.inputSchema?.required) &&
+          fileTool.inputSchema.required.includes("id"),
+        "get_asset_file does not require id",
+      );
+
+      const submitTool = tools.find(
+        (tool) => tool.name === "submit_generation_request",
+      );
+      assert(
+        Array.isArray(submitTool?.inputSchema?.required) &&
+          submitTool.inputSchema.required.includes("mode"),
+        "submit_generation_request does not require mode",
+      );
+
+      const splatTool = tools.find(
+        (tool) => tool.name === "submit_3d_splat_request",
+      );
+      assert(
+        Array.isArray(splatTool?.inputSchema?.required) &&
+          splatTool.inputSchema.required.includes("source"),
+        "submit_3d_splat_request does not require source",
       );
     });
 
@@ -1266,6 +1367,54 @@ async function runLocalChecks(fixture) {
       assert(
         url.searchParams.get("body")?.includes("friendly dog sprite"),
         "issue body does not contain the note",
+      );
+    });
+
+    await check("get_asset_file returns a local path and SHA-256", async () => {
+      const result = await session.callTool("get_asset_file", {
+        id: fixture.assets.sword.id,
+      });
+      assert(
+        result.res.result.isError !== true,
+        `tool returned isError: ${result.text}`,
+      );
+      assert(result.json?.encoding === "path", "expected a local path");
+      assert(fs.existsSync(result.json.path), "returned path does not exist");
+      assert(
+        /^[a-f0-9]{64}$/.test(result.json.sha256),
+        "missing SHA-256 for the local file",
+      );
+      assert(result.json.bytes > 0, "missing byte size");
+    });
+
+    await check("list_requests merges the request and status overlays", async () => {
+      const result = await session.callTool("list_requests", {});
+      assert(
+        result.res.result.isError !== true,
+        `tool returned isError: ${result.text}`,
+      );
+      assert(result.json?.count === 2, `expected 2 requests, got ${result.json?.count}`);
+      const generation = result.json.requests.find(
+        (row) => row.type === "generation",
+      );
+      const demand = result.json.requests.find((row) => row.type === "demand");
+      assert(generation?.status === "fulfilled", "generation status was not merged");
+      assert(
+        generation.assets[0] === fixture.assets.sword.id,
+        "generation assets were not merged",
+      );
+      assert(demand?.status === "fulfilled", "demand status was not merged");
+    });
+
+    await check("contributor submissions require a GitHub token", async () => {
+      const result = await session.callTool("submit_generation_request", {
+        mode: "image",
+        prompt: "fixture prompt",
+      });
+      assert(result.res.result.isError === true, "expected a tool error");
+      assert(
+        result.text.includes("MEESA_GITHUB_TOKEN"),
+        `error does not name the missing token: ${result.text}`,
       );
     });
 
@@ -2268,7 +2417,7 @@ async function runLiveChecks() {
     await check("live tools/list", async () => {
       const res = await session.request("tools/list");
       assert(res && !res.error, `tools/list failed: ${res?.error?.message}`);
-      assert(res.result?.tools?.length === 5, "expected five tools");
+      assert(res.result?.tools?.length === 9, "expected nine tools");
     });
 
     if (!hasData) {
@@ -2333,69 +2482,34 @@ async function runLiveChecks() {
           assert(hint.includes(query), `${query} hint does not repeat the query`);
         };
 
-        await check("live sword, blade and weapon return the model", async () => {
-          for (const query of ["sword", "blade", "weapon"]) {
-            const result = await search(query);
-            assert(
-              result.json.length > 0,
-              `${query} returned no results`,
-            );
-            assert(
-              result.json[0].kind === "model",
-              `${query} ranked a ${result.json[0].kind} instead of the model`,
-            );
-          }
-        });
-
-        await check("live stone returns texture and video", async () => {
-          const result = await search("stone");
-          assert(
-            result.json.some((row) => row.kind === "video"),
-            "stone search returned no video",
-          );
-          assert(
-            result.json.some(
-              (row) => row.kind === "image" && row.role === "texture",
-            ),
-            "stone search returned no texture image",
-          );
-        });
-
-        await check("live ambience returns audio only", async () => {
-          const result = await search("ambience");
-          assert(result.json.length > 0, "ambience returned no results");
-          assert(
-            result.json.every((row) => row.kind === "audio"),
-            "ambience returned a non-audio asset",
-          );
-        });
-
-        await check("live music returns empty with a request hint", async () => {
-          const result = await search("music");
-          assertEmptyWithHint(result, "music");
-        });
-
-        await check("live dog returns cross-modal dog assets", async () => {
-          const result = await search("dog");
-          assert(
-            result.json.length >= 4,
-            `dog returned ${result.json.length} results`,
-          );
-          const kinds = new Set(result.json.map((row) => row.kind));
-          for (const kind of ["image", "audio", "video", "model"]) {
-            assert(kinds.has(kind), `dog returned no ${kind} asset`);
-          }
+        await check("live sword returns the bronze sword image and splat", async () => {
+          const result = await search("sword");
           const ids = new Set(result.json.map((row) => row.id));
-          assert(ids.has("IMG-CONCEPT-000013"), "dog returned no sitting-dog image");
-          assert(ids.has("SND-SFX-000016"), "dog returned no bark audio");
-          assert(ids.has("MDL-PROP-000018"), "dog returned no dog splat");
+          assert(ids.has("IMG-CONCEPT-000031"), "sword returned no bronze sword image");
+          assert(ids.has("MDL-PROP-000033"), "sword returned no bronze sword splat");
         });
 
-        await check("live bark returns the dog audio", async () => {
-          const result = await search("bark");
+        await check("live armor returns images, video and splats", async () => {
+          const result = await search("armor");
+          const kinds = new Set(result.json.map((row) => row.kind));
+          assert(kinds.has("image"), "armor returned no image");
+          assert(kinds.has("video"), "armor returned no video");
+          assert(kinds.has("model"), "armor returned no splat model");
+        });
+
+        await check("live parrot returns images and a splat", async () => {
+          const result = await search("parrot");
+          const ids = new Set(result.json.map((row) => row.id));
+          assert(ids.has("IMG-CONCEPT-000035"), "parrot returned no perched parrot image");
+          assert(ids.has("IMG-CONCEPT-000036"), "parrot returned no peanut parrot image");
+          assert(ids.has("MDL-PROP-000042"), "parrot returned no parrot splat");
+        });
+
+        await check("live clash returns the sword audio", async () => {
+          const result = await search("clash");
           assert(
-            result.json.some((row) => row.id === "SND-SFX-000016"),
-            "bark returned no dog bark audio",
+            result.json.some((row) => row.id === "SND-SFX-000032"),
+            "clash returned no sword audio",
           );
         });
       }
