@@ -123,9 +123,19 @@ function storeSplat(out, index, values) {
 }
 function finishResult(out, count) {
   var positions = out.positions.subarray(0, count * 3);
+  var radii = out.radii.subarray(0, count);
+  // A few reconstruction outliers can be orders of magnitude larger than the
+  // rest. Cap the rendered radius at the 99th percentile so they cannot become
+  // giant screen-space discs over an otherwise detailed model.
+  var radiusCap = Infinity;
+  if (count > 0) {
+    var sorted = Array.prototype.slice.call(radii).sort(function (a, b) { return a - b; });
+    radiusCap = sorted[Math.min(sorted.length - 1, Math.floor((sorted.length - 1) * 0.99))];
+    if (!isFinite(radiusCap) || radiusCap <= 0) radiusCap = Infinity;
+  }
   return {
     count: count, positions: positions, colors: out.colors.subarray(0, count * 3),
-    alphas: out.alphas.subarray(0, count), radii: out.radii.subarray(0, count),
+    alphas: out.alphas.subarray(0, count), radii: radii, radiusCap: radiusCap,
     quats: out.quats.subarray(0, count * 4), bounds: makeBounds(positions, count)
   };
 }
@@ -275,7 +285,7 @@ void main() {
   // FOV is 0.5 * viewportHeight * proj[1][1]. Offsetting in NDC and multiplying
   // by w keeps the quad exactly that many pixels wide after the divide.
   float focal = 0.5 * u_viewport.y * u_proj[1][1];
-  float halfPx = clamp(3.0 * focal * radius / clip.w, 3.0, 96.0);
+  float halfPx = clamp(2.0 * focal * radius / clip.w, 3.0, 40.0);
   clip.xy += corner * halfPx * (2.0 / u_viewport) * clip.w;
   gl_Position = clip;
   vColor = b.rgb;
@@ -497,13 +507,15 @@ function mountSplatViewer(container, options) {
   else window.addEventListener("resize", resize);
   function buildInstances(source, drawn, step, axis) {
     var out = new Float32Array(drawn * 8);
+    var radiusCap = isFinite(source.radiusCap) ? source.radiusCap : Infinity;
     for (var i = 0; i < drawn; i++) {
       var k = step === 1 ? i : Math.floor(i * step), o = i * 8, s = k * 3;
       var x = source.positions[s], y = source.positions[s + 1], z = source.positions[s + 2];
       // Rotate the longest axis upright; sorting and framing use these coords.
       if (axis === "x") { var t = x; x = -y; y = t; }
       else if (axis === "z") { var u = y; y = z; z = -u; }
-      out[o] = x; out[o + 1] = y; out[o + 2] = z; out[o + 3] = source.radii[k];
+      out[o] = x; out[o + 1] = y; out[o + 2] = z;
+      out[o + 3] = Math.min(source.radii[k], radiusCap);
       out[o + 4] = source.colors[s]; out[o + 5] = source.colors[s + 1]; out[o + 6] = source.colors[s + 2];
       out[o + 7] = source.alphas[k];
     }

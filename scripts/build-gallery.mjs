@@ -595,7 +595,7 @@ button{cursor:pointer}
 .muted{color:var(--muted)}
 code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.92em}
 .site-header{
-  display:flex;gap:1rem;align-items:end;justify-content:space-between;flex-wrap:wrap;
+  display:flex;gap:1rem;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;
   padding:1.1rem clamp(1rem,3vw,2rem);border-bottom:1px solid var(--line);
   background:var(--bg2);position:sticky;top:0;z-index:5;
 }
