@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000113",
+  "kind": "image",
+  "role": "concept",
+  "title": "A full medieval battle axe standing upright in a...",
+  "summary": "Generated from the prompt: \"A full medieval battle axe standing upright in a vertical position, perfect side profile view, whole weapon visible from axe head to handle end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-full-medieval-battle-axe-standing-upri",
+    "subject:item/axe",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "medieval",
+    "battle",
+    "axe",
+    "standing",
+    "upright",
+    "vertical",
+    "position",
+    "perfect",
+    "side",
+    "profile",
+    "view"
+  ],
+  "prompt": "A full medieval battle axe standing upright in a vertical position, perfect side profile view, whole weapon visible from axe head to handle end, black background, high quality, fine detail, game asset concept art, no hands, no person, no text",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8015g-7a93.png",
+      "bytes": 622623,
+      "mime": "image/png",
+      "sha256": "d2777550f1e577fafd7c10462bbb21f69ec6c7be4462d4c037b4ad054d3d8a68"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8015G-7A93; variation 1/1; mode image; workflow sdxl; sources none."
+}
