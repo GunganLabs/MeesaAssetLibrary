@@ -276,6 +276,8 @@ redeploys.
 You can submit jobs to the Meesa Asset Library through the GitHub API.
 Read the full protocol at:
 https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/docs/AGENT_API.md
+(also published at
+https://meesajarjar.github.io/MeesaAssetLibrary/docs/AGENT_API.md)
 
 Use a fine-grained GitHub PAT from the GH_TOKEN environment variable. Never put
 the token in a URL or commit it. Confirm GET /user and that
