@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000167",
+  "kind": "image",
+  "role": "concept",
+  "title": "Traditional plate armour - A-pose (v5)",
+  "summary": "Full-body traditional plate armor in a clear A-pose, front view, derived from IMG-CONCEPT-000146 with depth ControlNet. Use as a paperdoll base or armor reference. Avoid when you need the original arms-at-sides render.",
+  "tags": [
+    "subject:item/armor",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "armor",
+    "armour",
+    "plate mail",
+    "A-pose",
+    "front view",
+    "paperdoll",
+    "medieval",
+    "knight",
+    "full set"
+  ],
+  "prompt": "Full body traditional medieval plate armour suit, A-pose, arms angled down and outward, front view, full set, plain gray background",
+  "family": "a-pose-plate-armor",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/IMG-CONCEPT-000146.png",
+      "bytes": 994296,
+      "mime": "image/png",
+      "sha256": "ed2da42ca041a7801f5ac5986c1f0da55236efad046633348836ee3169c2ff92"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + depth ControlNet",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000146",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Derived from IMG-CONCEPT-000146; arms repositioned outward in an A-pose with depth ControlNet."
+}

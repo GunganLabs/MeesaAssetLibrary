@@ -50,7 +50,9 @@
   },
   "relations": {
     "parent": null,
-    "variants": [],
+    "variants": [
+      "IMG-CONCEPT-000165"
+    ],
     "collections": []
   },
   "notes": "Generation job ADM-MXCFGLGN-5F26; variation 3/5; mode image; workflow sdxl; sources none."

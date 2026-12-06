@@ -17,6 +17,7 @@ Counts are from the current catalog (3 bundles).
 | `subject:structure/tower` | 0 | a built vertical structure, ruined or intact |
 | `subject:item/potion` | 0 | a consumable inventory object |
 | `subject:item/sword` | 3 | a held or displayed weapon; the silhouette is the point |
+| `subject:item/armor` | 0 | a full suit or separate paperdoll piece of plate armor |
 | `subject:ui/confirm` | 0 | positive acknowledgement feedback, not a click or hover |
 | `subject:palette/forest` | 0 | a colour reference set for a biome |
 
