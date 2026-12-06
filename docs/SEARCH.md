@@ -54,9 +54,9 @@ The rule is therefore:
   completeness and inspection, but **text-vector scoring is banned at every
   weight**. An asset without a media vector is keyword-only.
 
-The gallery and MCP server must follow this rule: media vectors only, no text
-fallback. Do not rescale, floor, or blend `clipText`/`clapText` into a semantic
-score.
+The gallery and any external search consumer must follow this rule: media
+vectors only, no text fallback. Do not rescale, floor, or blend
+`clipText`/`clapText` into a semantic score.
 
 A concept vector is also the average direction of its label and synonyms.
 Adding many loosely related synonyms makes the anchor broader and less precise.
@@ -87,7 +87,7 @@ The two bins total about 1.77 MiB. A concept costs two vectors, or 4,096 bytes.
 ## Concept format
 
 `scripts/concepts.json` is a JSON array. `catalog/concepts.json` is the
-published form used by the gallery and MCP server:
+published form used by the gallery and search index builder:
 
 ```json
 {

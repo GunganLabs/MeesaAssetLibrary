@@ -15,9 +15,6 @@ node_modules/
 admin/.env.local
 admin/jobs.json
 
-# Local MCP secrets
-mcp/.env.local
-
 # Python bytecode
 __pycache__/
 *.pyc

@@ -63,11 +63,12 @@ vocabulary term ("cold wet stone that tiles cleanly").
 1. Rebuild the generated artifacts when the checkout may be stale:
    `npm run index` (needs `catalog/embeddings.json`) or `npm run gallery`
    (index plus gallery).
-2. Query the gallery search or the MCP `search_assets` tool with a short
+2. Query the gallery search or `catalog/search-index.json` with a short
    natural-language phrase. Both read `catalog/search-index.json`; when
-   embedding bins are present they add vector similarity. The same server
-   exposes `get_asset_file`, `list_requests` and the contributor submission
-   tools; see `mcp/README.md`.
+   embedding bins are present they add vector similarity. External agents that
+   need to submit work or check queue status should follow
+   `docs/AGENT_API.md`; they use the GitHub REST API directly and need no
+   checkout or local server.
 3. Use `catalog/concepts.json` to expand synonyms and related concepts. A
    concept that is absent simply means the builder did not emit it.
 4. Re-rank the candidates with the hard filters you actually need, then confirm
@@ -192,6 +193,14 @@ Prompt jobs are a separate append-only log from demand requests.
 - Local anonymous mode only works on the machine running the admin console:
   the local Generate page posts to a local-only endpoint, which appends an
   `anonymous-local` job. Public anonymous submissions require a hosted queue.
+
+## External agent submissions
+
+External agents submit contributor jobs and poll their status through the GitHub
+REST API, not through a local checkout or a server. They need collaborator
+access and a fine-grained token with Contents read/write. The full
+read-modify-write protocol, mode rules, status overlays and polling guidance are
+in `docs/AGENT_API.md`.
 
 ## Asset requests
 

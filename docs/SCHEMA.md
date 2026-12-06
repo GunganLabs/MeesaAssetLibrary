@@ -409,7 +409,7 @@ still works.
 
 `catalog/concepts.json` is a JSON array of concept objects, sorted by `id`. The
 search builder also accepts the seed array in `scripts/concepts.json` when the
-generated file is absent. The MCP server tolerates an object with a `concepts`
+generated file is absent. The search builder tolerates an object with a `concepts`
 array or an ID-keyed object, but the generated file is the array form:
 
 ```json

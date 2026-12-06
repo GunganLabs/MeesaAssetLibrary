@@ -1,0 +1,305 @@
+# Agent queue API
+
+How an external agent submits work to MeesaAssetLibrary and checks whether it is
+done, without cloning the repository.
+
+GitHub Pages is static. It can serve the catalog, assets and queue files, but it
+cannot accept a POST. All writes go to the GitHub REST API with a contributor
+token. The owner's local worker pulls the commit, generates the asset, and
+pushes the result back. Pages then redeploys.
+
+## What the agent needs
+
+- GitHub account added as a collaborator with **Contents: Read and write** on
+  `MeesaJarJar/MeesaAssetLibrary`.
+- Fine-grained PAT:
+  - Repository access: **Only select repositories** ->
+    `MeesaAssetLibrary`
+  - Permissions: **Contents: Read and write**
+- HTTP access to `https://api.github.com`.
+- The token in an environment variable such as `GH_TOKEN`. Never put it in a
+  URL, a query string, a commit, or a log.
+
+Constants:
+
+```text
+owner   = MeesaJarJar
+repo    = MeesaAssetLibrary
+branch  = main
+api     = https://api.github.com
+pages   = https://meesajarjar.github.io/MeesaAssetLibrary/
+raw     = https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/
+```
+
+Every API request needs:
+
+```http
+Authorization: Bearer $GH_TOKEN
+Accept: application/vnd.github+json
+X-GitHub-Api-Version: 2022-11-28
+```
+
+Verify access before submitting:
+
+```http
+GET /user
+GET /repos/MeesaJarJar/MeesaAssetLibrary
+```
+
+The repository response must contain `"permissions": { "push": true }`. The
+`GET /user` login is the value to put in `requested_by`.
+
+## 1. Submit a prompt generation job
+
+The queue is append-only:
+`catalog/generation-requests.jsonl`.
+
+### Read the current file
+
+```http
+GET /repos/MeesaJarJar/MeesaAssetLibrary/contents/catalog/generation-requests.jsonl?ref=main
+```
+
+The response contains:
+
+- `content`: base64 of the whole file
+- `sha`: the blob SHA needed for the write
+- `encoding`: `base64`
+
+Decode it, keep every existing line unchanged, and append exactly one new
+newline-terminated JSON object.
+
+### Choose the job id
+
+Parse all existing lines. Find the largest `id` matching `^GEN-(\d+)$` and add
+one, padded to six digits:
+
+```text
+GEN-000005
+```
+
+If two agents submit at the same time, one write will fail with `409`. Re-read
+the file, choose a new id, and retry.
+
+### Build the record
+
+```json
+{
+  "id": "GEN-000005",
+  "mode": "image-edit",
+  "prompt": "turn the wood armor into polished steel",
+  "sources": ["IMG-CONCEPT-000037"],
+  "settings": {},
+  "note": "",
+  "requested_at": "2026-12-06T01:40:00.000Z",
+  "requested_by": "octocat",
+  "source": "create-page"
+}
+```
+
+Mode rules:
+
+| `mode` | `sources` | `prompt` |
+| --- | --- | --- |
+| `image` | empty | required |
+| `image-edit` | exactly 1 curated image id | required |
+| `video` | exactly 2 curated image ids | required |
+| `3d` | exactly 1 curated image id | optional; blank uses the source title |
+| `music` | empty | required |
+| `sfx` | empty | required |
+
+- `prompt`: up to 2000 characters.
+- `note`: up to 280 characters.
+- `settings`: optional; for example `{"seconds": 5}` for video, music or sfx.
+- `requested_by`: the login from `GET /user`.
+- `source`: always `create-page` for contributor submissions.
+- `sources`: curated images only. Community images cannot be generation sources.
+  IDs look like `IMG-CONCEPT-000031` and can be checked in
+  `catalog/index.jsonl` or the Pages catalog.
+
+### Write the file
+
+```http
+PUT /repos/MeesaJarJar/MeesaAssetLibrary/contents/catalog/generation-requests.jsonl
+Content-Type: application/json
+```
+
+```json
+{
+  "message": "generation: image-edit by @octocat",
+  "content": "<base64 of the complete new file>",
+  "sha": "<sha from the GET>",
+  "branch": "main"
+}
+```
+
+A `200` or `201` means the job is queued. The commit appears on `main`; GitHub
+Pages redeploys, and the owner's worker pulls it.
+
+If the PUT returns `409`, the file changed. Re-read, append again, and retry up
+to three times. Do not overwrite a file with a stale SHA.
+
+## 2. Submit a 3D splat job
+
+3D splat requests use a separate append-only file:
+`catalog/asset-requests.jsonl`.
+
+Read the file and its SHA exactly as above. Then append:
+
+```json
+{
+  "query": "show this same armor but made of wood",
+  "note": "3D splat from IMG-CONCEPT-000037 (Show this same armor but made of wood)",
+  "requested_at": "2026-12-06T01:40:00.000Z",
+  "requested_by": "octocat",
+  "source": "gallery-3d",
+  "type": "3d",
+  "source_asset": "IMG-CONCEPT-000037"
+}
+```
+
+- `source_asset` must be a curated image id.
+- `query` is the source title lowercased, up to 255 characters.
+- `note` is free text up to 280 characters.
+- The status key is `3d-<source_asset lowercased>`, for example
+  `3d-img-concept-000037`.
+
+Before appending, check the existing file for a request with the same
+`type: "3d"`, `source_asset`, and `requested_by`. If one exists and its status is
+not `rejected` or `failed`, do not submit again. If it was rejected or failed,
+a newer request is allowed.
+
+Write with:
+
+```json
+{
+  "message": "queue: 3D splat from IMG-CONCEPT-000037 by @octocat",
+  "content": "<base64 of the complete new file>",
+  "sha": "<sha from the GET>",
+  "branch": "main"
+}
+```
+
+The owner's worker processes open 3D requests automatically when
+`AUTO_PROCESS_3D` is on.
+
+## 3. Check whether a submission is done
+
+Do not reload the whole site. Read the status overlays.
+
+### Generation jobs
+
+```http
+GET https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/catalog/generation-status.json
+```
+
+The structure is:
+
+```json
+{
+  "version": 1,
+  "updated": "2026-12-06T01:45:00.000Z",
+  "requests": {
+    "GEN-000005": {
+      "status": "fulfilled",
+      "mode": "image-edit",
+      "workflow": "image-edit",
+      "sources": ["IMG-CONCEPT-000037"],
+      "assets": ["IMG-CONCEPT-000043"],
+      "at": "2026-12-06T01:45:00.000Z"
+    }
+  }
+}
+```
+
+Look up your job id under `requests`.
+
+### 3D splat jobs
+
+```http
+GET https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/catalog/asset-requests-status.json
+```
+
+Look up `3d-<source_asset lowercased>` under `requests`.
+
+### Status values
+
+| Status | Meaning | What to do |
+| --- | --- | --- |
+| `open` | queued; worker has not started | keep polling |
+| `planned` | admin planned it | keep polling |
+| `generating` | ComfyUI is running | keep polling |
+| `fulfilled` | done; `assets` lists the new ids | stop and report the assets |
+| `failed` | generation failed; `error`/`stage` explain | stop; report it |
+| `rejected` | admin refused it; `reason` may explain | stop; report it |
+
+Poll every 10-30 seconds for up to about 15 minutes. Image and 3D jobs can take
+several minutes. If it is still `open` after the timeout, the owner's worker is
+probably offline; report "queued, worker offline" and do not resubmit. A
+resubmission while the original is open creates a duplicate job.
+
+### Resolve the finished asset
+
+When `status` is `fulfilled`, take the ids in `assets`. Find each one in:
+
+```http
+GET https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/catalog/index.jsonl
+```
+
+Each line has `id`, `title`, `kind`, `dir`, `file`, `preview`, `mime` and
+`bytes`. The published files are:
+
+```text
+https://meesajarjar.github.io/MeesaAssetLibrary/<dir>/<file>
+https://meesajarjar.github.io/MeesaAssetLibrary/<dir>/<preview>
+```
+
+The bundle metadata and digest are:
+
+```text
+<dir>/asset.json
+<dir>/asset.md
+```
+
+You can also read the Pages catalog directly:
+
+```text
+https://meesajarjar.github.io/MeesaAssetLibrary/catalog/index.jsonl
+```
+
+Raw GitHub is fresher immediately after a worker commit; Pages can lag while it
+redeploys.
+
+## Ready-to-paste agent instruction
+
+```text
+You can submit jobs to the Meesa Asset Library through the GitHub API.
+Read the full protocol at:
+https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/docs/AGENT_API.md
+
+Use a fine-grained GitHub PAT from the GH_TOKEN environment variable. Never put
+the token in a URL or commit it. Confirm GET /user and that
+GET /repos/MeesaJarJar/MeesaAssetLibrary reports permissions.push === true.
+
+To submit a prompt:
+- Read catalog/generation-requests.jsonl and its SHA from the GitHub Contents API.
+- Append one GEN-00000N JSON line with mode, prompt, curated sources, settings,
+  note, requested_at, requested_by and source "create-page".
+- PUT the complete file back to the same path with the SHA and branch main.
+- On 409, re-read and retry.
+
+To submit a 3D splat:
+- Append a type "3d" line to catalog/asset-requests.jsonl with a curated
+  source_asset and source "gallery-3d", using the same read-modify-write flow.
+
+To check progress:
+- Poll catalog/generation-status.json for generation jobs, or
+  catalog/asset-requests-status.json for 3D jobs, from raw.githubusercontent.com.
+- Stop on fulfilled, failed or rejected. Keep polling on open, planned or
+  generating. If still open after 15 minutes, report that the worker is offline
+  instead of submitting a duplicate.
+- On fulfilled, resolve the asset ids in catalog/index.jsonl and report the
+  published URLs.
+
+Do not POST to GitHub Pages. Pages is static; writes go to api.github.com.
+```
