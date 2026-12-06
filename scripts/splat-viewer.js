@@ -2,9 +2,11 @@
  * MeesaSplat - dependency-free 3D Gaussian splatting renderer.
  * Exposes window.MeesaSplat = { parsePly, mountSplatViewer }.
  * No imports, no CDN, no build step: inline this file in a static page.
- * Each splat is a camera-facing disc sized by its largest Gaussian axis.
- * Splats are sorted back-to-front on the CPU and composited with straight
- * alpha, so dense regions read as the source model instead of clipping white.
+ * Each splat keeps its full 3D covariance. The shader projects it through the
+ * perspective Jacobian into a screen-space ellipse, so the quads are true
+ * anisotropic Gaussians rather than isotropic point sprites. Splats are sorted
+ * back-to-front on the CPU and composited with straight alpha, so dense regions
+ * read as the source model instead of clipping white.
  */
 (function () {
 "use strict";
@@ -101,42 +103,49 @@ function makeBounds(pos, count) {
 function alloc(count) {
   return {
     positions: new Float32Array(count * 3), colors: new Float32Array(count * 3),
-    alphas: new Float32Array(count), radii: new Float32Array(count), quats: new Float32Array(count * 4)
+    alphas: new Float32Array(count), covariances: new Float32Array(count * 6)
   };
 }
 function storeSplat(out, index, values) {
-  var i3 = index * 3, i4 = index * 4;
+  var i3 = index * 3, i6 = index * 6;
   for (var k = 0; k < 3; k++) {
     out.positions[i3 + k] = values[k];
     // Degree-0 spherical harmonic: color = 0.5 + C0 * f_dc.
     out.colors[i3 + k] = Math.min(1, Math.max(0, 0.5 + SH_C0 * values[3 + k]));
   }
   out.alphas[index] = 1 / (1 + Math.exp(-values[6])); // opacity is stored as a logit
-  var r = Math.max(Math.exp(values[7]), Math.exp(values[8]), Math.exp(values[9]));
-  out.radii[index] = isFinite(r) && r > 0 ? r : 1e-9;
+
   // rot_0..3 is (w, x, y, z). A zero quaternion degrades to identity.
   var qw = values[10], qx = values[11], qy = values[12], qz = values[13];
   var len = Math.sqrt(qw * qw + qx * qx + qy * qy + qz * qz);
   if (len < 1e-12) { qw = 1; qx = qy = qz = 0; len = 1; }
-  out.quats[i4] = qw / len; out.quats[i4 + 1] = qx / len;
-  out.quats[i4 + 2] = qy / len; out.quats[i4 + 3] = qz / len;
+  qw /= len; qx /= len; qy /= len; qz /= len;
+
+  var sx = Math.exp(values[7]), sy = Math.exp(values[8]), sz = Math.exp(values[9]);
+  var sx2 = sx * sx, sy2 = sy * sy, sz2 = sz * sz;
+  var xx = qx * qx, yy = qy * qy, zz = qz * qz;
+  var xy = qx * qy, xz = qx * qz, yz = qy * qz;
+  var wx = qw * qx, wy = qw * qy, wz = qw * qz;
+
+  // Rotation matrix from the quaternion (row-major).
+  var r00 = 1 - 2 * (yy + zz), r01 = 2 * (xy - wz), r02 = 2 * (xz + wy);
+  var r10 = 2 * (xy + wz), r11 = 1 - 2 * (xx + zz), r12 = 2 * (yz - wx);
+  var r20 = 2 * (xz - wy), r21 = 2 * (yz + wx), r22 = 1 - 2 * (xx + yy);
+
+  // Sigma = R * diag(sx^2, sy^2, sz^2) * R^T, stored as six unique values.
+  out.covariances[i6] = r00 * r00 * sx2 + r01 * r01 * sy2 + r02 * r02 * sz2;
+  out.covariances[i6 + 1] = r00 * r10 * sx2 + r01 * r11 * sy2 + r02 * r12 * sz2;
+  out.covariances[i6 + 2] = r00 * r20 * sx2 + r01 * r21 * sy2 + r02 * r22 * sz2;
+  out.covariances[i6 + 3] = r10 * r10 * sx2 + r11 * r11 * sy2 + r12 * r12 * sz2;
+  out.covariances[i6 + 4] = r10 * r20 * sx2 + r11 * r21 * sy2 + r12 * r22 * sz2;
+  out.covariances[i6 + 5] = r20 * r20 * sx2 + r21 * r21 * sy2 + r22 * r22 * sz2;
 }
 function finishResult(out, count) {
   var positions = out.positions.subarray(0, count * 3);
-  var radii = out.radii.subarray(0, count);
-  // A few reconstruction outliers can be orders of magnitude larger than the
-  // rest. Cap the rendered radius at the 99th percentile so they cannot become
-  // giant screen-space discs over an otherwise detailed model.
-  var radiusCap = Infinity;
-  if (count > 0) {
-    var sorted = Array.prototype.slice.call(radii).sort(function (a, b) { return a - b; });
-    radiusCap = sorted[Math.min(sorted.length - 1, Math.floor((sorted.length - 1) * 0.99))];
-    if (!isFinite(radiusCap) || radiusCap <= 0) radiusCap = Infinity;
-  }
   return {
     count: count, positions: positions, colors: out.colors.subarray(0, count * 3),
-    alphas: out.alphas.subarray(0, count), radii: radii, radiusCap: radiusCap,
-    quats: out.quats.subarray(0, count * 4), bounds: makeBounds(positions, count)
+    alphas: out.alphas.subarray(0, count), covariances: out.covariances.subarray(0, count * 6),
+    bounds: makeBounds(positions, count)
   };
 }
 function parseBinary(buffer, headerEnd, elements) {
@@ -272,24 +281,60 @@ void main() {
   // Sorted index texture: instance/splat 0 is the farthest from the camera.
   uint si = texelFetch(u_order, ivec2(splat % u_orderW, splat / u_orderW), 0).r;
   int s = int(si);
-  ivec2 texel = ivec2((s % u_dataW) * 2, s / u_dataW);
-  vec4 a = texelFetch(u_data, texel, 0);              // x, y, z, radius
-  vec4 b = texelFetch(u_data, texel + ivec2(1, 0), 0); // r, g, b, alpha
+  ivec2 texel = ivec2((s % u_dataW) * 4, s / u_dataW);
+  vec4 a = texelFetch(u_data, texel, 0);               // x, y, z, color.r
+  vec4 b = texelFetch(u_data, texel + ivec2(1, 0), 0); // color.g, color.b, alpha, cov00
+  vec4 c = texelFetch(u_data, texel + ivec2(2, 0), 0); // cov01, cov02, cov11, cov12
+  vec4 d = texelFetch(u_data, texel + ivec2(3, 0), 0); // cov22
   vec3 p = a.xyz;
-  float radius = a.w;
+  float flip = u_flipY > 0.5 ? -1.0 : 1.0;
   if (u_flipY > 0.5) p.yz = -p.yz; // 180 degrees about X
   vec4 viewPos = u_view * vec4(p, 1.0);
   vec4 clip = u_proj * viewPos;
   if (clip.w <= 0.0001) { gl_Position = vec4(0.0, 0.0, 2.0, 1.0); return; }
-  // Screen radius = focal_px * radius / depth, where focal_px for a vertical
-  // FOV is 0.5 * viewportHeight * proj[1][1]. Offsetting in NDC and multiplying
-  // by w keeps the quad exactly that many pixels wide after the divide.
-  float focal = 0.5 * u_viewport.y * u_proj[1][1];
-  float halfPx = clamp(2.0 * focal * radius / clip.w, 3.0, 40.0);
-  clip.xy += corner * halfPx * (2.0 / u_viewport) * clip.w;
+
+  // Project the 3D covariance to a 2D ellipse. sigma is world-space
+  // R * diag(sx^2, sy^2, sz^2) * R^T; W is the view rotation and J the
+  // perspective Jacobian. The quad is then oriented along the ellipse axes.
+  mat3 cov = mat3(
+    b.w, c.x, c.y,
+    c.x, c.z, c.w,
+    c.y, c.w, d.x
+  );
+  // A 180-degree flip about X negates the x-y and x-z cross terms.
+  cov[0][1] *= flip; cov[1][0] *= flip;
+  cov[0][2] *= flip; cov[2][0] *= flip;
+  mat3 W = mat3(u_view);
+  mat3 covView = W * cov * transpose(W);
+  float z = max(-viewPos.z, 0.0001);
+  float invZ = 1.0 / z;
+  float invZ2 = invZ * invZ;
+  float fx = 0.5 * u_viewport.x * u_proj[0][0];
+  float fy = 0.5 * u_viewport.y * u_proj[1][1];
+  float j00 = fx * invZ;
+  float j02 = -fx * viewPos.x * invZ2;
+  float j11 = fy * invZ;
+  float j12 = -fy * viewPos.y * invZ2;
+  float s00 = j00 * j00 * covView[0][0] + 2.0 * j00 * j02 * covView[0][2] + j02 * j02 * covView[2][2];
+  float s01 = j00 * j11 * covView[0][1] + j00 * j12 * covView[0][2] + j02 * j11 * covView[2][1] + j02 * j12 * covView[2][2];
+  float s11 = j11 * j11 * covView[1][1] + 2.0 * j11 * j12 * covView[1][2] + j12 * j12 * covView[2][2];
+  s00 += 0.3;
+  s11 += 0.3;
+  float mid = 0.5 * (s00 + s11);
+  float diff = 0.5 * (s00 - s11);
+  float disc = sqrt(max(diff * diff + s01 * s01, 0.0));
+  float l1 = max(mid + disc, 0.0);
+  float l2 = max(mid - disc, 0.0);
+  float theta = 0.5 * atan(2.0 * s01, s00 - s11);
+  vec2 axis1 = vec2(cos(theta), sin(theta));
+  vec2 axis2 = vec2(-sin(theta), cos(theta));
+  float r1 = clamp(3.0 * sqrt(l1), 1.0, 192.0);
+  float r2 = clamp(3.0 * sqrt(l2), 1.0, 192.0);
+  vec2 offsetPx = corner.x * r1 * axis1 + corner.y * r2 * axis2;
+  clip.xy += offsetPx * (2.0 / u_viewport) * clip.w;
   gl_Position = clip;
-  vColor = b.rgb;
-  vAlpha = b.a;
+  vColor = vec3(a.w, b.x, b.y);
+  vAlpha = b.z;
   vLocal = corner;
 }`;
 var FRAGMENT_SHADER = `#version 300 es
@@ -413,23 +458,23 @@ function mountSplatViewer(container, options) {
   function uploadSplats() {
     if (!glr || !stats.drawn) return;
     var n = stats.drawn, maxTex = gl.getParameter(gl.MAX_TEXTURE_SIZE) || 4096;
-    var dataW = Math.max(1, Math.min(1024, n, Math.floor(maxTex / 2)));
+    var dataW = Math.max(1, Math.min(1024, n, Math.floor(maxTex / 4)));
     var dataH = Math.ceil(n / dataW);
     var orderW = Math.max(1, Math.min(1024, n, maxTex));
     var orderH = Math.ceil(n / orderW);
-    var padded = new Float32Array(dataW * dataH * 8);
+    var padded = new Float32Array(dataW * dataH * 16);
     padded.set(instanceData);
     orderUpload = new Uint32Array(orderW * orderH);
     glr.dataW = dataW; glr.dataH = dataH; glr.orderW = orderW; glr.orderH = orderH;
     gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, glr.dataTex);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, dataW * 2, dataH, 0, gl.RGBA, gl.FLOAT, padded);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, dataW * 4, dataH, 0, gl.RGBA, gl.FLOAT, padded);
     gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, glr.orderTex);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.R32UI, orderW, orderH, 0, gl.RED_INTEGER, gl.UNSIGNED_INT, orderUpload);
     gl.activeTexture(gl.TEXTURE0);
   }
   function fitDistance(aspect) {
     var vf = Math.PI / 4, hf = 2 * Math.atan(Math.tan(vf / 2) * aspect);
-    return (fit.radius / Math.sin(Math.min(vf, hf) / 2)) * 1.45; // 45% padding for splat discs and long props
+    return (fit.radius / Math.sin(Math.min(vf, hf) / 2)) * 1.6; // padding for splat extents and long props
   }
   function draw(now) {
     if (destroyed || lost || fatal || !glr || !gl) return;
@@ -506,18 +551,37 @@ function mountSplatViewer(container, options) {
   if (typeof ResizeObserver !== "undefined") { observer = new ResizeObserver(resize); observer.observe(container); }
   else window.addEventListener("resize", resize);
   function buildInstances(source, drawn, step, axis) {
-    var out = new Float32Array(drawn * 8);
-    var radiusCap = isFinite(source.radiusCap) ? source.radiusCap : Infinity;
+    var out = new Float32Array(drawn * 16);
     for (var i = 0; i < drawn; i++) {
-      var k = step === 1 ? i : Math.floor(i * step), o = i * 8, s = k * 3;
+      var k = step === 1 ? i : Math.floor(i * step), o = i * 16, s = k * 3, c = k * 6;
       var x = source.positions[s], y = source.positions[s + 1], z = source.positions[s + 2];
-      // Rotate the longest axis upright; sorting and framing use these coords.
-      if (axis === "x") { var t = x; x = -y; y = t; }
-      else if (axis === "z") { var u = y; y = z; z = -u; }
+      var c00 = source.covariances[c], c01 = source.covariances[c + 1], c02 = source.covariances[c + 2];
+      var c11 = source.covariances[c + 3], c12 = source.covariances[c + 4], c22 = source.covariances[c + 5];
+      // Rotate the longest axis upright; the covariance must turn with it or
+      // the ellipses would stay oriented to the old axes.
+      if (axis === "x") {
+        var t = x; x = -y; y = t;
+        var n00 = c11, n01 = -c01, n02 = -c12, n11 = c00, n12 = c02, n22 = c22;
+        c00 = n00; c01 = n01; c02 = n02; c11 = n11; c12 = n12; c22 = n22;
+      } else if (axis === "z") {
+        var u = y; y = z; z = -u;
+        var m00 = c00, m01 = c02, m02 = -c01, m11 = c22, m12 = -c12, m22 = c11;
+        c00 = m00; c01 = m01; c02 = m02; c11 = m11; c12 = m12; c22 = m22;
+      }
       out[o] = x; out[o + 1] = y; out[o + 2] = z;
-      out[o + 3] = Math.min(source.radii[k], radiusCap);
-      out[o + 4] = source.colors[s]; out[o + 5] = source.colors[s + 1]; out[o + 6] = source.colors[s + 2];
-      out[o + 7] = source.alphas[k];
+      out[o + 3] = source.colors[s];
+      out[o + 4] = source.colors[s + 1];
+      out[o + 5] = source.colors[s + 2];
+      out[o + 6] = source.alphas[k];
+      out[o + 7] = c00;
+      out[o + 8] = c01;
+      out[o + 9] = c02;
+      out[o + 10] = c11;
+      out[o + 11] = c12;
+      out[o + 12] = c22;
+      out[o + 13] = 0;
+      out[o + 14] = 0;
+      out[o + 15] = 0;
     }
     return out;
   }
@@ -538,7 +602,7 @@ function mountSplatViewer(container, options) {
     var fx = -Math.sin(yaw) * pitchCos, fy = -Math.sin(pitch), fz = -Math.cos(yaw) * pitchCos;
     var flip = flipY ? -1 : 1;
     for (var i = 0; i < n; i++) {
-      var o = i * 8;
+      var o = i * 16;
       // View-space depth; farthest splats must be composited first.
       var d = (instanceData[o] - ex) * fx + (instanceData[o + 1] * flip - ey) * fy + (instanceData[o + 2] * flip - ez) * fz;
       sortKeys[i] = d > 0 ? d : 0;
