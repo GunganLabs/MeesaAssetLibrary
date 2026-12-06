@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T06:12:10.907Z",
+  "generated": "2026-12-06T06:19:36.102Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3069,6 +3069,97 @@
       }
     },
     {
+      "id": "MDL-PROP-000079",
+      "kind": "model",
+      "role": "prop",
+      "title": "A fancy medieval throne, black background, ultra realistic -...",
+      "summary": "Generated from IMG-CONCEPT-000075 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+      "tags": [
+        "subject:request/a-fancy-medieval-throne-black-background",
+        "use:reference",
+        "format:ply",
+        "engine:any"
+      ],
+      "keywords": [
+        "fancy",
+        "medieval",
+        "throne",
+        "black",
+        "background",
+        "ultra",
+        "realistic",
+        "splat"
+      ],
+      "prompt": "A fancy medieval throne, black background, ultra realistic - 3D splat",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/model/prop/000079-a-fancy-medieval-throne-black-background/src/3d-img-concept-000075-mxbgamac.ply",
+      "mime": "application/octet-stream",
+      "bytes": 4456863,
+      "sha256": null,
+      "dir": "assets/model/prop/000079-a-fancy-medieval-throne-black-background",
+      "added": "2026-12-06",
+      "text": "A fancy medieval throne, black background, ultra realistic -. Generated from IMG-CONCEPT-000075 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry. subject:request/a-fancy-medieval-throne-black-background, use:reference, format:ply, engine:any. fancy, medieval, throne, black, background, ultra, realistic, splat. A fancy medieval throne, black background, ultra realistic - 3D splat",
+      "tokens": [
+        "fancy",
+        "medieval",
+        "throne",
+        "black",
+        "background",
+        "ultra",
+        "realistic",
+        "generated",
+        "from",
+        "img",
+        "concept",
+        "000075",
+        "with",
+        "triposplat",
+        "use",
+        "in",
+        "the",
+        "gallery",
+        "splat",
+        "viewer",
+        "or",
+        "as",
+        "3d",
+        "reference",
+        "it",
+        "is",
+        "gaussian",
+        "not",
+        "textured",
+        "rigged",
+        "mesh",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "clean",
+        "topology",
+        "uvs",
+        "animation",
+        "ready",
+        "geometry",
+        "subject",
+        "request",
+        "format",
+        "ply",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 68,
+        "clipText": 69,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "SND-MUSIC-000056",
       "kind": "audio",
       "role": "music",
@@ -3170,7 +3261,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 68,
+        "clipText": 70,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -3287,7 +3378,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 69,
+        "clipText": 71,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -3386,7 +3477,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 70,
+        "clipText": 72,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -3483,7 +3574,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 71,
+        "clipText": 73,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -3581,7 +3672,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 72,
+        "clipText": 74,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -3678,7 +3769,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 73,
+        "clipText": 75,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -3776,7 +3867,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 74,
+        "clipText": 76,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -3861,7 +3952,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 75,
+        "clipText": 77,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -3956,7 +4047,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 76,
+        "clipText": 78,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -4036,7 +4127,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 77,
+        "clipText": 79,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -4116,7 +4207,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 78,
+        "clipText": 80,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -4192,7 +4283,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 79,
+        "clipText": 81,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -4283,8 +4374,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 80,
-        "clipText": 81,
+        "clipImage": 82,
+        "clipText": 83,
         "clapAudio": null,
         "clapText": null
       }
@@ -4366,8 +4457,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 82,
-        "clipText": 83,
+        "clipImage": 84,
+        "clipText": 85,
         "clapAudio": null,
         "clapText": null
       }
@@ -4407,6 +4498,9 @@
     "000067": [
       "SND-VOICE-000068"
     ],
+    "000075": [
+      "MDL-PROP-000079"
+    ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
     ],
@@ -4421,7 +4515,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "4k": [
       "IMG-CONCEPT-000034",
@@ -4499,7 +4594,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "any": [
       "IMG-CONCEPT-000031",
@@ -4536,6 +4632,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
@@ -4626,6 +4723,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -4685,6 +4783,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -4734,6 +4833,7 @@
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056"
     ],
     "bed": [
@@ -4775,7 +4875,8 @@
       "IMG-CONCEPT-000077",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
-      "MDL-PROP-000042"
+      "MDL-PROP-000042",
+      "MDL-PROP-000079"
     ],
     "blade": [
       "IMG-CONCEPT-000031",
@@ -4895,6 +4996,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -4984,7 +5086,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "crack": [
       "SND-SFX-000055"
@@ -5176,6 +5279,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
@@ -5251,7 +5355,8 @@
       "IMG-CONCEPT-000074",
       "IMG-CONCEPT-000075",
       "IMG-CONCEPT-000076",
-      "IMG-CONCEPT-000077"
+      "IMG-CONCEPT-000077",
+      "MDL-PROP-000079"
     ],
     "fantasy": [
       "IMG-CONCEPT-000031"
@@ -5396,6 +5501,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
@@ -5451,6 +5557,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -5485,7 +5592,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "game": [
       "IMG-CONCEPT-000031",
@@ -5498,7 +5606,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "generate": [
       "IMG-CONCEPT-000047",
@@ -5538,6 +5647,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -5562,7 +5672,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "grandpa": [
       "SND-VOICE-000078"
@@ -5685,7 +5796,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "impact": [
       "SND-SFX-000032"
@@ -5701,6 +5813,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-SFX-000032",
       "SND-SFX-000054"
     ],
@@ -5752,6 +5865,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056"
     ],
     "isolated": [
@@ -5770,6 +5884,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
@@ -5942,6 +6057,7 @@
       "IMG-CONCEPT-000077",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
@@ -5968,7 +6084,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "metal": [
       "SND-SFX-000032"
@@ -6071,6 +6188,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -6105,7 +6223,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "of": [
       "IMG-CONCEPT-000037",
@@ -6195,6 +6314,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-VOICE-000067",
@@ -6330,7 +6450,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "png": [
       "IMG-CONCEPT-000031",
@@ -6487,7 +6608,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "realistic": [
       "IMG-CONCEPT-000031",
@@ -6508,6 +6630,7 @@
       "IMG-CONCEPT-000076",
       "IMG-CONCEPT-000077",
       "MDL-PROP-000033",
+      "MDL-PROP-000079",
       "SND-SFX-000032"
     ],
     "reconstruction": [
@@ -6533,6 +6656,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-VOICE-000067",
       "SND-VOICE-000068",
@@ -6578,6 +6702,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -6654,7 +6779,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "rim": [
       "IMG-CONCEPT-000031",
@@ -6893,7 +7019,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "stand": [
       "IMG-CONCEPT-000034",
@@ -6996,6 +7123,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
@@ -7043,7 +7171,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "th": [
       "SND-VOICE-000068"
@@ -7085,6 +7214,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
@@ -7121,7 +7251,8 @@
       "IMG-CONCEPT-000074",
       "IMG-CONCEPT-000075",
       "IMG-CONCEPT-000076",
-      "IMG-CONCEPT-000077"
+      "IMG-CONCEPT-000077",
+      "MDL-PROP-000079"
     ],
     "thunder": [
       "SND-SFX-000052",
@@ -7164,7 +7295,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "track": [
       "SND-MUSIC-000056"
@@ -7197,7 +7329,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "tts": [
       "SND-VOICE-000067",
@@ -7232,7 +7365,8 @@
       "IMG-CONCEPT-000074",
       "IMG-CONCEPT-000075",
       "IMG-CONCEPT-000076",
-      "IMG-CONCEPT-000077"
+      "IMG-CONCEPT-000077",
+      "MDL-PROP-000079"
     ],
     "unoxidised": [
       "IMG-CONCEPT-000031"
@@ -7282,6 +7416,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
       "SND-SFX-000051",
@@ -7311,7 +7446,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "v1": [
       "SND-VOICE-000071"
@@ -7345,7 +7481,8 @@
       "MDL-PROP-000042",
       "MDL-PROP-000046",
       "MDL-PROP-000048",
-      "MDL-PROP-000049"
+      "MDL-PROP-000049",
+      "MDL-PROP-000079"
     ],
     "voice": [
       "SND-SFX-000032",
@@ -7414,6 +7551,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -7444,6 +7582,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-SFX-000032",
       "SND-SFX-000052",
       "SND-SFX-000055",
@@ -7484,6 +7623,7 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
+      "MDL-PROP-000079",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -12181,7 +12321,7 @@
     }
   ],
   "stats": {
-    "assets": 48,
+    "assets": 49,
     "families": 6,
     "concepts": 474
   }

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000079",
+  "kind": "model",
+  "role": "prop",
+  "title": "A fancy medieval throne, black background, ultra realistic -...",
+  "summary": "Generated from IMG-CONCEPT-000075 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/a-fancy-medieval-throne-black-background",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "fancy",
+    "medieval",
+    "throne",
+    "black",
+    "background",
+    "ultra",
+    "realistic",
+    "splat"
+  ],
+  "prompt": "A fancy medieval throne, black background, ultra realistic - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000075-mxbgamac.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "387d3d06b94f8b01c03381a88d5e8fd7f2af139627435aa659a7641411e0e822"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000075",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000075-MXBGAMAC; variation 1/1; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000075."
+}
