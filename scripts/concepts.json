@@ -3519,6 +3519,13 @@
     "modality": "both"
   },
   {
+    "id": "sharp-stone-cobblestone-tileable-texture",
+    "label": "sharp-stone-cobblestone-tileable-texture",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "shield",
     "label": "shield",
     "synonyms": [

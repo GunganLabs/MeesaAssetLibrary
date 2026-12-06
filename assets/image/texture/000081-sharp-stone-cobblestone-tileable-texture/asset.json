@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000081",
+  "kind": "image",
+  "role": "texture",
+  "title": "Sharp stone cobblestone tileable texture",
+  "summary": "Seamless PBR texture generated from: \"sharp stone cobblestone tileable texture\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/sharp-stone-cobblestone-tileable-texture",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "sharp",
+    "stone",
+    "cobblestone",
+    "tileable",
+    "texture"
+  ],
+  "prompt": "sharp stone cobblestone tileable texture",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000033.png",
+      "bytes": 1075080,
+      "mime": "image/png",
+      "sha256": "6709ec3a3771db8b692d5ad2ce9558c0fa7e8c8c17375f2b1d4087cc8dbfbf44"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 816767,
+      "mime": "image/png",
+      "sha256": "78a701f1a1343a4a37315ae55697d8b13e232dd0e306798079c6e79b2fcc8fe5"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 423665,
+      "mime": "image/png",
+      "sha256": "ff08577ffb8b805a7d17ada087776aeea87f56a14f1e65dc31102b0e7780f6bc"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 204271,
+      "mime": "image/png",
+      "sha256": "77d17eb7a28c0f649331819ec9a086a541b9e0c55ebd2652b1465644ad62c79d"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000033; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
