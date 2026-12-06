@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T19:38:58.636Z",
+  "generated": "2026-12-06T19:39:23.693Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -7422,6 +7422,115 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000134",
+      "kind": "image",
+      "role": "texture",
+      "title": "Plowed farmland soil with straight furrows and small clods,...",
+      "summary": "Seamless PBR texture generated from: \"Plowed farmland soil with straight furrows and small clods, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/plowed-farmland-soil-with-straight-furro",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "plowed",
+        "farmland",
+        "soil",
+        "straight",
+        "furrows",
+        "small",
+        "clods",
+        "classic",
+        "isometric",
+        "fantasy",
+        "rpg",
+        "ground"
+      ],
+      "prompt": "Plowed farmland soil with straight furrows and small clods, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000134-plowed-farmland-soil-with-straight-furro/src/adm-mxc8vuuj-4472.png",
+      "mime": "image/png",
+      "bytes": 1151419,
+      "sha256": null,
+      "dir": "assets/image/texture/000134-plowed-farmland-soil-with-straight-furro",
+      "added": "2026-12-06",
+      "text": "Plowed farmland soil with straight furrows and small clods,. Seamless PBR texture generated from: \"Plowed farmland soil with straight furrows and small clods, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/plowed-farmland-soil-with-straight-furro, use:tileset, format:png, engine:any. plowed, farmland, soil, straight, furrows, small, clods, classic, isometric, fantasy, rpg, ground. Plowed farmland soil with straight furrows and small clods, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting",
+      "tokens": [
+        "plowed",
+        "farmland",
+        "soil",
+        "with",
+        "straight",
+        "furrow",
+        "and",
+        "small",
+        "clod",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "classic",
+        "isometric",
+        "fantasy",
+        "rpg",
+        "ground",
+        "hand",
+        "painted",
+        "1990",
+        "pc",
+        "style",
+        "tileable",
+        "top",
+        "down",
+        "orthographic",
+        "view",
+        "even",
+        "diffuse",
+        "lighting",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "albedo",
+        "normal",
+        "curvature",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "furro",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 156,
+        "clipText": 157,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -7551,8 +7660,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 156,
-        "clipText": 157,
+        "clipImage": 158,
+        "clipText": 159,
         "clapAudio": null,
         "clapText": null
       }
@@ -7646,8 +7755,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 158,
-        "clipText": 159,
+        "clipImage": 160,
+        "clipText": 161,
         "clapAudio": null,
         "clapText": null
       }
@@ -7741,8 +7850,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 160,
-        "clipText": 161,
+        "clipImage": 162,
+        "clipText": 163,
         "clapAudio": null,
         "clapText": null
       }
@@ -7829,8 +7938,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 162,
-        "clipText": 163,
+        "clipImage": 164,
+        "clipText": 165,
         "clapAudio": null,
         "clapText": null
       }
@@ -7917,8 +8026,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 164,
-        "clipText": 165,
+        "clipImage": 166,
+        "clipText": 167,
         "clapAudio": null,
         "clapText": null
       }
@@ -8005,8 +8114,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 166,
-        "clipText": 167,
+        "clipImage": 168,
+        "clipText": 169,
         "clapAudio": null,
         "clapText": null
       }
@@ -8093,8 +8202,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 168,
-        "clipText": 169,
+        "clipImage": 170,
+        "clipText": 171,
         "clapAudio": null,
         "clapText": null
       }
@@ -8184,8 +8293,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 170,
-        "clipText": 171,
+        "clipImage": 172,
+        "clipText": 173,
         "clapAudio": null,
         "clapText": null
       }
@@ -8275,8 +8384,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 172,
-        "clipText": 173,
+        "clipImage": 174,
+        "clipText": 175,
         "clapAudio": null,
         "clapText": null
       }
@@ -8366,8 +8475,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 174,
-        "clipText": 175,
+        "clipImage": 176,
+        "clipText": 177,
         "clapAudio": null,
         "clapText": null
       }
@@ -8455,8 +8564,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 176,
-        "clipText": 177,
+        "clipImage": 178,
+        "clipText": 179,
         "clapAudio": null,
         "clapText": null
       }
@@ -8563,7 +8672,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 178,
+        "clipText": 180,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -8680,7 +8789,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 179,
+        "clipText": 181,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -8779,7 +8888,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 180,
+        "clipText": 182,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -8876,7 +8985,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 181,
+        "clipText": 183,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -8974,7 +9083,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 182,
+        "clipText": 184,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -9071,7 +9180,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 183,
+        "clipText": 185,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -9169,7 +9278,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 184,
+        "clipText": 186,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -9254,7 +9363,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 185,
+        "clipText": 187,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -9349,7 +9458,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 186,
+        "clipText": 188,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -9429,7 +9538,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 187,
+        "clipText": 189,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -9509,7 +9618,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 188,
+        "clipText": 190,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -9585,7 +9694,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 189,
+        "clipText": 191,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -9676,8 +9785,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 190,
-        "clipText": 191,
+        "clipImage": 192,
+        "clipText": 193,
         "clapAudio": null,
         "clapText": null
       }
@@ -9759,8 +9868,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 192,
-        "clipText": 193,
+        "clipImage": 194,
+        "clipText": 195,
         "clapAudio": null,
         "clapText": null
       }
@@ -9785,7 +9894,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "1997": [
       "IMG-CONCEPT-000117",
@@ -9956,7 +10066,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -10027,6 +10138,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -10129,6 +10241,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10290,6 +10403,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10413,6 +10527,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10760,7 +10875,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "clean": [
       "IMG-CONCEPT-000031",
@@ -10832,6 +10948,9 @@
     ],
     "cleft": [
       "IMG-TEXTURE-000097"
+    ],
+    "clod": [
+      "IMG-TEXTURE-000134"
     ],
     "cloning": [
       "SND-VOICE-000068"
@@ -11039,7 +11158,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "cut": [
       "IMG-TEXTURE-000097"
@@ -11183,7 +11303,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
@@ -11229,7 +11350,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "downpour": [
       "SND-SFX-000052"
@@ -11407,6 +11529,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11461,7 +11584,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "exact": [
       "IMG-CONCEPT-000034",
@@ -11559,7 +11683,11 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
+    ],
+    "farmland": [
+      "IMG-TEXTURE-000134"
     ],
     "feedback": [
       "SND-SFX-000032"
@@ -11817,6 +11945,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11936,6 +12065,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11984,6 +12114,12 @@
       "IMG-TEXTURE-000112",
       "MDL-PROP-000039",
       "SND-MUSIC-000056"
+    ],
+    "furro": [
+      "IMG-TEXTURE-000134"
+    ],
+    "furrow": [
+      "IMG-TEXTURE-000134"
     ],
     "gallery": [
       "MDL-PROP-000033",
@@ -12105,6 +12241,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -12194,7 +12331,8 @@
       "IMG-TEXTURE-000129",
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
-      "IMG-TEXTURE-000132"
+      "IMG-TEXTURE-000132",
+      "IMG-TEXTURE-000134"
     ],
     "guard": [
       "IMG-CONCEPT-000031"
@@ -12227,6 +12365,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "SND-MUSIC-000056"
     ],
     "handle": [
@@ -12298,7 +12437,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "hello": [
       "SND-VOICE-000068"
@@ -12429,7 +12569,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -12607,7 +12748,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "it": [
       "IMG-CONCEPT-000031",
@@ -12779,6 +12921,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033"
     ],
     "like": [
@@ -12887,7 +13030,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
@@ -12943,7 +13087,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "meadow": [
       "IMG-TEXTURE-000125"
@@ -13138,7 +13283,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "narrator": [
       "SND-VOICE-000067",
@@ -13203,6 +13349,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -13286,7 +13433,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -13330,6 +13478,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -13415,7 +13564,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "old": [
       "SND-VOICE-000078"
@@ -13476,6 +13626,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -13566,6 +13717,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -13621,7 +13773,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "outdoor": [
       "SND-SFX-000052"
@@ -13654,7 +13807,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "pale": [
       "IMG-TEXTURE-000097",
@@ -13768,7 +13922,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "pc": [
       "IMG-TEXTURE-000125",
@@ -13779,7 +13934,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -13869,6 +14025,9 @@
       "MDL-PROP-000041",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "plowed": [
+      "IMG-TEXTURE-000134"
     ],
     "ply": [
       "MDL-PROP-000033",
@@ -13961,7 +14120,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "pocket": [
       "IMG-TEXTURE-000104",
@@ -14264,7 +14424,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "request": [
       "IMG-CONCEPT-000034",
@@ -14339,6 +14500,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -14508,7 +14670,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "rumble": [
       "SND-SFX-000052",
@@ -14601,7 +14764,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "second": [
       "SND-MUSIC-000056",
@@ -14780,6 +14944,7 @@
       "IMG-TEXTURE-000105",
       "IMG-TEXTURE-000126",
       "IMG-TEXTURE-000131",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000094",
       "SND-SFX-000054"
     ],
@@ -14806,7 +14971,8 @@
     ],
     "soil": [
       "IMG-TEXTURE-000106",
-      "IMG-TEXTURE-000107"
+      "IMG-TEXTURE-000107",
+      "IMG-TEXTURE-000134"
     ],
     "solid": [
       "IMG-CONCEPT-000043",
@@ -14964,6 +15130,9 @@
     "storm": [
       "SND-SFX-000055"
     ],
+    "straight": [
+      "IMG-TEXTURE-000134"
+    ],
     "studio": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
@@ -15016,6 +15185,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032"
@@ -15102,6 +15272,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -15217,7 +15388,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -15269,7 +15441,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -15401,7 +15574,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "tileset": [
       "IMG-TEXTURE-000069",
@@ -15437,7 +15611,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "tiling": [
       "IMG-TEXTURE-000069",
@@ -15475,7 +15650,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -15531,7 +15707,8 @@
       "IMG-TEXTURE-000130",
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
-      "IMG-TEXTURE-000133"
+      "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134"
     ],
     "topology": [
       "MDL-PROP-000033",
@@ -15767,6 +15944,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -15882,6 +16060,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "VID-CAPTURE-000038"
     ],
     "viewer": [
@@ -16068,6 +16247,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -16157,6 +16337,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -16254,6 +16435,7 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000134",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -19552,6 +19734,13 @@
       "modality": "both"
     },
     {
+      "id": "plowed-farmland-soil-with-straight-furro",
+      "label": "plowed-farmland-soil-with-straight-furro",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "point-cloud",
       "label": "point cloud",
       "synonyms": [
@@ -21248,8 +21437,8 @@
     }
   ],
   "stats": {
-    "assets": 103,
+    "assets": 104,
     "families": 13,
-    "concepts": 510
+    "concepts": 511
   }
 }

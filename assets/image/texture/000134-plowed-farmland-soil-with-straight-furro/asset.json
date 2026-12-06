@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000134",
+  "kind": "image",
+  "role": "texture",
+  "title": "Plowed farmland soil with straight furrows and small clods,...",
+  "summary": "Seamless PBR texture generated from: \"Plowed farmland soil with straight furrows and small clods, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/plowed-farmland-soil-with-straight-furro",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "plowed",
+    "farmland",
+    "soil",
+    "straight",
+    "furrows",
+    "small",
+    "clods",
+    "classic",
+    "isometric",
+    "fantasy",
+    "rpg",
+    "ground"
+  ],
+  "prompt": "Plowed farmland soil with straight furrows and small clods, classic isometric fantasy RPG ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8vuuj-4472.png",
+      "bytes": 1151419,
+      "mime": "image/png",
+      "sha256": "d1f3b2510a2854ccbba62fcdd7fb94d6b8b0b7704ae197d7b5c3d1d5c7118236"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 893736,
+      "mime": "image/png",
+      "sha256": "a16446cb3d72bec8f12f49e3000c1c2d1858a4933cde9c61b8c83ef106298dc2"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 478152,
+      "mime": "image/png",
+      "sha256": "afd63cffbf34575fcc49ebf91f5743cc312d19fd7c68bc6ca87cccac2f584b8b"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 181922,
+      "mime": "image/png",
+      "sha256": "c000a1cf20d9f4bb0112df83495f72d00fdb56bb088e7495955dc55f33031fa1"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8VUUJ-4472; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

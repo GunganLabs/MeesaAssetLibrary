@@ -3213,6 +3213,13 @@
       "modality": "both"
     },
     {
+      "id": "plowed-farmland-soil-with-straight-furro",
+      "label": "plowed-farmland-soil-with-straight-furro",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "point-cloud",
       "label": "point cloud",
       "synonyms": [
