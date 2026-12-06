@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000059",
+  "kind": "image",
+  "role": "concept",
+  "title": "Earth seen from space, black background, ultra realistic 4k...",
+  "summary": "Generated from the prompt: \"earth seen from space, black background, ultra realistic 4k hd\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/earth-seen-from-space-black-background-u",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "earth",
+    "seen",
+    "space",
+    "black",
+    "background",
+    "ultra",
+    "realistic"
+  ],
+  "prompt": "earth seen from space, black background, ultra realistic 4k hd",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000018.png",
+      "bytes": 1440581,
+      "mime": "image/png",
+      "sha256": "db789e192a4b6f391633dc4be06944ece825e74ceb0b5dbce46e2b5b2eaf9d2c"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000018; mode image; workflow sdxl; sources none."
+}
