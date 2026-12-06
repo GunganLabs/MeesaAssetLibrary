@@ -35,3 +35,4 @@
 {"id":"GEN-000032","mode":"voice-design","prompt":"a slow low tone grandpa old man.","sources":[],"settings":{"text":"Hello! This is a sample of the voice you designed."},"note":"","requested_at":"2026-12-06T05:59:15.022Z","requested_by":"MeesaJarJar","source":"create-page"}
 {"id":"GEN-000033","mode":"texture","prompt":"sharp stone cobblestone tileable texture","sources":[],"settings":{"variations":1},"note":"","requested_at":"2026-12-06T06:24:41.138Z","requested_by":"MeesaJarJar","source":"create-page"}
 {"id":"GEN-000034","mode":"texture","prompt":"colored pebbles","sources":[],"settings":{"variations":1},"note":"","requested_at":"2026-12-06T06:24:49.992Z","requested_by":"MeesaJarJar","source":"create-page"}
+{"id":"GEN-000035","mode":"texture","prompt":"hot lava rock","sources":[],"settings":{"variations":1},"note":"","requested_at":"2026-12-06T06:24:56.722Z","requested_by":"MeesaJarJar","source":"create-page"}
