@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T06:50:14.988Z",
+  "generated": "2026-12-06T07:07:49.774Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -2552,6 +2552,89 @@
       "embeddings": {
         "clipImage": 56,
         "clipText": 57,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000092",
+      "kind": "image",
+      "role": "concept",
+      "title": "A wooden barrel with iron hoops, black background, game...",
+      "summary": "Generated from the prompt: \"a wooden barrel with iron hoops, black background, game prop\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/a-wooden-barrel-with-iron-hoops-black-ba",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "wooden",
+        "barrel",
+        "iron",
+        "hoops",
+        "black",
+        "background",
+        "game",
+        "prop"
+      ],
+      "prompt": "a wooden barrel with iron hoops, black background, game prop",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000092-a-wooden-barrel-with-iron-hoops-black-ba/src/anon-mxbi14e9-bcfa.png",
+      "mime": "image/png",
+      "bytes": 1660727,
+      "sha256": null,
+      "dir": "assets/image/concept/000092-a-wooden-barrel-with-iron-hoops-black-ba",
+      "added": "2026-12-06",
+      "text": "A wooden barrel with iron hoops, black background, game. Generated from the prompt: \"a wooden barrel with iron hoops, black background, game prop\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/a-wooden-barrel-with-iron-hoops-black-ba, use:concept-art, format:png, engine:any. wooden, barrel, iron, hoops, black, background, game, prop. a wooden barrel with iron hoops, black background, game prop",
+      "tokens": [
+        "wooden",
+        "barrel",
+        "with",
+        "iron",
+        "hoop",
+        "black",
+        "background",
+        "game",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "prop",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "ba",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
         "clapAudio": null,
         "clapText": null
       }
@@ -5610,6 +5693,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -5684,6 +5768,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -5716,6 +5801,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -5788,6 +5874,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -5819,6 +5906,9 @@
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "ba": [
+      "IMG-CONCEPT-000092"
     ],
     "back": [
       "IMG-CONCEPT-000045"
@@ -5855,6 +5945,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -5864,6 +5955,9 @@
     ],
     "band": [
       "IMG-CONCEPT-000091"
+    ],
+    "barrel": [
+      "IMG-CONCEPT-000092"
     ],
     "bed": [
       "SND-MUSIC-000056"
@@ -5908,6 +6002,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -6039,6 +6134,7 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6108,7 +6204,8 @@
       "IMG-CONCEPT-000076",
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
-      "IMG-CONCEPT-000091"
+      "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092"
     ],
     "concept": [
       "IMG-CONCEPT-000031",
@@ -6140,6 +6237,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6204,7 +6302,8 @@
       "IMG-CONCEPT-000076",
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
-      "IMG-CONCEPT-000091"
+      "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092"
     ],
     "dark": [
       "IMG-CONCEPT-000031"
@@ -6353,6 +6452,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -6422,6 +6522,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -6523,6 +6624,7 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "SND-SFX-000032"
     ],
     "five": [
@@ -6597,6 +6699,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -6665,6 +6768,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -6725,6 +6829,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033"
     ],
     "gaussian": [
@@ -6771,6 +6876,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -6901,6 +7007,9 @@
       "IMG-CONCEPT-000040",
       "MDL-PROP-000042"
     ],
+    "hoop": [
+      "IMG-CONCEPT-000092"
+    ],
     "horn": [
       "IMG-CONCEPT-000044"
     ],
@@ -6939,6 +7048,7 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -7003,7 +7113,8 @@
     ],
     "iron": [
       "IMG-CONCEPT-000090",
-      "IMG-CONCEPT-000091"
+      "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092"
     ],
     "is": [
       "IMG-CONCEPT-000034",
@@ -7034,6 +7145,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7106,7 +7218,8 @@
       "IMG-CONCEPT-000076",
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
-      "IMG-CONCEPT-000091"
+      "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092"
     ],
     "label": [
       "VID-CAPTURE-000038"
@@ -7576,6 +7689,7 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -7670,7 +7784,8 @@
       "IMG-CONCEPT-000076",
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
-      "IMG-CONCEPT-000091"
+      "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092"
     ],
     "patina": [
       "IMG-CONCEPT-000031",
@@ -7779,6 +7894,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -7852,6 +7968,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -7870,6 +7987,7 @@
     "prop": [
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033"
     ],
     "puddle": [
@@ -8022,6 +8140,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8080,7 +8199,8 @@
       "IMG-CONCEPT-000076",
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
-      "IMG-CONCEPT-000091"
+      "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092"
     ],
     "resolution": [
       "IMG-CONCEPT-000043",
@@ -8362,6 +8482,7 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -8448,6 +8569,7 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032"
@@ -8485,6 +8607,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8606,6 +8729,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8838,6 +8962,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8997,6 +9122,7 @@
       "IMG-CONCEPT-000089",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9038,6 +9164,7 @@
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9081,7 +9208,8 @@
       "VID-CAPTURE-000057"
     ],
     "wooden": [
-      "IMG-CONCEPT-000091"
+      "IMG-CONCEPT-000091",
+      "IMG-CONCEPT-000092"
     ],
     "workflow": [
       "SND-VOICE-000068"
@@ -13878,7 +14006,7 @@
     }
   ],
   "stats": {
-    "assets": 61,
+    "assets": 62,
     "families": 8,
     "concepts": 483
   }

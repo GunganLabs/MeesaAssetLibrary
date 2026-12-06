@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000092",
+  "kind": "image",
+  "role": "concept",
+  "title": "A wooden barrel with iron hoops, black background, game...",
+  "summary": "Generated from the prompt: \"a wooden barrel with iron hoops, black background, game prop\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-wooden-barrel-with-iron-hoops-black-ba",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "wooden",
+    "barrel",
+    "iron",
+    "hoops",
+    "black",
+    "background",
+    "game",
+    "prop"
+  ],
+  "prompt": "a wooden barrel with iron hoops, black background, game prop",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/anon-mxbi14e9-bcfa.png",
+      "bytes": 1660727,
+      "mime": "image/png",
+      "sha256": "e5ee35d2c6466e68b25758b677eaebf183d1a00997145095c1090abb25694b3d"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ANON-MXBI14E9-BCFA; variation 1/1; mode image; workflow sdxl; sources none."
+}
