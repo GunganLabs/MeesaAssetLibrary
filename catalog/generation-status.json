@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T22:48:59.765Z",
+  "updated": "2026-12-06T22:51:01.327Z",
   "requests": {
     "ADM-MXATEG1K-FA3C": {
       "status": "fulfilled",
@@ -1026,6 +1026,20 @@
         "IMG-CONCEPT-000149",
         "IMG-CONCEPT-000150",
         "IMG-CONCEPT-000151"
+      ]
+    },
+    "ADM-MXCFOXXK-B4F7": {
+      "status": "fulfilled",
+      "mode": "image",
+      "workflow": "sdxl",
+      "sources": [],
+      "at": "2026-12-06T22:51:01.327Z",
+      "assets": [
+        "IMG-CONCEPT-000152",
+        "IMG-CONCEPT-000153",
+        "IMG-CONCEPT-000154",
+        "IMG-CONCEPT-000155",
+        "IMG-CONCEPT-000156"
       ]
     }
   }

@@ -2957,6 +2957,13 @@
       "modality": "visual"
     },
     {
+      "id": "one-single-full-body-traditional-medieva",
+      "label": "one-single-full-body-traditional-medieva",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "open",
       "label": "open",
       "synonyms": [

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000153",
+  "kind": "image",
+  "role": "concept",
+  "title": "One single full-body traditional medieval plate armour suit,... (v2)",
+  "summary": "Generated from the prompt: \"One single full-body traditional medieval plate armour suit, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, front view, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet,\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/one-single-full-body-traditional-medieva",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "one",
+    "single",
+    "full",
+    "body",
+    "traditional",
+    "medieval",
+    "plate",
+    "armour",
+    "suit",
+    "standing",
+    "clear",
+    "pose"
+  ],
+  "prompt": "One single full-body traditional medieval plate armour suit, standing in a clear A-pose, arms angled down and outward from the shoulders at about 35 degrees, elbows straight, hands away from the hips, legs slightly apart, front view, symmetrical, complete matching set with helmet, gorget, pauldrons, breastplate, faulds, tassets, gauntlets, cuisses, greaves and sabatons, polished steel with subtle wear, empty suit of armour with no person inside, centered, entire suit visible from helmet to feet, plain medium gray background, even diffuse lighting, high quality, fine detail, only one figure in the image, no character sheet, no turnaround, no side view, no back view, no weapon, no shield, no cloak, no text",
+  "family": "one-single-full-body-traditional-medieva",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxcfoxxk-b4f7-v2.png",
+      "bytes": 1396390,
+      "mime": "image/png",
+      "sha256": "7ad479c339ddade5b39a7b6624e5b40914afa05171a049ff02460e8e9205c4d2"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXCFOXXK-B4F7; variation 2/5; mode image; workflow sdxl; sources none."
+}
