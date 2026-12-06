@@ -1599,6 +1599,13 @@
     "modality": "both"
   },
   {
+    "id": "generate-a-picture-of-a-blue-wisp-of",
+    "label": "generate-a-picture-of-a-blue-wisp-of",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "ghost",
     "label": "ghost",
     "synonyms": [

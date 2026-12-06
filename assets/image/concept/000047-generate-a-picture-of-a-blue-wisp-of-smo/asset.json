@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000047",
+  "kind": "image",
+  "role": "concept",
+  "title": "Generate a picture of a blue wisp of smoke...",
+  "summary": "Generated from the prompt: \"Generate a picture of a blue wisp of smoke character, black background.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/generate-a-picture-of-a-blue-wisp-of",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "generate",
+    "picture",
+    "blue",
+    "wisp",
+    "smoke",
+    "character",
+    "black",
+    "background"
+  ],
+  "prompt": "Generate a picture of a blue wisp of smoke character, black background.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000008.png",
+      "bytes": 999018,
+      "mime": "image/png",
+      "sha256": "fab673b0adfbb226ccafcb793bfad37d136b64e98d364fa917abd38ebe791967"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000008; mode image; workflow sdxl; sources none."
+}
