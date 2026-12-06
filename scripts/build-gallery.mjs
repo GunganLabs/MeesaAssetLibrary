@@ -2930,18 +2930,7 @@ const ASSETS = ${data};
       stage.appendChild(poster);
     }
 
-    var panel = el('div', 'splat-load');
-    var loadButton = el('button', 'splat-load-btn', 'Load 3D');
-    loadButton.type = 'button';
-    loadButton.id = 'splat-load';
-    loadButton.setAttribute('aria-label', 'Load 3D splat preview');
-    var loadHint = el('p', 'splat-load-hint',
-      'The PLY file is downloaded and parsed in this browser only after you press Load.');
-    panel.appendChild(loadButton);
-    panel.appendChild(loadHint);
-    stage.appendChild(panel);
-
-    var status = el('p', 'splat-status', 'Not loaded');
+    var status = el('p', 'splat-status', 'Loading 3D...');
     status.id = 'splat-status';
     status.dataset.phase = 'idle';
     status.setAttribute('role', 'status');
@@ -3025,13 +3014,10 @@ const ASSETS = ${data};
 
     function startSplat() {
       if (failed || splatHandle) return;
+      if (!dialog.open || !stage.isConnected) return;
 
       errorBox.hidden = true;
       errorDetail.textContent = '';
-      loadButton.disabled = true;
-      loadButton.textContent = 'Loading...';
-      panel.hidden = true;
-      if (poster) poster.hidden = true;
       updateStats(null);
       setPhase('fetch', 'Starting 3D view...');
 
@@ -3061,6 +3047,7 @@ const ASSETS = ${data};
             } else if (progress.phase === 'ready') {
               updateStats({ total: progress.total, drawn: progress.drawn });
               setPhase('ready', 'Ready');
+              if (poster) poster.hidden = true;
             } else if (progress.phase === 'error') {
               showSplatError(progress.message);
             }
@@ -3111,7 +3098,9 @@ const ASSETS = ${data};
       }
     });
 
-    loadButton.addEventListener('click', startSplat);
+    requestAnimationFrame(function () {
+      if (dialog.open && stage.isConnected) startSplat();
+    });
     syncToggles();
     updateStats(null);
   }
