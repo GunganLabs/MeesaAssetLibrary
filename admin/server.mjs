@@ -1064,10 +1064,18 @@ function createRuntime(config) {
       }
     } finally {
       if (queryJobs.get(job.id) === runtimeJob.id) queryJobs.delete(job.id);
+      // Auto jobs normally wait for the next 30 s interval, which leaves
+      // ComfyUI idle while fast jobs finish. Chain the next queued job as soon
+      // as this one has finished generating and publishing.
+      if (runtimeJob.auto && config.autoProcess && !config.mock) {
+        setTimeout(() => {
+          autoWorkerTick();
+        }, 250);
+      }
     }
   }
 
-  async function startGenerationJob(job) {
+  async function startGenerationJob(job, options = {}) {
     const activeId = queryJobs.get(job.id);
     if (isRunning(activeId ? jobs.get(activeId) : null)) {
       throw new HttpError(409, 'A generation job is already running for ' + job.id + '.', 'GENERATION_ACTIVE');
@@ -1078,6 +1086,7 @@ function createRuntime(config) {
       id,
       query: job.id,
       state: 'generating',
+      auto: Boolean(options.auto),
       progress: [],
       error: null,
       assets: [],
@@ -1267,7 +1276,7 @@ function createRuntime(config) {
       '[auto] queued 3D splat ' + candidate.sourceAsset + ' by @' + job.requested_by,
     );
     try {
-      await startGenerationJob(job);
+      await startGenerationJob(job, { auto: true });
     } catch (error) {
       await markAssetRequestStatus(candidate.key, {
         status: 'failed',
@@ -1347,7 +1356,7 @@ function createRuntime(config) {
       console.log(
         '[auto] queued ' + candidate.id + ' by @' + candidate.requested_by + ' (' + candidate.mode + ')',
       );
-      await startGenerationJob(candidate);
+      await startGenerationJob(candidate, { auto: true });
       autoState.lastError = '';
     } catch (error) {
       autoState.lastError = safeMessage(error);
