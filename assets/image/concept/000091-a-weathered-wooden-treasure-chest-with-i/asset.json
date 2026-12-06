@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000091",
+  "kind": "image",
+  "role": "concept",
+  "title": "A weathered wooden treasure chest with iron bands, black...",
+  "summary": "Generated from the prompt: \"a weathered wooden treasure chest with iron bands, black background, game prop\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-weathered-wooden-treasure-chest-with-i",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "weathered",
+    "wooden",
+    "treasure",
+    "chest",
+    "iron",
+    "bands",
+    "black",
+    "background",
+    "game",
+    "prop"
+  ],
+  "prompt": "a weathered wooden treasure chest with iron bands, black background, game prop",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/anon-mxbhdk06-39ca.png",
+      "bytes": 1282259,
+      "mime": "image/png",
+      "sha256": "a04e655c601df93add2f78ef73dd554286877031ae23e7b313dafdb45be381fc"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ANON-MXBHDK06-39CA; variation 1/1; mode image; workflow sdxl; sources none."
+}

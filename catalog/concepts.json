@@ -72,6 +72,13 @@
       "modality": "both"
     },
     {
+      "id": "a-weathered-wooden-treasure-chest-with-i",
+      "label": "a-weathered-wooden-treasure-chest-with-i",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "abstract",
       "label": "abstract",
       "synonyms": [
