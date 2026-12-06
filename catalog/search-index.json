@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:47:20.555Z",
+  "generated": "2026-12-06T03:47:47.903Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -1963,6 +1963,103 @@
       }
     },
     {
+      "id": "SND-SFX-000052",
+      "kind": "audio",
+      "role": "sfx",
+      "title": "Heavy rain downpour with thick droplets and a distant...",
+      "summary": "Generated from the prompt: \"Heavy rain downpour with thick droplets and a distant low thunder rumble, outdoors, clean field recording, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue.",
+      "tags": [
+        "subject:request/heavy-rain-downpour-with-thick-droplets",
+        "use:sfx",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "heavy",
+        "rain",
+        "downpour",
+        "thick",
+        "droplets",
+        "distant",
+        "low",
+        "thunder",
+        "rumble",
+        "outdoors",
+        "clean",
+        "field"
+      ],
+      "prompt": "Heavy rain downpour with thick droplets and a distant low thunder rumble, outdoors, clean field recording, no music, no voices",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/sfx/000052-heavy-rain-downpour-with-thick-droplets/src/gen-000011.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 262681,
+      "sha256": null,
+      "dir": "assets/audio/sfx/000052-heavy-rain-downpour-with-thick-droplets",
+      "added": "2026-12-05",
+      "text": "Heavy rain downpour with thick droplets and a distant. Generated from the prompt: \"Heavy rain downpour with thick droplets and a distant low thunder rumble, outdoors, clean field recording, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue. subject:request/heavy-rain-downpour-with-thick-droplets, use:sfx, format:mp3, engine:any. heavy, rain, downpour, thick, droplets, distant, low, thunder, rumble, outdoors, clean, field. Heavy rain downpour with thick droplets and a distant low thunder rumble, outdoors, clean field recording, no music, no voices",
+      "tokens": [
+        "heavy",
+        "rain",
+        "downpour",
+        "with",
+        "thick",
+        "droplet",
+        "and",
+        "distant",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "low",
+        "thunder",
+        "rumble",
+        "outdoor",
+        "clean",
+        "field",
+        "recording",
+        "no",
+        "music",
+        "voice",
+        "use",
+        "as",
+        "one",
+        "shot",
+        "sound",
+        "effect",
+        "trim",
+        "layer",
+        "normalise",
+        "it",
+        "for",
+        "final",
+        "mix",
+        "avoid",
+        "using",
+        "raw",
+        "file",
+        "finished",
+        "mastered",
+        "cue",
+        "subject",
+        "request",
+        "sfx",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 38,
+        "clapAudio": 4,
+        "clapText": 5
+      }
+    },
+    {
       "id": "VID-CAPTURE-000038",
       "kind": "video",
       "role": "capture",
@@ -2048,8 +2145,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 38,
-        "clipText": 39,
+        "clipImage": 39,
+        "clipText": 40,
         "clapAudio": null,
         "clapText": null
       }
@@ -2137,7 +2234,8 @@
       "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "animation": [
       "MDL-PROP-000033",
@@ -2169,6 +2267,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000032",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "arm": [
@@ -2215,6 +2314,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "at": [
@@ -2244,6 +2344,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000032",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "back": [
@@ -2359,6 +2460,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "cleanly": [
@@ -2411,7 +2513,8 @@
       "MDL-PROP-000033"
     ],
     "cue": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "cutout": [
       "IMG-CONCEPT-000031",
@@ -2451,6 +2554,12 @@
       "MDL-PROP-000046",
       "MDL-PROP-000049"
     ],
+    "distant": [
+      "SND-SFX-000052"
+    ],
+    "downpour": [
+      "SND-SFX-000052"
+    ],
     "downscale": [
       "IMG-CONCEPT-000031"
     ],
@@ -2460,6 +2569,9 @@
     ],
     "drop": [
       "IMG-CONCEPT-000031"
+    ],
+    "droplet": [
+      "SND-SFX-000052"
     ],
     "dry": [
       "SND-SFX-000032"
@@ -2476,7 +2588,8 @@
     ],
     "effect": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "engine": [
       "IMG-CONCEPT-000031",
@@ -2499,6 +2612,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000032",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "engraved": [
@@ -2539,22 +2653,26 @@
       "SND-SFX-000032"
     ],
     "field": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "fight": [
       "SND-SFX-000032"
     ],
     "file": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "final": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "fingered": [
       "IMG-CONCEPT-000043"
     ],
     "finished": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "first": [
       "IMG-CONCEPT-000034",
@@ -2586,7 +2704,8 @@
     "for": [
       "IMG-CONCEPT-000031",
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "forge": [
       "SND-SFX-000032"
@@ -2612,6 +2731,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000032",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "four": [
@@ -2639,6 +2759,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "full": [
@@ -2692,6 +2813,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "gentle": [
@@ -2720,7 +2842,8 @@
       "IMG-CONCEPT-000050"
     ],
     "heavy": [
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "SND-SFX-000052"
     ],
     "herbivore": [
       "IMG-CONCEPT-000045"
@@ -2845,7 +2968,8 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "item": [
       "IMG-CONCEPT-000031",
@@ -2874,7 +2998,8 @@
       "IMG-CONCEPT-000045"
     ],
     "layer": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "leather": [
       "SND-SFX-000032"
@@ -2903,6 +3028,9 @@
     "loop": [
       "VID-CAPTURE-000038"
     ],
+    "low": [
+      "SND-SFX-000052"
+    ],
     "made": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041"
@@ -2915,7 +3043,8 @@
       "IMG-CONCEPT-000043"
     ],
     "mastered": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "medieval": [
       "IMG-CONCEPT-000034",
@@ -2950,7 +3079,8 @@
       "MDL-PROP-000033"
     ],
     "mix": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "model": [
       "IMG-CONCEPT-000043",
@@ -2968,14 +3098,16 @@
     ],
     "mp3": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "mp4": [
       "VID-CAPTURE-000038"
     ],
     "music": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "must": [
       "IMG-CONCEPT-000037",
@@ -3007,10 +3139,12 @@
     ],
     "no": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "normalise": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "not": [
       "MDL-PROP-000033",
@@ -3053,7 +3187,8 @@
       "VID-CAPTURE-000038"
     ],
     "one": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "onto": [
       "IMG-CONCEPT-000031"
@@ -3083,6 +3218,9 @@
     ],
     "orthographic": [
       "IMG-CONCEPT-000031"
+    ],
+    "outdoor": [
+      "SND-SFX-000052"
     ],
     "outside": [
       "IMG-CONCEPT-000037",
@@ -3226,6 +3364,7 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000050",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "prop": [
@@ -3245,10 +3384,12 @@
       "SND-SFX-000032"
     ],
     "rain": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "raw": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "ready": [
       "MDL-PROP-000033",
@@ -3269,7 +3410,8 @@
       "MDL-PROP-000033"
     ],
     "recording": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "red": [
       "IMG-CONCEPT-000050"
@@ -3302,6 +3444,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "requested": [
@@ -3351,6 +3494,9 @@
     "row": [
       "IMG-CONCEPT-000045"
     ],
+    "rumble": [
+      "SND-SFX-000052"
+    ],
     "same": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041"
@@ -3367,7 +3513,8 @@
     ],
     "sfx": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "sharp": [
       "IMG-CONCEPT-000031",
@@ -3386,6 +3533,7 @@
     ],
     "shot": [
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "show": [
@@ -3424,7 +3572,8 @@
     ],
     "sound": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "source": [
       "IMG-CONCEPT-000037",
@@ -3518,6 +3667,7 @@
       "MDL-PROP-000049",
       "SND-SFX-000032",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "subtle": [
@@ -3566,10 +3716,14 @@
       "MDL-PROP-000049",
       "SND-SFX-000032",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "their": [
       "VID-CAPTURE-000038"
+    ],
+    "thick": [
+      "SND-SFX-000052"
     ],
     "this": [
       "IMG-CONCEPT-000037",
@@ -3578,6 +3732,9 @@
     ],
     "three": [
       "IMG-CONCEPT-000044"
+    ],
+    "thunder": [
+      "SND-SFX-000052"
     ],
     "tie": [
       "IMG-CONCEPT-000050"
@@ -3611,7 +3768,8 @@
     ],
     "trim": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "triposplat": [
       "MDL-PROP-000033",
@@ -3664,10 +3822,12 @@
       "MDL-PROP-000049",
       "SND-SFX-000032",
       "SND-SFX-000051",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "using": [
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "uvs": [
       "MDL-PROP-000033",
@@ -3702,7 +3862,8 @@
     ],
     "voice": [
       "SND-SFX-000032",
-      "SND-SFX-000051"
+      "SND-SFX-000051",
+      "SND-SFX-000052"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
@@ -3762,6 +3923,7 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-SFX-000032",
+      "SND-SFX-000052",
       "VID-CAPTURE-000038"
     ],
     "without": [
@@ -5644,6 +5806,13 @@
         "paradise"
       ],
       "kind": "environment",
+      "modality": "both"
+    },
+    {
+      "id": "heavy-rain-downpour-with-thick-droplets",
+      "label": "heavy-rain-downpour-with-thick-droplets",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
@@ -8347,8 +8516,8 @@
     }
   ],
   "stats": {
-    "assets": 21,
+    "assets": 22,
     "families": 1,
-    "concepts": 459
+    "concepts": 460
   }
 }

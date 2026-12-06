@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "SND-SFX-000052",
+  "kind": "audio",
+  "role": "sfx",
+  "title": "Heavy rain downpour with thick droplets and a distant...",
+  "summary": "Generated from the prompt: \"Heavy rain downpour with thick droplets and a distant low thunder rumble, outdoors, clean field recording, no music, no voices\". Use as a one-shot sound effect; trim, layer and normalise it for the final mix. Avoid using the raw file as a finished, mastered cue.",
+  "tags": [
+    "subject:request/heavy-rain-downpour-with-thick-droplets",
+    "use:sfx",
+    "format:mp3",
+    "engine:any"
+  ],
+  "keywords": [
+    "heavy",
+    "rain",
+    "downpour",
+    "thick",
+    "droplets",
+    "distant",
+    "low",
+    "thunder",
+    "rumble",
+    "outdoors",
+    "clean",
+    "field"
+  ],
+  "prompt": "Heavy rain downpour with thick droplets and a distant low thunder rumble, outdoors, clean field recording, no music, no voices",
+  "family": null,
+  "preview": "preview.png",
+  "files": [
+    {
+      "path": "src/gen-000011.mp3",
+      "bytes": 262681,
+      "mime": "audio/mpeg",
+      "sha256": "5e6d72f2a1418df2aa629bd5c59126740c155f2a90b691475e7aa2d591f24d55"
+    }
+  ],
+  "technical": {
+    "duration_s": 8.02,
+    "sample_rate": 44100,
+    "channels": 2,
+    "loopable": false
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Stable Audio 3",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000011; mode sfx; workflow sfx; sources none."
+}

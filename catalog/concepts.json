@@ -1852,6 +1852,13 @@
       "modality": "both"
     },
     {
+      "id": "heavy-rain-downpour-with-thick-droplets",
+      "label": "heavy-rain-downpour-with-thick-droplets",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "helicopter",
       "label": "helicopter",
       "synonyms": [
