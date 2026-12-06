@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000104",
+  "kind": "image",
+  "role": "texture",
+  "title": "Polished river agate stone surface, vivid banded layers of... (v1)",
+  "summary": "Seamless PBR texture generated from: \"polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/polished-river-agate-stone-surface-vivid",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "polished",
+    "river",
+    "agate",
+    "stone",
+    "surface",
+    "vivid",
+    "banded",
+    "layers",
+    "rust",
+    "red",
+    "amber",
+    "teal"
+  ],
+  "prompt": "polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+  "family": "polished-river-agate-stone-surface-vivid",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000049-v1.png",
+      "bytes": 1592490,
+      "mime": "image/png",
+      "sha256": "2c2ac0927810463f7a7f2fc61afa1bab5d133435b644cb8e705123ba0692d296"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 1550572,
+      "mime": "image/png",
+      "sha256": "7566ed2a5075e617d9f1365d80200b2279e630729e629de0de140e814093d4ea"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 711652,
+      "mime": "image/png",
+      "sha256": "32e23f07ab65f6ee3b62494be3df6318af41fcfa9453454db3e2910469a1a894"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 288953,
+      "mime": "image/png",
+      "sha256": "8c6b141b645ba1e4da87e0f2bf318401dcd89934cd9b81e8c35715cae4645f43"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "1024x1024",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000049; variation 1/2; mode texture; workflow texture-pbr; sources none."
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T16:34:50.356Z",
+  "generated": "2026-12-06T16:43:50.623Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -4245,6 +4245,250 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000104",
+      "kind": "image",
+      "role": "texture",
+      "title": "Polished river agate stone surface, vivid banded layers of... (v1)",
+      "summary": "Seamless PBR texture generated from: \"polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/polished-river-agate-stone-surface-vivid",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "polished",
+        "river",
+        "agate",
+        "stone",
+        "surface",
+        "vivid",
+        "banded",
+        "layers",
+        "rust",
+        "red",
+        "amber",
+        "teal"
+      ],
+      "prompt": "polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+      "family": "polished-river-agate-stone-surface-vivid",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000104-polished-river-agate-stone-surface-vivid/src/gen-000049-v1.png",
+      "mime": "image/png",
+      "bytes": 1592490,
+      "sha256": null,
+      "dir": "assets/image/texture/000104-polished-river-agate-stone-surface-vivid",
+      "added": "2026-12-06",
+      "text": "Polished river agate stone surface, vivid banded layers of... (v1). Seamless PBR texture generated from: \"polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/polished-river-agate-stone-surface-vivid, use:tileset, format:png, engine:any. polished, river, agate, stone, surface, vivid, banded, layers, rust, red, amber, teal. polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+      "tokens": [
+        "polished",
+        "river",
+        "agate",
+        "stone",
+        "surface",
+        "vivid",
+        "banded",
+        "layer",
+        "of",
+        "v1",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "rust",
+        "red",
+        "amber",
+        "teal",
+        "and",
+        "cream",
+        "translucent",
+        "chalcedony",
+        "fine",
+        "concentric",
+        "banding",
+        "small",
+        "drusy",
+        "crystal",
+        "pocket",
+        "wet",
+        "glossy",
+        "finish",
+        "flat",
+        "top",
+        "down",
+        "orthographic",
+        "material",
+        "scan",
+        "even",
+        "diffuse",
+        "light",
+        "no",
+        "cast",
+        "shadow",
+        "photoreal",
+        "use",
+        "as",
+        "tiling",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-TEXTURE-000105",
+      "kind": "image",
+      "role": "texture",
+      "title": "Polished river agate stone surface, vivid banded layers of... (v2)",
+      "summary": "Seamless PBR texture generated from: \"polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/polished-river-agate-stone-surface-vivid",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "polished",
+        "river",
+        "agate",
+        "stone",
+        "surface",
+        "vivid",
+        "banded",
+        "layers",
+        "rust",
+        "red",
+        "amber",
+        "teal"
+      ],
+      "prompt": "polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+      "family": "polished-river-agate-stone-surface-vivid",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000105-polished-river-agate-stone-surface-vivid/src/gen-000049-v2.png",
+      "mime": "image/png",
+      "bytes": 1905414,
+      "sha256": null,
+      "dir": "assets/image/texture/000105-polished-river-agate-stone-surface-vivid",
+      "added": "2026-12-06",
+      "text": "Polished river agate stone surface, vivid banded layers of... (v2). Seamless PBR texture generated from: \"polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/polished-river-agate-stone-surface-vivid, use:tileset, format:png, engine:any. polished, river, agate, stone, surface, vivid, banded, layers, rust, red, amber, teal. polished river agate stone surface, vivid banded layers of rust red amber teal and cream, translucent chalcedony, fine concentric banding, small drusy crystal pockets, wet glossy finish, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+      "tokens": [
+        "polished",
+        "river",
+        "agate",
+        "stone",
+        "surface",
+        "vivid",
+        "banded",
+        "layer",
+        "of",
+        "v2",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "rust",
+        "red",
+        "amber",
+        "teal",
+        "and",
+        "cream",
+        "translucent",
+        "chalcedony",
+        "fine",
+        "concentric",
+        "banding",
+        "small",
+        "drusy",
+        "crystal",
+        "pocket",
+        "wet",
+        "glossy",
+        "finish",
+        "flat",
+        "top",
+        "down",
+        "orthographic",
+        "material",
+        "scan",
+        "even",
+        "diffuse",
+        "light",
+        "no",
+        "cast",
+        "shadow",
+        "photoreal",
+        "use",
+        "as",
+        "tiling",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -6693,6 +6937,10 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "agate": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
+    ],
     "age": [
       "IMG-CONCEPT-000031"
     ],
@@ -6714,13 +6962,19 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "along": [
       "IMG-CONCEPT-000045"
     ],
     "amazon": [
       "IMG-CONCEPT-000035"
+    ],
+    "amber": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "ambience": [
       "SND-SFX-000054"
@@ -6758,6 +7012,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -6830,6 +7086,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6949,6 +7207,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7033,6 +7293,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7107,6 +7369,14 @@
     "band": [
       "IMG-CONCEPT-000091",
       "MDL-PROP-000093"
+    ],
+    "banded": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
+    ],
+    "banding": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "barrel": [
       "IMG-CONCEPT-000092"
@@ -7233,7 +7503,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "casting": [
       "SND-VOICE-000067",
@@ -7256,6 +7528,10 @@
     ],
     "chair": [
       "IMG-CONCEPT-000089"
+    ],
+    "chalcedony": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "change": [
       "IMG-CONCEPT-000037",
@@ -7397,6 +7673,10 @@
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092"
     ],
+    "concentric": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
+    ],
     "concept": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
@@ -7451,9 +7731,17 @@
     "crafting": [
       "SND-SFX-000032"
     ],
+    "cream": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
+    ],
     "crossguard": [
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
+    ],
+    "crystal": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "cue": [
       "SND-MUSIC-000056",
@@ -7481,7 +7769,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "cut": [
       "IMG-TEXTURE-000097"
@@ -7555,7 +7845,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
@@ -7580,7 +7872,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "downpour": [
       "SND-SFX-000052"
@@ -7610,6 +7904,10 @@
     ],
     "drumming": [
       "SND-SFX-000053"
+    ],
+    "drusy": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "dry": [
       "IMG-TEXTURE-000098",
@@ -7705,6 +8003,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7740,7 +8040,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "exact": [
       "IMG-CONCEPT-000034",
@@ -7847,10 +8149,16 @@
     ],
     "fine": [
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "fingered": [
       "IMG-CONCEPT-000043"
+    ],
+    "finish": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "finished": [
       "SND-SFX-000051",
@@ -7897,7 +8205,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "floating": [
       "IMG-CONCEPT-000031",
@@ -7991,6 +8301,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8074,6 +8386,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8201,6 +8515,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8241,6 +8557,10 @@
       "MDL-PROP-000080",
       "MDL-PROP-000093",
       "MDL-PROP-000094"
+    ],
+    "glossy": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "grandpa": [
       "SND-VOICE-000078"
@@ -8315,7 +8635,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "hello": [
       "SND-VOICE-000068"
@@ -8408,7 +8730,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -8606,6 +8930,8 @@
       "IMG-TEXTURE-000084"
     ],
     "layer": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -8637,6 +8963,8 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "SND-SFX-000051"
     ],
     "lighting": [
@@ -8716,7 +9044,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
@@ -8754,7 +9084,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "medieva": [
       "SND-MUSIC-000056"
@@ -8907,7 +9239,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "narrator": [
       "SND-VOICE-000067",
@@ -8948,6 +9282,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8972,6 +9308,8 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -8997,7 +9335,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -9025,6 +9365,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9062,6 +9404,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9089,7 +9433,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "old": [
       "SND-VOICE-000078"
@@ -9129,6 +9475,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -9186,6 +9534,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9216,7 +9566,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "outdoor": [
       "SND-SFX-000052"
@@ -9320,7 +9672,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -9348,7 +9702,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "picture": [
       "IMG-CONCEPT-000047",
@@ -9443,13 +9799,21 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
+    ],
+    "pocket": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "point": [
       "SND-MUSIC-000056"
     ],
     "polished": [
       "IMG-CONCEPT-000031",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033"
     ],
     "pommel": [
@@ -9625,7 +9989,9 @@
       "IMG-TEXTURE-000097"
     ],
     "red": [
-      "IMG-CONCEPT-000050"
+      "IMG-CONCEPT-000050",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "reference": [
       "MDL-PROP-000033",
@@ -9666,7 +10032,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "request": [
       "IMG-CONCEPT-000034",
@@ -9716,6 +10084,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -9825,6 +10195,10 @@
     "ringing": [
       "SND-SFX-000032"
     ],
+    "river": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
+    ],
     "rock": [
       "IMG-TEXTURE-000083"
     ],
@@ -9852,6 +10226,10 @@
       "SND-SFX-000052",
       "SND-SFX-000055"
     ],
+    "rust": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
+    ],
     "same": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041"
@@ -9872,7 +10250,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "scattered": [
       "IMG-TEXTURE-000098"
@@ -9904,7 +10284,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "second": [
       "SND-MUSIC-000056",
@@ -9953,7 +10335,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "sharp": [
       "IMG-CONCEPT-000031",
@@ -10039,6 +10423,8 @@
     "small": [
       "IMG-CONCEPT-000090",
       "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000094",
       "SND-SFX-000054"
     ],
@@ -10175,7 +10561,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "storm": [
       "SND-SFX-000055"
@@ -10268,6 +10656,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10305,7 +10695,9 @@
       "SND-SFX-000055"
     ],
     "surface": [
-      "IMG-TEXTURE-000097"
+      "IMG-TEXTURE-000097",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "sword": [
       "IMG-CONCEPT-000031",
@@ -10318,6 +10710,10 @@
     ],
     "tan": [
       "IMG-TEXTURE-000098"
+    ],
+    "teal": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "test": [
       "SND-VOICE-000068"
@@ -10340,7 +10736,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -10376,7 +10774,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -10497,7 +10897,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "tiling": [
       "IMG-TEXTURE-000069",
@@ -10517,7 +10919,9 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -10540,7 +10944,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000098"
+      "IMG-TEXTURE-000098",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "topology": [
       "MDL-PROP-000033",
@@ -10574,6 +10980,10 @@
       "SND-SFX-000032",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "translucent": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "transparent": [
       "IMG-CONCEPT-000031"
@@ -10706,6 +11116,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10755,11 +11167,13 @@
     "v1": [
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000104",
       "SND-VOICE-000071"
     ],
     "v2": [
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000105",
       "SND-VOICE-000072"
     ],
     "v3": [
@@ -10800,6 +11214,10 @@
       "MDL-PROP-000080",
       "MDL-PROP-000093",
       "MDL-PROP-000094"
+    ],
+    "vivid": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "voice": [
       "SND-SFX-000032",
@@ -10854,6 +11272,10 @@
     "well": [
       "IMG-CONCEPT-000031"
     ],
+    "wet": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
+    ],
     "when": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
@@ -10903,6 +11325,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -10960,6 +11384,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11031,6 +11457,8 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11063,6 +11491,10 @@
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
       "IMG-TEXTURE-000103"
+    ],
+    "polished-river-agate-stone-surface-vivid": [
+      "IMG-TEXTURE-000104",
+      "IMG-TEXTURE-000105"
     ],
     "prompt-1b1c1910": [
       "IMG-TEXTURE-000086",
@@ -15863,8 +16295,8 @@
     }
   ],
   "stats": {
-    "assets": 73,
-    "families": 10,
+    "assets": 75,
+    "families": 11,
     "concepts": 489
   }
 }
