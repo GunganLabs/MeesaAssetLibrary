@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:39:27.541Z",
+  "generated": "2026-12-06T03:40:56.004Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -977,6 +977,98 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000050",
+      "kind": "image",
+      "role": "concept",
+      "title": "Make this T-Rex wearing a red bow tie and...",
+      "summary": "Generated from the prompt: \"Make this T-Rex wearing a red bow tie and a top hat.\". Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change.",
+      "tags": [
+        "subject:request/a-highly-detailed-3d-dinosaur-model-of-a",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "make",
+        "rex",
+        "wearing",
+        "red",
+        "bow",
+        "tie",
+        "top",
+        "hat"
+      ],
+      "prompt": "Make this T-Rex wearing a red bow tie and a top hat.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000050-make-this-t-rex-wearing-a-red-bow-tie-an/src/gen-000009.png",
+      "mime": "image/png",
+      "bytes": 1101203,
+      "sha256": null,
+      "dir": "assets/image/concept/000050-make-this-t-rex-wearing-a-red-bow-tie-an",
+      "added": "2026-12-05",
+      "text": "Make this T-Rex wearing a red bow tie and. Generated from the prompt: \"Make this T-Rex wearing a red bow tie and a top hat.\". Use as an edited variant of the source image; the source is linked as the parent. Avoid when the edit must preserve exact pixels outside the requested change. subject:request/a-highly-detailed-3d-dinosaur-model-of-a, use:concept-art, format:png, engine:any. make, rex, wearing, red, bow, tie, top, hat. Make this T-Rex wearing a red bow tie and a top hat",
+      "tokens": [
+        "make",
+        "this",
+        "rex",
+        "wearing",
+        "red",
+        "bow",
+        "tie",
+        "and",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "top",
+        "hat",
+        "use",
+        "as",
+        "an",
+        "edited",
+        "variant",
+        "of",
+        "source",
+        "image",
+        "is",
+        "linked",
+        "parent",
+        "avoid",
+        "when",
+        "edit",
+        "must",
+        "preserve",
+        "exact",
+        "pixel",
+        "outside",
+        "requested",
+        "change",
+        "subject",
+        "request",
+        "highly",
+        "detailed",
+        "3d",
+        "dinosaur",
+        "model",
+        "concept",
+        "art",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 20,
+        "clipText": 21,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -1106,8 +1198,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 20,
-        "clipText": 21,
+        "clipImage": 22,
+        "clipText": 23,
         "clapAudio": null,
         "clapText": null
       }
@@ -1201,8 +1293,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 22,
-        "clipText": 23,
+        "clipImage": 24,
+        "clipText": 25,
         "clapAudio": null,
         "clapText": null
       }
@@ -1296,8 +1388,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 24,
-        "clipText": 25,
+        "clipImage": 26,
+        "clipText": 27,
         "clapAudio": null,
         "clapText": null
       }
@@ -1384,8 +1476,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 26,
-        "clipText": 27,
+        "clipImage": 28,
+        "clipText": 29,
         "clapAudio": null,
         "clapText": null
       }
@@ -1472,8 +1564,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 28,
-        "clipText": 29,
+        "clipImage": 30,
+        "clipText": 31,
         "clapAudio": null,
         "clapText": null
       }
@@ -1560,8 +1652,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 30,
-        "clipText": 31,
+        "clipImage": 32,
+        "clipText": 33,
         "clapAudio": null,
         "clapText": null
       }
@@ -1648,8 +1740,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 32,
-        "clipText": 33,
+        "clipImage": 34,
+        "clipText": 35,
         "clapAudio": null,
         "clapText": null
       }
@@ -1766,7 +1858,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 34,
+        "clipText": 36,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -1857,8 +1949,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 35,
-        "clipText": 36,
+        "clipImage": 37,
+        "clipText": 38,
         "clapAudio": null,
         "clapText": null
       }
@@ -1899,6 +1991,7 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1934,6 +2027,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050",
       "VID-CAPTURE-000038"
     ],
     "and": [
@@ -1941,6 +2035,7 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1964,6 +2059,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1995,6 +2091,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -2008,6 +2105,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2034,6 +2132,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2101,6 +2200,9 @@
     "bony": [
       "IMG-CONCEPT-000044"
     ],
+    "bow": [
+      "IMG-CONCEPT-000050"
+    ],
     "bright": [
       "SND-SFX-000032"
     ],
@@ -2125,7 +2227,8 @@
     ],
     "change": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "character": [
       "IMG-CONCEPT-000047"
@@ -2186,6 +2289,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2226,6 +2330,7 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000046",
       "MDL-PROP-000049"
@@ -2234,6 +2339,7 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000046",
       "MDL-PROP-000049"
     ],
@@ -2252,11 +2358,13 @@
     ],
     "edit": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "edited": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "effect": [
       "SND-SFX-000032"
@@ -2272,6 +2380,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2295,7 +2404,8 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
-      "IMG-CONCEPT-000047"
+      "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -2366,6 +2476,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2392,6 +2503,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2443,6 +2555,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2471,6 +2584,9 @@
     "guard": [
       "IMG-CONCEPT-000031"
     ],
+    "hat": [
+      "IMG-CONCEPT-000050"
+    ],
     "heavy": [
       "IMG-CONCEPT-000044"
     ],
@@ -2487,6 +2603,7 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000046",
       "MDL-PROP-000049"
@@ -2521,6 +2638,7 @@
     "image": [
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033"
     ],
     "img": [
@@ -2569,6 +2687,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2639,7 +2758,8 @@
     ],
     "linked": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "loop": [
       "VID-CAPTURE-000038"
@@ -2649,7 +2769,8 @@
       "MDL-PROP-000041"
     ],
     "make": [
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "massive": [
       "IMG-CONCEPT-000043"
@@ -2690,6 +2811,7 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000046",
       "MDL-PROP-000049"
     ],
@@ -2710,7 +2832,8 @@
     ],
     "must": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "natural": [
       "IMG-CONCEPT-000043",
@@ -2754,6 +2877,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2807,14 +2931,16 @@
     ],
     "outside": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "palette": [
       "IMG-CONCEPT-000031"
     ],
     "parent": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "parrot": [
       "IMG-CONCEPT-000035",
@@ -2855,7 +2981,8 @@
     ],
     "pixel": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "plain": [
       "IMG-CONCEPT-000043",
@@ -2893,7 +3020,8 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
-      "IMG-CONCEPT-000047"
+      "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050"
     ],
     "polished": [
       "IMG-CONCEPT-000031",
@@ -2916,7 +3044,8 @@
     ],
     "preserve": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "product": [
       "IMG-CONCEPT-000043",
@@ -2933,6 +3062,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "VID-CAPTURE-000038"
     ],
     "prop": [
@@ -2969,6 +3099,9 @@
     "reconstruction": [
       "MDL-PROP-000033"
     ],
+    "red": [
+      "IMG-CONCEPT-000050"
+    ],
     "reference": [
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -2989,6 +3122,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -2999,7 +3133,8 @@
     ],
     "requested": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "required": [
       "IMG-CONCEPT-000034",
@@ -3019,7 +3154,8 @@
       "SND-SFX-000032"
     ],
     "rex": [
-      "IMG-CONCEPT-000043"
+      "IMG-CONCEPT-000043",
+      "IMG-CONCEPT-000050"
     ],
     "rigged": [
       "MDL-PROP-000039",
@@ -3113,7 +3249,8 @@
     ],
     "source": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "specific": [
       "IMG-CONCEPT-000034",
@@ -3186,6 +3323,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3232,6 +3370,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3247,13 +3386,20 @@
     ],
     "this": [
       "IMG-CONCEPT-000037",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000041"
     ],
     "three": [
       "IMG-CONCEPT-000044"
     ],
+    "tie": [
+      "IMG-CONCEPT-000050"
+    ],
     "timing": [
       "VID-CAPTURE-000038"
+    ],
+    "top": [
+      "IMG-CONCEPT-000050"
     ],
     "topology": [
       "MDL-PROP-000033",
@@ -3320,6 +3466,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -3341,7 +3488,8 @@
     ],
     "variant": [
       "IMG-CONCEPT-000037",
-      "IMG-CONCEPT-000040"
+      "IMG-CONCEPT-000040",
+      "IMG-CONCEPT-000050"
     ],
     "verdigris": [
       "IMG-CONCEPT-000031",
@@ -3372,6 +3520,9 @@
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
+    "wearing": [
+      "IMG-CONCEPT-000050"
+    ],
     "well": [
       "IMG-CONCEPT-000031"
     ],
@@ -3386,6 +3537,7 @@
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
       "IMG-CONCEPT-000047",
+      "IMG-CONCEPT-000050",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -5795,6 +5947,13 @@
       "modality": "both"
     },
     {
+      "id": "make-this-t-rex-wearing-a-red-bow-tie",
+      "label": "make-this-t-rex-wearing-a-red-bow-tie",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "map",
       "label": "map",
       "synonyms": [
@@ -7985,8 +8144,8 @@
     }
   ],
   "stats": {
-    "assets": 19,
+    "assets": 20,
     "families": 1,
-    "concepts": 457
+    "concepts": 458
   }
 }

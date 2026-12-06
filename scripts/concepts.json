@@ -2346,6 +2346,13 @@
     "modality": "both"
   },
   {
+    "id": "make-this-t-rex-wearing-a-red-bow-tie",
+    "label": "make-this-t-rex-wearing-a-red-bow-tie",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "map",
     "label": "map",
     "synonyms": [
