@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000084",
+  "kind": "image",
+  "role": "texture",
+  "title": "Magma lava flow",
+  "summary": "Seamless PBR texture generated from: \"magma lava flow\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/magma-lava-flow",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "magma",
+    "lava",
+    "flow"
+  ],
+  "prompt": "magma lava flow",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000036.png",
+      "bytes": 1253689,
+      "mime": "image/png",
+      "sha256": "9448c258093b74aca6ed749a98dccf95b6aa6501ee4507fc1a35c61e5b926c34"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 951453,
+      "mime": "image/png",
+      "sha256": "fac6a196ab5e81f817a697cd17348938d42c8381f9cee37611509c9925102545"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 474921,
+      "mime": "image/png",
+      "sha256": "2581652964c595dc8a2a4e827740f7563d0240bc404ff95d78b20cb9f7af7e32"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 222189,
+      "mime": "image/png",
+      "sha256": "fb314882044409907665095171956c28f6b25de1e890e7d0f804b873137f341d"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000036; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

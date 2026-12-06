@@ -2430,6 +2430,13 @@
     "modality": "both"
   },
   {
+    "id": "magma-lava-flow",
+    "label": "magma-lava-flow",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "make-it-a-yellow-parrot-instead",
     "label": "make-it-a-yellow-parrot-instead",
     "synonyms": [],
