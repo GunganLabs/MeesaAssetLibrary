@@ -88,7 +88,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 <main>
   <section class="panel">
     <h2>Contributor access</h2>
-    <p class="muted small">Generating is limited to invited collaborators. Your prompt becomes a public queue line; an admin runs it in the local ComfyUI console and publishes the result.</p>
+    <p class="muted small">Generating is limited to invited collaborators. Your prompt becomes a public queue line; the local worker runs it in ComfyUI and publishes the result automatically.</p>
     <div id="auth-panel">
       <div class="auth-row">
         <div class="field">
@@ -156,7 +156,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
       <h2>Generation queue</h2>
       <button id="refresh" type="button">Refresh</button>
     </div>
-    <p class="muted small">Prompt jobs are public. The admin approves and runs them; the published asset appears here when done.</p>
+    <p class="muted small">Prompt jobs are public. The local worker runs them automatically; the published asset appears here when done.</p>
     <div id="jobs" class="jobs"></div>
   </section>
 </main>
@@ -237,7 +237,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
     var canSubmit = state.canPush || LOCAL;
     dom.submit.disabled = state.busy || !canSubmit;
     dom.submitHint.textContent = state.canPush
-      ? 'An admin approves the job before it runs.'
+      ? 'The local worker runs this job automatically.'
       : LOCAL
         ? 'Local anonymous test: no PAT required.'
         : 'Connect a collaborator token to submit.';
@@ -673,7 +673,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
       setFormStatus(
         result.anonymous
           ? 'Queued anonymously as ' + result.job.id + '. The local worker will generate and publish it automatically.'
-          : 'Queued ' + result.job.id + '. An admin will review it. The public file updates after Pages deploys.',
+          : 'Queued ' + result.job.id + '. The local worker will generate and publish it when the console is online.',
         'ok',
       );
       renderJobs();

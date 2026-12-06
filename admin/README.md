@@ -64,6 +64,10 @@ environment variable wins over the file.
 | `OLLAMA_MODEL` | `qwen3.5:4b` | Model passed to the engine and shown in the health badge. |
 | `COMFYUI_URL` | `http://127.0.0.1:8188` | ComfyUI base URL used for generation and health. |
 | `ADMIN_PORT` | `4310` | Listen port. `0` picks a free port, which is useful in tests. |
+| `AUTO_PROCESS` | unset | `1` turns the console into a worker for contributor and local anonymous generation jobs. |
+| `AUTO_PROCESS_INTERVAL` | `30` | Seconds between worker checks. |
+| `AUTO_PROCESS_3D` | `AUTO_PROCESS` | `1` also generates open 3D splat requests from the gallery queue; `0` keeps them manual. |
+| `TRUSTED_CONTRIBUTORS` | empty | Comma-separated GitHub logins allowed to auto-generate; empty means any repository collaborator. |
 | `MEESA_MOCK` | unset | `1` swaps in a deterministic mock engine. No network, no writes, no generation. For tests only. |
 
 Generate a token value with:
@@ -138,6 +142,13 @@ dirty. Contributor jobs are therefore generated and published with no admin
 click. `TRUSTED_CONTRIBUTORS` is an optional comma-separated login allowlist;
 empty means any repository collaborator with Contents write. Admin drafts and
 failed jobs are never auto-processed.
+
+When `AUTO_PROCESS_3D` is on (the default when `AUTO_PROCESS=1`), the worker
+also reads open 3D splat requests from `catalog/asset-requests.jsonl`, runs the
+direct TripoSplat graph from the requested image, marks
+`catalog/asset-requests-status.json` generating then fulfilled or failed, and
+auto-publishes the model. Set `AUTO_PROCESS_3D=0` to keep 3D splat requests
+manual.
 
 Auto-processing requires ComfyUI running and working local push credentials. If
 unrelated files are dirty or the pull fails, the worker pauses and reports the

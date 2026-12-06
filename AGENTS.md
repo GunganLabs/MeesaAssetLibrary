@@ -172,19 +172,21 @@ Prompt jobs are a separate append-only log from demand requests.
   changing one.
 - `generate/` uses the same PAT/session model as the request queue.
   Contributors can submit prompts there; the local admin `/generate` page uses
-  `ADMIN_TOKEN` and is the only place that can run generation.
-- Contributor jobs (`source: create-page`) and local anonymous test jobs
-  (`source: anonymous-local`) auto-publish after generation. Admin drafts
-  (`source: admin`) remain manual until Publish. Auto-publish commits the
-  generated bundle, status and rebuilt catalog; it does not give contributors
-  access to ComfyUI.
+  `ADMIN_TOKEN` and is the manual control surface for generation.
+- Contributor jobs (`source: create-page`), local anonymous test jobs
+  (`source: anonymous-local`) and auto-processed 3D splat queue requests
+  auto-publish after generation. Admin drafts (`source: admin`) remain manual
+  until Publish. Auto-publish commits the generated bundle, status and rebuilt
+  catalog; it does not give contributors access to ComfyUI.
 - With `AUTO_PROCESS=1`, the local console pulls `origin main` when the tree is
-  clean and processes unprocessed `create-page` jobs automatically. It also
+  clean and processes every unprocessed `create-page` job automatically. It also
   processes local `anonymous-local` jobs without requiring a clean tree, since
   those requests are appended locally. An optional `TRUSTED_CONTRIBUTORS`
   allowlist can restrict contributor jobs; empty means any repository
-  collaborator with Contents write. The machine, ComfyUI and push credentials
-  must be online. Admin drafts and failed jobs are not auto-processed.
+  collaborator with Contents write. `AUTO_PROCESS_3D` (default on with
+  `AUTO_PROCESS`) also processes open `type: 3d` requests from
+  `catalog/asset-requests.jsonl`. The machine, ComfyUI and push credentials must
+  be online. Admin drafts and failed jobs are not auto-processed.
 - Local anonymous mode only works on the machine running the admin console:
   the local Generate page posts to a local-only endpoint, which appends an
   `anonymous-local` job. Public anonymous submissions require a hosted queue.

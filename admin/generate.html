@@ -112,7 +112,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 
     <section class="panel">
       <h2>New prompt</h2>
-      <p class="muted small">Admin generation runs immediately. Contributor prompts appear in the left column and need approval; after a successful generation they auto-publish. Local anonymous test jobs also appear here and run automatically. Admin drafts use Publish.</p>
+      <p class="muted small">Admin generation runs immediately. Contributor prompts are approved and run automatically by the local worker; the buttons here can retry or run one manually. Local anonymous test jobs also appear here and run automatically. Admin drafts use Publish.</p>
       <form id="draft-form">
         <div class="grid">
           <div class="field">
@@ -298,6 +298,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
       return;
     }
     var text = 'Auto-process: on (' + auto.interval + 's)';
+    if (auto.process3d) text += ' - 3D splats on';
     if (auto.trusted && auto.trusted.length) {
       text += ' - ' + auto.trusted.map(function (login) { return '@' + login; }).join(', ');
     }

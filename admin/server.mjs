@@ -11,7 +11,7 @@
 
 import http from 'node:http';
 import path from 'node:path';
-import { readFile, stat } from 'node:fs/promises';
+import { readFile, stat, writeFile } from 'node:fs/promises';
 import { randomUUID, timingSafeEqual } from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
@@ -133,6 +133,12 @@ async function loadConfig(overrides = {}) {
     5,
     Math.min(3600, Number(autoProcessIntervalRaw) > 0 ? Number(autoProcessIntervalRaw) : 30),
   );
+  const autoProcess3dRaw =
+    overrides.autoProcess3d !== undefined ? overrides.autoProcess3d : pick('AUTO_PROCESS_3D');
+  const autoProcess3d =
+    autoProcess3dRaw === undefined || autoProcess3dRaw === ''
+      ? autoProcess
+      : /^(1|true|yes|on)$/i.test(String(autoProcess3dRaw));
   const trustedContributors = String(
     overrides.trustedContributors !== undefined
       ? overrides.trustedContributors
@@ -148,6 +154,7 @@ async function loadConfig(overrides = {}) {
     token,
     mock,
     autoProcess,
+    autoProcess3d,
     autoProcessInterval,
     trustedContributors,
     ollamaUrl: trimUrl(
@@ -583,6 +590,7 @@ function createRuntime(config) {
   const autoState = {
     enabled: Boolean(config.autoProcess && !config.mock),
     interval: config.autoProcessInterval,
+    process3d: Boolean(config.autoProcess3d && !config.mock),
     lastTick: null,
     lastSync: null,
     lastJob: null,
@@ -967,7 +975,13 @@ function createRuntime(config) {
   }
 
   async function autoPublishGenerated(runtimeJob, job, generation) {
-    if (job.source !== 'create-page' && job.source !== 'anonymous-local') return;
+    if (
+      job.source !== 'create-page' &&
+      job.source !== 'anonymous-local' &&
+      job.source !== 'asset-request'
+    ) {
+      return;
+    }
     pushProgress(runtimeJob, 'publish', 'Auto-publishing generation...');
     const run = async () => {
       const result = await generation.publishGeneration(config.root, job.id, {
@@ -1011,12 +1025,36 @@ function createRuntime(config) {
       runtimeJob.state = 'fulfilled';
       runtimeJob.finishedAt = new Date().toISOString();
       pushProgress(runtimeJob, 'done', 'Generation finished with ' + assets.length + ' asset(s).');
+      if (job.assetRequestKey) {
+        try {
+          await markAssetRequestStatus(job.assetRequestKey, {
+            status: 'fulfilled',
+            query: job.assetRequestKey,
+            assets,
+          });
+          pushProgress(runtimeJob, 'status', 'Marked the 3D request fulfilled.');
+        } catch (statusError) {
+          pushProgress(runtimeJob, 'status', 'Could not mark the 3D request fulfilled: ' + safeMessage(statusError));
+        }
+      }
       await autoPublishGenerated(runtimeJob, job, generation);
     } catch (error) {
       runtimeJob.state = 'failed';
       runtimeJob.error = safeMessage(error) + (error && error.stage ? ' (stage: ' + error.stage + ')' : '');
       runtimeJob.finishedAt = new Date().toISOString();
       pushProgress(runtimeJob, (error && error.stage) || 'error', runtimeJob.error);
+      if (job.assetRequestKey) {
+        try {
+          await markAssetRequestStatus(job.assetRequestKey, {
+            status: 'failed',
+            query: job.assetRequestKey,
+            error: runtimeJob.error,
+            stage: (error && error.stage) || 'generation',
+          });
+        } catch (statusError) {
+          pushProgress(runtimeJob, 'status', 'Could not mark the 3D request failed: ' + safeMessage(statusError));
+        }
+      }
     } finally {
       if (queryJobs.get(job.id) === runtimeJob.id) queryJobs.delete(job.id);
     }
@@ -1067,6 +1105,173 @@ function createRuntime(config) {
     return !current || current === 'open';
   }
 
+  function assetRequestStatusPath() {
+    return path.join(config.root, 'catalog', 'asset-requests-status.json');
+  }
+
+  async function readAssetRequestStatusDocument() {
+    try {
+      const text = await readFile(assetRequestStatusPath(), 'utf8');
+      const parsed = JSON.parse(text.replace(/^\uFEFF/, ''));
+      if (!parsed || typeof parsed !== 'object') throw new Error('not an object');
+      return {
+        version: parsed.version || 1,
+        updated: parsed.updated,
+        requests:
+          parsed.requests && typeof parsed.requests === 'object' ? parsed.requests : {},
+      };
+    } catch (error) {
+      return { version: 1, requests: {} };
+    }
+  }
+
+  async function writeAssetRequestStatusDocument(document) {
+    document.version = document.version || 1;
+    document.updated = new Date().toISOString();
+    await writeFile(
+      assetRequestStatusPath(),
+      JSON.stringify(document, null, 2) + '\n',
+      'utf8',
+    );
+    invalidateGitCache();
+  }
+
+  async function markAssetRequestStatus(key, entry) {
+    const document = await readAssetRequestStatusDocument();
+    const previous = document.requests[key];
+    const next = {
+      ...(previous && typeof previous === 'object' ? previous : {}),
+      ...entry,
+      at: new Date().toISOString(),
+      prototype: true,
+    };
+    if (next.status === 'fulfilled') {
+      delete next.stage;
+      delete next.error;
+      delete next.reason;
+    }
+    document.requests[key] = next;
+    await writeAssetRequestStatusDocument(document);
+    return next;
+  }
+
+  async function readAssetRequestRecords() {
+    const file = path.join(config.root, 'catalog', 'asset-requests.jsonl');
+    let text;
+    try {
+      text = await readFile(file, 'utf8');
+    } catch (error) {
+      return [];
+    }
+    const records = [];
+    for (const line of text.replace(/^\uFEFF/, '').split(/\r?\n/)) {
+      if (!line.trim()) continue;
+      try {
+        const record = JSON.parse(line);
+        if (!record || record.type !== '3d' || !record.source_asset) continue;
+        records.push({
+          sourceAsset: String(record.source_asset).trim().toUpperCase(),
+          requested_at: String(record.requested_at || ''),
+          requested_by: String(record.requested_by || '').trim(),
+          note: String(record.note || '').trim(),
+        });
+      } catch (error) {
+        // A malformed queue line cannot become a 3D job.
+      }
+    }
+    return records;
+  }
+
+  async function nextAssetRequestCandidate() {
+    if (!config.autoProcess3d) return null;
+    const records = await readAssetRequestRecords();
+    if (!records.length) return null;
+    const document = await readAssetRequestStatusDocument();
+    const groups = new Map();
+    for (const record of records) {
+      const group = groups.get(record.sourceAsset) || {
+        sourceAsset: record.sourceAsset,
+        first: null,
+        latest: null,
+      };
+      if (!group.first || record.requested_at < group.first.requested_at) {
+        group.first = record;
+      }
+      if (!group.latest || record.requested_at >= group.latest.requested_at) {
+        group.latest = record;
+      }
+      groups.set(record.sourceAsset, group);
+    }
+    const candidates = [];
+    for (const group of groups.values()) {
+      const key = '3d-' + group.sourceAsset.toLowerCase();
+      const status = document.requests[key];
+      const statusName =
+        status && typeof status.status === 'string'
+          ? status.status.trim().toLowerCase()
+          : '';
+      const statusAt = status ? Date.parse(status.at) : Number.NaN;
+      const latestAt = Date.parse(group.latest.requested_at);
+      const reRequested =
+        (statusName === 'rejected' || statusName === 'failed') &&
+        Number.isFinite(statusAt) &&
+        Number.isFinite(latestAt) &&
+        latestAt > statusAt;
+      const open = !statusName || statusName === 'open' || reRequested;
+      if (!open) continue;
+      if (!trustedContributor({ requested_by: group.latest.requested_by })) continue;
+      candidates.push({ ...group, key });
+    }
+    candidates.sort((a, b) => {
+      const aFirst = Date.parse(a.first.requested_at) || 0;
+      const bFirst = Date.parse(b.first.requested_at) || 0;
+      return aFirst - bFirst;
+    });
+    return candidates[0] || null;
+  }
+
+  async function startAssetRequestGeneration(candidate, generation) {
+    const safeAsset = candidate.sourceAsset.replace(/[^A-Za-z0-9-]/g, '-');
+    const id = '3D-' + safeAsset + '-' + Date.now().toString(36).toUpperCase();
+    const job = {
+      id,
+      mode: '3d',
+      prompt: '',
+      sources: [candidate.sourceAsset],
+      settings: {},
+      note: candidate.latest.note || '',
+      requested_at: new Date().toISOString(),
+      requested_by: candidate.latest.requested_by || 'anonymous',
+      source: 'asset-request',
+      assetRequestKey: candidate.key,
+    };
+    await markAssetRequestStatus(candidate.key, {
+      status: 'generating',
+      query: candidate.key,
+      stage: 'queued',
+    });
+    autoState.lastJob = {
+      id,
+      requested_by: job.requested_by,
+      source: 'asset-request',
+      at: new Date().toISOString(),
+    };
+    console.log(
+      '[auto] queued 3D splat ' + candidate.sourceAsset + ' by @' + job.requested_by,
+    );
+    try {
+      await startGenerationJob(job);
+    } catch (error) {
+      await markAssetRequestStatus(candidate.key, {
+        status: 'failed',
+        query: candidate.key,
+        error: safeMessage(error),
+        stage: 'queued',
+      });
+      throw error;
+    }
+  }
+
   async function syncForWorker(allowDirtyRequests) {
     const gitOptions = {
       cwd: config.root,
@@ -1115,6 +1320,14 @@ function createRuntime(config) {
       const open = requests.filter((job) => autoProcessJob(job) && isOpenJob(job, statuses));
       const candidate = open.find((job) => job.source === 'anonymous-local') || open[0];
       if (!candidate) {
+        if (config.autoProcess3d) {
+          const splat = await nextAssetRequestCandidate();
+          if (splat) {
+            await startAssetRequestGeneration(splat, generation);
+            autoState.lastError = '';
+            return;
+          }
+        }
         autoState.lastError = '';
         return;
       }
@@ -1824,7 +2037,10 @@ function createRuntime(config) {
     const trusted = config.trustedContributors.length
       ? config.trustedContributors.join(', ')
       : 'all repo collaborators';
-    console.log('Auto-process: on; checking every ' + config.autoProcessInterval + 's for ' + trusted + ' and local anonymous jobs.');
+    console.log(
+      'Auto-process: on; checking every ' + config.autoProcessInterval + 's for ' + trusted +
+        ', local anonymous jobs' + (config.autoProcess3d ? ' and 3D splat requests' : '') + '.',
+    );
     setTimeout(() => {
       autoWorkerTick();
     }, 4000);

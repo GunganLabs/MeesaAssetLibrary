@@ -347,7 +347,7 @@ pre.line{
     <div class="panel-head">
       <div>
         <h2 id="splat-heading">3D splat jobs</h2>
-        <p class="muted small">Images queued for TripoSplat. The admin console approves each job, runs ComfyUI, and publishes the PLY.</p>
+        <p class="muted small">Images queued for TripoSplat. The local worker runs ComfyUI and publishes the PLY automatically; the admin console can retry failures.</p>
       </div>
       <span class="badge" id="splat-badge">0 jobs</span>
     </div>
@@ -374,7 +374,7 @@ pre.line{
         <p class="eyebrow">3D splat request</p>
         <p id="splat-target-title" class="splat-title"></p>
         <p id="splat-target-id" class="splat-id"></p>
-        <p class="muted small">This records a request; the admin approves it and runs TripoSplat from the selected image.</p>
+        <p class="muted small">This records a 3D splat request. The local worker runs TripoSplat from the selected image automatically when it is online.</p>
       </div>
     </div>
 
