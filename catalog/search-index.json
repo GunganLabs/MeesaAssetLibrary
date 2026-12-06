@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T18:19:59.154Z",
+  "generated": "2026-12-06T19:13:30.370Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -2640,6 +2640,118 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000111",
+      "kind": "image",
+      "role": "concept",
+      "title": "A full medieval longsword standing upright in a vertical...",
+      "summary": "Generated from the prompt: \"A full medieval longsword standing upright in a vertical position, perfect side profile view, whole weapon visible from blade tip to pommel, black background, high quality, fine detail, game asset concept art, no hands, no person, no text\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:item/sword",
+        "subject:request/a-full-medieval-longsword-standing-uprig",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "medieval",
+        "longsword",
+        "standing",
+        "upright",
+        "vertical",
+        "position",
+        "perfect",
+        "side",
+        "profile",
+        "view",
+        "whole"
+      ],
+      "prompt": "A full medieval longsword standing upright in a vertical position, perfect side profile view, whole weapon visible from blade tip to pommel, black background, high quality, fine detail, game asset concept art, no hands, no person, no text",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000111-a-full-medieval-longsword-standing-uprig/src/adm-mxc7f268-2c95.png",
+      "mime": "image/png",
+      "bytes": 428276,
+      "sha256": null,
+      "dir": "assets/image/concept/000111-a-full-medieval-longsword-standing-uprig",
+      "added": "2026-12-06",
+      "text": "A full medieval longsword standing upright in a vertical. Generated from the prompt: \"A full medieval longsword standing upright in a vertical position, perfect side profile view, whole weapon visible from blade tip to pommel, black background, high quality, fine detail, game asset concept art, no hands, no person, no text\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:item/sword, subject:request/a-full-medieval-longsword-standing-uprig, use:concept-art, format:png, engine:any. full, medieval, longsword, standing, upright, vertical, position, perfect, side, profile, view, whole. A full medieval longsword standing upright in a vertical position, perfect side profile view, whole weapon visible from blade tip to pommel, black background, high quality, fine detail, game asset concept art, no hands, no person, no text",
+      "tokens": [
+        "full",
+        "medieval",
+        "longsword",
+        "standing",
+        "upright",
+        "in",
+        "vertical",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "position",
+        "perfect",
+        "side",
+        "profile",
+        "view",
+        "whole",
+        "weapon",
+        "visible",
+        "blade",
+        "tip",
+        "to",
+        "pommel",
+        "black",
+        "background",
+        "high",
+        "quality",
+        "fine",
+        "detail",
+        "game",
+        "asset",
+        "concept",
+        "art",
+        "no",
+        "hand",
+        "person",
+        "text",
+        "use",
+        "as",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "item",
+        "sword",
+        "request",
+        "uprig",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 60,
+        "clipText": 61,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "IMG-TEXTURE-000069",
       "kind": "image",
       "role": "texture",
@@ -2722,8 +2834,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 60,
-        "clipText": 61,
+        "clipImage": 62,
+        "clipText": 63,
         "clapAudio": null,
         "clapText": null
       }
@@ -2802,8 +2914,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 62,
-        "clipText": 63,
+        "clipImage": 64,
+        "clipText": 65,
         "clapAudio": null,
         "clapText": null
       }
@@ -2877,8 +2989,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 64,
-        "clipText": 65,
+        "clipImage": 66,
+        "clipText": 67,
         "clapAudio": null,
         "clapText": null
       }
@@ -2954,8 +3066,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 66,
-        "clipText": 67,
+        "clipImage": 68,
+        "clipText": 69,
         "clapAudio": null,
         "clapText": null
       }
@@ -3031,8 +3143,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 68,
-        "clipText": 69,
+        "clipImage": 70,
+        "clipText": 71,
         "clapAudio": null,
         "clapText": null
       }
@@ -3106,8 +3218,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 70,
-        "clipText": 71,
+        "clipImage": 72,
+        "clipText": 73,
         "clapAudio": null,
         "clapText": null
       }
@@ -3183,8 +3295,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 72,
-        "clipText": 73,
+        "clipImage": 74,
+        "clipText": 75,
         "clapAudio": null,
         "clapText": null
       }
@@ -3260,8 +3372,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 74,
-        "clipText": 75,
+        "clipImage": 76,
+        "clipText": 77,
         "clapAudio": null,
         "clapText": null
       }
@@ -3337,8 +3449,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 76,
-        "clipText": 77,
+        "clipImage": 78,
+        "clipText": 79,
         "clapAudio": null,
         "clapText": null
       }
@@ -3466,8 +3578,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 78,
-        "clipText": 79,
+        "clipImage": 80,
+        "clipText": 81,
         "clapAudio": null,
         "clapText": null
       }
@@ -3595,8 +3707,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 80,
-        "clipText": 81,
+        "clipImage": 82,
+        "clipText": 83,
         "clapAudio": null,
         "clapText": null
       }
@@ -3715,8 +3827,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 82,
-        "clipText": 83,
+        "clipImage": 84,
+        "clipText": 85,
         "clapAudio": null,
         "clapText": null
       }
@@ -3831,8 +3943,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 84,
-        "clipText": 85,
+        "clipImage": 86,
+        "clipText": 87,
         "clapAudio": null,
         "clapText": null
       }
@@ -3906,8 +4018,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 86,
-        "clipText": 87,
+        "clipImage": 88,
+        "clipText": 89,
         "clapAudio": null,
         "clapText": null
       }
@@ -3989,8 +4101,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 88,
-        "clipText": 89,
+        "clipImage": 90,
+        "clipText": 91,
         "clapAudio": null,
         "clapText": null
       }
@@ -4072,8 +4184,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 90,
-        "clipText": 91,
+        "clipImage": 92,
+        "clipText": 93,
         "clapAudio": null,
         "clapText": null
       }
@@ -4155,8 +4267,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 92,
-        "clipText": 93,
+        "clipImage": 94,
+        "clipText": 95,
         "clapAudio": null,
         "clapText": null
       }
@@ -4238,8 +4350,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 94,
-        "clipText": 95,
+        "clipImage": 96,
+        "clipText": 97,
         "clapAudio": null,
         "clapText": null
       }
@@ -4360,8 +4472,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 96,
-        "clipText": 97,
+        "clipImage": 98,
+        "clipText": 99,
         "clapAudio": null,
         "clapText": null
       }
@@ -4482,8 +4594,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 98,
-        "clipText": 99,
+        "clipImage": 100,
+        "clipText": 101,
         "clapAudio": null,
         "clapText": null
       }
@@ -4606,8 +4718,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 100,
-        "clipText": 101,
+        "clipImage": 102,
+        "clipText": 103,
         "clapAudio": null,
         "clapText": null
       }
@@ -4730,8 +4842,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 102,
-        "clipText": 103,
+        "clipImage": 104,
+        "clipText": 105,
         "clapAudio": null,
         "clapText": null
       }
@@ -4838,8 +4950,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 104,
-        "clipText": 105,
+        "clipImage": 106,
+        "clipText": 107,
         "clapAudio": null,
         "clapText": null
       }
@@ -4947,8 +5059,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 106,
-        "clipText": 107,
+        "clipImage": 108,
+        "clipText": 109,
         "clapAudio": null,
         "clapText": null
       }
@@ -5054,8 +5166,102 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 108,
-        "clipText": 109,
+        "clipImage": 110,
+        "clipText": 111,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-TEXTURE-000112",
+      "kind": "image",
+      "role": "texture",
+      "title": "A full medieval longsword - PBR maps",
+      "summary": "PBR maps derived from IMG-CONCEPT-000111. Use as a PBR material for the selected image: the albedo is the original image, with normal, curvature and height maps derived from it. Avoid when you need a seamless tiling version or a different albedo.",
+      "tags": [
+        "subject:item/sword",
+        "subject:request/a-full-medieval-longsword-standing-uprig",
+        "use:texture",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "full",
+        "medieval",
+        "longsword",
+        "standing",
+        "upright",
+        "vertical",
+        "pbr",
+        "maps"
+      ],
+      "prompt": "A full medieval longsword standing upright in a vertical... - PBR maps",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000112-a-full-medieval-longsword-standing-uprig/src/adm-mxc7pb3h-fb6a.png",
+      "mime": "image/png",
+      "bytes": 428276,
+      "sha256": null,
+      "dir": "assets/image/texture/000112-a-full-medieval-longsword-standing-uprig",
+      "added": "2026-12-06",
+      "text": "A full medieval longsword - PBR maps. PBR maps derived from IMG-CONCEPT-000111. Use as a PBR material for the selected image: the albedo is the original image, with normal, curvature and height maps derived from it. Avoid when you need a seamless tiling version or a different albedo. subject:item/sword, subject:request/a-full-medieval-longsword-standing-uprig, use:texture, format:png, engine:any. full, medieval, longsword, standing, upright, vertical, pbr, maps. A full medieval longsword standing upright in a vertical... - PBR maps",
+      "tokens": [
+        "full",
+        "medieval",
+        "longsword",
+        "pbr",
+        "map",
+        "derived",
+        "from",
+        "img",
+        "concept",
+        "000111",
+        "use",
+        "as",
+        "material",
+        "for",
+        "the",
+        "selected",
+        "image",
+        "albedo",
+        "is",
+        "original",
+        "with",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "it",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "seamless",
+        "tiling",
+        "version",
+        "or",
+        "different",
+        "subject",
+        "item",
+        "sword",
+        "request",
+        "standing",
+        "uprig",
+        "texture",
+        "format",
+        "png",
+        "engine",
+        "any",
+        "upright",
+        "vertical",
+        "in"
+      ],
+      "embeddings": {
+        "clipImage": 112,
+        "clipText": 113,
         "clapAudio": null,
         "clapText": null
       }
@@ -5190,8 +5396,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 110,
-        "clipText": 111,
+        "clipImage": 114,
+        "clipText": 115,
         "clapAudio": null,
         "clapText": null
       }
@@ -5285,8 +5491,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 112,
-        "clipText": 113,
+        "clipImage": 116,
+        "clipText": 117,
         "clapAudio": null,
         "clapText": null
       }
@@ -5380,8 +5586,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 114,
-        "clipText": 115,
+        "clipImage": 118,
+        "clipText": 119,
         "clapAudio": null,
         "clapText": null
       }
@@ -5468,8 +5674,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 116,
-        "clipText": 117,
+        "clipImage": 120,
+        "clipText": 121,
         "clapAudio": null,
         "clapText": null
       }
@@ -5556,8 +5762,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 118,
-        "clipText": 119,
+        "clipImage": 122,
+        "clipText": 123,
         "clapAudio": null,
         "clapText": null
       }
@@ -5644,8 +5850,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 120,
-        "clipText": 121,
+        "clipImage": 124,
+        "clipText": 125,
         "clapAudio": null,
         "clapText": null
       }
@@ -5732,8 +5938,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 122,
-        "clipText": 123,
+        "clipImage": 126,
+        "clipText": 127,
         "clapAudio": null,
         "clapText": null
       }
@@ -5823,8 +6029,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 124,
-        "clipText": 125,
+        "clipImage": 128,
+        "clipText": 129,
         "clapAudio": null,
         "clapText": null
       }
@@ -5914,8 +6120,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 126,
-        "clipText": 127,
+        "clipImage": 130,
+        "clipText": 131,
         "clapAudio": null,
         "clapText": null
       }
@@ -6005,8 +6211,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 128,
-        "clipText": 129,
+        "clipImage": 132,
+        "clipText": 133,
         "clapAudio": null,
         "clapText": null
       }
@@ -6094,8 +6300,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 130,
-        "clipText": 131,
+        "clipImage": 134,
+        "clipText": 135,
         "clapAudio": null,
         "clapText": null
       }
@@ -6202,7 +6408,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 132,
+        "clipText": 136,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -6319,7 +6525,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 133,
+        "clipText": 137,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -6418,7 +6624,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 134,
+        "clipText": 138,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -6515,7 +6721,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 135,
+        "clipText": 139,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -6613,7 +6819,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 136,
+        "clipText": 140,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -6710,7 +6916,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 137,
+        "clipText": 141,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -6808,7 +7014,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 138,
+        "clipText": 142,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -6893,7 +7099,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 139,
+        "clipText": 143,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -6988,7 +7194,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 140,
+        "clipText": 144,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -7068,7 +7274,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 141,
+        "clipText": 145,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -7148,7 +7354,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 142,
+        "clipText": 146,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -7224,7 +7430,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 143,
+        "clipText": 147,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -7315,8 +7521,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 144,
-        "clipText": 145,
+        "clipImage": 148,
+        "clipText": 149,
         "clapAudio": null,
         "clapText": null
       }
@@ -7398,8 +7604,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 146,
-        "clipText": 147,
+        "clipImage": 150,
+        "clipText": 151,
         "clapAudio": null,
         "clapText": null
       }
@@ -7450,6 +7656,9 @@
     ],
     "000091": [
       "MDL-PROP-000093"
+    ],
+    "000111": [
+      "IMG-TEXTURE-000112"
     ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
@@ -7549,7 +7758,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -7604,6 +7814,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -7658,6 +7869,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -7683,6 +7895,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7751,6 +7964,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -7784,6 +7998,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -7809,6 +8024,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7833,6 +8049,9 @@
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "asset": [
+      "IMG-CONCEPT-000111"
     ],
     "at": [
       "IMG-CONCEPT-000031",
@@ -7877,6 +8096,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -7902,6 +8122,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7966,6 +8187,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -8043,6 +8265,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -8052,6 +8275,7 @@
     ],
     "blade": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107",
       "MDL-PROP-000033"
@@ -8216,6 +8440,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8301,7 +8526,8 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
-      "IMG-CONCEPT-000092"
+      "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111"
     ],
     "concentric": [
       "IMG-TEXTURE-000104",
@@ -8338,6 +8564,8 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8415,7 +8643,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "cut": [
       "IMG-TEXTURE-000097"
@@ -8446,7 +8675,8 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
-      "IMG-CONCEPT-000092"
+      "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111"
     ],
     "damp": [
       "IMG-TEXTURE-000097"
@@ -8478,6 +8708,9 @@
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107"
     ],
+    "derived": [
+      "IMG-TEXTURE-000112"
+    ],
     "designed": [
       "SND-VOICE-000067",
       "SND-VOICE-000071",
@@ -8486,6 +8719,7 @@
     ],
     "detail": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000033"
     ],
     "detailed": [
@@ -8500,6 +8734,9 @@
     ],
     "dialogue": [
       "SND-VOICE-000068"
+    ],
+    "different": [
+      "IMG-TEXTURE-000112"
     ],
     "diffuse": [
       "IMG-TEXTURE-000095",
@@ -8661,6 +8898,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -8686,6 +8924,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8763,6 +9002,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -8838,6 +9078,7 @@
       "SND-VOICE-000068"
     ],
     "fine": [
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000104",
@@ -8885,6 +9126,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "SND-SFX-000032"
     ],
     "fissure": [
@@ -8932,6 +9174,7 @@
     ],
     "for": [
       "IMG-CONCEPT-000031",
+      "IMG-TEXTURE-000112",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -8980,6 +9223,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9005,6 +9249,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9076,6 +9321,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9101,6 +9347,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9136,6 +9383,8 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000039",
       "SND-MUSIC-000056"
     ],
@@ -9157,6 +9406,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
@@ -9213,6 +9463,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9321,6 +9572,7 @@
       "IMG-TEXTURE-000110"
     ],
     "hand": [
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "SND-MUSIC-000056"
@@ -9372,7 +9624,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "hello": [
       "SND-VOICE-000068"
@@ -9386,7 +9639,8 @@
     "high": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
-      "IMG-CONCEPT-000045"
+      "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000111"
     ],
     "highly": [
       "IMG-CONCEPT-000031",
@@ -9448,6 +9702,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -9479,9 +9734,11 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050",
       "IMG-CONCEPT-000089",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033"
     ],
     "img": [
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9501,8 +9758,10 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9573,6 +9832,8 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9595,6 +9856,7 @@
     "it": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000040",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9617,6 +9879,8 @@
     ],
     "item": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
@@ -9656,6 +9920,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000094"
     ],
     "la": [
@@ -9749,6 +10014,10 @@
     "long": [
       "SND-SFX-000055"
     ],
+    "longsword": [
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112"
+    ],
     "loop": [
       "SND-MUSIC-000056",
       "VID-CAPTURE-000038",
@@ -9814,7 +10083,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
@@ -9859,7 +10129,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "medieva": [
       "SND-MUSIC-000056"
@@ -9874,9 +10145,11 @@
       "IMG-CONCEPT-000076",
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000089",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000079",
@@ -10068,6 +10341,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10087,6 +10361,7 @@
       "VID-CAPTURE-000057"
     ],
     "no": [
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
@@ -10131,7 +10406,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -10325,6 +10601,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10350,6 +10627,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10370,6 +10648,9 @@
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "original": [
+      "IMG-TEXTURE-000112"
     ],
     "ornate": [
       "IMG-CONCEPT-000031",
@@ -10456,7 +10737,8 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
-      "IMG-CONCEPT-000092"
+      "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111"
     ],
     "patch": [
       "IMG-TEXTURE-000098"
@@ -10499,7 +10781,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -10512,6 +10795,12 @@
     ],
     "perch": [
       "IMG-CONCEPT-000035"
+    ],
+    "perfect": [
+      "IMG-CONCEPT-000111"
+    ],
+    "person": [
+      "IMG-CONCEPT-000111"
     ],
     "perspective": [
       "SND-SFX-000032",
@@ -10612,6 +10901,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10636,7 +10926,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "pocket": [
       "IMG-TEXTURE-000104",
@@ -10653,12 +10944,16 @@
     ],
     "pommel": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000033"
     ],
     "pose": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045"
+    ],
+    "position": [
+      "IMG-CONCEPT-000111"
     ],
     "precise": [
       "VID-CAPTURE-000038",
@@ -10677,6 +10972,9 @@
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
       "IMG-CONCEPT-000045"
+    ],
+    "profile": [
+      "IMG-CONCEPT-000111"
     ],
     "prompt": [
       "IMG-CONCEPT-000034",
@@ -10708,6 +11006,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -10738,6 +11037,9 @@
     ],
     "quadruped": [
       "IMG-CONCEPT-000044"
+    ],
+    "quality": [
+      "IMG-CONCEPT-000111"
     ],
     "quest": [
       "SND-MUSIC-000056"
@@ -10909,6 +11211,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -10934,6 +11237,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -10986,7 +11290,8 @@
       "IMG-CONCEPT-000077",
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
-      "IMG-CONCEPT-000092"
+      "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111"
     ],
     "resolution": [
       "IMG-CONCEPT-000043",
@@ -11147,7 +11452,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "second": [
       "SND-MUSIC-000056",
@@ -11171,6 +11477,9 @@
       "IMG-CONCEPT-000066",
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107"
+    ],
+    "selected": [
+      "IMG-TEXTURE-000112"
     ],
     "sentence": [
       "SND-VOICE-000068"
@@ -11256,7 +11565,8 @@
       "VID-CAPTURE-000057"
     ],
     "side": [
-      "IMG-CONCEPT-000031"
+      "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000111"
     ],
     "simple": [
       "IMG-CONCEPT-000090",
@@ -11382,6 +11692,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -11413,7 +11724,9 @@
     "standing": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
-      "IMG-CONCEPT-000045"
+      "IMG-CONCEPT-000045",
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112"
     ],
     "steadily": [
       "SND-SFX-000051",
@@ -11483,6 +11796,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032"
@@ -11521,6 +11835,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -11546,6 +11861,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11591,6 +11907,8 @@
     ],
     "sword": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
@@ -11611,6 +11929,9 @@
     ],
     "test": [
       "SND-VOICE-000068"
+    ],
+    "text": [
+      "IMG-CONCEPT-000111"
     ],
     "texture": [
       "IMG-TEXTURE-000069",
@@ -11637,7 +11958,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -11713,10 +12035,12 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11842,7 +12166,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
-      "IMG-TEXTURE-000110"
+      "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -11856,8 +12181,12 @@
       "SND-SFX-000053"
     ],
     "tip": [
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107"
+    ],
+    "to": [
+      "IMG-CONCEPT-000111"
     ],
     "tone": [
       "IMG-TEXTURE-000098",
@@ -11993,8 +12322,14 @@
     "uplifting": [
       "SND-MUSIC-000056"
     ],
+    "uprig": [
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112"
+    ],
     "upright": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033"
     ],
     "use": [
@@ -12028,6 +12363,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12053,6 +12389,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -12129,6 +12466,13 @@
       "IMG-CONCEPT-000031",
       "MDL-PROP-000033"
     ],
+    "version": [
+      "IMG-TEXTURE-000112"
+    ],
+    "vertical": [
+      "IMG-CONCEPT-000111",
+      "IMG-TEXTURE-000112"
+    ],
     "view": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000061",
@@ -12137,6 +12481,7 @@
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
@@ -12154,6 +12499,9 @@
       "MDL-PROP-000080",
       "MDL-PROP-000093",
       "MDL-PROP-000094"
+    ],
+    "visible": [
+      "IMG-CONCEPT-000111"
     ],
     "vivid": [
       "IMG-TEXTURE-000104",
@@ -12200,6 +12548,7 @@
     ],
     "weapon": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000111",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -12251,6 +12600,7 @@
       "IMG-CONCEPT-000090",
       "IMG-CONCEPT-000091",
       "IMG-CONCEPT-000092",
+      "IMG-CONCEPT-000111",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -12276,6 +12626,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -12295,6 +12646,9 @@
     ],
     "where": [
       "MDL-PROP-000033"
+    ],
+    "whole": [
+      "IMG-CONCEPT-000111"
     ],
     "wide": [
       "IMG-TEXTURE-000095",
@@ -12341,6 +12695,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -12421,6 +12776,7 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
+      "IMG-TEXTURE-000112",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -12510,6 +12866,13 @@
     {
       "id": "a-fancy-medieval-throne-black-background",
       "label": "a-fancy-medieval-throne-black-background",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
+      "id": "a-full-medieval-longsword-standing-uprig",
+      "label": "a-full-medieval-longsword-standing-uprig",
       "synonyms": [],
       "kind": "request",
       "modality": "both"
@@ -17296,8 +17659,8 @@
     }
   ],
   "stats": {
-    "assets": 80,
+    "assets": 82,
     "families": 12,
-    "concepts": 494
+    "concepts": 495
   }
 }

@@ -11,6 +11,7 @@ Counts are from the current catalog (3 bundles).
 | Value | Count | Meaning |
 | --- | --- | --- |
 | `use:tileset` | 0 | designed to repeat as terrain or floor |
+| `use:texture` | 0 | a material texture whose UVs are specific to the image, not a repeating tile |
 | `use:ambience` | 0 | a background bed that loops under play |
 | `use:sfx` | 1 | a one-shot sound effect triggered by an event |
 | `use:music` | 0 | a composed music cue, theme or bed |
@@ -29,7 +30,7 @@ Counts are from the current catalog (3 bundles).
 - `use:ui-icon` implies the asset is already trimmed and readable at small
   sizes; a large illustration that happens to be square is `use:concept-art`.
 - `use:tileset` requires `technical.tileable = true`. If the art repeats but has
-  a seam, it is `use:texture` (propose it) rather than a tileset.
+  a seam, it is `use:texture` rather than a tileset.
 - `use:ambience` is a bed that runs under other sound. A one-shot forest noise is
   a sound effect, and a composed track with a melody is music, not ambience.
 - `use:reference` has no single medium: a texture, a camera loop and a model can

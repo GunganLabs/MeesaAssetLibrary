@@ -51,7 +51,9 @@
   },
   "relations": {
     "parent": null,
-    "variants": [],
+    "variants": [
+      "IMG-TEXTURE-000112"
+    ],
     "collections": []
   },
   "notes": "Generation job ADM-MXC7F268-2C95; variation 1/1; mode image; workflow sdxl; sources none."

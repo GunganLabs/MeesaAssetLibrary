@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000112",
+  "kind": "image",
+  "role": "texture",
+  "title": "A full medieval longsword - PBR maps",
+  "summary": "PBR maps derived from IMG-CONCEPT-000111. Use as a PBR material for the selected image: the albedo is the original image, with normal, curvature and height maps derived from it. Avoid when you need a seamless tiling version or a different albedo.",
+  "tags": [
+    "subject:item/sword",
+    "subject:request/a-full-medieval-longsword-standing-uprig",
+    "use:texture",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "full",
+    "medieval",
+    "longsword",
+    "standing",
+    "upright",
+    "vertical",
+    "pbr",
+    "maps"
+  ],
+  "prompt": "A full medieval longsword standing upright in a vertical... - PBR maps",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc7pb3h-fb6a.png",
+      "bytes": 428276,
+      "mime": "image/png",
+      "sha256": "dab88305a1e8822d66b65abbb6884996af7ffac8028388938793a9f15dd6769e"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 614824,
+      "mime": "image/png",
+      "sha256": "2eb51957e7b495f302dfc2157f5de9a8834c5295ae0e0469c97ce63d35b7481e"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 347579,
+      "mime": "image/png",
+      "sha256": "c561a00d54f2a86e91421dd5801ddb86fdec44580c9aaf2a54e0c6d59606e29f"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 138660,
+      "mime": "image/png",
+      "sha256": "764a1028290ff582a5b297734d0fc8ff8c57d8745cf5315b904ec0b1e121c59a"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": false,
+    "palette": null,
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Deep Bump image to PBR",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000111",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC7PB3H-FB6A; variation 1/1; mode pbr; workflow image-pbr; sources IMG-CONCEPT-000111."
+}

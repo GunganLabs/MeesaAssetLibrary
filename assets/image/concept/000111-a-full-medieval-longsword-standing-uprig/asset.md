@@ -4,3 +4,4 @@ Generated from the prompt: "A full medieval longsword standing upright in a vert
 - Use for: concept-art
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Generation job ADM-MXC7F268-2C95; variation 1/1; mode image; workflow sdxl; sources none.
+PBR maps: `IMG-TEXTURE-000112`.
