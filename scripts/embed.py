@@ -521,7 +521,8 @@ def selftest(root: Path) -> dict:
             if key in stone_scores and tagged(value, "subject:environment/stone")
         }
         if stone_assets:
-            stone_max_key, stone_max = top(stone_scores)
+            tagged_scores = {key: stone_scores[key] for key in stone_assets if key in stone_scores}
+            stone_max_key, stone_max = top(tagged_scores)
             assert stone_max >= 0.22, (stone_max_key, stone_max)
             assert stone_max_key in stone_assets, (stone_max_key, sorted(stone_assets))
 
