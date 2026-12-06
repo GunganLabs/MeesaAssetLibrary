@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T19:31:58.474Z",
+  "generated": "2026-12-06T19:34:23.883Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -6346,6 +6346,94 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000124",
+      "kind": "image",
+      "role": "texture",
+      "title": "Picture of Jar jar as a 1997 ultima online - PBR maps",
+      "summary": "PBR maps derived from IMG-CONCEPT-000117. Use as a PBR material for the selected image: the albedo is the original image, with normal, curvature and height maps derived from it. Avoid when you need a seamless tiling version or a different albedo.",
+      "tags": [
+        "subject:request/picture-of-jar-jar-as-a-1997-ultima",
+        "use:texture",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "picture",
+        "jar",
+        "1997",
+        "ultima",
+        "online",
+        "pbr",
+        "maps"
+      ],
+      "prompt": "Picture of Jar jar as a 1997 ultima online... - PBR maps",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000124-picture-of-jar-jar-as-a-1997-ultima-onli/src/gen-000053.png",
+      "mime": "image/png",
+      "bytes": 632477,
+      "sha256": null,
+      "dir": "assets/image/texture/000124-picture-of-jar-jar-as-a-1997-ultima-onli",
+      "added": "2026-12-06",
+      "text": "Picture of Jar jar as a 1997 ultima online - PBR maps. PBR maps derived from IMG-CONCEPT-000117. Use as a PBR material for the selected image: the albedo is the original image, with normal, curvature and height maps derived from it. Avoid when you need a seamless tiling version or a different albedo. subject:request/picture-of-jar-jar-as-a-1997-ultima, use:texture, format:png, engine:any. picture, jar, 1997, ultima, online, pbr, maps. Picture of Jar jar as a 1997 ultima online... - PBR maps",
+      "tokens": [
+        "picture",
+        "of",
+        "jar",
+        "as",
+        "1997",
+        "ultima",
+        "online",
+        "pbr",
+        "map",
+        "derived",
+        "from",
+        "img",
+        "concept",
+        "000117",
+        "use",
+        "material",
+        "for",
+        "the",
+        "selected",
+        "image",
+        "albedo",
+        "is",
+        "original",
+        "with",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "it",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "seamless",
+        "tiling",
+        "version",
+        "or",
+        "different",
+        "subject",
+        "request",
+        "texture",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -8702,7 +8790,8 @@
     ],
     "1997": [
       "IMG-CONCEPT-000117",
-      "IMG-CONCEPT-000123"
+      "IMG-CONCEPT-000123",
+      "IMG-TEXTURE-000124"
     ],
     "000031": [
       "MDL-PROP-000033"
@@ -8755,6 +8844,9 @@
     ],
     "000116": [
       "IMG-CONCEPT-000122"
+    ],
+    "000117": [
+      "IMG-TEXTURE-000124"
     ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
@@ -8855,7 +8947,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -8913,6 +9006,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -9005,6 +9099,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9156,6 +9251,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9269,6 +9365,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9779,6 +9876,7 @@
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9857,7 +9955,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "cut": [
       "IMG-TEXTURE-000097"
@@ -9937,7 +10036,8 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "designed": [
       "SND-VOICE-000067",
@@ -9973,7 +10073,8 @@
       "SND-VOICE-000068"
     ],
     "different": [
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "diffuse": [
       "IMG-TEXTURE-000095",
@@ -10181,6 +10282,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10455,6 +10557,7 @@
     "for": [
       "IMG-CONCEPT-000031",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -10541,6 +10644,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10650,6 +10754,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10969,7 +11074,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "hello": [
       "SND-VOICE-000068"
@@ -11104,6 +11210,7 @@
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033"
     ],
     "img": [
@@ -11113,6 +11220,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11229,6 +11337,7 @@
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11260,6 +11369,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000040",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11302,7 +11412,8 @@
     ],
     "jar": [
       "IMG-CONCEPT-000117",
-      "IMG-CONCEPT-000123"
+      "IMG-CONCEPT-000123",
+      "IMG-TEXTURE-000124"
     ],
     "joint": [
       "IMG-TEXTURE-000095",
@@ -11511,7 +11622,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
@@ -11557,7 +11669,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "medieva": [
       "SND-MUSIC-000056"
@@ -11784,6 +11897,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -11853,7 +11967,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -11929,6 +12044,7 @@
       "IMG-TEXTURE-000103",
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -12022,7 +12138,8 @@
       "SND-SFX-000055"
     ],
     "online": [
-      "IMG-CONCEPT-000117"
+      "IMG-CONCEPT-000117",
+      "IMG-TEXTURE-000124"
     ],
     "only": [
       "IMG-CONCEPT-000089"
@@ -12094,6 +12211,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -12121,7 +12239,8 @@
       "IMG-CONCEPT-000120",
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "ornate": [
       "IMG-CONCEPT-000031",
@@ -12260,7 +12379,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -12313,6 +12433,7 @@
       "IMG-CONCEPT-000047",
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000048"
     ],
     "piece": [
@@ -12428,7 +12549,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "pocket": [
       "IMG-TEXTURE-000104",
@@ -12786,6 +12908,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -13011,7 +13134,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "second": [
       "SND-MUSIC-000056",
@@ -13037,7 +13161,8 @@
       "IMG-TEXTURE-000107"
     ],
     "selected": [
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "sentence": [
       "SND-VOICE-000068"
@@ -13472,6 +13597,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -13574,7 +13700,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -13667,6 +13794,7 @@
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -13794,7 +13922,8 @@
       "IMG-TEXTURE-000108",
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -13927,7 +14056,8 @@
     ],
     "ultima": [
       "IMG-CONCEPT-000117",
-      "IMG-CONCEPT-000123"
+      "IMG-CONCEPT-000123",
+      "IMG-TEXTURE-000124"
     ],
     "ultra": [
       "IMG-CONCEPT-000034",
@@ -14056,6 +14186,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -14134,7 +14265,8 @@
       "MDL-PROP-000033"
     ],
     "version": [
-      "IMG-TEXTURE-000112"
+      "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124"
     ],
     "vertical": [
       "IMG-CONCEPT-000111",
@@ -14332,6 +14464,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -14405,6 +14538,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -14491,6 +14625,7 @@
       "IMG-TEXTURE-000109",
       "IMG-TEXTURE-000110",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -19422,7 +19557,7 @@
     }
   ],
   "stats": {
-    "assets": 93,
+    "assets": 94,
     "families": 13,
     "concepts": 501
   }

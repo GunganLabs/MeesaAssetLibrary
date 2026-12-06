@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000124",
+  "kind": "image",
+  "role": "texture",
+  "title": "Picture of Jar jar as a 1997 ultima online - PBR maps",
+  "summary": "PBR maps derived from IMG-CONCEPT-000117. Use as a PBR material for the selected image: the albedo is the original image, with normal, curvature and height maps derived from it. Avoid when you need a seamless tiling version or a different albedo.",
+  "tags": [
+    "subject:request/picture-of-jar-jar-as-a-1997-ultima",
+    "use:texture",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "picture",
+    "jar",
+    "1997",
+    "ultima",
+    "online",
+    "pbr",
+    "maps"
+  ],
+  "prompt": "Picture of Jar jar as a 1997 ultima online... - PBR maps",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000053.png",
+      "bytes": 632477,
+      "mime": "image/png",
+      "sha256": "8b1d37e414e12620bdb089a4e2eafc2e11cb450b7c6c1fdb3ccc2e708f12f38f"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 779136,
+      "mime": "image/png",
+      "sha256": "98e8fef01a690dd9fff434173b4ca8a2e2ab7fd35a0defcd122561e37d6b90b5"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 391031,
+      "mime": "image/png",
+      "sha256": "e481563180b68eac40882b11555dbdecdb7b803d4984d7366e79d0ec30fe9c3c"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 171926,
+      "mime": "image/png",
+      "sha256": "1571f0ef657c8dfad5564733526ba3c6f06d643ede1dc875a89d4ee0f292dd7b"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": false,
+    "palette": null,
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Deep Bump image to PBR",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000117",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000053; variation 1/1; mode pbr; workflow image-pbr; sources IMG-CONCEPT-000117."
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T19:31:39.647Z",
+  "updated": "2026-12-06T19:34:24.387Z",
   "requests": {
     "ADM-MXATEG1K-FA3C": {
       "status": "fulfilled",
@@ -804,6 +804,18 @@
       "at": "2026-12-06T19:31:39.647Z",
       "assets": [
         "IMG-CONCEPT-000123"
+      ]
+    },
+    "GEN-000053": {
+      "status": "fulfilled",
+      "mode": "pbr",
+      "workflow": "image-pbr",
+      "sources": [
+        "IMG-CONCEPT-000117"
+      ],
+      "at": "2026-12-06T19:34:24.387Z",
+      "assets": [
+        "IMG-TEXTURE-000124"
       ]
     }
   }
