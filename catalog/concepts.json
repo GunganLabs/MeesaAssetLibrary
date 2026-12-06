@@ -3483,6 +3483,13 @@
       "modality": "both"
     },
     {
+      "id": "show-this-armor-being-magically-changed",
+      "label": "show-this-armor-being-magically-changed",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "show-this-same-armor-but-made-of-wood",
       "label": "show-this-same-armor-but-made-of-wood",
       "synonyms": [],

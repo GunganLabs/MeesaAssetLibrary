@@ -12,13 +12,13 @@ maintained by hand; rebuild the browsable gallery with
 | audio | `assets/audio/` | 7 | two-sword clash effect |
 | doc | `assets/doc/` | 0 | reserved roles only |
 | model | `assets/model/` | 7 | bronze sword TripoSplat |
-| video | `assets/video/` | 1 | empty |
+| video | `assets/video/` | 2 | empty |
 | font | `assets/font/` | 0 | reserved roles only |
 | material | `assets/material/` | 0 | reserved roles only |
 | project | `assets/project/` | 0 | engine export bundles |
 | other | `assets/other/` | 0 | uncategorised, use sparingly |
 
-Total: 26 bundles.
+Total: 27 bundles.
 
 ## Entry points
 

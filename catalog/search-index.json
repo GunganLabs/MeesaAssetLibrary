@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T04:13:27.477Z",
+  "generated": "2026-12-06T04:16:42.256Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -2550,6 +2550,89 @@
         "clapAudio": null,
         "clapText": null
       }
+    },
+    {
+      "id": "VID-CAPTURE-000057",
+      "kind": "video",
+      "role": "capture",
+      "title": "Show this armor being magically changed into wood armor.",
+      "summary": "Generated from the prompt: \"show this armor being magically changed into wood armor.\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio.",
+      "tags": [
+        "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+        "use:reference",
+        "format:mp4",
+        "engine:any"
+      ],
+      "keywords": [
+        "show",
+        "armor",
+        "being",
+        "magically",
+        "changed",
+        "wood"
+      ],
+      "prompt": "show this armor being magically changed into wood armor.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/video/capture/000057-show-this-armor-being-magically-changed/src/gen-000016.mp4",
+      "mime": "video/mp4",
+      "bytes": 1653684,
+      "sha256": null,
+      "dir": "assets/video/capture/000057-show-this-armor-being-magically-changed",
+      "added": "2026-12-05",
+      "text": "Show this armor being magically changed into wood armor. Generated from the prompt: \"show this armor being magically changed into wood armor.\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio. subject:request/a-medieval-platemail-armor-set-on-a-wood, use:reference, format:mp4, engine:any. show, armor, being, magically, changed, wood. show this armor being magically changed into wood armor",
+      "tokens": [
+        "show",
+        "this",
+        "armor",
+        "being",
+        "magically",
+        "changed",
+        "into",
+        "wood",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "use",
+        "as",
+        "motion",
+        "reference",
+        "camera",
+        "plate",
+        "or",
+        "trailer",
+        "shot",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "loop",
+        "precise",
+        "timing",
+        "clean",
+        "without",
+        "audio",
+        "subject",
+        "request",
+        "medieval",
+        "platemail",
+        "set",
+        "on",
+        "format",
+        "mp4",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 45,
+        "clipText": 46,
+        "clapAudio": null,
+        "clapText": null
+      }
     }
   ],
   "tokens": {
@@ -2686,7 +2769,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "arm": [
       "IMG-CONCEPT-000043"
@@ -2696,7 +2780,8 @@
       "IMG-CONCEPT-000037",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "art": [
       "IMG-CONCEPT-000031",
@@ -2737,7 +2822,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "at": [
       "IMG-CONCEPT-000031"
@@ -2746,7 +2832,8 @@
       "SND-MUSIC-000056"
     ],
     "audio": [
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "avoid": [
       "IMG-CONCEPT-000031",
@@ -2773,7 +2860,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "back": [
       "IMG-CONCEPT-000045"
@@ -2802,6 +2890,9 @@
     ],
     "before": [
       "SND-MUSIC-000056"
+    ],
+    "being": [
+      "VID-CAPTURE-000057"
     ],
     "bipedal": [
       "IMG-CONCEPT-000043"
@@ -2861,7 +2952,8 @@
       "SND-MUSIC-000056"
     ],
     "camera": [
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "carried": [
       "SND-MUSIC-000056"
@@ -2877,6 +2969,9 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000050"
+    ],
+    "changed": [
+      "VID-CAPTURE-000057"
     ],
     "character": [
       "IMG-CONCEPT-000047"
@@ -2910,7 +3005,8 @@
       "SND-SFX-000052",
       "SND-SFX-000053",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "cleanly": [
       "IMG-CONCEPT-000031"
@@ -3091,7 +3187,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "engraved": [
       "IMG-CONCEPT-000031",
@@ -3235,7 +3332,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "four": [
       "IMG-CONCEPT-000045"
@@ -3267,7 +3365,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "full": [
       "IMG-CONCEPT-000043",
@@ -3326,7 +3425,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "generation": [
       "SND-MUSIC-000056"
@@ -3452,7 +3552,8 @@
       "IMG-CONCEPT-000040"
     ],
     "into": [
-      "SND-SFX-000054"
+      "SND-SFX-000054",
+      "VID-CAPTURE-000057"
     ],
     "intricate": [
       "IMG-CONCEPT-000031",
@@ -3577,7 +3678,8 @@
     ],
     "loop": [
       "SND-MUSIC-000056",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "loopable": [
       "SND-MUSIC-000056"
@@ -3591,6 +3693,9 @@
     "made": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041"
+    ],
+    "magically": [
+      "VID-CAPTURE-000057"
     ],
     "make": [
       "IMG-CONCEPT-000040",
@@ -3615,7 +3720,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "SND-MUSIC-000056",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "melee": [
       "SND-SFX-000032"
@@ -3671,7 +3777,8 @@
       "SND-SFX-000032"
     ],
     "motion": [
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "mp3": [
       "SND-MUSIC-000056",
@@ -3683,7 +3790,8 @@
       "SND-SFX-000055"
     ],
     "mp4": [
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "music": [
       "SND-MUSIC-000056",
@@ -3721,7 +3829,8 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "no": [
       "SND-SFX-000032",
@@ -3777,7 +3886,8 @@
       "SND-SFX-000032",
       "SND-SFX-000051",
       "SND-SFX-000053",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "one": [
       "SND-SFX-000051",
@@ -3807,7 +3917,8 @@
       "MDL-PROP-000049",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "ornate": [
       "IMG-CONCEPT-000031",
@@ -3893,14 +4004,16 @@
     "plate": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000045",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "platemail": [
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000037",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "ply": [
       "MDL-PROP-000033",
@@ -3941,7 +4054,8 @@
       "IMG-CONCEPT-000045"
     ],
     "precise": [
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "predator": [
       "IMG-CONCEPT-000043"
@@ -3973,7 +4087,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "prop": [
       "MDL-PROP-000033"
@@ -4050,7 +4165,8 @@
       "MDL-PROP-000048",
       "MDL-PROP-000049",
       "SND-MUSIC-000056",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "request": [
       "IMG-CONCEPT-000034",
@@ -4075,7 +4191,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "requested": [
       "IMG-CONCEPT-000037",
@@ -4156,7 +4273,8 @@
       "IMG-CONCEPT-000037",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "sfx": [
       "SND-SFX-000032",
@@ -4190,12 +4308,14 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "show": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "side": [
       "IMG-CONCEPT-000031"
@@ -4340,7 +4460,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "subtle": [
       "IMG-CONCEPT-000031",
@@ -4396,7 +4517,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "their": [
       "VID-CAPTURE-000038"
@@ -4410,7 +4532,8 @@
     "this": [
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000050",
-      "MDL-PROP-000041"
+      "MDL-PROP-000041",
+      "VID-CAPTURE-000057"
     ],
     "three": [
       "IMG-CONCEPT-000044"
@@ -4423,7 +4546,8 @@
       "IMG-CONCEPT-000050"
     ],
     "timing": [
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "tin": [
       "SND-SFX-000053"
@@ -4446,7 +4570,8 @@
     "trailer": [
       "IMG-CONCEPT-000031",
       "SND-SFX-000032",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "transparent": [
       "IMG-CONCEPT-000031"
@@ -4525,7 +4650,8 @@
       "SND-SFX-000053",
       "SND-SFX-000054",
       "SND-SFX-000055",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "using": [
       "SND-SFX-000051",
@@ -4609,7 +4735,8 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "where": [
       "MDL-PROP-000033"
@@ -4639,7 +4766,8 @@
       "VID-CAPTURE-000038"
     ],
     "without": [
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "wood": [
       "IMG-CONCEPT-000034",
@@ -4647,7 +4775,8 @@
       "IMG-CONCEPT-000037",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ],
     "yellow": [
       "IMG-CONCEPT-000040"
@@ -4661,7 +4790,8 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000057"
     ]
   },
   "families": {
@@ -8152,6 +8282,13 @@
       "modality": "both"
     },
     {
+      "id": "show-this-armor-being-magically-changed",
+      "label": "show-this-armor-being-magically-changed",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "show-this-same-armor-but-made-of-wood",
       "label": "show-this-same-armor-but-made-of-wood",
       "synonyms": [],
@@ -9256,8 +9393,8 @@
     }
   ],
   "stats": {
-    "assets": 26,
+    "assets": 27,
     "families": 1,
-    "concepts": 464
+    "concepts": 465
   }
 }

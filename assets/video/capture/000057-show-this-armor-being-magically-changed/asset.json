@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "VID-CAPTURE-000057",
+  "kind": "video",
+  "role": "capture",
+  "title": "Show this armor being magically changed into wood armor.",
+  "summary": "Generated from the prompt: \"show this armor being magically changed into wood armor.\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio.",
+  "tags": [
+    "subject:request/a-medieval-platemail-armor-set-on-a-wood",
+    "use:reference",
+    "format:mp4",
+    "engine:any"
+  ],
+  "keywords": [
+    "show",
+    "armor",
+    "being",
+    "magically",
+    "changed",
+    "wood"
+  ],
+  "prompt": "show this armor being magically changed into wood armor.",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000016.mp4",
+      "bytes": 1653684,
+      "mime": "video/mp4",
+      "sha256": "e3511e740fc86ada3aef929e885aa63b95a22bb572ccebefc420d8f9b0096dd0"
+    }
+  ],
+  "technical": {
+    "duration_s": 8,
+    "resolution": "864x480",
+    "fps": 24,
+    "codec": "h264"
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI MiniMax H3 reference-to-video",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000016; mode video; workflow video-reference; sources IMG-CONCEPT-000034, IMG-CONCEPT-000037."
+}
