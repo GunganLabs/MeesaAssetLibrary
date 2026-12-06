@@ -46,7 +46,9 @@
   },
   "relations": {
     "parent": null,
-    "variants": [],
+    "variants": [
+      "MDL-PROP-000048"
+    ],
     "collections": []
   },
   "notes": "Generation job GEN-000008; mode image; workflow sdxl; sources none."

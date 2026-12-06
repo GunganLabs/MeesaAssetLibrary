@@ -4,3 +4,4 @@ Generated from the prompt: "Generate a picture of a blue wisp of smoke character
 - Use for: concept-art
 - Technical: width=1024, height=1024, alpha=false, tileable=null, palette=null
 - Notes: Generation job GEN-000008; mode image; workflow sdxl; sources none.
+3D splat: `MDL-PROP-000048`.

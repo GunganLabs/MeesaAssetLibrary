@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:29:28.052Z",
+  "generated": "2026-12-06T03:31:16.652Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -1479,6 +1479,94 @@
       }
     },
     {
+      "id": "MDL-PROP-000048",
+      "kind": "model",
+      "role": "prop",
+      "title": "Generate a picture of a blue wisp of smoke......",
+      "summary": "Generated from IMG-CONCEPT-000047 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+      "tags": [
+        "subject:request/generate-a-picture-of-a-blue-wisp-of",
+        "use:reference",
+        "format:ply",
+        "engine:any"
+      ],
+      "keywords": [
+        "generate",
+        "picture",
+        "blue",
+        "wisp",
+        "smoke",
+        "splat"
+      ],
+      "prompt": "Generate a picture of a blue wisp of smoke... - 3D splat",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/model/prop/000048-generate-a-picture-of-a-blue-wisp-of-smo/src/3d-img-concept-000047-mxbaafo0.ply",
+      "mime": "application/octet-stream",
+      "bytes": 4456863,
+      "sha256": null,
+      "dir": "assets/model/prop/000048-generate-a-picture-of-a-blue-wisp-of-smo",
+      "added": "2026-12-05",
+      "text": "Generate a picture of a blue wisp of smoke. Generated from IMG-CONCEPT-000047 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry. subject:request/generate-a-picture-of-a-blue-wisp-of, use:reference, format:ply, engine:any. generate, picture, blue, wisp, smoke, splat. Generate a picture of a blue wisp of smoke... - 3D splat",
+      "tokens": [
+        "generate",
+        "picture",
+        "of",
+        "blue",
+        "wisp",
+        "smoke",
+        "generated",
+        "from",
+        "img",
+        "concept",
+        "000047",
+        "with",
+        "triposplat",
+        "use",
+        "in",
+        "the",
+        "gallery",
+        "splat",
+        "viewer",
+        "or",
+        "as",
+        "3d",
+        "reference",
+        "it",
+        "is",
+        "gaussian",
+        "not",
+        "textured",
+        "rigged",
+        "mesh",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "clean",
+        "topology",
+        "uvs",
+        "animation",
+        "ready",
+        "geometry",
+        "subject",
+        "request",
+        "format",
+        "ply",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 30,
+        "clipText": 31,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "SND-SFX-000032",
       "kind": "audio",
       "role": "sfx",
@@ -1590,7 +1678,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 30,
+        "clipText": 32,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -1681,8 +1769,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 31,
-        "clipText": 32,
+        "clipImage": 33,
+        "clipText": 34,
         "clapAudio": null,
         "clapText": null
       }
@@ -1710,6 +1798,9 @@
     "000043": [
       "MDL-PROP-000046"
     ],
+    "000047": [
+      "MDL-PROP-000048"
+    ],
     "1024x1024": [
       "IMG-CONCEPT-000031"
     ],
@@ -1721,7 +1812,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "4k": [
       "IMG-CONCEPT-000034"
@@ -1765,7 +1857,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "any": [
       "IMG-CONCEPT-000031",
@@ -1783,6 +1876,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1825,6 +1919,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ],
     "at": [
@@ -1849,6 +1944,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -1895,7 +1991,8 @@
       "MDL-PROP-000033"
     ],
     "blue": [
-      "IMG-CONCEPT-000047"
+      "IMG-CONCEPT-000047",
+      "MDL-PROP-000048"
     ],
     "blunt": [
       "SND-SFX-000032"
@@ -1957,6 +2054,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ],
     "cleanly": [
@@ -1995,7 +2093,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "crafting": [
       "SND-SFX-000032"
@@ -2078,6 +2177,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2170,6 +2270,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2194,6 +2295,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ],
     "full": [
@@ -2207,7 +2309,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "game": [
       "IMG-CONCEPT-000031",
@@ -2218,10 +2321,12 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "generate": [
-      "IMG-CONCEPT-000047"
+      "IMG-CONCEPT-000047",
+      "MDL-PROP-000048"
     ],
     "generated": [
       "IMG-CONCEPT-000034",
@@ -2238,6 +2343,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ],
     "geometry": [
@@ -2245,7 +2351,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "green": [
       "IMG-CONCEPT-000035"
@@ -2313,7 +2420,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "impact": [
       "SND-SFX-000032"
@@ -2327,6 +2435,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032"
     ],
     "instead": [
@@ -2354,7 +2463,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "isolated": [
       "IMG-CONCEPT-000031",
@@ -2370,6 +2480,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032"
     ],
     "item": [
@@ -2449,7 +2560,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "metal": [
       "SND-SFX-000032"
@@ -2505,6 +2617,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ],
     "no": [
@@ -2515,7 +2628,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "of": [
       "IMG-CONCEPT-000037",
@@ -2528,6 +2642,7 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2561,6 +2676,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2613,7 +2729,8 @@
       "SND-SFX-000032"
     ],
     "picture": [
-      "IMG-CONCEPT-000047"
+      "IMG-CONCEPT-000047",
+      "MDL-PROP-000048"
     ],
     "piece": [
       "VID-CAPTURE-000038"
@@ -2644,7 +2761,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "png": [
       "IMG-CONCEPT-000031",
@@ -2719,7 +2837,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "realistic": [
       "IMG-CONCEPT-000031",
@@ -2736,6 +2855,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ],
     "request": [
@@ -2752,6 +2872,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ],
     "requested": [
@@ -2782,7 +2903,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "rim": [
       "IMG-CONCEPT-000031",
@@ -2852,7 +2974,8 @@
       "IMG-CONCEPT-000031"
     ],
     "smoke": [
-      "IMG-CONCEPT-000047"
+      "IMG-CONCEPT-000047",
+      "MDL-PROP-000048"
     ],
     "so": [
       "MDL-PROP-000033"
@@ -2886,7 +3009,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "stand": [
       "IMG-CONCEPT-000034",
@@ -2943,6 +3067,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -2967,7 +3092,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -2985,6 +3111,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -3006,7 +3133,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "trailer": [
       "IMG-CONCEPT-000031",
@@ -3027,7 +3155,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "twice": [
       "SND-SFX-000032"
@@ -3066,6 +3195,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -3074,7 +3204,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "variant": [
       "IMG-CONCEPT-000037",
@@ -3093,7 +3224,8 @@
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
-      "MDL-PROP-000046"
+      "MDL-PROP-000046",
+      "MDL-PROP-000048"
     ],
     "voice": [
       "SND-SFX-000032"
@@ -3125,13 +3257,15 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ],
     "where": [
       "MDL-PROP-000033"
     ],
     "wisp": [
-      "IMG-CONCEPT-000047"
+      "IMG-CONCEPT-000047",
+      "MDL-PROP-000048"
     ],
     "with": [
       "IMG-CONCEPT-000031",
@@ -3143,6 +3277,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
@@ -3167,6 +3302,7 @@
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "MDL-PROP-000046",
+      "MDL-PROP-000048",
       "VID-CAPTURE-000038"
     ]
   },
@@ -7713,7 +7849,7 @@
     }
   ],
   "stats": {
-    "assets": 17,
+    "assets": 18,
     "families": 1,
     "concepts": 457
   }

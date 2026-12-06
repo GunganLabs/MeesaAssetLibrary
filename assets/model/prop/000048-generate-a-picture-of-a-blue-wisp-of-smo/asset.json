@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000048",
+  "kind": "model",
+  "role": "prop",
+  "title": "Generate a picture of a blue wisp of smoke......",
+  "summary": "Generated from IMG-CONCEPT-000047 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/generate-a-picture-of-a-blue-wisp-of",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "generate",
+    "picture",
+    "blue",
+    "wisp",
+    "smoke",
+    "splat"
+  ],
+  "prompt": "Generate a picture of a blue wisp of smoke... - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000047-mxbaafo0.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "47eb7ad1b91cb404c32fa3ae96872ba7315eec81c196004fc5646f22f6ce6e06"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000047",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000047-MXBAAFO0; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000047."
+}
