@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T03:15:57.049Z",
+  "generated": "2026-12-06T03:16:27.423Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -778,6 +778,123 @@
       }
     },
     {
+      "id": "IMG-CONCEPT-000045",
+      "kind": "image",
+      "role": "concept",
+      "title": "A highly detailed 3D dinosaur model of a Stegosaurus,...",
+      "summary": "Generated from the prompt: \"A highly detailed 3D dinosaur model of a Stegosaurus, four-legged herbivore with a row of large plates along its back and a spiked tail, full body in a natural standing pose, isolated on a plain solid black background, clean studio product lighting, sharp focus, centered composition, high resolution.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/a-highly-detailed-3d-dinosaur-model-of-a",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "highly",
+        "detailed",
+        "dinosaur",
+        "model",
+        "stegosaurus",
+        "four",
+        "legged",
+        "herbivore",
+        "row",
+        "large",
+        "plates",
+        "along"
+      ],
+      "prompt": "A highly detailed 3D dinosaur model of a Stegosaurus, four-legged herbivore with a row of large plates along its back and a spiked tail, full body in a natural standing pose, isolated on a plain solid black background, clean studio product lighting, sharp focus, centered composition, high resolution.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000045-a-highly-detailed-3d-dinosaur-model-of-a/src/gen-000007.png",
+      "mime": "image/png",
+      "bytes": 1225411,
+      "sha256": null,
+      "dir": "assets/image/concept/000045-a-highly-detailed-3d-dinosaur-model-of-a",
+      "added": "2026-12-05",
+      "text": "A highly detailed 3D dinosaur model of a Stegosaurus,. Generated from the prompt: \"A highly detailed 3D dinosaur model of a Stegosaurus, four-legged herbivore with a row of large plates along its back and a spiked tail, full body in a natural standing pose, isolated on a plain solid black background, clean studio product lighting, sharp focus, centered composition, high resolution.\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/a-highly-detailed-3d-dinosaur-model-of-a, use:concept-art, format:png, engine:any. highly, detailed, dinosaur, model, stegosaurus, four, legged, herbivore, row, large, plates, along. A highly detailed 3D dinosaur model of a Stegosaurus, four-legged herbivore with a row of large plates along its back and a spiked tail, full body in a natural standing pose, isolated on a plain solid black background, clean studio product lighting, sharp focus, centered composition, high resolution",
+      "tokens": [
+        "highly",
+        "detailed",
+        "3d",
+        "dinosaur",
+        "model",
+        "of",
+        "stegosaurus",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "four",
+        "legged",
+        "herbivore",
+        "with",
+        "row",
+        "large",
+        "plate",
+        "along",
+        "its",
+        "back",
+        "and",
+        "spiked",
+        "tail",
+        "full",
+        "body",
+        "in",
+        "natural",
+        "standing",
+        "pose",
+        "isolated",
+        "on",
+        "plain",
+        "solid",
+        "black",
+        "background",
+        "clean",
+        "studio",
+        "product",
+        "lighting",
+        "sharp",
+        "focus",
+        "centered",
+        "composition",
+        "high",
+        "resolution",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 16,
+        "clipText": 17,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -907,8 +1024,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 16,
-        "clipText": 17,
+        "clipImage": 18,
+        "clipText": 19,
         "clapAudio": null,
         "clapText": null
       }
@@ -1002,8 +1119,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 18,
-        "clipText": 19,
+        "clipImage": 20,
+        "clipText": 21,
         "clapAudio": null,
         "clapText": null
       }
@@ -1097,8 +1214,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 20,
-        "clipText": 21,
+        "clipImage": 22,
+        "clipText": 23,
         "clapAudio": null,
         "clapText": null
       }
@@ -1185,8 +1302,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 22,
-        "clipText": 23,
+        "clipImage": 24,
+        "clipText": 25,
         "clapAudio": null,
         "clapText": null
       }
@@ -1303,7 +1420,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 24,
+        "clipText": 26,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -1394,8 +1511,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 25,
-        "clipText": 26,
+        "clipImage": 27,
+        "clipText": 28,
         "clapAudio": null,
         "clapText": null
       }
@@ -1426,6 +1543,7 @@
     "3d": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1448,6 +1566,9 @@
     "age": [
       "IMG-CONCEPT-000031"
     ],
+    "along": [
+      "IMG-CONCEPT-000045"
+    ],
     "amazon": [
       "IMG-CONCEPT-000035"
     ],
@@ -1461,6 +1582,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -1479,6 +1601,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1505,6 +1628,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -1516,6 +1640,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1537,12 +1662,16 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
+    ],
+    "back": [
+      "IMG-CONCEPT-000045"
     ],
     "backgrou": [
       "IMG-CONCEPT-000036",
@@ -1556,6 +1685,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042"
@@ -1571,6 +1701,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042"
@@ -1584,7 +1715,8 @@
     ],
     "body": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "bony": [
       "IMG-CONCEPT-000044"
@@ -1608,6 +1740,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033"
     ],
     "change": [
@@ -1627,6 +1760,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1650,7 +1784,8 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "concept": [
       "IMG-CONCEPT-000031",
@@ -1661,6 +1796,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1679,7 +1815,8 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "dark": [
       "IMG-CONCEPT-000031"
@@ -1695,11 +1832,13 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033"
     ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "downscale": [
       "IMG-CONCEPT-000031"
@@ -1734,6 +1873,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1752,7 +1892,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -1784,6 +1925,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "SND-SFX-000032"
     ],
     "five": [
@@ -1797,6 +1939,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033"
     ],
     "foley": [
@@ -1818,12 +1961,16 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
+    ],
+    "four": [
+      "IMG-CONCEPT-000045"
     ],
     "frill": [
       "IMG-CONCEPT-000044"
@@ -1836,6 +1983,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1845,6 +1993,7 @@
     "full": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000039"
     ],
     "gallery": [
@@ -1871,6 +2020,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1896,14 +2046,19 @@
     "heavy": [
       "IMG-CONCEPT-000044"
     ],
+    "herbivore": [
+      "IMG-CONCEPT-000045"
+    ],
     "high": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "highly": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033"
     ],
     "hit": [
@@ -1929,7 +2084,8 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -1948,6 +2104,7 @@
     "in": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1973,6 +2130,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -1981,7 +2139,8 @@
     "isolated": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "it": [
       "IMG-CONCEPT-000031",
@@ -1998,22 +2157,30 @@
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
+    "its": [
+      "IMG-CONCEPT-000045"
+    ],
     "key": [
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000034",
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "label": [
       "VID-CAPTURE-000038"
     ],
     "large": [
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "leather": [
       "SND-SFX-000032"
+    ],
+    "legged": [
+      "IMG-CONCEPT-000045"
     ],
     "library": [
       "MDL-PROP-000033"
@@ -2022,6 +2189,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033"
     ],
     "linked": [
@@ -2072,7 +2240,8 @@
     ],
     "model": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "moment": [
       "SND-SFX-000032"
@@ -2096,6 +2265,7 @@
     "natural": [
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "SND-SFX-000032"
     ],
     "near": [
@@ -2126,6 +2296,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2139,6 +2310,7 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "SND-SFX-000032",
@@ -2154,6 +2326,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2190,7 +2363,8 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "patina": [
       "IMG-CONCEPT-000031",
@@ -2216,10 +2390,12 @@
     ],
     "plain": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "plate": [
       "IMG-CONCEPT-000031",
+      "IMG-CONCEPT-000045",
       "VID-CAPTURE-000038"
     ],
     "platemail": [
@@ -2243,7 +2419,8 @@
       "IMG-CONCEPT-000037",
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "polished": [
       "IMG-CONCEPT-000031",
@@ -2255,7 +2432,8 @@
     ],
     "pose": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "precise": [
       "VID-CAPTURE-000038"
@@ -2269,7 +2447,8 @@
     ],
     "product": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "prompt": [
       "IMG-CONCEPT-000034",
@@ -2279,6 +2458,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "VID-CAPTURE-000038"
     ],
     "prop": [
@@ -2327,6 +2507,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -2341,11 +2522,13 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "resolution": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "resonant": [
       "SND-SFX-000032"
@@ -2368,6 +2551,9 @@
     "ringing": [
       "SND-SFX-000032"
     ],
+    "row": [
+      "IMG-CONCEPT-000045"
+    ],
     "same": [
       "IMG-CONCEPT-000037",
       "MDL-PROP-000041"
@@ -2389,6 +2575,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -2426,7 +2613,8 @@
     ],
     "solid": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "sound": [
       "SND-SFX-000032"
@@ -2440,7 +2628,11 @@
       "IMG-CONCEPT-000035",
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
+    ],
+    "spiked": [
+      "IMG-CONCEPT-000045"
     ],
     "splat": [
       "MDL-PROP-000033",
@@ -2454,18 +2646,23 @@
     ],
     "standing": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "steel": [
       "IMG-CONCEPT-000031",
       "SND-SFX-000032"
+    ],
+    "stegosaurus": [
+      "IMG-CONCEPT-000045"
     ],
     "sting": [
       "SND-SFX-000032"
     ],
     "studio": [
       "IMG-CONCEPT-000043",
-      "IMG-CONCEPT-000044"
+      "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045"
     ],
     "style": [
       "IMG-CONCEPT-000031",
@@ -2474,6 +2671,7 @@
       "IMG-CONCEPT-000036",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "SND-SFX-000032"
     ],
@@ -2489,6 +2687,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2509,6 +2708,9 @@
       "SND-SFX-000032",
       "VID-CAPTURE-000038"
     ],
+    "tail": [
+      "IMG-CONCEPT-000045"
+    ],
     "textured": [
       "MDL-PROP-000033",
       "MDL-PROP-000039",
@@ -2524,6 +2726,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2599,6 +2802,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -2654,6 +2858,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -2666,6 +2871,7 @@
       "IMG-CONCEPT-000031",
       "IMG-CONCEPT-000043",
       "IMG-CONCEPT-000044",
+      "IMG-CONCEPT-000045",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7232,7 +7438,7 @@
     }
   ],
   "stats": {
-    "assets": 14,
+    "assets": 15,
     "families": 1,
     "concepts": 456
   }
