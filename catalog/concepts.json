@@ -749,6 +749,13 @@
       "modality": "both"
     },
     {
+      "id": "castle-wall-section-of-stone-photograph",
+      "label": "castle-wall-section-of-stone-photograph",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "cat",
       "label": "cat",
       "synonyms": [
@@ -1166,6 +1173,13 @@
         "ominous"
       ],
       "kind": "mood",
+      "modality": "both"
+    },
+    {
+      "id": "dark-blue-grey-slate-flagstone-paving-la",
+      "label": "dark-blue-grey-slate-flagstone-paving-la",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
@@ -2877,6 +2891,13 @@
       "modality": "both"
     },
     {
+      "id": "packed-sandy-dirt-trail-fine-gravel-and",
+      "label": "packed-sandy-dirt-trail-fine-gravel-and",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "paint",
       "label": "paint",
       "synonyms": [
@@ -3706,6 +3727,13 @@
         "cranium"
       ],
       "kind": "item",
+      "modality": "both"
+    },
+    {
+      "id": "slate-walkway",
+      "label": "slate-walkway",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
@@ -4604,6 +4632,13 @@
         "weaponry"
       ],
       "kind": "item",
+      "modality": "both"
+    },
+    {
+      "id": "weathered-granite-cobblestone-paving-rou",
+      "label": "weathered-granite-cobblestone-paving-rou",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {

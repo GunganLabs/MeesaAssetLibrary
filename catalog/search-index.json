@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T16:34:31.456Z",
+  "generated": "2026-12-06T16:34:50.356Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3466,8 +3466,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 78,
+        "clipText": 79,
         "clapAudio": null,
         "clapText": null
       }
@@ -3595,8 +3595,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 80,
+        "clipText": 81,
         "clapAudio": null,
         "clapText": null
       }
@@ -3715,8 +3715,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 82,
+        "clipText": 83,
         "clapAudio": null,
         "clapText": null
       }
@@ -3831,8 +3831,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 84,
+        "clipText": 85,
         "clapAudio": null,
         "clapText": null
       }
@@ -3906,8 +3906,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 86,
+        "clipText": 87,
         "clapAudio": null,
         "clapText": null
       }
@@ -3989,8 +3989,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 88,
+        "clipText": 89,
         "clapAudio": null,
         "clapText": null
       }
@@ -4072,8 +4072,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 90,
+        "clipText": 91,
         "clapAudio": null,
         "clapText": null
       }
@@ -4155,8 +4155,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 92,
+        "clipText": 93,
         "clapAudio": null,
         "clapText": null
       }
@@ -4238,8 +4238,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 94,
+        "clipText": 95,
         "clapAudio": null,
         "clapText": null
       }
@@ -4374,8 +4374,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 78,
-        "clipText": 79,
+        "clipImage": 96,
+        "clipText": 97,
         "clapAudio": null,
         "clapText": null
       }
@@ -4469,8 +4469,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 80,
-        "clipText": 81,
+        "clipImage": 98,
+        "clipText": 99,
         "clapAudio": null,
         "clapText": null
       }
@@ -4564,8 +4564,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 82,
-        "clipText": 83,
+        "clipImage": 100,
+        "clipText": 101,
         "clapAudio": null,
         "clapText": null
       }
@@ -4652,8 +4652,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 84,
-        "clipText": 85,
+        "clipImage": 102,
+        "clipText": 103,
         "clapAudio": null,
         "clapText": null
       }
@@ -4740,8 +4740,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 86,
-        "clipText": 87,
+        "clipImage": 104,
+        "clipText": 105,
         "clapAudio": null,
         "clapText": null
       }
@@ -4828,8 +4828,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 88,
-        "clipText": 89,
+        "clipImage": 106,
+        "clipText": 107,
         "clapAudio": null,
         "clapText": null
       }
@@ -4916,8 +4916,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 90,
-        "clipText": 91,
+        "clipImage": 108,
+        "clipText": 109,
         "clapAudio": null,
         "clapText": null
       }
@@ -5007,8 +5007,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 92,
-        "clipText": 93,
+        "clipImage": 110,
+        "clipText": 111,
         "clapAudio": null,
         "clapText": null
       }
@@ -5098,8 +5098,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 94,
-        "clipText": 95,
+        "clipImage": 112,
+        "clipText": 113,
         "clapAudio": null,
         "clapText": null
       }
@@ -5189,8 +5189,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 96,
-        "clipText": 97,
+        "clipImage": 114,
+        "clipText": 115,
         "clapAudio": null,
         "clapText": null
       }
@@ -5278,8 +5278,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 98,
-        "clipText": 99,
+        "clipImage": 116,
+        "clipText": 117,
         "clapAudio": null,
         "clapText": null
       }
@@ -5386,7 +5386,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 100,
+        "clipText": 118,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -5503,7 +5503,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 101,
+        "clipText": 119,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -5602,7 +5602,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 102,
+        "clipText": 120,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -5699,7 +5699,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 103,
+        "clipText": 121,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -5797,7 +5797,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 104,
+        "clipText": 122,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -5894,7 +5894,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 105,
+        "clipText": 123,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -5992,7 +5992,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 106,
+        "clipText": 124,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -6077,7 +6077,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 107,
+        "clipText": 125,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -6172,7 +6172,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 108,
+        "clipText": 126,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -6252,7 +6252,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 109,
+        "clipText": 127,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -6332,7 +6332,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 110,
+        "clipText": 128,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -6408,7 +6408,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 111,
+        "clipText": 129,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -6499,8 +6499,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 112,
-        "clipText": 113,
+        "clipImage": 130,
+        "clipText": 131,
         "clapAudio": null,
         "clapText": null
       }
@@ -6582,8 +6582,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 114,
-        "clipText": 115,
+        "clipImage": 132,
+        "clipText": 133,
         "clapAudio": null,
         "clapText": null
       }
@@ -11850,6 +11850,13 @@
       "modality": "both"
     },
     {
+      "id": "castle-wall-section-of-stone-photograph",
+      "label": "castle-wall-section-of-stone-photograph",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "cat",
       "label": "cat",
       "synonyms": [
@@ -12267,6 +12274,13 @@
         "ominous"
       ],
       "kind": "mood",
+      "modality": "both"
+    },
+    {
+      "id": "dark-blue-grey-slate-flagstone-paving-la",
+      "label": "dark-blue-grey-slate-flagstone-paving-la",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
@@ -13978,6 +13992,13 @@
       "modality": "both"
     },
     {
+      "id": "packed-sandy-dirt-trail-fine-gravel-and",
+      "label": "packed-sandy-dirt-trail-fine-gravel-and",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "paint",
       "label": "paint",
       "synonyms": [
@@ -14807,6 +14828,13 @@
         "cranium"
       ],
       "kind": "item",
+      "modality": "both"
+    },
+    {
+      "id": "slate-walkway",
+      "label": "slate-walkway",
+      "synonyms": [],
+      "kind": "request",
       "modality": "both"
     },
     {
@@ -15708,6 +15736,13 @@
       "modality": "both"
     },
     {
+      "id": "weathered-granite-cobblestone-paving-rou",
+      "label": "weathered-granite-cobblestone-paving-rou",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "well",
       "label": "well",
       "synonyms": [
@@ -15830,6 +15865,6 @@
   "stats": {
     "assets": 73,
     "families": 10,
-    "concepts": 484
+    "concepts": 489
   }
 }
