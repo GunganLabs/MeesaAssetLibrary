@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T00:41:21.034Z",
+  "updated": "2026-12-06T00:42:20.303Z",
   "requests": {
     "3d-img-concept-000031": {
       "status": "fulfilled",
@@ -18,6 +18,15 @@
       "at": "2026-12-06T00:41:21.034Z",
       "prototype": true,
       "query": "3d-img-concept-000037"
+    },
+    "3d-img-concept-000036": {
+      "status": "fulfilled",
+      "query": "3d-img-concept-000036",
+      "at": "2026-12-06T00:42:20.303Z",
+      "prototype": true,
+      "assets": [
+        "MDL-PROP-000042"
+      ]
     }
   }
 }

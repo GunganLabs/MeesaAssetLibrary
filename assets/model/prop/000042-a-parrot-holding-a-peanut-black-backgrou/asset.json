@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "MDL-PROP-000042",
+  "kind": "model",
+  "role": "prop",
+  "title": "A parrot holding a peanut, black background. - 3D...",
+  "summary": "Generated from IMG-CONCEPT-000036 with TripoSplat. Use in the gallery splat viewer or as a 3D reference; it is a Gaussian splat, not a textured, rigged mesh. Avoid when you need clean topology, UVs or animation-ready geometry.",
+  "tags": [
+    "subject:request/a-parrot-holding-a-peanut-black-backgrou",
+    "use:reference",
+    "format:ply",
+    "engine:any"
+  ],
+  "keywords": [
+    "parrot",
+    "holding",
+    "peanut",
+    "black",
+    "background",
+    "splat"
+  ],
+  "prompt": "A parrot holding a peanut, black background. - 3D splat",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/3d-img-concept-000036-mxb4931u.ply",
+      "bytes": 4456863,
+      "mime": "application/octet-stream",
+      "sha256": "edd465f04bb99e8f6829a46d004923914673d12789384c2312517273e84eed25"
+    }
+  ],
+  "technical": {
+    "format": "ply",
+    "splats": 65536,
+    "flipY": true
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI TripoSplat",
+    "captured": "2026-12-05"
+  },
+  "relations": {
+    "parent": "IMG-CONCEPT-000036",
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job 3D-IMG-CONCEPT-000036-MXB4931U; mode 3d; workflow image-to-3d-direct; sources IMG-CONCEPT-000036."
+}
