@@ -2493,6 +2493,13 @@
       "modality": "both"
     },
     {
+      "id": "medieval-brick-wall",
+      "label": "medieval-brick-wall",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "menu",
       "label": "menu",
       "synonyms": [
