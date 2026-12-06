@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000097",
+  "kind": "image",
+  "role": "texture",
+  "title": "Dark blue-grey slate flagstone paving, large cut rectangular slabs,...",
+  "summary": "Seamless PBR texture generated from: \"dark blue-grey slate flagstone paving, large cut rectangular slabs, fine cleft stone texture, damp surface after rain, thin pale mortar joints, chipped worn edges, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/dark-blue-grey-slate-flagstone-paving-la",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "dark",
+    "blue",
+    "grey",
+    "slate",
+    "flagstone",
+    "paving",
+    "large",
+    "cut",
+    "rectangular",
+    "slabs",
+    "fine",
+    "cleft"
+  ],
+  "prompt": "dark blue-grey slate flagstone paving, large cut rectangular slabs, fine cleft stone texture, damp surface after rain, thin pale mortar joints, chipped worn edges, flat top-down orthographic material scan, even diffuse light, no cast shadows, photoreal",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000045.png",
+      "bytes": 1698980,
+      "mime": "image/png",
+      "sha256": "579a60ee8bc0a18ae8fb0dc35f41a1bcbbfeb4da93c13927433c243e89ca12cb"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 1348190,
+      "mime": "image/png",
+      "sha256": "ddb1df3dcd9620f32c1440f0e5e45182893f2d0d7f282f1a2f58901d4885127a"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 702032,
+      "mime": "image/png",
+      "sha256": "d41fabef8d693c2b81c11dfba3578b5486d039ae0cc1e2d11eec57ac543623b0"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 268141,
+      "mime": "image/png",
+      "sha256": "95d943f15a274edb7a99ce49673b8109e17ffb85dda7871ee3d6f892759afb77"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "1024x1024",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000045; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
