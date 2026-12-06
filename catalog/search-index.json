@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T06:11:29.968Z",
+  "generated": "2026-12-06T06:12:10.907Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -4122,6 +4122,82 @@
       }
     },
     {
+      "id": "SND-VOICE-000078",
+      "kind": "audio",
+      "role": "voice",
+      "title": "A slow low tone grandpa old man.",
+      "summary": "Designed voice sample from: \"a slow low tone grandpa old man.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation.",
+      "tags": [
+        "subject:voice/a-slow-low-tone-grandpa-old-man",
+        "use:voice",
+        "format:mp3",
+        "engine:any"
+      ],
+      "keywords": [
+        "slow",
+        "low",
+        "tone",
+        "grandpa",
+        "old",
+        "man"
+      ],
+      "prompt": "a slow low tone grandpa old man.",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.png",
+      "file": "assets/audio/voice/000078-a-slow-low-tone-grandpa-old-man/src/gen-000032.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 53527,
+      "sha256": null,
+      "dir": "assets/audio/voice/000078-a-slow-low-tone-grandpa-old-man",
+      "added": "2026-12-06",
+      "text": "A slow low tone grandpa old man. Designed voice sample from: \"a slow low tone grandpa old man.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation. subject:voice/a-slow-low-tone-grandpa-old-man, use:voice, format:mp3, engine:any. slow, low, tone, grandpa, old, man. a slow low tone grandpa old man",
+      "tokens": [
+        "slow",
+        "low",
+        "tone",
+        "grandpa",
+        "old",
+        "man",
+        "designed",
+        "voice",
+        "sample",
+        "from",
+        "use",
+        "as",
+        "reusable",
+        "for",
+        "casting",
+        "or",
+        "tts",
+        "reference",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "specific",
+        "script",
+        "read",
+        "with",
+        "exact",
+        "timing",
+        "pronunciation",
+        "subject",
+        "format",
+        "mp3",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": 79,
+        "clapAudio": 22,
+        "clapText": 23
+      }
+    },
+    {
       "id": "VID-CAPTURE-000038",
       "kind": "video",
       "role": "capture",
@@ -4207,8 +4283,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 79,
-        "clipText": 80,
+        "clipImage": 80,
+        "clipText": 81,
         "clapAudio": null,
         "clapText": null
       }
@@ -4290,8 +4366,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 81,
-        "clipText": 82,
+        "clipImage": 82,
+        "clipText": 83,
         "clapAudio": null,
         "clapText": null
       }
@@ -4471,6 +4547,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4559,6 +4636,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4617,6 +4695,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -4755,7 +4834,8 @@
     "casting": [
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "centered": [
       "IMG-CONCEPT-000031",
@@ -4965,7 +5045,8 @@
     "designed": [
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "detail": [
       "IMG-CONCEPT-000031",
@@ -5106,6 +5187,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5144,7 +5226,8 @@
       "IMG-CONCEPT-000077",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "exchange": [
       "SND-SFX-000032"
@@ -5269,7 +5352,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "forest": [
       "SND-SFX-000054"
@@ -5323,6 +5407,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5376,6 +5461,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -5477,6 +5563,9 @@
       "MDL-PROP-000046",
       "MDL-PROP-000048",
       "MDL-PROP-000049"
+    ],
+    "grandpa": [
+      "SND-VOICE-000078"
     ],
     "green": [
       "IMG-CONCEPT-000035"
@@ -5791,7 +5880,8 @@
       "SND-MUSIC-000056"
     ],
     "low": [
-      "SND-SFX-000052"
+      "SND-SFX-000052",
+      "SND-VOICE-000078"
     ],
     "lute": [
       "SND-MUSIC-000056"
@@ -5810,6 +5900,9 @@
     "male": [
       "SND-VOICE-000071",
       "SND-VOICE-000072"
+    ],
+    "man": [
+      "SND-VOICE-000078"
     ],
     "map": [
       "IMG-TEXTURE-000069"
@@ -5927,7 +6020,8 @@
       "SND-VOICE-000067",
       "SND-VOICE-000068",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "mp4": [
       "VID-CAPTURE-000038",
@@ -5980,6 +6074,7 @@
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -6037,6 +6132,9 @@
     ],
     "off": [
       "IMG-TEXTURE-000069"
+    ],
+    "old": [
+      "SND-VOICE-000078"
     ],
     "on": [
       "IMG-CONCEPT-000031",
@@ -6103,6 +6201,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -6333,7 +6432,8 @@
     "pronunciation": [
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "prop": [
       "MDL-PROP-000033"
@@ -6374,7 +6474,8 @@
     "read": [
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "reading": [
       "SND-VOICE-000068"
@@ -6437,6 +6538,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -6530,7 +6632,8 @@
     "reusable": [
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "review": [
       "SND-VOICE-000068"
@@ -6584,7 +6687,8 @@
       "SND-VOICE-000067",
       "SND-VOICE-000068",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "scratch": [
       "SND-VOICE-000068"
@@ -6592,7 +6696,8 @@
     "script": [
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "seamless": [
       "IMG-TEXTURE-000069"
@@ -6698,7 +6803,8 @@
     ],
     "slow": [
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "small": [
       "SND-SFX-000054"
@@ -6771,7 +6877,8 @@
       "IMG-CONCEPT-000077",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "speech": [
       "SND-VOICE-000068"
@@ -6900,6 +7007,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -7035,11 +7143,15 @@
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
     "tin": [
       "SND-SFX-000053"
+    ],
+    "tone": [
+      "SND-VOICE-000078"
     ],
     "top": [
       "IMG-CONCEPT-000050",
@@ -7090,7 +7202,8 @@
     "tts": [
       "SND-VOICE-000067",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "twice": [
       "SND-SFX-000032"
@@ -7180,6 +7293,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -7243,7 +7357,8 @@
       "SND-VOICE-000067",
       "SND-VOICE-000068",
       "SND-VOICE-000071",
-      "SND-VOICE-000072"
+      "SND-VOICE-000072",
+      "SND-VOICE-000078"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
@@ -7302,6 +7417,7 @@
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ],
@@ -7335,6 +7451,7 @@
       "SND-VOICE-000068",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038"
     ],
     "without": [
@@ -7370,6 +7487,7 @@
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
+      "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
     ]
@@ -7452,6 +7570,13 @@
     {
       "id": "a-parrot-holding-a-peanut-black-backgrou",
       "label": "a-parrot-holding-a-peanut-black-backgrou",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
+      "id": "a-slow-low-tone-grandpa-old-man",
+      "label": "a-slow-low-tone-grandpa-old-man",
       "synonyms": [],
       "kind": "request",
       "modality": "both"
@@ -12056,8 +12181,8 @@
     }
   ],
   "stats": {
-    "assets": 47,
+    "assets": 48,
     "families": 6,
-    "concepts": 473
+    "concepts": 474
   }
 }

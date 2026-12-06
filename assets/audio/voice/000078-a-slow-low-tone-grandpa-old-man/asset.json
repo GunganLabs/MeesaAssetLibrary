@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "SND-VOICE-000078",
+  "kind": "audio",
+  "role": "voice",
+  "title": "A slow low tone grandpa old man.",
+  "summary": "Designed voice sample from: \"a slow low tone grandpa old man.\". Use as a reusable voice sample for casting or TTS reference. Avoid when you need a specific script read with exact timing or pronunciation.",
+  "tags": [
+    "subject:voice/a-slow-low-tone-grandpa-old-man",
+    "use:voice",
+    "format:mp3",
+    "engine:any"
+  ],
+  "keywords": [
+    "slow",
+    "low",
+    "tone",
+    "grandpa",
+    "old",
+    "man"
+  ],
+  "prompt": "a slow low tone grandpa old man.",
+  "family": null,
+  "preview": "preview.png",
+  "files": [
+    {
+      "path": "src/gen-000032.mp3",
+      "bytes": 53527,
+      "mime": "audio/mpeg",
+      "sha256": "e147ef76aec9baecc25cea2ac8d8e566fac7d11dd87c7606448717d0e88895ba"
+    }
+  ],
+  "technical": {
+    "duration_s": 4.368,
+    "sample_rate": 24000,
+    "channels": 1,
+    "loopable": false
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI Qwen3-TTS VoiceDesign",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000032; variation 1/1; mode voice-design; workflow voice-design; sources none. Sample line: \"Hello! This is a sample of the voice you designed.\"."
+}
