@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T22:38:30.781Z",
+  "generated": "2026-12-06T22:38:48.394Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -9024,8 +9024,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 188,
+        "clipText": 189,
         "clapAudio": null,
         "clapText": null
       }
@@ -9111,8 +9111,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 190,
+        "clipText": 191,
         "clapAudio": null,
         "clapText": null
       }
@@ -9219,7 +9219,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 188,
+        "clipText": 192,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -9336,7 +9336,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 189,
+        "clipText": 193,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -9435,7 +9435,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 190,
+        "clipText": 194,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -9532,7 +9532,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 191,
+        "clipText": 195,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -9630,7 +9630,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 192,
+        "clipText": 196,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -9727,7 +9727,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 193,
+        "clipText": 197,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -9825,7 +9825,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 194,
+        "clipText": 198,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -9910,7 +9910,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 195,
+        "clipText": 199,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -10005,7 +10005,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 196,
+        "clipText": 200,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -10085,7 +10085,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 197,
+        "clipText": 201,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -10165,7 +10165,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 198,
+        "clipText": 202,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -10241,7 +10241,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 199,
+        "clipText": 203,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -10332,8 +10332,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 200,
-        "clipText": 201,
+        "clipImage": 204,
+        "clipText": 205,
         "clapAudio": null,
         "clapText": null
       }
@@ -10415,8 +10415,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 202,
-        "clipText": 203,
+        "clipImage": 206,
+        "clipText": 207,
         "clapAudio": null,
         "clapText": null
       }
@@ -19997,6 +19997,20 @@
       "modality": "both"
     },
     {
+      "id": "medieval-flanged-mace-black-background-3",
+      "label": "medieval-flanged-mace-black-background-3",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
+      "id": "medieval-war-hammer-black-background-3d",
+      "label": "medieval-war-hammer-black-background-3d",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "menu",
       "label": "menu",
       "synonyms": [
@@ -22317,6 +22331,6 @@
   "stats": {
     "assets": 110,
     "families": 13,
-    "concepts": 513
+    "concepts": 515
   }
 }

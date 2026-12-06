@@ -2612,6 +2612,20 @@
       "modality": "both"
     },
     {
+      "id": "medieval-flanged-mace-black-background-3",
+      "label": "medieval-flanged-mace-black-background-3",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
+      "id": "medieval-war-hammer-black-background-3d",
+      "label": "medieval-war-hammer-black-background-3d",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "menu",
       "label": "menu",
       "synonyms": [
