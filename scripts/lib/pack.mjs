@@ -1467,12 +1467,27 @@ export async function publishPack(query, opts = {}) {
   await run(git, ["add", ...(addPaths.length ? ["--", ...addPaths] : ["-A"])], { cwd: repo });
   await run(git, ["commit", "-m", message], { cwd: repo });
   const head = await run(git, ["rev-parse", "HEAD"], { cwd: repo });
-  const commit = head.stdout.trim();
+  let commit = head.stdout.trim();
   try {
     await run(git, ["push", remote, branch], { cwd: repo });
-  } catch (error) {
-    error.commit = commit;
-    throw error;
+  } catch (pushError) {
+    // A public request can be appended while a generation is running, so the
+    // push may be rejected even though the pack commit is good. Rebase the new
+    // request commits under it and retry once.
+    try {
+      await run(git, ["pull", "--rebase", remote, branch], { cwd: repo });
+      const rebased = await run(git, ["rev-parse", "HEAD"], { cwd: repo });
+      commit = rebased.stdout.trim();
+      await run(git, ["push", remote, branch], { cwd: repo });
+    } catch (retryError) {
+      try {
+        await run(git, ["rebase", "--abort"], { cwd: repo });
+      } catch (abortError) {
+        // Keep the original retry failure.
+      }
+      retryError.commit = commit;
+      throw retryError;
+    }
   }
   return { commit, pushed: true, remote, branch };
 }

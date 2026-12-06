@@ -1067,6 +1067,13 @@ function createRuntime(config) {
           pushProgress(runtimeJob, 'status', 'Could not mark the 3D request failed: ' + safeMessage(statusError));
         }
       }
+      if (runtimeJob.auto && config.autoProcess && !config.mock) {
+        try {
+          await commitFailedStatus(job.id);
+        } catch (commitError) {
+          pushProgress(runtimeJob, 'status', 'Could not record the failure: ' + safeMessage(commitError));
+        }
+      }
     } finally {
       if (queryJobs.get(job.id) === runtimeJob.id) queryJobs.delete(job.id);
       // Auto jobs normally wait for the next 30 s interval, which leaves
@@ -1408,6 +1415,31 @@ function createRuntime(config) {
     } finally {
       autoState.embedding = false;
     }
+  }
+
+  async function commitFailedStatus(id) {
+    const options = {
+      cwd: config.root,
+      timeout: 120000,
+      windowsHide: true,
+      maxBuffer: 8 * 1024 * 1024,
+      env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
+    };
+    await execFileAsync(
+      'git',
+      ['add', 'catalog/generation-status.json', 'catalog/asset-requests-status.json'],
+      options,
+    );
+    const staged = await execFileAsync('git', ['diff', '--cached', '--name-only'], options);
+    if (!String(staged.stdout || '').trim()) return;
+    await execFileAsync('git', ['commit', '-m', 'Record failed generation ' + id], options);
+    try {
+      await execFileAsync('git', ['push', 'origin', 'main'], options);
+    } catch (error) {
+      await execFileAsync('git', ['pull', '--rebase', 'origin', 'main'], options);
+      await execFileAsync('git', ['push', 'origin', 'main'], options);
+    }
+    invalidateGitCache();
   }
 
   async function autoWorkerTick() {
