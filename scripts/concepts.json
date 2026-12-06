@@ -747,6 +747,13 @@
     "modality": "both"
   },
   {
+    "id": "castle-wall-section-of-stone-photograph",
+    "label": "castle-wall-section-of-stone-photograph",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "cat",
     "label": "cat",
     "synonyms": [

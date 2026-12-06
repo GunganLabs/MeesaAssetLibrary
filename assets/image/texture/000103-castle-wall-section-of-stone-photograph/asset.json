@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000103",
+  "kind": "image",
+  "role": "texture",
+  "title": "Castle wall section of stone photograph (v4)",
+  "summary": "Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/castle-wall-section-of-stone-photograph",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "castle",
+    "wall",
+    "section",
+    "stone",
+    "photograph"
+  ],
+  "prompt": "castle wall section of stone photograph",
+  "family": "castle-wall-section-of-stone-photograph",
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000048-v4.png",
+      "bytes": 1078784,
+      "mime": "image/png",
+      "sha256": "3a2094ef0734f6d3d149bd6238c3bdb24801550ec9c6d16585fd8195bba96343"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 822758,
+      "mime": "image/png",
+      "sha256": "98b929eea77dc4fd00ef0bed5188d977015f513c429cc4e73eb8e750200f346f"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 410025,
+      "mime": "image/png",
+      "sha256": "1f25ea914022530ea110f609c545c49fd92181053be0920f0e8f3c21ce4e8b6f"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 188123,
+      "mime": "image/png",
+      "sha256": "a05914346154774c011499d17c19feae74be459f280fdc934b2a7d01f61c2dfa"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000048; variation 4/4; mode texture; workflow texture-pbr; sources none."
+}

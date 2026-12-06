@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06T16:34:01.723Z",
+  "generated": "2026-12-06T16:34:31.456Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -3913,6 +3913,338 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000100",
+      "kind": "image",
+      "role": "texture",
+      "title": "Castle wall section of stone photograph (v1)",
+      "summary": "Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/castle-wall-section-of-stone-photograph",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "castle",
+        "wall",
+        "section",
+        "stone",
+        "photograph"
+      ],
+      "prompt": "castle wall section of stone photograph",
+      "family": "castle-wall-section-of-stone-photograph",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000100-castle-wall-section-of-stone-photograph/src/gen-000048-v1.png",
+      "mime": "image/png",
+      "bytes": 914717,
+      "sha256": null,
+      "dir": "assets/image/texture/000100-castle-wall-section-of-stone-photograph",
+      "added": "2026-12-06",
+      "text": "Castle wall section of stone photograph (v1). Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/castle-wall-section-of-stone-photograph, use:tileset, format:png, engine:any. castle, wall, section, stone, photograph. castle wall section of stone photograph",
+      "tokens": [
+        "castle",
+        "wall",
+        "section",
+        "of",
+        "stone",
+        "photograph",
+        "v1",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-TEXTURE-000101",
+      "kind": "image",
+      "role": "texture",
+      "title": "Castle wall section of stone photograph (v2)",
+      "summary": "Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/castle-wall-section-of-stone-photograph",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "castle",
+        "wall",
+        "section",
+        "stone",
+        "photograph"
+      ],
+      "prompt": "castle wall section of stone photograph",
+      "family": "castle-wall-section-of-stone-photograph",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000101-castle-wall-section-of-stone-photograph/src/gen-000048-v2.png",
+      "mime": "image/png",
+      "bytes": 1005374,
+      "sha256": null,
+      "dir": "assets/image/texture/000101-castle-wall-section-of-stone-photograph",
+      "added": "2026-12-06",
+      "text": "Castle wall section of stone photograph (v2). Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/castle-wall-section-of-stone-photograph, use:tileset, format:png, engine:any. castle, wall, section, stone, photograph. castle wall section of stone photograph",
+      "tokens": [
+        "castle",
+        "wall",
+        "section",
+        "of",
+        "stone",
+        "photograph",
+        "v2",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-TEXTURE-000102",
+      "kind": "image",
+      "role": "texture",
+      "title": "Castle wall section of stone photograph (v3)",
+      "summary": "Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/castle-wall-section-of-stone-photograph",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "castle",
+        "wall",
+        "section",
+        "stone",
+        "photograph"
+      ],
+      "prompt": "castle wall section of stone photograph",
+      "family": "castle-wall-section-of-stone-photograph",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000102-castle-wall-section-of-stone-photograph/src/gen-000048-v3.png",
+      "mime": "image/png",
+      "bytes": 1007883,
+      "sha256": null,
+      "dir": "assets/image/texture/000102-castle-wall-section-of-stone-photograph",
+      "added": "2026-12-06",
+      "text": "Castle wall section of stone photograph (v3). Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/castle-wall-section-of-stone-photograph, use:tileset, format:png, engine:any. castle, wall, section, stone, photograph. castle wall section of stone photograph",
+      "tokens": [
+        "castle",
+        "wall",
+        "section",
+        "of",
+        "stone",
+        "photograph",
+        "v3",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-TEXTURE-000103",
+      "kind": "image",
+      "role": "texture",
+      "title": "Castle wall section of stone photograph (v4)",
+      "summary": "Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/castle-wall-section-of-stone-photograph",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "castle",
+        "wall",
+        "section",
+        "stone",
+        "photograph"
+      ],
+      "prompt": "castle wall section of stone photograph",
+      "family": "castle-wall-section-of-stone-photograph",
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000103-castle-wall-section-of-stone-photograph/src/gen-000048-v4.png",
+      "mime": "image/png",
+      "bytes": 1078784,
+      "sha256": null,
+      "dir": "assets/image/texture/000103-castle-wall-section-of-stone-photograph",
+      "added": "2026-12-06",
+      "text": "Castle wall section of stone photograph (v4). Seamless PBR texture generated from: \"castle wall section of stone photograph\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/castle-wall-section-of-stone-photograph, use:tileset, format:png, engine:any. castle, wall, section, stone, photograph. castle wall section of stone photograph",
+      "tokens": [
+        "castle",
+        "wall",
+        "section",
+        "of",
+        "stone",
+        "photograph",
+        "v4",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "with",
+        "albedo",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -6378,7 +6710,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -6418,6 +6754,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -6486,6 +6826,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6601,6 +6945,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6681,6 +7029,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -6888,6 +7240,12 @@
       "SND-VOICE-000071",
       "SND-VOICE-000072",
       "SND-VOICE-000078"
+    ],
+    "castle": [
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "centered": [
       "IMG-CONCEPT-000031",
@@ -7119,7 +7477,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "cut": [
       "IMG-TEXTURE-000097"
@@ -7339,6 +7701,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7621,6 +7987,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7700,6 +8070,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7823,6 +8197,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -7933,7 +8311,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "hello": [
       "SND-VOICE-000068"
@@ -8022,7 +8404,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -8326,7 +8712,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
@@ -8360,7 +8750,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "medieva": [
       "SND-MUSIC-000056"
@@ -8509,7 +8903,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "narrator": [
       "SND-VOICE-000067",
@@ -8546,6 +8944,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8591,7 +8993,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -8615,6 +9021,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8648,6 +9058,10 @@
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066",
       "IMG-CONCEPT-000089",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8671,7 +9085,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "old": [
       "SND-VOICE-000078"
@@ -8707,6 +9125,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -8760,6 +9182,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -8890,7 +9316,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "peanut": [
       "IMG-CONCEPT-000036",
@@ -8907,6 +9337,12 @@
     "perspective": [
       "SND-SFX-000032",
       "SND-SFX-000051"
+    ],
+    "photograph": [
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "photoreal": [
       "IMG-TEXTURE-000095",
@@ -9003,7 +9439,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "point": [
       "SND-MUSIC-000056"
@@ -9222,7 +9662,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "request": [
       "IMG-CONCEPT-000034",
@@ -9268,6 +9712,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -9452,11 +9900,21 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "second": [
       "SND-MUSIC-000056",
       "SND-SFX-000032"
+    ],
+    "section": [
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "seen": [
       "IMG-CONCEPT-000058",
@@ -9713,7 +10171,11 @@
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
-      "IMG-TEXTURE-000097"
+      "IMG-TEXTURE-000097",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "storm": [
       "SND-SFX-000055"
@@ -9802,6 +10264,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -9870,7 +10336,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -9902,7 +10372,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "the": [
       "IMG-CONCEPT-000031",
@@ -10019,7 +10493,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "tiling": [
       "IMG-TEXTURE-000069",
@@ -10035,7 +10513,11 @@
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
-      "IMG-TEXTURE-000099"
+      "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -10220,6 +10702,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10268,11 +10754,19 @@
     ],
     "v1": [
       "IMG-TEXTURE-000095",
+      "IMG-TEXTURE-000100",
       "SND-VOICE-000071"
     ],
     "v2": [
       "IMG-TEXTURE-000096",
+      "IMG-TEXTURE-000101",
       "SND-VOICE-000072"
+    ],
+    "v3": [
+      "IMG-TEXTURE-000102"
+    ],
+    "v4": [
+      "IMG-TEXTURE-000103"
     ],
     "variant": [
       "IMG-CONCEPT-000037",
@@ -10326,7 +10820,11 @@
     "wall": [
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "warm": [
       "IMG-CONCEPT-000031",
@@ -10401,6 +10899,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -10454,6 +10956,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10521,6 +11027,10 @@
       "IMG-TEXTURE-000097",
       "IMG-TEXTURE-000098",
       "IMG-TEXTURE-000099",
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -10547,6 +11057,12 @@
     ],
     "bronze-sword": [
       "IMG-CONCEPT-000031"
+    ],
+    "castle-wall-section-of-stone-photograph": [
+      "IMG-TEXTURE-000100",
+      "IMG-TEXTURE-000101",
+      "IMG-TEXTURE-000102",
+      "IMG-TEXTURE-000103"
     ],
     "prompt-1b1c1910": [
       "IMG-TEXTURE-000086",
@@ -15312,8 +15828,8 @@
     }
   ],
   "stats": {
-    "assets": 69,
-    "families": 9,
+    "assets": 73,
+    "families": 10,
     "concepts": 484
   }
 }
