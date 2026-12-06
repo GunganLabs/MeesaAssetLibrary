@@ -3883,6 +3883,13 @@
     "modality": "visual"
   },
   {
+    "id": "snow-covered-tundra-ground-with-soft-dri",
+    "label": "snow-covered-tundra-ground-with-soft-dri",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "soldier",
     "label": "soldier",
     "synonyms": [
