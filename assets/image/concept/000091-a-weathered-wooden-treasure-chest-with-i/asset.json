@@ -48,7 +48,9 @@
   },
   "relations": {
     "parent": null,
-    "variants": [],
+    "variants": [
+      "MDL-PROP-000093"
+    ],
     "collections": []
   },
   "notes": "Generation job ANON-MXBHDK06-39CA; variation 1/1; mode image; workflow sdxl; sources none."
