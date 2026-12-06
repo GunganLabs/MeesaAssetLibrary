@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000127",
+  "kind": "image",
+  "role": "texture",
+  "title": "Worn grey cobblestone road with dark mortar, classic isometric...",
+  "summary": "Seamless PBR texture generated from: \"Worn grey cobblestone road with dark mortar, classic isometric fantasy RPG town ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/worn-grey-cobblestone-road-with-dark-mor",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "worn",
+    "grey",
+    "cobblestone",
+    "road",
+    "dark",
+    "mortar",
+    "classic",
+    "isometric",
+    "fantasy",
+    "rpg",
+    "town",
+    "ground"
+  ],
+  "prompt": "Worn grey cobblestone road with dark mortar, classic isometric fantasy RPG town ground texture, hand-painted 1990s PC RPG style, seamless tileable, top-down orthographic view, even diffuse lighting",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxc8rzqd-6ec2.png",
+      "bytes": 1013224,
+      "mime": "image/png",
+      "sha256": "cfb1e515777dd492e9384ba4b2626857314c4f7dd07ff4a5ebdde2a3b579cd49"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 840052,
+      "mime": "image/png",
+      "sha256": "3adc4e824ae551229c91344aa1babcc9afdabcf364336aa55567d0b5b8ddf8ff"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 406401,
+      "mime": "image/png",
+      "sha256": "ca641a7fd6692dd3e6aba7a04dd59dbf08789b10c022be48b9b87838d8c7c2c4"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 213627,
+      "mime": "image/png",
+      "sha256": "4676b04127924cb787806926b6d0086aecc733a822e09b02c30aad08323d19ab"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-06"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXC8RZQD-6EC2; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
