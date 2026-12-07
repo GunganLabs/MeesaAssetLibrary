@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T20:59:22.750Z",
+  "updated": "2026-12-07T21:00:11.011Z",
   "requests": {
     "ADM-MXATEG1K-FA3C": {
       "status": "fulfilled",
@@ -1123,6 +1123,25 @@
       "assets": [
         "IMG-TEXTURE-000172"
       ]
+    },
+    "3D-IMG-CONCEPT-000171-MXDR75A8": {
+      "status": "fulfilled",
+      "mode": "3d",
+      "workflow": "image-to-3d-direct",
+      "sources": [
+        "IMG-CONCEPT-000171"
+      ],
+      "at": "2026-12-07T21:00:11.011Z",
+      "assets": [
+        "MDL-PROP-000173"
+      ]
+    },
+    "ADM-MXDR76Z3-DE7E": {
+      "status": "generating",
+      "mode": "texture",
+      "workflow": "texture-pbr",
+      "sources": [],
+      "at": "2026-12-07T20:59:32.779Z"
     }
   }
 }
