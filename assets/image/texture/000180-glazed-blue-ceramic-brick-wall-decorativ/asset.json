@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000180",
+  "kind": "image",
+  "role": "texture",
+  "title": "Glazed blue ceramic brick wall, decorative dark blue tiles...",
+  "summary": "Seamless PBR texture generated from: \"Glazed blue ceramic brick wall, decorative dark blue tiles with glossy highlights, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/glazed-blue-ceramic-brick-wall-decorativ",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "glazed",
+    "blue",
+    "ceramic",
+    "brick",
+    "wall",
+    "decorative",
+    "dark",
+    "tiles",
+    "glossy",
+    "highlights",
+    "seamless",
+    "tileable"
+  ],
+  "prompt": "Glazed blue ceramic brick wall, decorative dark blue tiles with glossy highlights, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdrb3nk-3ebf.png",
+      "bytes": 850732,
+      "mime": "image/png",
+      "sha256": "bd32e81b37bdee2ddcdebcd7e565ce90d7396375b473ffa9df3a98ca31d93115"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 729646,
+      "mime": "image/png",
+      "sha256": "16801a4191e3fe90fb9addc7c2b595977c3a4f3733238f9b2b5f17a34c9e9b0e"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 360529,
+      "mime": "image/png",
+      "sha256": "d8211bd4d184a806232c06f95a51431edb77e6f1798f736b82b6747c8a8eaad9"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 170717,
+      "mime": "image/png",
+      "sha256": "c88f366acdad174084d47ed982fbdd01d90dbe6d30d5f957fa01288bc105341b"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDRB3NK-3EBF; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
