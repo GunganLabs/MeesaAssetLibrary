@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000175",
+  "kind": "image",
+  "role": "texture",
+  "title": "Whitewashed brick wall, chipped white paint revealing red brick...",
+  "summary": "Seamless PBR texture generated from: \"Whitewashed brick wall, chipped white paint revealing red brick underneath, weathered, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/whitewashed-brick-wall-chipped-white-pai",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "whitewashed",
+    "brick",
+    "wall",
+    "chipped",
+    "white",
+    "paint",
+    "revealing",
+    "red",
+    "underneath",
+    "weathered",
+    "seamless",
+    "tileable"
+  ],
+  "prompt": "Whitewashed brick wall, chipped white paint revealing red brick underneath, weathered, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdr8pmn-dad9.png",
+      "bytes": 1000664,
+      "mime": "image/png",
+      "sha256": "ad9c72063b9ed3bfa570a5e2c7e5b8e489428e4d3a25b033fbe10e839a60449b"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 866736,
+      "mime": "image/png",
+      "sha256": "ba8426f974a853c813553d8a644db35c7689b1a6bec3f45e0d9389de62d4522b"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 426004,
+      "mime": "image/png",
+      "sha256": "6771db9f01d0e0923488f217cffe7103787d3d3f3d8af77145e2ba41ce7e92fc"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 199882,
+      "mime": "image/png",
+      "sha256": "f81b46f683796731be0dab54f691824c2862158c0a0074760a4ee89ab168a06e"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDR8PMN-DAD9; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

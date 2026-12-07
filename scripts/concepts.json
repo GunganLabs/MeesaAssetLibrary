@@ -4921,6 +4921,13 @@
     "modality": "audio"
   },
   {
+    "id": "whitewashed-brick-wall-chipped-white-pai",
+    "label": "whitewashed-brick-wall-chipped-white-pai",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "wind",
     "label": "wind",
     "synonyms": [
