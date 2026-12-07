@@ -1230,6 +1230,13 @@
     "modality": "both"
   },
   {
+    "id": "dark-charcoal-firebrick-wall-soot-stains",
+    "label": "dark-charcoal-firebrick-wall-soot-stains",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "dark-forest-floor-with-pine-needles-fall",
     "label": "dark-forest-floor-with-pine-needles-fall",
     "synonyms": [],

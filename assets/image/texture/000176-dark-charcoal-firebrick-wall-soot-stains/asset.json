@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000176",
+  "kind": "image",
+  "role": "texture",
+  "title": "Dark charcoal firebrick wall, soot stains and heat cracks,...",
+  "summary": "Seamless PBR texture generated from: \"Dark charcoal firebrick wall, soot stains and heat cracks, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/dark-charcoal-firebrick-wall-soot-stains",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "dark",
+    "charcoal",
+    "firebrick",
+    "wall",
+    "soot",
+    "stains",
+    "heat",
+    "cracks",
+    "seamless",
+    "tileable",
+    "texture",
+    "top"
+  ],
+  "prompt": "Dark charcoal firebrick wall, soot stains and heat cracks, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdr98ml-2f0c.png",
+      "bytes": 953630,
+      "mime": "image/png",
+      "sha256": "14ea8c1c51a31cda9f14bc79a8a07c2fd26a6525733ba9cfea4eb84edf5c681b"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 840443,
+      "mime": "image/png",
+      "sha256": "c42969f5420cb490a408267fe2b495095017d8cd10fc2573e02372659988641d"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 430192,
+      "mime": "image/png",
+      "sha256": "ffee766aa97ed267caae86bbcb9caffdcb490e2c82ff1a5968d83375e2101146"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 199084,
+      "mime": "image/png",
+      "sha256": "0e8e644e4a1e4f591811a7c47d9e23c24892a1bcb5d7fb901720a2c1a2b8d657"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDR98ML-2F0C; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
