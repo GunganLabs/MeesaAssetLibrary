@@ -402,10 +402,6 @@ pre.line{
         <li>Under <strong>Permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong>. No other permission is required.</li>
         <li>Generate the token, paste it above, and connect. The page checks <code>GET /user</code>, <code>GET /repos/GunganLabs/MeesaAssetLibrary</code>, then writes a throwaway blob to prove the token can actually write files. A token with Contents read-only passes the first two checks and fails the third.</li>
       </ol>
-      <figure>
-        <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with GunganLabs/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
-        <figcaption>The token settings should look like this: only MeesaAssetLibrary, Contents Read and write.</figcaption>
-      </figure>
       <p class="hint">A token limited to another repository, or one without Contents read access, cannot read or append the queue.</p>
     </details>
 
