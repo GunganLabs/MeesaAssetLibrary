@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T21:06:33.744Z",
+  "updated": "2026-12-07T21:07:07.828Z",
   "requests": {
     "ADM-MXATEG1K-FA3C": {
       "status": "fulfilled",
@@ -1254,6 +1254,16 @@
       "at": "2026-12-07T21:06:33.744Z",
       "assets": [
         "IMG-TEXTURE-000185"
+      ]
+    },
+    "ADM-MXDRGD9Z-FD6A": {
+      "status": "fulfilled",
+      "mode": "texture",
+      "workflow": "texture-pbr",
+      "sources": [],
+      "at": "2026-12-07T21:07:07.828Z",
+      "assets": [
+        "IMG-TEXTURE-000186"
       ]
     }
   }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T21:06:32.308Z",
+  "generated": "2026-12-07T21:07:06.782Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -12710,6 +12710,110 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000186",
+      "kind": "image",
+      "role": "texture",
+      "title": "Red clay brick herringbone paving pattern, clear zigzag herringbone...",
+      "summary": "Seamless PBR texture generated from: \"Red clay brick herringbone paving pattern, clear zigzag herringbone arrangement of rectangular bricks, flat top-down orthographic view, even diffuse lighting, seamless tileable texture, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/red-clay-brick-herringbone-paving-patter",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "red",
+        "clay",
+        "brick",
+        "herringbone",
+        "paving",
+        "pattern",
+        "clear",
+        "zigzag",
+        "arrangement",
+        "rectangular",
+        "bricks",
+        "flat"
+      ],
+      "prompt": "Red clay brick herringbone paving pattern, clear zigzag herringbone arrangement of rectangular bricks, flat top-down orthographic view, even diffuse lighting, seamless tileable texture, PBR albedo",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000186-red-clay-brick-herringbone-paving-patter/src/adm-mxdrgd9z-fd6a.png",
+      "mime": "image/png",
+      "bytes": 982516,
+      "sha256": null,
+      "dir": "assets/image/texture/000186-red-clay-brick-herringbone-paving-patter",
+      "added": "2026-12-07",
+      "text": "Red clay brick herringbone paving pattern, clear zigzag herringbone. Seamless PBR texture generated from: \"Red clay brick herringbone paving pattern, clear zigzag herringbone arrangement of rectangular bricks, flat top-down orthographic view, even diffuse lighting, seamless tileable texture, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/red-clay-brick-herringbone-paving-patter, use:tileset, format:png, engine:any. red, clay, brick, herringbone, paving, pattern, clear, zigzag, arrangement, rectangular, bricks, flat. Red clay brick herringbone paving pattern, clear zigzag herringbone arrangement of rectangular bricks, flat top-down orthographic view, even diffuse lighting, seamless tileable texture, PBR albedo",
+      "tokens": [
+        "red",
+        "clay",
+        "brick",
+        "herringbone",
+        "paving",
+        "pattern",
+        "clear",
+        "zigzag",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "arrangement",
+        "of",
+        "rectangular",
+        "flat",
+        "top",
+        "down",
+        "orthographic",
+        "view",
+        "even",
+        "diffuse",
+        "lighting",
+        "tileable",
+        "albedo",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "with",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "patter",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 242,
+        "clipText": 243,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -12839,8 +12943,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 242,
-        "clipText": 243,
+        "clipImage": 244,
+        "clipText": 245,
         "clapAudio": null,
         "clapText": null
       }
@@ -12934,8 +13038,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 244,
-        "clipText": 245,
+        "clipImage": 246,
+        "clipText": 247,
         "clapAudio": null,
         "clapText": null
       }
@@ -13029,8 +13133,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 246,
-        "clipText": 247,
+        "clipImage": 248,
+        "clipText": 249,
         "clapAudio": null,
         "clapText": null
       }
@@ -13117,8 +13221,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 248,
-        "clipText": 249,
+        "clipImage": 250,
+        "clipText": 251,
         "clapAudio": null,
         "clapText": null
       }
@@ -13205,8 +13309,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 250,
-        "clipText": 251,
+        "clipImage": 252,
+        "clipText": 253,
         "clapAudio": null,
         "clapText": null
       }
@@ -13293,8 +13397,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 252,
-        "clipText": 253,
+        "clipImage": 254,
+        "clipText": 255,
         "clapAudio": null,
         "clapText": null
       }
@@ -13381,8 +13485,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 254,
-        "clipText": 255,
+        "clipImage": 256,
+        "clipText": 257,
         "clapAudio": null,
         "clapText": null
       }
@@ -13472,8 +13576,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 256,
-        "clipText": 257,
+        "clipImage": 258,
+        "clipText": 259,
         "clapAudio": null,
         "clapText": null
       }
@@ -13563,8 +13667,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 258,
-        "clipText": 259,
+        "clipImage": 260,
+        "clipText": 261,
         "clapAudio": null,
         "clapText": null
       }
@@ -13654,8 +13758,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 260,
-        "clipText": 261,
+        "clipImage": 262,
+        "clipText": 263,
         "clapAudio": null,
         "clapText": null
       }
@@ -13743,8 +13847,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 262,
-        "clipText": 263,
+        "clipImage": 264,
+        "clipText": 265,
         "clapAudio": null,
         "clapText": null
       }
@@ -13830,8 +13934,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 264,
-        "clipText": 265,
+        "clipImage": 266,
+        "clipText": 267,
         "clapAudio": null,
         "clapText": null
       }
@@ -13927,8 +14031,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 266,
-        "clipText": 267,
+        "clipImage": 268,
+        "clipText": 269,
         "clapAudio": null,
         "clapText": null
       }
@@ -14018,8 +14122,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 268,
-        "clipText": 269,
+        "clipImage": 270,
+        "clipText": 271,
         "clapAudio": null,
         "clapText": null
       }
@@ -14105,8 +14209,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 270,
-        "clipText": 271,
+        "clipImage": 272,
+        "clipText": 273,
         "clapAudio": null,
         "clapText": null
       }
@@ -14192,8 +14296,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 272,
-        "clipText": 273,
+        "clipImage": 274,
+        "clipText": 275,
         "clapAudio": null,
         "clapText": null
       }
@@ -14285,8 +14389,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 274,
-        "clipText": 275,
+        "clipImage": 276,
+        "clipText": 277,
         "clapAudio": null,
         "clapText": null
       }
@@ -14382,8 +14486,8 @@
         "v2"
       ],
       "embeddings": {
-        "clipImage": 276,
-        "clipText": 277,
+        "clipImage": 278,
+        "clipText": 279,
         "clapAudio": null,
         "clapText": null
       }
@@ -14469,8 +14573,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 278,
-        "clipText": 279,
+        "clipImage": 280,
+        "clipText": 281,
         "clapAudio": null,
         "clapText": null
       }
@@ -14560,8 +14664,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 280,
-        "clipText": 281,
+        "clipImage": 282,
+        "clipText": 283,
         "clapAudio": null,
         "clapText": null
       }
@@ -14668,7 +14772,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 282,
+        "clipText": 284,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -14785,7 +14889,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 283,
+        "clipText": 285,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -14884,7 +14988,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 284,
+        "clipText": 286,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -14981,7 +15085,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 285,
+        "clipText": 287,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -15079,7 +15183,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 286,
+        "clipText": 288,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -15176,7 +15280,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 287,
+        "clipText": 289,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -15274,7 +15378,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 288,
+        "clipText": 290,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -15359,7 +15463,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 289,
+        "clipText": 291,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -15454,7 +15558,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 290,
+        "clipText": 292,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -15534,7 +15638,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 291,
+        "clipText": 293,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -15614,7 +15718,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 292,
+        "clipText": 294,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -15690,7 +15794,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 293,
+        "clipText": 295,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -15781,8 +15885,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 294,
-        "clipText": 295,
+        "clipImage": 296,
+        "clipText": 297,
         "clapAudio": null,
         "clapText": null
       }
@@ -15864,8 +15968,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 296,
-        "clipText": 297,
+        "clipImage": 298,
+        "clipText": 299,
         "clapAudio": null,
         "clapText": null
       }
@@ -16148,7 +16252,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -16264,6 +16369,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -16436,6 +16542,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -16567,6 +16674,9 @@
       "IMG-CONCEPT-000166",
       "IMG-CONCEPT-000167",
       "MDL-PROP-000168"
+    ],
+    "arrangement": [
+      "IMG-TEXTURE-000186"
     ],
     "art": [
       "IMG-CONCEPT-000031",
@@ -16764,6 +16874,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -16955,6 +17066,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -17329,7 +17441,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "bright": [
       "SND-SFX-000032"
@@ -17509,7 +17622,8 @@
     "clay": [
       "IMG-TEXTURE-000172",
       "IMG-TEXTURE-000179",
-      "IMG-TEXTURE-000183"
+      "IMG-TEXTURE-000183",
+      "IMG-TEXTURE-000186"
     ],
     "clean": [
       "IMG-CONCEPT-000031",
@@ -17625,6 +17739,7 @@
       "IMG-CONCEPT-000166",
       "IMG-CONCEPT-000167",
       "IMG-TEXTURE-000133",
+      "IMG-TEXTURE-000186",
       "SND-VOICE-000067",
       "SND-VOICE-000068"
     ],
@@ -17981,7 +18096,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "cut": [
       "IMG-TEXTURE-000097"
@@ -18244,7 +18360,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
@@ -18320,7 +18437,8 @@
       "IMG-TEXTURE-000179",
       "IMG-TEXTURE-000180",
       "IMG-TEXTURE-000181",
-      "IMG-TEXTURE-000182"
+      "IMG-TEXTURE-000182",
+      "IMG-TEXTURE-000186"
     ],
     "downpour": [
       "SND-SFX-000052"
@@ -18585,6 +18703,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -18703,7 +18822,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "exact": [
       "IMG-CONCEPT-000034",
@@ -19041,7 +19161,8 @@
       "IMG-TEXTURE-000107",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "floating": [
       "IMG-CONCEPT-000031",
@@ -19239,6 +19360,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -19410,6 +19532,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -19730,6 +19853,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -20058,7 +20182,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "held": [
       "IMG-CONCEPT-000158",
@@ -20100,7 +20225,8 @@
       "SND-MUSIC-000056"
     ],
     "herringbone": [
-      "IMG-TEXTURE-000179"
+      "IMG-TEXTURE-000179",
+      "IMG-TEXTURE-000186"
     ],
     "hewn": [
       "IMG-TEXTURE-000174"
@@ -20319,7 +20445,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -20905,6 +21032,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033"
     ],
     "like": [
@@ -21048,7 +21176,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
@@ -21139,7 +21268,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "me": [
       "IMG-CONCEPT-000136",
@@ -21444,7 +21574,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "narrator": [
       "SND-VOICE-000067",
@@ -21528,6 +21659,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -21656,7 +21788,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -21714,6 +21847,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -21789,6 +21923,7 @@
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105",
       "IMG-TEXTURE-000124",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -21848,7 +21983,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "old": [
       "IMG-TEXTURE-000174",
@@ -21934,6 +22070,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -22077,6 +22214,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -22169,7 +22307,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "outdoor": [
       "SND-SFX-000052"
@@ -22335,6 +22474,7 @@
       "MDL-PROP-000033"
     ],
     "patter": [
+      "IMG-TEXTURE-000186",
       "SND-SFX-000051",
       "SND-SFX-000053"
     ],
@@ -22342,7 +22482,8 @@
       "IMG-TEXTURE-000179",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "pauldron": [
       "IMG-CONCEPT-000142",
@@ -22365,7 +22506,8 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000179"
+      "IMG-TEXTURE-000179",
+      "IMG-TEXTURE-000186"
     ],
     "pbr": [
       "IMG-TEXTURE-000069",
@@ -22417,7 +22559,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "pc": [
       "IMG-TEXTURE-000125",
@@ -22749,7 +22892,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "pocket": [
       "IMG-TEXTURE-000104",
@@ -23087,7 +23231,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "red": [
       "IMG-CONCEPT-000050",
@@ -23098,7 +23243,8 @@
       "IMG-TEXTURE-000179",
       "IMG-TEXTURE-000181",
       "IMG-TEXTURE-000183",
-      "IMG-TEXTURE-000184"
+      "IMG-TEXTURE-000184",
+      "IMG-TEXTURE-000186"
     ],
     "reference": [
       "IMG-CONCEPT-000163",
@@ -23190,7 +23336,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "repeated": [
       "IMG-TEXTURE-000178"
@@ -23306,6 +23453,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -23670,7 +23818,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "second": [
       "SND-MUSIC-000056",
@@ -24463,6 +24612,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -24698,7 +24848,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -24775,6 +24926,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000169"
     ],
     "the": [
@@ -24976,7 +25128,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "tileset": [
       "IMG-TEXTURE-000069",
@@ -25026,7 +25179,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "tiling": [
       "IMG-TEXTURE-000069",
@@ -25078,7 +25232,8 @@
       "IMG-TEXTURE-000182",
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
-      "IMG-TEXTURE-000185"
+      "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -25166,7 +25321,8 @@
       "IMG-TEXTURE-000179",
       "IMG-TEXTURE-000180",
       "IMG-TEXTURE-000181",
-      "IMG-TEXTURE-000182"
+      "IMG-TEXTURE-000182",
+      "IMG-TEXTURE-000186"
     ],
     "topology": [
       "MDL-PROP-000033",
@@ -25507,6 +25663,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -25710,6 +25867,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000168",
       "VID-CAPTURE-000038"
     ],
@@ -26020,6 +26178,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -26165,6 +26324,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -26292,6 +26452,7 @@
       "IMG-TEXTURE-000183",
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
+      "IMG-TEXTURE-000186",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -26318,6 +26479,9 @@
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
       "VID-CAPTURE-000057"
+    ],
+    "zigzag": [
+      "IMG-TEXTURE-000186"
     ]
   },
   "families": {
@@ -29889,6 +30053,13 @@
       "modality": "visual"
     },
     {
+      "id": "red-clay-brick-herringbone-paving-patter",
+      "label": "red-clay-brick-herringbone-paving-patter",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "red-clay-herringbone-brick-paving-top-do",
       "label": "red-clay-herringbone-brick-paving-top-do",
       "synonyms": [],
@@ -31496,8 +31667,8 @@
     }
   ],
   "stats": {
-    "assets": 155,
+    "assets": 156,
     "families": 17,
-    "concepts": 534
+    "concepts": 535
   }
 }

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000186",
+  "kind": "image",
+  "role": "texture",
+  "title": "Red clay brick herringbone paving pattern, clear zigzag herringbone...",
+  "summary": "Seamless PBR texture generated from: \"Red clay brick herringbone paving pattern, clear zigzag herringbone arrangement of rectangular bricks, flat top-down orthographic view, even diffuse lighting, seamless tileable texture, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/red-clay-brick-herringbone-paving-patter",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "red",
+    "clay",
+    "brick",
+    "herringbone",
+    "paving",
+    "pattern",
+    "clear",
+    "zigzag",
+    "arrangement",
+    "rectangular",
+    "bricks",
+    "flat"
+  ],
+  "prompt": "Red clay brick herringbone paving pattern, clear zigzag herringbone arrangement of rectangular bricks, flat top-down orthographic view, even diffuse lighting, seamless tileable texture, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdrgd9z-fd6a.png",
+      "bytes": 982516,
+      "mime": "image/png",
+      "sha256": "b122d4c4548152d7510a33671490533ace2854bb1323a8625e928e41417e2be0"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 968061,
+      "mime": "image/png",
+      "sha256": "cc8b51239d069d6ecfda3fe4226eb59a9591b3e7a6639613ac768acaa808c468"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 490708,
+      "mime": "image/png",
+      "sha256": "0d89bbaf7efb2780c5536577a3b9df326c31b93bd040d2eab5ef6b24eb2a8610"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 203684,
+      "mime": "image/png",
+      "sha256": "05fa5a4e6962e65fcd0ac91e6065b878b1c8d6cc13902f23503f4703cc45863f"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDRGD9Z-FD6A; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

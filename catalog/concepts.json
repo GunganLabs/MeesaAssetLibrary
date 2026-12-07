@@ -3470,6 +3470,13 @@
       "modality": "visual"
     },
     {
+      "id": "red-clay-brick-herringbone-paving-patter",
+      "label": "red-clay-brick-herringbone-paving-patter",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "red-clay-herringbone-brick-paving-top-do",
       "label": "red-clay-herringbone-brick-paving-top-do",
       "synonyms": [],
