@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000185",
+  "kind": "image",
+  "role": "texture",
+  "title": "Dark charcoal grey firebrick wall, rectangular bricks in a...",
+  "summary": "Seamless PBR texture generated from: \"Dark charcoal grey firebrick wall, rectangular bricks in a running bond pattern, thin dark mortar joints, subtle soot staining, flat orthographic front view, even diffuse lighting, seamless tileable texture, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/dark-charcoal-grey-firebrick-wall-rectan",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "dark",
+    "charcoal",
+    "grey",
+    "firebrick",
+    "wall",
+    "rectangular",
+    "bricks",
+    "running",
+    "bond",
+    "pattern",
+    "thin",
+    "mortar"
+  ],
+  "prompt": "Dark charcoal grey firebrick wall, rectangular bricks in a running bond pattern, thin dark mortar joints, subtle soot staining, flat orthographic front view, even diffuse lighting, seamless tileable texture, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdrfkxa-89e2.png",
+      "bytes": 924590,
+      "mime": "image/png",
+      "sha256": "dce684eea6a1711546fedb5b63353dc716bc3a1b44a1482bd6c5a50dc4ff446c"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 813843,
+      "mime": "image/png",
+      "sha256": "bd2d21dac083359ffe6f0d01fc5bea168bdadfa766f880213a064b4871ad246f"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 427355,
+      "mime": "image/png",
+      "sha256": "decdca8826b99623bd9a029dd622197ea0346ac05da35ccc2b8186320f998de9"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 182743,
+      "mime": "image/png",
+      "sha256": "4c5887ab47dbfb583be239f3aaaf3b7ce3dbe5535a962ab7d5846df9e6f85bd3"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDRFKXA-89E2; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

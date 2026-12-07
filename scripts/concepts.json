@@ -1244,6 +1244,13 @@
     "modality": "both"
   },
   {
+    "id": "dark-charcoal-grey-firebrick-wall-rectan",
+    "label": "dark-charcoal-grey-firebrick-wall-rectan",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "dark-forest-floor-with-pine-needles-fall",
     "label": "dark-forest-floor-with-pine-needles-fall",
     "synonyms": [],
