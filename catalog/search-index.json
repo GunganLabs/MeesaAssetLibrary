@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T20:51:33.607Z",
+  "generated": "2026-12-07T20:59:21.609Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -11344,6 +11344,112 @@
       }
     },
     {
+      "id": "IMG-TEXTURE-000172",
+      "kind": "image",
+      "role": "texture",
+      "title": "Weathered red clay brick wall, rough lime mortar, chipped...",
+      "summary": "Seamless PBR texture generated from: \"Weathered red clay brick wall, rough lime mortar, chipped edges, classic medieval masonry, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+      "tags": [
+        "subject:request/weathered-red-clay-brick-wall-rough-lime",
+        "use:tileset",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "weathered",
+        "red",
+        "clay",
+        "brick",
+        "wall",
+        "rough",
+        "lime",
+        "mortar",
+        "chipped",
+        "edges",
+        "classic",
+        "medieval"
+      ],
+      "prompt": "Weathered red clay brick wall, rough lime mortar, chipped edges, classic medieval masonry, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/texture/000172-weathered-red-clay-brick-wall-rough-lime/src/adm-mxdr0o03-78f4.png",
+      "mime": "image/png",
+      "bytes": 1112469,
+      "sha256": null,
+      "dir": "assets/image/texture/000172-weathered-red-clay-brick-wall-rough-lime",
+      "added": "2026-12-07",
+      "text": "Weathered red clay brick wall, rough lime mortar, chipped. Seamless PBR texture generated from: \"Weathered red clay brick wall, rough lime mortar, chipped edges, classic medieval masonry, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat. subject:request/weathered-red-clay-brick-wall-rough-lime, use:tileset, format:png, engine:any. weathered, red, clay, brick, wall, rough, lime, mortar, chipped, edges, classic, medieval. Weathered red clay brick wall, rough lime mortar, chipped edges, classic medieval masonry, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+      "tokens": [
+        "weathered",
+        "red",
+        "clay",
+        "brick",
+        "wall",
+        "rough",
+        "lime",
+        "mortar",
+        "chipped",
+        "seamless",
+        "pbr",
+        "texture",
+        "generated",
+        "from",
+        "edge",
+        "classic",
+        "medieval",
+        "masonry",
+        "tileable",
+        "top",
+        "down",
+        "orthographic",
+        "view",
+        "even",
+        "diffuse",
+        "lighting",
+        "high",
+        "detail",
+        "albedo",
+        "use",
+        "as",
+        "tiling",
+        "material",
+        "with",
+        "normal",
+        "curvature",
+        "and",
+        "height",
+        "map",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "one",
+        "off",
+        "illustration",
+        "or",
+        "that",
+        "must",
+        "not",
+        "repeat",
+        "subject",
+        "request",
+        "tileset",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": 216,
+        "clipText": 217,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
       "id": "MDL-PROP-000033",
       "kind": "model",
       "role": "prop",
@@ -11473,8 +11579,8 @@
         "detail"
       ],
       "embeddings": {
-        "clipImage": 216,
-        "clipText": 217,
+        "clipImage": 218,
+        "clipText": 219,
         "clapAudio": null,
         "clapText": null
       }
@@ -11568,8 +11674,8 @@
         "background"
       ],
       "embeddings": {
-        "clipImage": 218,
-        "clipText": 219,
+        "clipImage": 220,
+        "clipText": 221,
         "clapAudio": null,
         "clapText": null
       }
@@ -11663,8 +11769,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 220,
-        "clipText": 221,
+        "clipImage": 222,
+        "clipText": 223,
         "clapAudio": null,
         "clapText": null
       }
@@ -11751,8 +11857,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 222,
-        "clipText": 223,
+        "clipImage": 224,
+        "clipText": 225,
         "clapAudio": null,
         "clapText": null
       }
@@ -11839,8 +11945,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 224,
-        "clipText": 225,
+        "clipImage": 226,
+        "clipText": 227,
         "clapAudio": null,
         "clapText": null
       }
@@ -11927,8 +12033,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 226,
-        "clipText": 227,
+        "clipImage": 228,
+        "clipText": 229,
         "clapAudio": null,
         "clapText": null
       }
@@ -12015,8 +12121,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 228,
-        "clipText": 229,
+        "clipImage": 230,
+        "clipText": 231,
         "clapAudio": null,
         "clapText": null
       }
@@ -12106,8 +12212,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 230,
-        "clipText": 231,
+        "clipImage": 232,
+        "clipText": 233,
         "clapAudio": null,
         "clapText": null
       }
@@ -12197,8 +12303,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 232,
-        "clipText": 233,
+        "clipImage": 234,
+        "clipText": 235,
         "clapAudio": null,
         "clapText": null
       }
@@ -12288,8 +12394,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 234,
-        "clipText": 235,
+        "clipImage": 236,
+        "clipText": 237,
         "clapAudio": null,
         "clapText": null
       }
@@ -12377,8 +12483,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 236,
-        "clipText": 237,
+        "clipImage": 238,
+        "clipText": 239,
         "clapAudio": null,
         "clapText": null
       }
@@ -12464,8 +12570,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 238,
-        "clipText": 239,
+        "clipImage": 240,
+        "clipText": 241,
         "clapAudio": null,
         "clapText": null
       }
@@ -12561,8 +12667,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 240,
-        "clipText": 241,
+        "clipImage": 242,
+        "clipText": 243,
         "clapAudio": null,
         "clapText": null
       }
@@ -12652,8 +12758,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 242,
-        "clipText": 243,
+        "clipImage": 244,
+        "clipText": 245,
         "clapAudio": null,
         "clapText": null
       }
@@ -12739,8 +12845,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 244,
-        "clipText": 245,
+        "clipImage": 246,
+        "clipText": 247,
         "clapAudio": null,
         "clapText": null
       }
@@ -12826,8 +12932,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 246,
-        "clipText": 247,
+        "clipImage": 248,
+        "clipText": 249,
         "clapAudio": null,
         "clapText": null
       }
@@ -12919,8 +13025,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 248,
-        "clipText": 249,
+        "clipImage": 250,
+        "clipText": 251,
         "clapAudio": null,
         "clapText": null
       }
@@ -13016,8 +13122,8 @@
         "v2"
       ],
       "embeddings": {
-        "clipImage": 250,
-        "clipText": 251,
+        "clipImage": 252,
+        "clipText": 253,
         "clapAudio": null,
         "clapText": null
       }
@@ -13103,8 +13209,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 252,
-        "clipText": 253,
+        "clipImage": 254,
+        "clipText": 255,
         "clapAudio": null,
         "clapText": null
       }
@@ -13211,7 +13317,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 254,
+        "clipText": 256,
         "clapAudio": 0,
         "clapText": 1
       }
@@ -13328,7 +13434,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 255,
+        "clipText": 257,
         "clapAudio": 2,
         "clapText": 3
       }
@@ -13427,7 +13533,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 256,
+        "clipText": 258,
         "clapAudio": 4,
         "clapText": 5
       }
@@ -13524,7 +13630,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 257,
+        "clipText": 259,
         "clapAudio": 6,
         "clapText": 7
       }
@@ -13622,7 +13728,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 258,
+        "clipText": 260,
         "clapAudio": 8,
         "clapText": 9
       }
@@ -13719,7 +13825,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 259,
+        "clipText": 261,
         "clapAudio": 10,
         "clapText": 11
       }
@@ -13817,7 +13923,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 260,
+        "clipText": 262,
         "clapAudio": 12,
         "clapText": 13
       }
@@ -13902,7 +14008,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 261,
+        "clipText": 263,
         "clapAudio": 14,
         "clapText": 15
       }
@@ -13997,7 +14103,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 262,
+        "clipText": 264,
         "clapAudio": 16,
         "clapText": 17
       }
@@ -14077,7 +14183,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 263,
+        "clipText": 265,
         "clapAudio": 18,
         "clapText": 19
       }
@@ -14157,7 +14263,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 264,
+        "clipText": 266,
         "clapAudio": 20,
         "clapText": 21
       }
@@ -14233,7 +14339,7 @@
       ],
       "embeddings": {
         "clipImage": null,
-        "clipText": 265,
+        "clipText": 267,
         "clapAudio": 22,
         "clapText": 23
       }
@@ -14324,8 +14430,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 266,
-        "clipText": 267,
+        "clipImage": 268,
+        "clipText": 269,
         "clapAudio": null,
         "clapText": null
       }
@@ -14407,8 +14513,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": 268,
-        "clipText": 269,
+        "clipImage": 270,
+        "clipText": 271,
         "clapAudio": null,
         "clapText": null
       }
@@ -14674,7 +14780,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "along": [
       "IMG-CONCEPT-000045"
@@ -14776,6 +14883,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "SND-MUSIC-000056",
       "SND-SFX-000032",
@@ -14934,6 +15042,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -15248,6 +15357,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -15425,6 +15535,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -15768,7 +15879,8 @@
     "brick": [
       "IMG-TEXTURE-000086",
       "IMG-TEXTURE-000087",
-      "IMG-TEXTURE-000088"
+      "IMG-TEXTURE-000088",
+      "IMG-TEXTURE-000172"
     ],
     "bright": [
       "SND-SFX-000032"
@@ -15906,7 +16018,8 @@
     "chipped": [
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
-      "IMG-TEXTURE-000097"
+      "IMG-TEXTURE-000097",
+      "IMG-TEXTURE-000172"
     ],
     "christmas": [
       "IMG-CONCEPT-000123",
@@ -15928,7 +16041,11 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
+    ],
+    "clay": [
+      "IMG-TEXTURE-000172"
     ],
     "clean": [
       "IMG-CONCEPT-000031",
@@ -16382,7 +16499,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "cut": [
       "IMG-TEXTURE-000097"
@@ -16557,6 +16675,7 @@
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
       "IMG-TEXTURE-000125",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033"
     ],
     "detailed": [
@@ -16612,7 +16731,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "dinosaur": [
       "IMG-CONCEPT-000043",
@@ -16675,7 +16795,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "downpour": [
       "SND-SFX-000052"
@@ -16737,7 +16858,8 @@
       "IMG-CONCEPT-000063"
     ],
     "edge": [
-      "IMG-TEXTURE-000097"
+      "IMG-TEXTURE-000097",
+      "IMG-TEXTURE-000172"
     ],
     "edit": [
       "IMG-CONCEPT-000037",
@@ -16926,6 +17048,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -17030,7 +17153,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "exact": [
       "IMG-CONCEPT-000034",
@@ -17545,6 +17669,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -17702,6 +17827,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -18003,6 +18129,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -18296,7 +18423,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "held": [
       "IMG-CONCEPT-000158",
@@ -18371,7 +18499,8 @@
       "IMG-CONCEPT-000160",
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
-      "IMG-TEXTURE-000125"
+      "IMG-TEXTURE-000125",
+      "IMG-TEXTURE-000172"
     ],
     "highly": [
       "IMG-CONCEPT-000031",
@@ -18525,7 +18654,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "image": [
       "IMG-CONCEPT-000037",
@@ -19079,10 +19209,14 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033"
     ],
     "like": [
       "SND-VOICE-000068"
+    ],
+    "lime": [
+      "IMG-TEXTURE-000172"
     ],
     "limestone": [
       "IMG-TEXTURE-000109"
@@ -19203,12 +19337,16 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "mar": [
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
       "IMG-CONCEPT-000066"
+    ],
+    "masonry": [
+      "IMG-TEXTURE-000172"
     ],
     "massive": [
       "IMG-CONCEPT-000043"
@@ -19278,7 +19416,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "me": [
       "IMG-CONCEPT-000136",
@@ -19352,6 +19491,7 @@
       "IMG-TEXTURE-000087",
       "IMG-TEXTURE-000088",
       "IMG-TEXTURE-000112",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000079",
@@ -19468,7 +19608,8 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000097",
-      "IMG-TEXTURE-000127"
+      "IMG-TEXTURE-000127",
+      "IMG-TEXTURE-000172"
     ],
     "moss": [
       "IMG-TEXTURE-000095",
@@ -19557,7 +19698,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "narrator": [
       "SND-VOICE-000067",
@@ -19628,6 +19770,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -19741,7 +19884,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "normalise": [
       "SND-SFX-000051",
@@ -19786,6 +19930,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -19905,7 +20050,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "old": [
       "SND-VOICE-000078"
@@ -19977,6 +20123,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "SND-SFX-000051",
       "SND-SFX-000052",
       "SND-SFX-000053",
@@ -20106,6 +20253,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -20185,7 +20333,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "outdoor": [
       "SND-SFX-000052"
@@ -20404,7 +20553,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "pc": [
       "IMG-TEXTURE-000125",
@@ -20718,7 +20868,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "pocket": [
       "IMG-TEXTURE-000104",
@@ -21049,7 +21200,8 @@
     "red": [
       "IMG-CONCEPT-000050",
       "IMG-TEXTURE-000104",
-      "IMG-TEXTURE-000105"
+      "IMG-TEXTURE-000105",
+      "IMG-TEXTURE-000172"
     ],
     "reference": [
       "IMG-CONCEPT-000163",
@@ -21127,7 +21279,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "request": [
       "IMG-CONCEPT-000034",
@@ -21227,6 +21380,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -21417,6 +21571,9 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096"
     ],
+    "rough": [
+      "IMG-TEXTURE-000172"
+    ],
     "rounded": [
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096"
@@ -21551,7 +21708,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "second": [
       "SND-MUSIC-000056",
@@ -22312,6 +22470,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -22530,7 +22689,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "textured": [
       "MDL-PROP-000033",
@@ -22593,6 +22753,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000169"
     ],
     "the": [
@@ -22768,7 +22929,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "tileset": [
       "IMG-TEXTURE-000069",
@@ -22805,7 +22967,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "tiling": [
       "IMG-TEXTURE-000069",
@@ -22844,7 +23007,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "timing": [
       "SND-VOICE-000067",
@@ -22922,7 +23086,8 @@
       "IMG-TEXTURE-000131",
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
-      "IMG-TEXTURE-000134"
+      "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172"
     ],
     "topology": [
       "MDL-PROP-000033",
@@ -23244,6 +23409,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -23433,6 +23599,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000168",
       "VID-CAPTURE-000038"
     ],
@@ -23509,7 +23676,8 @@
       "IMG-TEXTURE-000100",
       "IMG-TEXTURE-000101",
       "IMG-TEXTURE-000102",
-      "IMG-TEXTURE-000103"
+      "IMG-TEXTURE-000103",
+      "IMG-TEXTURE-000172"
     ],
     "war": [
       "IMG-CONCEPT-000114",
@@ -23592,6 +23760,7 @@
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000109",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000093"
     ],
     "well": [
@@ -23713,6 +23882,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
       "MDL-PROP-000042",
@@ -23836,6 +24006,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -23948,6 +24119,7 @@
       "IMG-TEXTURE-000132",
       "IMG-TEXTURE-000133",
       "IMG-TEXTURE-000134",
+      "IMG-TEXTURE-000172",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000041",
@@ -28933,6 +29105,13 @@
       "modality": "both"
     },
     {
+      "id": "weathered-red-clay-brick-wall-rough-lime",
+      "label": "weathered-red-clay-brick-wall-rough-lime",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "well",
       "label": "well",
       "synonyms": [
@@ -29060,8 +29239,8 @@
     }
   ],
   "stats": {
-    "assets": 141,
+    "assets": 142,
     "families": 17,
-    "concepts": 521
+    "concepts": 522
   }
 }

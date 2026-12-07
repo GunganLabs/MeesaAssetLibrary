@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000172",
+  "kind": "image",
+  "role": "texture",
+  "title": "Weathered red clay brick wall, rough lime mortar, chipped...",
+  "summary": "Seamless PBR texture generated from: \"Weathered red clay brick wall, rough lime mortar, chipped edges, classic medieval masonry, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/weathered-red-clay-brick-wall-rough-lime",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "weathered",
+    "red",
+    "clay",
+    "brick",
+    "wall",
+    "rough",
+    "lime",
+    "mortar",
+    "chipped",
+    "edges",
+    "classic",
+    "medieval"
+  ],
+  "prompt": "Weathered red clay brick wall, rough lime mortar, chipped edges, classic medieval masonry, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdr0o03-78f4.png",
+      "bytes": 1112469,
+      "mime": "image/png",
+      "sha256": "588d2bbead0441ab8834dc3fc9f76d6591a704af94a6384dc4506a93137a59fe"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 798618,
+      "mime": "image/png",
+      "sha256": "0778c717a895f07230e1a8cf5553905a7c0f907fa97827895ae11f5bfc8e6913"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 387702,
+      "mime": "image/png",
+      "sha256": "4de1d8d18ed94b1756322fc07cee7e4d78a659ecd97601d9fe388282274705bd"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 179496,
+      "mime": "image/png",
+      "sha256": "5719c58ebf7124a43193563398bf1f1502d8209925a69a2098b6ac0577e60d36"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDR0O03-78F4; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
