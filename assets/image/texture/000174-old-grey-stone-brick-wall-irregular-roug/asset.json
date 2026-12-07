@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000174",
+  "kind": "image",
+  "role": "texture",
+  "title": "Old grey stone brick wall, irregular rough-hewn blocks, thick...",
+  "summary": "Seamless PBR texture generated from: \"Old grey stone brick wall, irregular rough-hewn blocks, thick mortar joints, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/old-grey-stone-brick-wall-irregular-roug",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "old",
+    "grey",
+    "stone",
+    "brick",
+    "wall",
+    "irregular",
+    "rough",
+    "hewn",
+    "blocks",
+    "thick",
+    "mortar",
+    "joints"
+  ],
+  "prompt": "Old grey stone brick wall, irregular rough-hewn blocks, thick mortar joints, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdr76z3-de7e.png",
+      "bytes": 1035381,
+      "mime": "image/png",
+      "sha256": "b7d6f41e2a7f3e2c412dc7464ba307b5f88d78fac9a40916f4d563cf71e8d395"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 834784,
+      "mime": "image/png",
+      "sha256": "a8714bd3ecad6aec2b02a8b2289182453cd62a6a707069256ca5d5340cc7fdbb"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 413935,
+      "mime": "image/png",
+      "sha256": "e4b77e73e55407a13503dcd41db73059fc5470429a5f166806c12864a3d8824a"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 198744,
+      "mime": "image/png",
+      "sha256": "438c74ed735be4fac6b66b19b2756c702a31d29236cb98bb65d60b117795e909"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDR76Z3-DE7E; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}

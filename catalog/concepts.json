@@ -2971,6 +2971,13 @@
       "modality": "visual"
     },
     {
+      "id": "old-grey-stone-brick-wall-irregular-roug",
+      "label": "old-grey-stone-brick-wall-irregular-roug",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "one-single-full-body-traditional-medieva",
       "label": "one-single-full-body-traditional-medieva",
       "synonyms": [],
