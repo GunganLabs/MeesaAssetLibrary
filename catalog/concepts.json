@@ -4972,6 +4972,13 @@
       "modality": "audio"
     },
     {
+      "id": "white-painted-brick-wall-rectangular-bri",
+      "label": "white-painted-brick-wall-rectangular-bri",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "whitewashed-brick-wall-chipped-white-pai",
       "label": "whitewashed-brick-wall-chipped-white-pai",
       "synonyms": [],

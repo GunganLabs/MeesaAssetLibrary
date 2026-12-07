@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000184",
+  "kind": "image",
+  "role": "texture",
+  "title": "White painted brick wall, rectangular bricks in a running...",
+  "summary": "Seamless PBR texture generated from: \"White painted brick wall, rectangular bricks in a running bond pattern, thin white paint with subtle red brick showing through, flat orthographic front view, even diffuse lighting, seamless tileable texture, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/white-painted-brick-wall-rectangular-bri",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "white",
+    "painted",
+    "brick",
+    "wall",
+    "rectangular",
+    "bricks",
+    "running",
+    "bond",
+    "pattern",
+    "thin",
+    "paint",
+    "subtle"
+  ],
+  "prompt": "White painted brick wall, rectangular bricks in a running bond pattern, thin white paint with subtle red brick showing through, flat orthographic front view, even diffuse lighting, seamless tileable texture, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdreumd-c46d.png",
+      "bytes": 962942,
+      "mime": "image/png",
+      "sha256": "15a7a04bcfe9994d175456c79c4183495c02eb89068c81e4253d50767890f768"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 823553,
+      "mime": "image/png",
+      "sha256": "874fb17b9bc0bf6e3df9560df7526307284a089ade9839a73aac5a46fe604f2b"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 394696,
+      "mime": "image/png",
+      "sha256": "aab63347471e20a754c5dcdefb31c13a950a29d614cb7a872d2fb5d32976d5e1"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 184153,
+      "mime": "image/png",
+      "sha256": "69aaee12f914cf281f4a737d6522006c357660d4d22a8bb7c05b4e195a2f0955"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDREUMD-C46D; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
