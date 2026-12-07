@@ -5008,6 +5008,13 @@
     "modality": "both"
   },
   {
+    "id": "yellow-industrial-brick-wall-clean-sharp",
+    "label": "yellow-industrial-brick-wall-clean-sharp",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "zombie",
     "label": "zombie",
     "synonyms": [

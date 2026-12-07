@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000178",
+  "kind": "image",
+  "role": "texture",
+  "title": "Yellow industrial brick wall, clean sharp mortar lines, repeated...",
+  "summary": "Seamless PBR texture generated from: \"Yellow industrial brick wall, clean sharp mortar lines, repeated running bond, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/yellow-industrial-brick-wall-clean-sharp",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "yellow",
+    "industrial",
+    "brick",
+    "wall",
+    "clean",
+    "sharp",
+    "mortar",
+    "lines",
+    "repeated",
+    "running",
+    "bond",
+    "seamless"
+  ],
+  "prompt": "Yellow industrial brick wall, clean sharp mortar lines, repeated running bond, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdra6e1-8aca.png",
+      "bytes": 709900,
+      "mime": "image/png",
+      "sha256": "b76d20b562c10a9686b91ddd04de4b744a3310b18cecabd3792b7f1e5d8e8bdd"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 613996,
+      "mime": "image/png",
+      "sha256": "542a52860f46f1241124364ade81b611a1f3d9b8e52075edd1378d186113107a"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 309468,
+      "mime": "image/png",
+      "sha256": "6ea31ff841a98d69b28d5f979e99abcf7dc2e6043fb5ae4209a2938bd4a1b74b"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 160861,
+      "mime": "image/png",
+      "sha256": "f12efe3e00f26f659556260246ff7dfe3339235e551c7e11b550c27f0a5b7816"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDRA6E1-8ACA; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
