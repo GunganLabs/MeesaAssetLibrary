@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000181",
+  "kind": "image",
+  "role": "texture",
+  "title": "Ruined cracked brick wall, broken bricks and missing chunks,...",
+  "summary": "Seamless PBR texture generated from: \"Ruined cracked brick wall, broken bricks and missing chunks, weathered red brick, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/ruined-cracked-brick-wall-broken-bricks",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "ruined",
+    "cracked",
+    "brick",
+    "wall",
+    "broken",
+    "bricks",
+    "missing",
+    "chunks",
+    "weathered",
+    "red",
+    "seamless",
+    "tileable"
+  ],
+  "prompt": "Ruined cracked brick wall, broken bricks and missing chunks, weathered red brick, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdrbkbi-6364.png",
+      "bytes": 1072631,
+      "mime": "image/png",
+      "sha256": "93a5595eaf18831e0aa78b8e64f5622a2e0ecf15ae43a7b252c9e20506a295a0"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 790568,
+      "mime": "image/png",
+      "sha256": "c4a8dfe311f5e7b192b647ad8ac0c149dba812a4b5e84f3ef6319532680c2ff1"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 407012,
+      "mime": "image/png",
+      "sha256": "af7c7109aa201e9374f0140ff7bef2966070810af627ff912d85ca18ec85f6f9"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 209878,
+      "mime": "image/png",
+      "sha256": "b82cda7222dd6ad2b426b9e843a5061f186fcf22800a46247b9cc0f6e54ec58c"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDRBKBI-6364; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
