@@ -3207,6 +3207,13 @@
       "modality": "both"
     },
     {
+      "id": "picture-of-parrot",
+      "label": "picture-of-parrot",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "pillar",
       "label": "pillar",
       "synonyms": [
