@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T21:08:33.134Z",
+  "generated": "2026-12-07T22:48:50.760Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -7639,6 +7639,77 @@
       "embeddings": {
         "clipImage": 140,
         "clipText": 141,
+        "clapAudio": null,
+        "clapText": null
+      }
+    },
+    {
+      "id": "IMG-CONCEPT-000189",
+      "kind": "image",
+      "role": "concept",
+      "title": "A parrot, black background",
+      "summary": "Generated from the prompt: \"a parrot, black background\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+      "tags": [
+        "subject:request/a-parrot-black-background",
+        "use:concept-art",
+        "format:png",
+        "engine:any"
+      ],
+      "keywords": [
+        "parrot",
+        "black",
+        "background"
+      ],
+      "prompt": "a parrot, black background",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/image/concept/000189-a-parrot-black-background/src/gen-000057.png",
+      "mime": "image/png",
+      "bytes": 1632973,
+      "sha256": null,
+      "dir": "assets/image/concept/000189-a-parrot-black-background",
+      "added": "2026-12-07",
+      "text": "A parrot, black background. Generated from the prompt: \"a parrot, black background\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required. subject:request/a-parrot-black-background, use:concept-art, format:png, engine:any. parrot, black, background. a parrot, black background",
+      "tokens": [
+        "parrot",
+        "black",
+        "background",
+        "generated",
+        "from",
+        "the",
+        "prompt",
+        "use",
+        "as",
+        "concept",
+        "art",
+        "key",
+        "or",
+        "first",
+        "pass",
+        "illustration",
+        "avoid",
+        "when",
+        "specific",
+        "style",
+        "exact",
+        "composition",
+        "clean",
+        "cutout",
+        "is",
+        "required",
+        "subject",
+        "request",
+        "format",
+        "png",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
         "clapAudio": null,
         "clapText": null
       }
@@ -16712,6 +16783,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -16972,6 +17044,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "MDL-PROP-000033"
     ],
     "as": [
@@ -17046,6 +17119,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -17240,6 +17314,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -17443,6 +17518,7 @@
       "IMG-CONCEPT-000165",
       "IMG-CONCEPT-000166",
       "IMG-CONCEPT-000167",
+      "IMG-CONCEPT-000189",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -17551,6 +17627,7 @@
       "IMG-CONCEPT-000121",
       "IMG-CONCEPT-000122",
       "IMG-CONCEPT-000136",
+      "IMG-CONCEPT-000189",
       "MDL-PROP-000033",
       "MDL-PROP-000039",
       "MDL-PROP-000042",
@@ -17917,6 +17994,7 @@
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000178",
       "IMG-TEXTURE-000187",
       "MDL-PROP-000033",
@@ -18108,7 +18186,8 @@
       "IMG-CONCEPT-000160",
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
-      "IMG-CONCEPT-000170"
+      "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189"
     ],
     "concentric": [
       "IMG-TEXTURE-000104",
@@ -18186,6 +18265,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000112",
       "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
@@ -18396,7 +18476,8 @@
       "IMG-CONCEPT-000160",
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
-      "IMG-CONCEPT-000170"
+      "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189"
     ],
     "damp": [
       "IMG-TEXTURE-000097",
@@ -18891,6 +18972,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -19128,6 +19210,7 @@
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -19375,6 +19458,7 @@
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189",
       "SND-SFX-000032"
     ],
     "fissure": [
@@ -19554,6 +19638,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -19728,6 +19813,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -20055,6 +20141,7 @@
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -20653,6 +20740,7 @@
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -20952,6 +21040,7 @@
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000112",
       "IMG-TEXTURE-000124",
       "MDL-PROP-000033",
@@ -21149,6 +21238,7 @@
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189",
       "MDL-PROP-000094"
     ],
     "knight": [
@@ -22446,6 +22536,7 @@
       "IMG-CONCEPT-000166",
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -22690,6 +22781,7 @@
       "IMG-CONCEPT-000040",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "MDL-PROP-000042",
       "MDL-PROP-000173"
     ],
@@ -22746,7 +22838,8 @@
       "IMG-CONCEPT-000160",
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
-      "IMG-CONCEPT-000170"
+      "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189"
     ],
     "patch": [
       "IMG-TEXTURE-000098",
@@ -23134,6 +23227,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -23351,6 +23445,7 @@
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "SND-MUSIC-000056",
       "SND-SFX-000051",
       "SND-SFX-000052",
@@ -23700,6 +23795,7 @@
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -23842,7 +23938,8 @@
       "IMG-CONCEPT-000160",
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
-      "IMG-CONCEPT-000170"
+      "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189"
     ],
     "resolution": [
       "IMG-CONCEPT-000043",
@@ -24548,6 +24645,7 @@
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189",
       "SND-VOICE-000067",
       "SND-VOICE-000071",
       "SND-VOICE-000072",
@@ -24781,6 +24879,7 @@
       "IMG-CONCEPT-000161",
       "IMG-CONCEPT-000162",
       "IMG-CONCEPT-000170",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000125",
       "IMG-TEXTURE-000126",
       "IMG-TEXTURE-000127",
@@ -24870,6 +24969,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -25316,6 +25416,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000095",
       "IMG-TEXTURE-000096",
       "IMG-TEXTURE-000106",
@@ -25936,6 +26037,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -26458,6 +26560,7 @@
       "IMG-CONCEPT-000167",
       "IMG-CONCEPT-000170",
       "IMG-CONCEPT-000171",
+      "IMG-CONCEPT-000189",
       "IMG-TEXTURE-000069",
       "IMG-TEXTURE-000081",
       "IMG-TEXTURE-000082",
@@ -32019,7 +32122,7 @@
     }
   ],
   "stats": {
-    "assets": 158,
+    "assets": 159,
     "families": 17,
     "concepts": 537
   }

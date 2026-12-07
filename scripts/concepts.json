@@ -77,6 +77,13 @@
     "modality": "both"
   },
   {
+    "id": "a-parrot-black-background",
+    "label": "a-parrot-black-background",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "a-parrot-holding-a-peanut-black-backgrou",
     "label": "a-parrot-holding-a-peanut-black-backgrou",
     "synonyms": [],

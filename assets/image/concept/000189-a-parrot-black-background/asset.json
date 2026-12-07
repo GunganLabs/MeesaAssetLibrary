@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "IMG-CONCEPT-000189",
+  "kind": "image",
+  "role": "concept",
+  "title": "A parrot, black background",
+  "summary": "Generated from the prompt: \"a parrot, black background\". Use as concept art, key art or a first-pass illustration. Avoid when a specific style, exact composition or clean cutout is required.",
+  "tags": [
+    "subject:request/a-parrot-black-background",
+    "use:concept-art",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "parrot",
+    "black",
+    "background"
+  ],
+  "prompt": "a parrot, black background",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000057.png",
+      "bytes": 1632973,
+      "mime": "image/png",
+      "sha256": "ed92157d7439a1da39638291e3cb6cfa84f3dc531e08efe23a6ec8b93acfd638"
+    }
+  ],
+  "technical": {
+    "width": 1024,
+    "height": 1024,
+    "alpha": false,
+    "tileable": null,
+    "palette": null
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI SDXL txt2img",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000057; variation 1/1; mode image; workflow sdxl; sources none."
+}
