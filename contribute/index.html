@@ -267,7 +267,7 @@ fieldset:disabled{opacity:.72}
         <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with GunganLabs/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
         <figcaption>The token settings should look like this: only MeesaAssetLibrary, Contents Read and write.</figcaption>
       </figure>
-      <p class="hint">A token without Contents read access cannot read the community catalog, so publishing will stay blocked.</p>
+      <p class="hint">A token without Contents read access cannot read the community catalog, so publishing will stay blocked. Connecting also writes a throwaway blob, so a token that can read but not write is refused before the form unlocks.</p>
     </details>
 
     <div id="auth-status" class="notice" role="status" aria-live="polite" hidden></div>
@@ -784,6 +784,25 @@ fieldset:disabled{opacity:.72}
     return response.json();
   }
 
+  // permissions.push describes the account's role, not what the token may do,
+  // and a public repository reads with any token. Probe with a throwaway blob
+  // so a read-only token is caught before the publish form unlocks.
+  async function verifyContentsWrite(token) {
+    var response = await ghFetch('/repos/' + OWNER + '/' + REPO + '/git/blobs', {
+      token: token,
+      method: 'POST',
+      body: { content: 'mesa-write-probe', encoding: 'utf-8' }
+    });
+    if (response.ok) return { ok: true };
+    var accepted = '';
+    try {
+      accepted = response.headers.get('X-Accepted-GitHub-Permissions') || '';
+    } catch (error) {
+      // The header is not exposed to scripts; the status alone still blocks.
+    }
+    return { ok: false, status: response.status, accepted: accepted };
+  }
+
   async function connect(storedToken) {
     if (state.authBusy || state.publishing) return;
     var token = typeof storedToken === 'string' ? storedToken.trim() : '';
@@ -847,6 +866,32 @@ fieldset:disabled{opacity:.72}
         lockForm();
         showBlocked('This account is not a collaborator on the repository');
         setAuthNotice('warn', 'Signed in as ' + user.login + '. This token does not report write access to the repository.');
+        return;
+      }
+
+      var writeCheck;
+      try {
+        writeCheck = await verifyContentsWrite(token);
+      } catch (error) {
+        if (session !== state.sessionGeneration) return;
+        state.canPush = false;
+        lockForm();
+        showAuthError('Could not confirm write access with GitHub: ' + safeMessage(error));
+        return;
+      }
+      if (session !== state.sessionGeneration) return;
+      if (!writeCheck.ok) {
+        state.canPush = false;
+        lockForm();
+        showBlocked(
+          'This token can read the repository but cannot write to it (403).'
+          + (writeCheck.accepted ? ' GitHub expects ' + writeCheck.accepted + '.' : ''),
+        );
+        setAuthNotice(
+          'warn',
+          'Signed in as ' + user.login + '. The account has push access, but this token is missing '
+          + 'Contents: Read and write. Recreate the token with that permission; other permissions do not grant it.',
+        );
         return;
       }
 

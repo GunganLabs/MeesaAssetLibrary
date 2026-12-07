@@ -400,7 +400,7 @@ pre.line{
         <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">github.com/settings/personal-access-tokens/new</a>.</li>
         <li>Set <strong>Repository access</strong> to <strong>Only select repositories</strong>, then choose <strong>MeesaAssetLibrary</strong> only.</li>
         <li>Under <strong>Permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong>. No other permission is required.</li>
-        <li>Generate the token, paste it above, and connect. The page checks <code>GET /user</code> and <code>GET /repos/GunganLabs/MeesaAssetLibrary</code> and requires <code>permissions.push</code>.</li>
+        <li>Generate the token, paste it above, and connect. The page checks <code>GET /user</code>, <code>GET /repos/GunganLabs/MeesaAssetLibrary</code>, then writes a throwaway blob to prove the token can actually write files. A token with Contents read-only passes the first two checks and fails the third.</li>
       </ol>
       <figure>
         <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with GunganLabs/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
@@ -807,6 +807,26 @@ pre.line{
     return response.json();
   }
 
+  // permissions.push describes the account's role on the repository, not what
+  // the token may do, and a public repository stays readable with any token.
+  // Write a throwaway blob so a read-only token fails here rather than halfway
+  // through an append. The blob is never referenced by a tree; GitHub drops it.
+  async function verifyContentsWrite(token) {
+    var response = await ghFetch('/repos/' + OWNER + '/' + REPO + '/git/blobs', {
+      token: token,
+      method: 'POST',
+      body: { content: 'mesa-write-probe', encoding: 'utf-8' }
+    });
+    if (response.ok) return { ok: true };
+    var accepted = '';
+    try {
+      accepted = response.headers.get('X-Accepted-GitHub-Permissions') || '';
+    } catch (error) {
+      // The header is not exposed to scripts; the status alone still blocks.
+    }
+    return { ok: false, status: response.status, accepted: accepted };
+  }
+
   async function connect(storedToken) {
     if (state.authBusy || state.submitting) return;
     var token = typeof storedToken === 'string' ? storedToken.trim() : '';
@@ -869,6 +889,30 @@ pre.line{
         state.canPush = false;
         showBlocked('This token does not report write access to the repository');
         setAuthNotice('warn', 'Signed in as ' + user.login + '. The token needs Contents: Read and write for MeesaAssetLibrary.');
+        return;
+      }
+
+      var writeCheck;
+      try {
+        writeCheck = await verifyContentsWrite(token);
+      } catch (error) {
+        if (session !== state.sessionGeneration) return;
+        state.canPush = false;
+        showAuthError('Could not confirm write access with GitHub: ' + safeMessage(error));
+        return;
+      }
+      if (session !== state.sessionGeneration) return;
+      if (!writeCheck.ok) {
+        state.canPush = false;
+        showBlocked(
+          'This token can read the repository but cannot write to it (403).'
+          + (writeCheck.accepted ? ' GitHub expects ' + writeCheck.accepted + '.' : ''),
+        );
+        setAuthNotice(
+          'warn',
+          'Signed in as ' + user.login + '. The account has push access, but this token is missing '
+          + 'Contents: Read and write. Recreate the token with that permission; other permissions do not grant it.',
+        );
         return;
       }
 
