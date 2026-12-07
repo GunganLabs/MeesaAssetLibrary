@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000188",
+  "kind": "image",
+  "role": "texture",
+  "title": "Warm brown clay brick wall in a standard running...",
+  "summary": "Seamless PBR texture generated from: \"Warm brown clay brick wall in a standard running bond pattern, rectangular bricks twice as wide as tall, thin dark mortar joints, flat orthographic front view, even diffuse lighting, seamless tileable texture, photorealistic PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/warm-brown-clay-brick-wall-in-a-standard",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "warm",
+    "brown",
+    "clay",
+    "brick",
+    "wall",
+    "standard",
+    "running",
+    "bond",
+    "pattern",
+    "rectangular",
+    "bricks",
+    "twice"
+  ],
+  "prompt": "Warm brown clay brick wall in a standard running bond pattern, rectangular bricks twice as wide as tall, thin dark mortar joints, flat orthographic front view, even diffuse lighting, seamless tileable texture, photorealistic PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdridg5-1190.png",
+      "bytes": 986862,
+      "mime": "image/png",
+      "sha256": "8559d158dccb4935b524ef4d67328f8a2981dc30b89e436bc4d33afb79130863"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 713880,
+      "mime": "image/png",
+      "sha256": "2431e8974930a8466f6c271c5e79b582c2039cce02e4f844a20e8ede08b0b3ef"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 362476,
+      "mime": "image/png",
+      "sha256": "6e592d7a4950911682812cb0c4afb56957edf4e6fb38e8b78aa9e85aaccb32b4"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 178355,
+      "mime": "image/png",
+      "sha256": "2bc1d8cc4753b1787adaff028f2ae0b3c46f7262a0beb730fdf33c35001fa377"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDRIDG5-1190; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
