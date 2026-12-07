@@ -1,6 +1,6 @@
 # Meesa Asset Library
 
-**Live gallery:** https://meesajarjar.github.io/MeesaAssetLibrary/
+**Live gallery:** https://gunganlabs.github.io/MeesaAssetLibrary/
 
 A media asset library for game development, built for LLM agents first and
 humans second. Every asset is a self-describing bundle: machine-readable
@@ -68,7 +68,7 @@ them by itself.
 ## Asset requests
 
 The request queue at
-[meesajarjar.github.io/MeesaAssetLibrary/queue](https://meesajarjar.github.io/MeesaAssetLibrary/queue/)
+[gunganlabs.github.io/MeesaAssetLibrary/queue](https://gunganlabs.github.io/MeesaAssetLibrary/queue/)
 records demand for assets the library does not have. When a gallery search
 returns nothing, **Submit to queue** opens the queue with the query prefilled.
 Queries can be a word or a short phrase up to 255 characters. Invited

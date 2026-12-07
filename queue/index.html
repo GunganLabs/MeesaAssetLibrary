@@ -233,7 +233,7 @@ pre.line{
     <a href="../gallery/">Gallery</a>
     <a href="../generate/">Generate</a>
     <a href="../contribute/">Contribute</a>
-    <a href="https://github.com/MeesaJarJar/MeesaAssetLibrary" rel="noopener noreferrer">Repository</a>
+    <a href="https://github.com/GunganLabs/MeesaAssetLibrary" rel="noopener noreferrer">Repository</a>
     <a href="../">Library home</a>
   </nav>
 </header>
@@ -400,10 +400,10 @@ pre.line{
         <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">github.com/settings/personal-access-tokens/new</a>.</li>
         <li>Set <strong>Repository access</strong> to <strong>Only select repositories</strong>, then choose <strong>MeesaAssetLibrary</strong> only.</li>
         <li>Under <strong>Permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong>. No other permission is required.</li>
-        <li>Generate the token, paste it above, and connect. The page checks <code>GET /user</code> and <code>GET /repos/MeesaJarJar/MeesaAssetLibrary</code> and requires <code>permissions.push</code>.</li>
+        <li>Generate the token, paste it above, and connect. The page checks <code>GET /user</code> and <code>GET /repos/GunganLabs/MeesaAssetLibrary</code> and requires <code>permissions.push</code>.</li>
       </ol>
       <figure>
-        <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with MeesaJarJar/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
+        <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with GunganLabs/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
         <figcaption>The token settings should look like this: only MeesaAssetLibrary, Contents Read and write.</figcaption>
       </figure>
       <p class="hint">A token limited to another repository, or one without Contents read access, cannot read or append the queue.</p>
@@ -420,7 +420,7 @@ pre.line{
 
     <div id="blocked-message" class="notice error" role="alert" hidden>
       <strong id="blocked-text"></strong>
-      <p>Only collaborators invited by MeesaJarJar can submit. To request access, contact <a href="https://discord.com/users/221046791976517633" target="_blank" rel="noopener noreferrer">MeesaJarJar on Discord</a> &mdash; user ID <code>221046791976517633</code>. Submitting stays disabled until a collaborator token is connected.</p>
+      <p>Only GunganLabs organization members with write access can submit. To request access, contact <a href="https://discord.com/users/221046791976517633" target="_blank" rel="noopener noreferrer">MeesaJarJar on Discord</a> &mdash; user ID <code>221046791976517633</code>. Submitting stays disabled until a collaborator token is connected.</p>
     </div>
 
     <form id="request-form" method="post" novalidate>
@@ -466,7 +466,7 @@ pre.line{
 (function () {
   'use strict';
 
-  var OWNER = 'MeesaJarJar';
+  var OWNER = 'GunganLabs';
   var REPO = 'MeesaAssetLibrary';
   var BRANCH = 'main';
   var API = 'https://api.github.com';

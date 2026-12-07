@@ -221,7 +221,7 @@ fieldset:disabled{opacity:.72}
   </div>
   <nav class="header-links" aria-label="Library links">
     <a href="../gallery/">Gallery</a>
-    <a href="https://github.com/MeesaJarJar/MeesaAssetLibrary" rel="noopener noreferrer">Repository</a>
+    <a href="https://github.com/GunganLabs/MeesaAssetLibrary" rel="noopener noreferrer">Repository</a>
     <a href="../">Library home</a>
   </nav>
 </header>
@@ -231,14 +231,14 @@ fieldset:disabled{opacity:.72}
     <div class="panel-head">
       <div>
         <h2 id="auth-title">Collaborator access</h2>
-        <p class="muted small">Sign in with a fine-grained GitHub token. Publishing is limited to collaborators invited by MeesaJarJar.</p>
+        <p class="muted small">Sign in with a fine-grained GitHub token. Publishing is limited to members of the GunganLabs organization.</p>
       </div>
       <span class="badge">Publishes to main</span>
     </div>
 
     <div class="notice info" role="note">
       <strong>Invite-only</strong>
-      <p>Only GitHub accounts that MeesaJarJar has added as collaborators can publish assets here. To request access, contact <a href="https://discord.com/users/221046791976517633" target="_blank" rel="noopener noreferrer">MeesaJarJar on Discord</a> &mdash; user ID <code>221046791976517633</code>.</p>
+      <p>Only members of the GunganLabs organization with write access can publish assets here. To request access, contact <a href="https://discord.com/users/221046791976517633" target="_blank" rel="noopener noreferrer">MeesaJarJar on Discord</a> &mdash; user ID <code>221046791976517633</code>.</p>
     </div>
 
     <form id="auth-form" method="post" novalidate>
@@ -264,7 +264,7 @@ fieldset:disabled{opacity:.72}
         <li>Give it an expiry you are comfortable with, generate it, and paste it above.</li>
       </ol>
       <figure>
-        <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with MeesaJarJar/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
+        <img src="../media/token-help.png" alt="GitHub fine-grained token settings: Only select repositories with GunganLabs/MeesaAssetLibrary selected, Contents set to Read and write, and Metadata read-only." loading="lazy">
         <figcaption>The token settings should look like this: only MeesaAssetLibrary, Contents Read and write.</figcaption>
       </figure>
       <p class="hint">A token without Contents read access cannot read the community catalog, so publishing will stay blocked.</p>
@@ -284,7 +284,7 @@ fieldset:disabled{opacity:.72}
 
   <div id="blocked-message" class="notice error" role="alert" hidden>
     <strong id="blocked-text"></strong>
-    <p>Only collaborators invited by MeesaJarJar can publish. To request access, contact <a href="https://discord.com/users/221046791976517633" target="_blank" rel="noopener noreferrer">MeesaJarJar on Discord</a> &mdash; user ID <code>221046791976517633</code>. The upload form stays disabled until a collaborator token is connected.</p>
+    <p>Only GunganLabs organization members with write access can publish. To request access, contact <a href="https://discord.com/users/221046791976517633" target="_blank" rel="noopener noreferrer">MeesaJarJar on Discord</a> &mdash; user ID <code>221046791976517633</code>. The upload form stays disabled until a collaborator token is connected.</p>
   </div>
 
   <section class="panel" id="form-panel" aria-labelledby="form-title" hidden>
@@ -402,7 +402,7 @@ fieldset:disabled{opacity:.72}
     <h2 id="success-title">Published</h2>
     <p>Asset ID</p>
     <p><strong id="success-id" class="success-id mono" tabindex="-1"></strong></p>
-    <p><a id="gallery-link" href="https://meesajarjar.github.io/MeesaAssetLibrary/gallery/" target="_blank" rel="noopener noreferrer">Open the live gallery entry</a></p>
+    <p><a id="gallery-link" href="https://gunganlabs.github.io/MeesaAssetLibrary/gallery/" target="_blank" rel="noopener noreferrer">Open the live gallery entry</a></p>
     <p class="muted" id="success-note">GitHub Pages rebuilds and deploys this automatically, usually within a few minutes. The gallery can stay cached for up to 10 minutes; hard-refresh if the new asset is not visible.</p>
     <div class="success-actions">
       <button id="again" class="button" type="button">Contribute another asset</button>
@@ -420,11 +420,11 @@ fieldset:disabled{opacity:.72}
 (function () {
   'use strict';
 
-  var OWNER = 'MeesaJarJar';
+  var OWNER = 'GunganLabs';
   var REPO = 'MeesaAssetLibrary';
   var BRANCH = 'main';
   var API = 'https://api.github.com';
-  var GALLERY_BASE = 'https://meesajarjar.github.io/MeesaAssetLibrary/gallery/';
+  var GALLERY_BASE = 'https://gunganlabs.github.io/MeesaAssetLibrary/gallery/';
   var CATALOG_PATH = 'catalog/community.jsonl';
   var BUNDLE_ROOT = 'community';
   var SESSION_KEY = 'mesa.assetlibrary.contributor.token';

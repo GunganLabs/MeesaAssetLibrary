@@ -50,7 +50,7 @@ function message(entry) {
       "> " + entry.query,
       "Requested by " + who + (when ? " · " + when : ""),
       note ? "Note: " + note : "",
-      "<https://meesajarjar.github.io/MeesaAssetLibrary/queue/>",
+      "<https://gunganlabs.github.io/MeesaAssetLibrary/queue/>",
     ]
       .filter(Boolean)
       .join("\n"),

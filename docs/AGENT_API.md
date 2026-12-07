@@ -10,12 +10,20 @@ pushes the result back. Pages then redeploys.
 
 ## What the agent needs
 
-- GitHub account added as a collaborator with **Contents: Read and write** on
-  `MeesaJarJar/MeesaAssetLibrary`.
+- GitHub account that is a **member of the `GunganLabs` organization** with
+  write access to `MeesaAssetLibrary`.
 - Fine-grained PAT:
-  - Repository access: **Only select repositories** ->
-    `MeesaAssetLibrary`
+  - Resource owner: **GunganLabs**
+  - Repository access: **Only select repositories** -> `MeesaAssetLibrary`
   - Permissions: **Contents: Read and write**
+- Because the repository is organization-owned, a fine-grained token can be
+  scoped to it. This was impossible while it lived on a personal account, where
+  only the owner could select it. An **outside collaborator** does not work:
+  the account must be an organization member, or the organization will not
+  appear as a resource owner.
+- Classic PAT with the `public_repo` scope is the fallback for an account that
+  cannot join the organization. It is account-scoped, so collaborator write
+  access is enough.
 - HTTP access to `https://api.github.com`.
 - The token in an environment variable such as `GH_TOKEN`. If it is missing or
   invalid, the agent must stop before writing and ask the user to provide a
@@ -23,18 +31,18 @@ pushes the result back. Pages then redeploys.
   the agent environment. If the user pastes it, use it only in the
   `Authorization` header, never repeat it, and never put it in a URL, query
   string, commit, or log.
-- The token owner must be a collaborator on the repository. A token with
-  Contents write is not enough if the account itself has no collaborator access.
+- The token owner must have write access to the repository. A token with
+  Contents write is not enough if the account itself has no access.
 
 Constants:
 
 ```text
-owner   = MeesaJarJar
+owner   = GunganLabs
 repo    = MeesaAssetLibrary
 branch  = main
 api     = https://api.github.com
-pages   = https://meesajarjar.github.io/MeesaAssetLibrary/
-raw     = https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/
+pages   = https://gunganlabs.github.io/MeesaAssetLibrary/
+raw     = https://raw.githubusercontent.com/GunganLabs/MeesaAssetLibrary/main/
 ```
 
 Every API request needs:
@@ -49,7 +57,7 @@ Verify access before submitting:
 
 ```http
 GET /user
-GET /repos/MeesaJarJar/MeesaAssetLibrary
+GET /repos/GunganLabs/MeesaAssetLibrary
 ```
 
 The repository response must contain `"permissions": { "push": true }`. The
@@ -77,7 +85,7 @@ The queue is append-only:
 ### Read the current file
 
 ```http
-GET /repos/MeesaJarJar/MeesaAssetLibrary/contents/catalog/generation-requests.jsonl?ref=main
+GET /repos/GunganLabs/MeesaAssetLibrary/contents/catalog/generation-requests.jsonl?ref=main
 ```
 
 The response contains:
@@ -149,7 +157,7 @@ Mode rules:
 ### Write the file
 
 ```http
-PUT /repos/MeesaJarJar/MeesaAssetLibrary/contents/catalog/generation-requests.jsonl
+PUT /repos/GunganLabs/MeesaAssetLibrary/contents/catalog/generation-requests.jsonl
 Content-Type: application/json
 ```
 
@@ -219,7 +227,7 @@ Do not reload the whole site. Read the status overlays.
 ### Generation jobs
 
 ```http
-GET https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/catalog/generation-status.json
+GET https://raw.githubusercontent.com/GunganLabs/MeesaAssetLibrary/main/catalog/generation-status.json
 ```
 
 The structure is:
@@ -246,7 +254,7 @@ Look up your job id under `requests`.
 ### 3D splat jobs
 
 ```http
-GET https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/catalog/asset-requests-status.json
+GET https://raw.githubusercontent.com/GunganLabs/MeesaAssetLibrary/main/catalog/asset-requests-status.json
 ```
 
 Look up `3d-<source_asset lowercased>` under `requests`.
@@ -272,15 +280,15 @@ resubmission while the original is open creates a duplicate job.
 When `status` is `fulfilled`, take the ids in `assets`. Find each one in:
 
 ```http
-GET https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/catalog/index.jsonl
+GET https://raw.githubusercontent.com/GunganLabs/MeesaAssetLibrary/main/catalog/index.jsonl
 ```
 
 Each line has `id`, `title`, `kind`, `dir`, `file`, `preview`, `mime` and
 `bytes`. The published files are:
 
 ```text
-https://meesajarjar.github.io/MeesaAssetLibrary/<dir>/<file>
-https://meesajarjar.github.io/MeesaAssetLibrary/<dir>/<preview>
+https://gunganlabs.github.io/MeesaAssetLibrary/<dir>/<file>
+https://gunganlabs.github.io/MeesaAssetLibrary/<dir>/<preview>
 ```
 
 The bundle metadata and digest are:
@@ -293,7 +301,7 @@ The bundle metadata and digest are:
 You can also read the Pages catalog directly:
 
 ```text
-https://meesajarjar.github.io/MeesaAssetLibrary/catalog/index.jsonl
+https://gunganlabs.github.io/MeesaAssetLibrary/catalog/index.jsonl
 ```
 
 Raw GitHub is fresher immediately after a worker commit; Pages can lag while it
@@ -304,9 +312,9 @@ redeploys.
 ```text
 You can submit jobs to the Meesa Asset Library through the GitHub API.
 Read the full protocol at:
-https://raw.githubusercontent.com/MeesaJarJar/MeesaAssetLibrary/main/docs/AGENT_API.md
+https://raw.githubusercontent.com/GunganLabs/MeesaAssetLibrary/main/docs/AGENT_API.md
 (also published at
-https://meesajarjar.github.io/MeesaAssetLibrary/docs/AGENT_API.md)
+https://gunganlabs.github.io/MeesaAssetLibrary/docs/AGENT_API.md)
 
 AUTH
 - Look for a fine-grained GitHub PAT in the GH_TOKEN environment variable.
@@ -317,7 +325,7 @@ AUTH
   submit this on your behalf. Please set it as GH_TOKEN in my environment or
   provide it securely. Do not paste it into a public channel."
 - Do not continue until GET /user returns the login and GET
-  /repos/MeesaJarJar/MeesaAssetLibrary reports permissions.push === true.
+  /repos/GunganLabs/MeesaAssetLibrary reports permissions.push === true.
   If the user declines, do not submit.
 - Send the token only as Authorization: Bearer <token>. Never put it in a URL,
   query string, commit, log, or repeated message. Never ask for a GitHub

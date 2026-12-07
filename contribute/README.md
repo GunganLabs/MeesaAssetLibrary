@@ -2,9 +2,9 @@
 
 Static, dependency-free contribution form for invited collaborators.
 
-- Page: `https://meesajarjar.github.io/MeesaAssetLibrary/contribute/`
+- Page: `https://gunganlabs.github.io/MeesaAssetLibrary/contribute/`
 - Source: `contribute/index.html`
-- Publishes to: `MeesaJarJar/MeesaAssetLibrary`, branch `main`
+- Publishes to: `GunganLabs/MeesaAssetLibrary`, branch `main`
 - Output: `community/<kind>/<role>/<6digits>-<slug>/` plus one line in
   `catalog/community.jsonl`
 
@@ -13,7 +13,7 @@ loads no scripts, fonts, styles or images from third parties.
 
 ## Invite-only
 
-Only GitHub accounts that MeesaJarJar has added as repository collaborators can
+Only GitHub accounts inside the GunganLabs organization with write access can
 publish. There is no self-service signup, and a GitHub account by itself is not
 enough.
 
@@ -23,8 +23,8 @@ To request access, contact MeesaJarJar on Discord:
 ## Token setup
 
 1. Open <https://github.com/settings/personal-access-tokens/new>.
-2. Set **Repository access** to **Only select repositories** and choose
-   **MeesaAssetLibrary**.
+2. Set **Resource owner** to **GunganLabs**, then **Repository access** to
+   **Only select repositories** and choose **MeesaAssetLibrary**.
 3. Set **Permissions > Contents** to **Read and write**. No other permission is
    required.
 4. Generate the token and paste it into the page.
@@ -166,7 +166,7 @@ commit object, but only a successful ref update puts a commit on `main`; a faile
 attempt never rewrites or deletes existing files.
 
 The success screen shows the assigned ID, links to
-`https://meesajarjar.github.io/MeesaAssetLibrary/gallery/#asset=<ID>`, and notes
+`https://gunganlabs.github.io/MeesaAssetLibrary/gallery/#asset=<ID>`, and notes
 that GitHub Pages rebuilds and deploys the gallery automatically, usually within
 a few minutes.
 
