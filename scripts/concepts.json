@@ -3824,6 +3824,13 @@
     "modality": "both"
   },
   {
+    "id": "show-only-the-parrot-make-it-look-realis",
+    "label": "show-only-the-parrot-make-it-look-realis",
+    "synonyms": [],
+    "kind": "request",
+    "modality": "both"
+  },
+  {
     "id": "show-this-armor-being-magically-changed",
     "label": "show-this-armor-being-magically-changed",
     "synonyms": [],
