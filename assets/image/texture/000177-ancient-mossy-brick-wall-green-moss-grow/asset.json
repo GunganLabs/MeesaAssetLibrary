@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000177",
+  "kind": "image",
+  "role": "texture",
+  "title": "Ancient mossy brick wall, green moss growing in the...",
+  "summary": "Seamless PBR texture generated from: \"Ancient mossy brick wall, green moss growing in the mortar joints, damp stone, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/ancient-mossy-brick-wall-green-moss-grow",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "ancient",
+    "mossy",
+    "brick",
+    "wall",
+    "green",
+    "moss",
+    "growing",
+    "mortar",
+    "joints",
+    "damp",
+    "stone",
+    "seamless"
+  ],
+  "prompt": "Ancient mossy brick wall, green moss growing in the mortar joints, damp stone, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdr9pcs-bfef.png",
+      "bytes": 1100755,
+      "mime": "image/png",
+      "sha256": "ed4e1a16e66a334f6eb76412ed759e5e889f0f7085adb14354ab4a8c745573a3"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 896917,
+      "mime": "image/png",
+      "sha256": "be8beb6946ad8843dc97e7981bef098015d8eef5f12a600e6848c96dea237649"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 444710,
+      "mime": "image/png",
+      "sha256": "39e39636c4802b94ced0e5474b343928e76a5ef149b451267d833001d21dedb2"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 208812,
+      "mime": "image/png",
+      "sha256": "b6f2c9401e3f22ff17556f141fd66d5c810ffda80a7d4d2c774dba5236ea2c3e"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDR9PCS-BFEF; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
