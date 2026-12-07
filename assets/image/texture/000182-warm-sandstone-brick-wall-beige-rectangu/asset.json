@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "IMG-TEXTURE-000182",
+  "kind": "image",
+  "role": "texture",
+  "title": "Warm sandstone brick wall, beige rectangular blocks, fine grain,...",
+  "summary": "Seamless PBR texture generated from: \"Warm sandstone brick wall, beige rectangular blocks, fine grain, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo\". Use as a seamless tiling material with albedo, normal, curvature and height maps. Avoid when you need a one-off illustration or a texture that must not repeat.",
+  "tags": [
+    "subject:request/warm-sandstone-brick-wall-beige-rectangu",
+    "use:tileset",
+    "format:png",
+    "engine:any"
+  ],
+  "keywords": [
+    "warm",
+    "sandstone",
+    "brick",
+    "wall",
+    "beige",
+    "rectangular",
+    "blocks",
+    "fine",
+    "grain",
+    "seamless",
+    "tileable",
+    "texture"
+  ],
+  "prompt": "Warm sandstone brick wall, beige rectangular blocks, fine grain, seamless tileable texture, top-down orthographic view, even diffuse lighting, high detail, PBR albedo",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/adm-mxdrc153-1bdb.png",
+      "bytes": 874539,
+      "mime": "image/png",
+      "sha256": "beaa2744ff9bf297e59b65e0ea34e6a98843997b678ff46081248081f3b4383c"
+    },
+    {
+      "path": "src/normal.png",
+      "bytes": 728198,
+      "mime": "image/png",
+      "sha256": "4e4b3dc23213048018c6cd7ecd983839439c90b56727de6ef9db0366dad9bccd"
+    },
+    {
+      "path": "src/curvature.png",
+      "bytes": 370655,
+      "mime": "image/png",
+      "sha256": "cf08063c4327b974b1c3748b1a375f354f36c15fbd030c9c2aa93c5a73d34315"
+    },
+    {
+      "path": "src/height.png",
+      "bytes": 180976,
+      "mime": "image/png",
+      "sha256": "22ade4fdab407660fe7cc5417839f8412bb8aff61174952338c4c443a6625580"
+    }
+  ],
+  "technical": {
+    "width": 768,
+    "height": 768,
+    "alpha": false,
+    "tileable": true,
+    "palette": null,
+    "format": "png",
+    "resolution": "768x768",
+    "pbr": {
+      "normal": "src/normal.png",
+      "curvature": "src/curvature.png",
+      "height": "src/height.png"
+    }
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI DreamShaper 8 + MTB seamless + Deep Bump",
+    "captured": "2026-12-07"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job ADM-MXDRC153-1BDB; variation 1/1; mode texture; workflow texture-pbr; sources none."
+}
