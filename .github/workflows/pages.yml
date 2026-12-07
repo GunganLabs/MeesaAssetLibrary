@@ -36,11 +36,15 @@ jobs:
       - name: Build gallery
         run: node scripts/build-gallery.mjs
 
-      - name: Notify Discord about new asset requests
-        continue-on-error: true
-        env:
-          MEESA_DISCORD_WEBHOOK: ${{ secrets.MEESA_DISCORD_WEBHOOK }}
-        run: node scripts/notify-discord.mjs
+      # Discord notifications are disabled. scripts/notify-discord.mjs is kept
+      # so this can be turned back on without rewriting it: set the
+      # MEESA_DISCORD_WEBHOOK secret, then restore this step.
+      #
+      # - name: Notify Discord about new asset requests
+      #   continue-on-error: true
+      #   env:
+      #     MEESA_DISCORD_WEBHOOK: ${{ secrets.MEESA_DISCORD_WEBHOOK }}
+      #   run: node scripts/notify-discord.mjs
 
       - name: Stage site
         run: |
