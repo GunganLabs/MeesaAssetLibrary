@@ -2253,6 +2253,13 @@
       "modality": "both"
     },
     {
+      "id": "inside-a-space-ship-show-the-character-f",
+      "label": "inside-a-space-ship-show-the-character-f",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "interact",
       "label": "interact",
       "synonyms": [

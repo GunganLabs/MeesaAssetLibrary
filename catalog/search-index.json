@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-09T00:40:46.054Z",
+  "generated": "2026-12-09T00:41:11.987Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -16355,8 +16355,8 @@
         "any"
       ],
       "embeddings": {
-        "clipImage": null,
-        "clipText": null,
+        "clipImage": 306,
+        "clipText": 307,
         "clapAudio": null,
         "clapText": null
       }
@@ -29451,6 +29451,13 @@
       "modality": "both"
     },
     {
+      "id": "inside-a-space-ship-show-the-character-f",
+      "label": "inside-a-space-ship-show-the-character-f",
+      "synonyms": [],
+      "kind": "request",
+      "modality": "both"
+    },
+    {
       "id": "interact",
       "label": "interact",
       "synonyms": [
@@ -32305,6 +32312,6 @@
   "stats": {
     "assets": 160,
     "families": 17,
-    "concepts": 538
+    "concepts": 539
   }
 }
