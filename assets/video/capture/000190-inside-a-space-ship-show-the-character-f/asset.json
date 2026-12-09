@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "VID-CAPTURE-000190",
+  "kind": "video",
+  "role": "capture",
+  "title": "Inside a space ship, show the character from Image...",
+  "summary": "Generated from the prompt: \"Inside a space ship, show the character from Image 1 talking to the character in image 2 telling him \"Yousa lookin big big dumb, meesa be thinkin.\"\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio.",
+  "tags": [
+    "subject:request/picture-of-jar-jar-as-a-1997-ultima",
+    "use:reference",
+    "format:mp4",
+    "engine:any"
+  ],
+  "keywords": [
+    "inside",
+    "space",
+    "ship",
+    "show",
+    "character",
+    "image",
+    "talking",
+    "telling",
+    "him",
+    "yousa",
+    "lookin",
+    "big"
+  ],
+  "prompt": "Inside a space ship, show the character from Image 1 talking to the character in image 2 telling him \"Yousa lookin big big dumb, meesa be thinkin.\"",
+  "family": null,
+  "preview": "preview.webp",
+  "files": [
+    {
+      "path": "src/gen-000059.mp4",
+      "bytes": 1302807,
+      "mime": "video/mp4",
+      "sha256": "dcea664746b8abe97cb763939af54a1994cdf04b6add220a9e33359c46e834ef"
+    }
+  ],
+  "technical": {
+    "duration_s": 5.167,
+    "resolution": "864x480",
+    "fps": 24,
+    "codec": "h264"
+  },
+  "source": {
+    "origin": "generated",
+    "tool": "ComfyUI MiniMax H3 reference-to-video",
+    "captured": "2026-12-08"
+  },
+  "relations": {
+    "parent": null,
+    "variants": [],
+    "collections": []
+  },
+  "notes": "Generation job GEN-000059; variation 1/1; mode video; workflow video-reference; sources IMG-CONCEPT-000117, IMG-CONCEPT-000123."
+}

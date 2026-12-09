@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T22:49:20.304Z",
+  "generated": "2026-12-09T00:40:46.054Z",
   "assets": [
     {
       "id": "IMG-CONCEPT-000031",
@@ -16260,6 +16260,106 @@
         "clapAudio": null,
         "clapText": null
       }
+    },
+    {
+      "id": "VID-CAPTURE-000190",
+      "kind": "video",
+      "role": "capture",
+      "title": "Inside a space ship, show the character from Image...",
+      "summary": "Generated from the prompt: \"Inside a space ship, show the character from Image 1 talking to the character in image 2 telling him \"Yousa lookin big big dumb, meesa be thinkin.\"\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio.",
+      "tags": [
+        "subject:request/picture-of-jar-jar-as-a-1997-ultima",
+        "use:reference",
+        "format:mp4",
+        "engine:any"
+      ],
+      "keywords": [
+        "inside",
+        "space",
+        "ship",
+        "show",
+        "character",
+        "image",
+        "talking",
+        "telling",
+        "him",
+        "yousa",
+        "lookin",
+        "big"
+      ],
+      "prompt": "Inside a space ship, show the character from Image 1 talking to the character in image 2 telling him \"Yousa lookin big big dumb, meesa be thinkin.\"",
+      "family": null,
+      "scope": "curated",
+      "contributor": null,
+      "license": null,
+      "preview": "preview.webp",
+      "file": "assets/video/capture/000190-inside-a-space-ship-show-the-character-f/src/gen-000059.mp4",
+      "mime": "video/mp4",
+      "bytes": 1302807,
+      "sha256": null,
+      "dir": "assets/video/capture/000190-inside-a-space-ship-show-the-character-f",
+      "added": "2026-12-08",
+      "text": "Inside a space ship, show the character from Image. Generated from the prompt: \"Inside a space ship, show the character from Image 1 talking to the character in image 2 telling him \"Yousa lookin big big dumb, meesa be thinkin.\"\". Use as a motion reference, camera plate or trailer shot. Avoid when you need a loop, precise timing or a clean plate without generated audio. subject:request/picture-of-jar-jar-as-a-1997-ultima, use:reference, format:mp4, engine:any. inside, space, ship, show, character, image, talking, telling, him, yousa, lookin, big. Inside a space ship, show the character from Image 1 talking to the character in image 2 telling him \"Yousa lookin big big dumb, meesa be thinkin.\"",
+      "tokens": [
+        "inside",
+        "space",
+        "ship",
+        "show",
+        "the",
+        "character",
+        "from",
+        "image",
+        "generated",
+        "prompt",
+        "talking",
+        "to",
+        "in",
+        "telling",
+        "him",
+        "yousa",
+        "lookin",
+        "big",
+        "dumb",
+        "meesa",
+        "be",
+        "thinkin",
+        "use",
+        "as",
+        "motion",
+        "reference",
+        "camera",
+        "plate",
+        "or",
+        "trailer",
+        "shot",
+        "avoid",
+        "when",
+        "you",
+        "need",
+        "loop",
+        "precise",
+        "timing",
+        "clean",
+        "without",
+        "audio",
+        "subject",
+        "request",
+        "picture",
+        "of",
+        "jar",
+        "1997",
+        "ultima",
+        "format",
+        "mp4",
+        "engine",
+        "any"
+      ],
+      "embeddings": {
+        "clipImage": null,
+        "clipText": null,
+        "clapAudio": null,
+        "clapText": null
+      }
     }
   ],
   "tokens": {
@@ -16301,7 +16401,8 @@
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000124",
-      "MDL-PROP-000137"
+      "MDL-PROP-000137",
+      "VID-CAPTURE-000190"
     ],
     "000031": [
       "MDL-PROP-000033"
@@ -16870,7 +16971,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "apart": [
       "IMG-CONCEPT-000142",
@@ -17205,7 +17307,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "asset": [
       "IMG-CONCEPT-000111",
@@ -17240,7 +17343,8 @@
     ],
     "audio": [
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "avoid": [
       "IMG-CONCEPT-000031",
@@ -17400,7 +17504,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "away": [
       "IMG-CONCEPT-000142",
@@ -17561,6 +17666,9 @@
       "IMG-CONCEPT-000119",
       "MDL-PROP-000135"
     ],
+    "be": [
+      "VID-CAPTURE-000190"
+    ],
     "beach": [
       "IMG-TEXTURE-000128"
     ],
@@ -17579,6 +17687,9 @@
     ],
     "between": [
       "IMG-CONCEPT-000136"
+    ],
+    "big": [
+      "VID-CAPTURE-000190"
     ],
     "bipedal": [
       "IMG-CONCEPT-000043"
@@ -17791,7 +17902,8 @@
     ],
     "camera": [
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "carried": [
       "SND-MUSIC-000056"
@@ -17877,7 +17989,8 @@
       "IMG-CONCEPT-000155",
       "IMG-CONCEPT-000156",
       "IMG-CONCEPT-000157",
-      "MDL-PROP-000137"
+      "MDL-PROP-000137",
+      "VID-CAPTURE-000190"
     ],
     "charcoal": [
       "IMG-TEXTURE-000095",
@@ -18022,7 +18135,8 @@
       "SND-SFX-000053",
       "SND-SFX-000055",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "cleanly": [
       "IMG-CONCEPT-000031"
@@ -18802,6 +18916,9 @@
       "IMG-TEXTURE-000107",
       "SND-SFX-000032"
     ],
+    "dumb": [
+      "VID-CAPTURE-000190"
+    ],
     "dungeon": [
       "IMG-CONCEPT-000090",
       "IMG-TEXTURE-000132",
@@ -19059,7 +19176,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "engraved": [
       "IMG-CONCEPT-000031",
@@ -19725,7 +19843,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "four": [
       "IMG-CONCEPT-000045"
@@ -19899,7 +20018,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "front": [
       "IMG-CONCEPT-000142",
@@ -20221,7 +20341,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000068",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "generation": [
       "SND-MUSIC-000056"
@@ -20632,6 +20753,9 @@
       "MDL-PROP-000046",
       "MDL-PROP-000049"
     ],
+    "him": [
+      "VID-CAPTURE-000190"
+    ],
     "hip": [
       "IMG-CONCEPT-000147",
       "IMG-CONCEPT-000148",
@@ -20813,7 +20937,8 @@
       "IMG-CONCEPT-000171",
       "IMG-TEXTURE-000112",
       "IMG-TEXTURE-000124",
-      "MDL-PROP-000033"
+      "MDL-PROP-000033",
+      "VID-CAPTURE-000190"
     ],
     "img": [
       "IMG-CONCEPT-000118",
@@ -20917,7 +21042,8 @@
       "MDL-PROP-000169",
       "MDL-PROP-000173",
       "SND-SFX-000032",
-      "SND-SFX-000054"
+      "SND-SFX-000054",
+      "VID-CAPTURE-000190"
     ],
     "individual": [
       "IMG-TEXTURE-000106",
@@ -20947,7 +21073,8 @@
       "IMG-CONCEPT-000159",
       "IMG-CONCEPT-000160",
       "IMG-CONCEPT-000161",
-      "IMG-CONCEPT-000162"
+      "IMG-CONCEPT-000162",
+      "VID-CAPTURE-000190"
     ],
     "instead": [
       "IMG-CONCEPT-000040"
@@ -21166,7 +21293,8 @@
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000124",
-      "MDL-PROP-000137"
+      "MDL-PROP-000137",
+      "VID-CAPTURE-000190"
     ],
     "joint": [
       "IMG-TEXTURE-000095",
@@ -21425,10 +21553,14 @@
       "IMG-CONCEPT-000171",
       "MDL-PROP-000173"
     ],
+    "lookin": [
+      "VID-CAPTURE-000190"
+    ],
     "loop": [
       "SND-MUSIC-000056",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "loopable": [
       "SND-MUSIC-000056"
@@ -21740,6 +21872,9 @@
       "IMG-CONCEPT-000162",
       "SND-VOICE-000067"
     ],
+    "meesa": [
+      "VID-CAPTURE-000190"
+    ],
     "melee": [
       "SND-SFX-000032"
     ],
@@ -21844,7 +21979,8 @@
     ],
     "motion": [
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "mp3": [
       "SND-MUSIC-000056",
@@ -21862,7 +21998,8 @@
     ],
     "mp4": [
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "mud": [
       "IMG-TEXTURE-000130"
@@ -22049,7 +22186,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "needle": [
       "IMG-TEXTURE-000131"
@@ -22301,7 +22439,8 @@
       "MDL-PROP-000137",
       "MDL-PROP-000173",
       "SND-SFX-000032",
-      "VID-CAPTURE-000038"
+      "VID-CAPTURE-000038",
+      "VID-CAPTURE-000190"
     ],
     "off": [
       "IMG-TEXTURE-000069",
@@ -22618,7 +22757,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "original": [
       "IMG-CONCEPT-000118",
@@ -23038,7 +23178,8 @@
       "IMG-TEXTURE-000124",
       "MDL-PROP-000048",
       "MDL-PROP-000137",
-      "MDL-PROP-000173"
+      "MDL-PROP-000173",
+      "VID-CAPTURE-000190"
     ],
     "piece": [
       "VID-CAPTURE-000038"
@@ -23120,7 +23261,8 @@
       "IMG-CONCEPT-000167",
       "MDL-PROP-000168",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "platemail": [
       "IMG-CONCEPT-000034",
@@ -23353,7 +23495,8 @@
     ],
     "precise": [
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "predator": [
       "IMG-CONCEPT-000043"
@@ -23453,7 +23596,8 @@
       "SND-SFX-000054",
       "SND-SFX-000055",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "pronunciation": [
       "SND-VOICE-000067",
@@ -23669,7 +23813,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "render": [
       "IMG-CONCEPT-000163",
@@ -23874,7 +24019,8 @@
       "SND-VOICE-000067",
       "SND-VOICE-000068",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "requested": [
       "IMG-CONCEPT-000037",
@@ -24362,6 +24508,9 @@
       "IMG-CONCEPT-000156",
       "SND-SFX-000032"
     ],
+    "ship": [
+      "VID-CAPTURE-000190"
+    ],
     "shipping": [
       "SND-MUSIC-000056",
       "SND-VOICE-000068"
@@ -24378,7 +24527,8 @@
       "SND-SFX-000054",
       "SND-SFX-000055",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "should": [
       "SND-VOICE-000068"
@@ -24405,7 +24555,8 @@
       "MDL-PROP-000137",
       "MDL-PROP-000173",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "showing": [
       "IMG-TEXTURE-000184"
@@ -24586,7 +24737,8 @@
       "IMG-CONCEPT-000063",
       "IMG-CONCEPT-000064",
       "IMG-CONCEPT-000065",
-      "IMG-CONCEPT-000066"
+      "IMG-CONCEPT-000066",
+      "VID-CAPTURE-000190"
     ],
     "spear": [
       "IMG-CONCEPT-000115"
@@ -25056,7 +25208,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "subtle": [
       "IMG-CONCEPT-000031",
@@ -25154,6 +25307,9 @@
     "tail": [
       "IMG-CONCEPT-000045"
     ],
+    "talking": [
+      "VID-CAPTURE-000190"
+    ],
     "tall": [
       "IMG-TEXTURE-000106",
       "IMG-TEXTURE-000107",
@@ -25183,6 +25339,9 @@
     "teal": [
       "IMG-TEXTURE-000104",
       "IMG-TEXTURE-000105"
+    ],
+    "telling": [
+      "VID-CAPTURE-000190"
     ],
     "test": [
       "SND-VOICE-000068"
@@ -25453,7 +25612,8 @@
       "SND-SFX-000055",
       "SND-VOICE-000068",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "their": [
       "VID-CAPTURE-000038"
@@ -25473,6 +25633,9 @@
       "IMG-TEXTURE-000184",
       "IMG-TEXTURE-000185",
       "IMG-TEXTURE-000188"
+    ],
+    "thinkin": [
+      "VID-CAPTURE-000190"
     ],
     "this": [
       "IMG-CONCEPT-000037",
@@ -25664,7 +25827,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "tin": [
       "SND-SFX-000053"
@@ -25705,7 +25869,8 @@
       "IMG-CONCEPT-000159",
       "IMG-CONCEPT-000160",
       "IMG-CONCEPT-000161",
-      "IMG-CONCEPT-000162"
+      "IMG-CONCEPT-000162",
+      "VID-CAPTURE-000190"
     ],
     "tone": [
       "IMG-TEXTURE-000098",
@@ -25819,7 +25984,8 @@
       "IMG-CONCEPT-000031",
       "SND-SFX-000032",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "translucent": [
       "IMG-TEXTURE-000104",
@@ -25899,7 +26065,8 @@
       "IMG-CONCEPT-000117",
       "IMG-CONCEPT-000123",
       "IMG-TEXTURE-000124",
-      "MDL-PROP-000137"
+      "MDL-PROP-000137",
+      "VID-CAPTURE-000190"
     ],
     "ultra": [
       "IMG-CONCEPT-000034",
@@ -26124,7 +26291,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "using": [
       "SND-SFX-000051",
@@ -26638,7 +26806,8 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "where": [
       "MDL-PROP-000033"
@@ -26796,7 +26965,8 @@
     "without": [
       "SND-VOICE-000068",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
     ],
     "wood": [
       "IMG-CONCEPT-000034",
@@ -26919,7 +27089,11 @@
       "SND-VOICE-000072",
       "SND-VOICE-000078",
       "VID-CAPTURE-000038",
-      "VID-CAPTURE-000057"
+      "VID-CAPTURE-000057",
+      "VID-CAPTURE-000190"
+    ],
+    "yousa": [
+      "VID-CAPTURE-000190"
     ],
     "zigzag": [
       "IMG-TEXTURE-000186"
@@ -32129,7 +32303,7 @@
     }
   ],
   "stats": {
-    "assets": 159,
+    "assets": 160,
     "families": 17,
     "concepts": 538
   }

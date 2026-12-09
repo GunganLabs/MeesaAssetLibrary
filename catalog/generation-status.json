@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T00:39:18.479Z",
+  "updated": "2026-12-09T00:40:47.165Z",
   "requests": {
     "ADM-MXATEG1K-FA3C": {
       "status": "fulfilled",
@@ -1308,6 +1308,19 @@
       "assets": [],
       "stage": "render",
       "error": "Video (two reference images) failed: [[\"execution_start\",{\"prompt_id\":\"fd0040e7-550e-450a-b25e-67147bea4993\",\"timestamp\":1796776703781}],[\"execution_cached\",{\"nodes\":[],\"prompt_id\":\"fd0040e7-550e-450a-b25e-67147bea4993\",\"timestamp\":1796776704029}],[\"execution_interrupted\",{\"prompt_id\":\"fd0040e7-550e-450a-b25e-67147bea4993\",\"node_id\":\"125\",\"node_type\":\"SamplerCustomAdvanced\",\"executed\":[\"127\",\"123\",\"120\",\"129\",\"141\",\"119\",\"132\",\"124\",\"144\",\"126\",\"145\",\"142\",\"139\",\"115\",\"136\",\"131\",\"128\",\"138\",\"146\",\"137\"],\"timestamp\":1796776757189}]]"
+    },
+    "GEN-000059": {
+      "status": "fulfilled",
+      "mode": "video",
+      "workflow": "video-reference",
+      "sources": [
+        "IMG-CONCEPT-000117",
+        "IMG-CONCEPT-000123"
+      ],
+      "at": "2026-12-09T00:40:47.165Z",
+      "assets": [
+        "VID-CAPTURE-000190"
+      ]
     }
   }
 }
